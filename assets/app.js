@@ -331,13 +331,13 @@
     var co = RAW.company || {}, nSubs = M.all.length, nBr = arr(RAW.brands).length, learned = Object.keys(mem.learned).filter(function (k) { return M.subs[k]; }).length;
     var tag = str(co.tagline) || firstSentence(co.summary, 140);
     // Category map is the primary purpose of the site: it comes first.
-    var h = '<h1>ParkerTools product ranges</h1>';
     var stats = [];
-    if (M.cats.length) stats.push(M.cats.length + ' ranges');
-    if (nSubs) stats.push(nSubs + ' product types');
-    if (nBr) stats.push(nBr + ' brands');
-    if (nSubs) stats.push(learned + ' learned');
-    h += '<p class="lead homelead">' + (stats.length ? esc(stats.join(' · ')) + '. ' : '') + 'Pick a range to see its products and what their specs mean.</p>';
+    if (M.cats.length) stats.push([M.cats.length, 'ranges']);
+    if (nSubs) stats.push([nSubs, 'product types']);
+    if (nBr) stats.push([nBr, 'brands']);
+    if (nSubs && learned) stats.push([learned, 'learned']);
+    var h = '<div class="homehead"><div><h1>Product ranges</h1><p>Pick a range to see its products and what their specs mean.</p></div>' +
+      (stats.length ? '<div class="statrow">' + stats.map(function (s) { return '<span><b>' + esc(s[0]) + '</b>' + esc(s[1]) + '</span>'; }).join('') + '</div>' : '') + '</div>';
     if (!M.cats.length) return h + '<p class="empty">No categories found in the data.</p>';
     h += '<div class="grid catmap">' + M.cats.map(function (c) {
       var n = c.subcategories.length, t = str(c.tagline) || firstSentence(c.summary, 90);
