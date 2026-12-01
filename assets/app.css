@@ -262,3 +262,12 @@ mark.dm sup{font-size:.62rem;color:var(--accent);font-weight:700;margin-left:1px
 @media (min-width:761px){.search-wrap{max-width:300px;transition:max-width .2s ease}.search-wrap:focus-within{max-width:420px}}
 @media (max-width:760px){.skey{display:none}#q{padding-right:10px}}
 @media (prefers-reduced-motion:reduce){.search-wrap{transition:none}}
+/* notable brands on range pages */
+.brandrow{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.bcard{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;text-decoration:none;color:inherit}
+.bcard .extxt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.bcard .gone{color:var(--mute);font-size:.88rem;line-height:1.35}
+.bcard .meta{font-size:.78rem;margin-top:2px}
+.bcard:hover{border-color:var(--accent)}
+.grid.brandrow>a.card.bcard{display:flex;flex-direction:row;align-items:flex-start}
+.grid.brandrow .bcard .av{flex:none;width:36px;height:36px;font-size:1rem}

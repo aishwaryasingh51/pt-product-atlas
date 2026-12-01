@@ -173,9 +173,18 @@
     var nm = ''; M.all.forEach(function (s) { arr(s.brands).forEach(function (n) { if (!nm && slug(n) === sk) nm = str(n); }); });
     return nm ? {name: nm, _stub: true} : null;
   }
+  // Products may name a brand more briefly than the brand list ("Fischer" vs
+  // "Fischer Fixings"): map a name to the brand-list entry when one clearly matches.
+  var canonCache = {};
+  function canonBrand(n) {
+    var k = lc(n); if (!k) return ''; if (canonCache[k] != null) return canonCache[k];
+    var bl = brandList(), hit = bl.filter(function (b) { return lc(b.name) === k; })[0] ||
+      bl.filter(function (b) { var x = lc(b.name); return x.indexOf(k + ' ') === 0 || k.indexOf(x + ' ') === 0; })[0];
+    return (canonCache[k] = hit ? lc(hit.name) : k);
+  }
   function brandHref(name) { return '#/brand/' + enc(slug(name)); }
   function brandChip(name) { return '<a class="chip" href="' + brandHref(name) + '">' + esc(name) + '</a>'; }
-  function brandProducts(name) { var k = lc(name); return M.all.filter(function (s) { return arr(s.brands).some(function (b) { return lc(b) === k; }); }); }
+  function brandProducts(name) { var k = canonBrand(name); return M.all.filter(function (s) { return arr(s.brands).some(function (b) { return canonBrand(b) === k; }); }); }
   function tradeList() { return arr(RAW.trades).filter(function (x) { return x && x.name; }); }
   function tradeKey(t) { return slug(t.code || t.name); }
   function tradeHref(t) { return '#/trade/' + enc(tradeKey(t)); }
@@ -359,6 +368,29 @@
     f.onsubmit = function (e) { e.preventDefault(); var v = document.getElementById('hdq').value.trim(); location.hash = '#/decode' + (v ? '?q=' + enc(v) : ''); };
   }
 
+  // Notable brands for a range: ranked by how many of the range's product types
+  // list the brand, plus a boost when the range or the brand names each other.
+  function notableBrands(c) {
+    var score = {}, uses = {}, names = {}, total = c.subcategories.length;
+    function bump(n, pts, used) {
+      var k = canonBrand(n); if (!k) return;
+      if (!names[k]) { var b = findBrand(k); names[k] = b ? b : {name: str(n).trim()}; }
+      score[k] = (score[k] || 0) + pts; if (used) uses[k] = (uses[k] || 0) + 1;
+    }
+    c.subcategories.forEach(function (s) {
+      var seen = {}; arr(s.brands).forEach(function (n) { var k = canonBrand(n); if (k && !seen[k]) { seen[k] = 1; bump(n, 1, true); } });
+    });
+    arr(c.brands).forEach(function (n) { bump(n, 2, false); });
+    brandList().forEach(function (b) { if (arr(b.category_ids).indexOf(c.id) > -1) bump(b.name, 2, false); });
+    var top = Object.keys(score).sort(function (a, b) { return score[b] - score[a] || (uses[b] || 0) - (uses[a] || 0) || (a < b ? -1 : 1); }).slice(0, 6);
+    if (!top.length) return '';
+    return '<h2>Notable brands</h2><div class="grid brandrow">' + top.map(function (k) {
+      var b = names[k], u = uses[k] || 0;
+      return '<a class="card bcard" href="' + brandHref(b.name) + '"><span class="av" aria-hidden="true">' + esc(str(b.name).charAt(0).toUpperCase()) + '</span><span class="extxt"><b>' + esc(b.name) + '</b>' +
+        (str(b.known_for) ? '<span class="gone">' + esc(clip(b.known_for, 70)) + '</span>' : '') +
+        '<span class="meta">' + (u ? 'In ' + u + ' of ' + total + ' product type' + (total === 1 ? '' : 's') : 'Key brand for this range') + '</span></span></a>';
+    }).join('') + '</div>';
+  }
   function vCat(id) {
     var c = M.byCat[id]; if (!c) return notFound();
     var tag = str(c.tagline) || firstSentence(c.summary, 140), n = c.subcategories.length;
@@ -366,7 +398,7 @@
     var done = learnedCount(c);
     h += '<div class="meta metaline">' + (c.product_count ? 'About ' + esc(c.product_count) + ' products &middot; ' : '') + done + ' of ' + n + ' learned' + (url(c.url) ? ' &middot; <a href="' + esc(c.url) + '" target="_blank" rel="noopener">View on parkertools.co.uk</a>' : '') + '</div>';
     if (str(c.summary) && str(c.summary).trim() !== tag) h += '<button type="button" class="linkbtn" data-tog="more" data-l="About this range" aria-expanded="false">About this range</button><div class="moretxt" hidden>' + para(c.summary) + '</div>';
-    if (has(c.brands)) h += '<div class="chips" style="margin-top:10px">' + c.brands.map(brandChip).join('') + '</div>';
+    h += notableBrands(c);
     h += '<h2>Product types</h2>';
     if (!n) return h + '<p class="empty">No product types yet.</p>';
     if (n > 10) h += '<div class="bar-actions"><input class="filter" id="cf" style="flex:1;min-width:200px;width:auto" placeholder="Filter ' + n + ' types..." aria-label="Filter product types"><label style="margin:0;font-weight:400"><input type="checkbox" id="cu"> Unlearned only</label></div>';
