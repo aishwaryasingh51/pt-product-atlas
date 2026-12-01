@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "fix",
+    "code": "FIX",
+    "name": "Fixings",
+    "url": "https://www.parkertools.co.uk/group/FIX/Fixings",
+    "icon_hint": "bolt",
+    "summary": "Nuts, bolts, screws, anchors, and packers used to join metal, wood, or concrete together. They cost pennies each but sell by the box, so matching the right size, coating, and strength certificate is critical.",
+    "subcategories": [
+      {
+        "id": "fix-cen",
+        "category": "fix",
+        "code": "CEN",
+        "name": "CE Assembled Non-Preload",
+        "url": "https://www.parkertools.co.uk/class/FIX/CEN/CE-Assembled-Non-Preload",
+        "icon_hint": "bolt",
+        "what_it_is": "Matched bolt, nut, and washer sets sold together as one certified structural kit for joining steel beams. They hold steel plates together by the solid strength of the bolt shaft without needing special calibrated tightening.",
+        "used_for": "General structural steelwork, mezzanine floors, portal frames, and steel-to-steel building connections inspected under UK construction rules.",
+        "who_uses_it": "Steel fabricators, structural steel erectors, and commercial construction contractors.",
+        "types": [
+          {
+            "name": "Fully threaded setscrew assembly (EN 15048 SB)",
+            "note": "EN 15048 is the European structural non-preload bolt standard, and SB stands for Structural Bolting. Threaded right to the head for gripping thin steel plates."
+          },
+          {
+            "name": "Part-threaded bolt assembly (EN 15048 SB)",
+            "note": "Has a smooth unthreaded shank near the head so steel plates shear against solid metal rather than threads."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Diameter & length (e.g. M16 x 50 to M24 x 120)",
+            "explain": "M means metric diameter in millimetres; length is measured from under the bolt head to the tip."
+          },
+          {
+            "spec": "Strength grade (Class 8.8)",
+            "explain": "Standard high-tensile structural steel strength (800 MPa tensile strength) stamped on the bolt head alongside 'SB'."
+          },
+          {
+            "spec": "Coating / finish (HDG vs BZP)",
+            "explain": "HDG (Hot-Dip Galvanised, dipped in molten zinc) for outdoor steelwork; BZP (Bright Zinc Plated, thin shiny zinc coat) for dry indoor frames."
+          }
+        ],
+        "brands": [
+          "JCP",
+          "ParkerTools Certified Stock"
+        ],
+        "buyer_tips": [
+          "Legal traceability trap: Under UK/EU BS EN 1090-2 steelwork rules, EN 15048 bolts and nuts MUST be bought as one factory-matched, lot-traceable assembly — never mix loose bolts and nuts from different manufacturers.",
+          "Always attach or archive the DoP (Declaration of Performance) and batch number on the box; structural fabricators cannot sign off their CE/UKCA steelwork dossier without it.",
+          "HDG nuts in these assemblies are factory-overtapped (cut slightly wider) to fit over thick molten zinc on the bolt; never swap in a standard BZP nut or it will jam."
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN 15048 / SB",
+            "meaning": "The European standard for non-preloaded Structural Bolting assemblies (marked 'SB' on the bolt head) tightened normally without torque calibration."
+          },
+          {
+            "term": "DoP (Declaration of Performance)",
+            "meaning": "A mandatory legal certificate tied to a batch number proving a structural fastener meets its CE/UKCA safety strength standard."
+          }
+        ],
+        "aliases": [
+          "EN 15048 bolts",
+          "SB assemblies",
+          "CE structural bolts",
+          "Non-preloaded structural sets"
+        ],
+        "ecomm_facets": [
+          "Diameter (M12–M30)",
+          "Length (mm)",
+          "Bolt vs Setscrew",
+          "Finish (HDG / BZP)",
+          "Lot Certificate Included"
+        ],
+        "pairs_with": [
+          "fix-was",
+          "fix-pnw",
+          "Impact sockets"
+        ]
+      },
+      {
+        "id": "fix-was",
+        "category": "fix",
+        "code": "WAS",
+        "name": "Washers",
+        "url": "https://www.parkertools.co.uk/class/FIX/WAS/Washers",
+        "icon_hint": "bolt",
+        "what_it_is": "Flat or springy metal discs that sit under a bolt head or nut like a protective saucer. They spread the clamping squeeze over a wider area, cover slightly oversized holes, or stop vibrations shaking a nut loose.",
+        "used_for": "Protecting painted or soft surfaces, bridging slotted steel holes, distributing load under structural nuts, and locking vibrating machinery.",
+        "who_uses_it": "Fabricators, steel erectors, M&E (Mechanical & Electrical) installers, carpenters, and maintenance engineers.",
+        "types": [
+          {
+            "name": "Form A / Form B / Form C flat washers",
+            "note": "Form A is normal thickness and rim width; Form B is thinner; Form C has a wider outer rim to cover larger clearance holes."
+          },
+          {
+            "name": "Penny (mudguard / repair) washers",
+            "note": "Extra-wide thin discs (like a 2p coin) that spread load over soft timber, plastic, or thin sheet metal so the bolt head does not pull through."
+          },
+          {
+            "name": "Spring & Nord-Lock wedge washers",
+            "note": "Split spring coils or twin serrated discs that dig in under vibration so bolts on motors, fans, or trailers stay tight."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Hole size (M4 to M36)",
+            "explain": "Must match the bolt diameter (e.g. an M12 washer has a ~13 mm hole so it slides smoothly over an M12 bolt)."
+          },
+          {
+            "spec": "Standard & outer width (DIN 125 / BS 4320)",
+            "explain": "DIN (German industrial standard) and BS (British Standard) codes set the exact thickness and outer diameter so washers fit slotted steel brackets."
+          },
+          {
+            "spec": "Material & grade (BZP, HDG, A2/A4, Hardened)",
+            "explain": "A2 (304) stainless for general outdoors; A4 (316) marine-grade stainless near salt/coast; hardened steel washers for high-torque structural joints."
+          }
+        ],
+        "brands": [
+          "JCP",
+          "Nord-Lock",
+          "Lindapter"
+        ],
+        "buyer_tips": [
+          "Finish mismatch trap: Never put a mild steel BZP washer on a stainless steel bolt outdoors — dissimilar metals touching in rain cause galvanic corrosion that rots the washer fast.",
+          "Usually sold in bulk boxes of 100, 200, or 500; check whether the customer needs thin Form A/C general washers or thick hardened structural washers (EN 14399 washers cannot be substituted with soft mild steel).",
+          "Square plate washers (50 x 50 mm or similar) are high-attach items for timber joists and holding-down bolts where round washers would sink in."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Galvanic corrosion",
+            "meaning": "Accelerated rusting that happens when two different metals (like stainless steel and zinc-plated mild steel) touch in damp outdoor air."
+          },
+          {
+            "term": "Penny washer (Repair washer)",
+            "meaning": "An oversized flat washer with a small centre hole and huge outer rim used to spread clamping force over soft or damaged material."
+          }
+        ],
+        "aliases": [
+          "Flat washers",
+          "Penny washers",
+          "Repair washers",
+          "Spring washers"
+        ],
+        "ecomm_facets": [
+          "Bolt Size (M4–M36)",
+          "Washer Type (Flat / Penny / Spring / Square)",
+          "Material & Finish",
+          "Standard (DIN / BS)",
+          "Pack Quantity"
+        ],
+        "pairs_with": [
+          "fix-bol",
+          "fix-nut",
+          "fix-stu"
+        ]
+      },
+      {
+        "id": "fix-nut",
+        "category": "fix",
+        "code": "NUT",
+        "name": "Nuts",
+        "url": "https://www.parkertools.co.uk/class/FIX/NUT/Nuts",
+        "icon_hint": "bolt",
+        "what_it_is": "Threaded metal collars that wind onto the end of a bolt or threaded rod to clamp parts tight. Think of the bolt as the track and the nut as the moving clamp that locks against it.",
+        "used_for": "Securing bolts, studding, and U-bolts across steel fabrication, pipe hangers, cable trays, machinery, and timber frames.",
+        "who_uses_it": "Fabricators, M&E installers, plant mechanics, builders, and general workshops.",
+        "types": [
+          {
+            "name": "Full hex nut (DIN 934)",
+            "note": "Standard six-sided nut for everyday clamping; thin half-nuts (locknuts) are jammed against a full nut to lock it."
+          },
+          {
+            "name": "Nyloc (nylon-insert locknut)",
+            "note": "Has a coloured nylon ring inside the top that grips the bolt threads tightly so vibration cannot unwind it."
+          },
+          {
+            "name": "Serrated flange & dome nuts",
+            "note": "Flange nuts have a built-in gripping washer skirt; dome (acorn) nuts cap sharp exposed bolt ends safely on handrails or play equipment."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Thread diameter & pitch (e.g. M10 standard 1.5 mm)",
+            "explain": "Metric coarse pitch is the UK trade default; fine pitch is rare (mostly automotive/hydraulic) and will not screw onto standard bolts."
+          },
+          {
+            "spec": "Strength class (Class 8 vs Class 10)",
+            "explain": "Nut class must match or beat the bolt: Class 8 nuts pair with Grade 8.8 bolts; Class 10 nuts pair with Grade 10.9 bolts."
+          },
+          {
+            "spec": "Tapping & finish (HDG overtapped, BZP, A2/A4)",
+            "explain": "HDG (Hot-Dip Galvanised) nuts are tapped slightly larger so they spin onto thick-coated HDG bolts without binding."
+          }
+        ],
+        "brands": [
+          "JCP",
+          "ParkerTools Trade Stock"
+        ],
+        "buyer_tips": [
+          "The #1 purchasing error: Ordering standard BZP or self-colour nuts to go on HDG bolts (or vice versa). HDG nuts are overtapped and feel loose on plain bolts, while plain nuts jam solid on HDG bolts.",
+          "Stainless steel thread galling ('cold welding') trap: Tighten A2/A4 stainless nuts slowly without an impact gun, or suggest anti-seize paste on M12+ stainless threads so they do not lock up permanently halfway on.",
+          "Nyloc nuts are single-use on critical jobs because the nylon ring wears after removal, and they fail above ~120°C (use all-metal locknuts near exhausts or boilers)."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Overtapped nut",
+            "meaning": "A Hot-Dip Galvanised nut whose internal threads are cut slightly wider to leave room for the thick molten-zinc coating on an HDG bolt."
+          },
+          {
+            "term": "Galling (cold welding)",
+            "meaning": "Friction seizing that welds stainless steel nut and bolt threads together mid-tightening if spun too fast without lubrication."
+          }
+        ],
+        "aliases": [
+          "Hex nuts",
+          "Nyloc nuts",
+          "Locknuts",
+          "Flange nuts"
+        ],
+        "ecomm_facets": [
+          "Thread Size (M3–M36)",
+          "Nut Type (Full / Half / Nyloc / Flange / Dome)",
+          "Material & Finish",
+          "Strength Class (4 / 8 / 10)",
+          "Pack Quantity"
+        ],
+        "pairs_with": [
+          "fix-bol",
+          "fix-was",
+          "fix-stu"
+        ]
+      },
+      {
+        "id": "fix-bol",
+        "category": "fix",
+        "code": "BOL",
+        "name": "Bolts & Setscrews",
+        "url": "https://www.parkertools.co.uk/class/FIX/BOL/Bolts-%26-Setscrews",
+        "icon_hint": "bolt",
+        "what_it_is": "Thick metal fasteners with a shaped head that you tighten with a spanner or socket. A bolt has a smooth unthreaded neck near the head and needs a nut; a setscrew is threaded all the way up to the head so it can screw straight into a threaded metal hole.",
+        "used_for": "Clamping steel brackets, assembling frames, fixing timber beams, and fastening machinery guards or engine housings.",
+        "who_uses_it": "Engineers, steel fabricators, builders, fencing contractors, and plant/vehicle mechanics.",
+        "types": [
+          {
+            "name": "Hex head bolt (DIN 931) vs hex setscrew (DIN 933)",
+            "note": "Identical six-sided heads: DIN 931 bolts are part-threaded (stronger in shear); DIN 933 setscrews are fully threaded right to the head."
+          },
+          {
+            "name": "Cup square / carriage bolt (DIN 603)",
+            "note": "Smooth mushroom dome head with a square neck underneath that bites into timber so the bolt cannot spin while you tighten the nut."
+          },
+          {
+            "name": "Coach screw (hexagon wood screw, DIN 571)",
+            "note": "Heavy wood screw with a six-sided spanner head — screws straight into timber or nylon wall plugs with no nut."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Diameter & under-head length (e.g. M10 x 60)",
+            "explain": "Length is ALWAYS measured from under the head to the tip — EXCEPT countersunk bolts, which include the cone head."
+          },
+          {
+            "spec": "Property class / grade (4.6, 8.8, 10.9)",
+            "explain": "4.6 is mild steel (light brackets/guttering); 8.8 is high-tensile (standard engineering/steelwork); 10.9 is extra-high-tensile for heavy loads."
+          },
+          {
+            "spec": "Finish (BZP, HDG, Self-Colour, A2/A4)",
+            "explain": "Self-colour is bare oiled steel (for welding/painting); BZP is indoor zinc; HDG is heavy outdoor zinc; A2/A4 are rustproof stainless grades."
+          }
+        ],
+        "brands": [
+          "JCP",
+          "ParkerTools Trade Stock"
+        ],
+        "buyer_tips": [
+          "Classic buyer mix-up: Customers ask for 'fully threaded bolts' when they actually mean 'setscrews' (DIN 933). Make sure e-commerce search maps 'fully threaded bolt' to setscrews.",
+          "Check whether the SKU is bolt-only or comes with a nut ('Bolt & Nut' vs 'Bolt only') — Grade 8.8 DIN 931/933 are normally sold loose without nuts, whereas Cup Square carriage bolts often include nuts.",
+          "Never substitute Grade 4.6 mild steel where an engineer specified Grade 8.8 high-tensile — 8.8 is roughly twice as strong."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Setscrew (Set bolt)",
+            "meaning": "A hex-headed fastener threaded all the way to the head, unlike a bolt which has a smooth unthreaded shank near the head."
+          },
+          {
+            "term": "Grade 8.8",
+            "meaning": "The UK standard high-tensile carbon steel bolt strength (800 MPa tensile strength), stamped '8.8' on top of the head."
+          }
+        ],
+        "aliases": [
+          "Hex bolts",
+          "High tensile setscrews",
+          "Carriage bolts",
+          "Coach screws"
+        ],
+        "ecomm_facets": [
+          "Thread Size (M5–M30)",
+          "Length (mm)",
+          "Thread Type (Part-Threaded Bolt / Full-Thread Setscrew)",
+          "Grade (4.6 / 8.8 / 10.9 / A2 / A4)",
+          "Finish (BZP / HDG / Self-Colour)"
+        ],
+        "pairs_with": [
+          "fix-nut",
+          "fix-was",
+          "Spanners & impact sockets"
+        ]
+      },
+      {
+        "id": "fix-css",
+        "category": "fix",
+        "code": "CSS",
+        "name": "Socket Screws",
+        "url": "https://www.parkertools.co.uk/class/FIX/CSS/Socket-Screws",
+        "icon_hint": "bolt",
+        "what_it_is": "Precision bolts and screws with a sunken six-sided hole in the top that you turn with an Allen key instead of an outside spanner. Because the tool goes inside the head, they fit neatly into tight spaces or sit completely flat with the surface.",
+        "used_for": "CNC (computer-controlled) machinery, jigs, fixtures, architectural metalwork, handrails, and tight-clearance assemblies.",
+        "who_uses_it": "Machinists, precision engineers, maintenance fitters, and architectural metalworkers.",
+        "types": [
+          {
+            "name": "Socket cap head (DIN 912)",
+            "note": "Tall cylindrical head with knurled sides; takes very high tightening torque (often Grade 12.9) in compact machine pockets."
+          },
+          {
+            "name": "Socket countersunk (DIN 7991) & button head (ISO 7380)",
+            "note": "Countersunk sits dead flush in a bevelled hole; button head gives a low, snag-free dome for guards and panels."
+          },
+          {
+            "name": "Socket set / grub screw (DIN 913–916)",
+            "note": "Headless threaded pin that winds flush inside a collar or pulley to lock it onto a spinning shaft (cup point, dog point, or flat point)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Grade (12.9 vs 10.9 vs A2/A4)",
+            "explain": "Cap heads are usually ultra-strong Class 12.9 alloy steel (self-colour oiled black); countersunk and button heads are normally Class 10.9 because thinner heads cannot take 12.9 torque."
+          },
+          {
+            "spec": "Overall vs under-head length",
+            "explain": "CRITICAL TRAP: Countersunk socket screws (DIN 7991) are measured OVERALL including the head; cap and button heads are measured UNDER the head."
+          },
+          {
+            "spec": "Grub screw point style",
+            "explain": "Cup point bites into shafts; flat point clamps without marking; cone point locates into a dimple; dog point drops into a keyway slot."
+          }
+        ],
+        "brands": [
+          "JCP",
+          "ParkerTools Engineering Stock"
+        ],
+        "buyer_tips": [
+          "Measurement return trap: Countersunk screws include the head height in their stated length (e.g. an M8 x 25 countersunk is 25 mm tip-to-top), while cap heads exclude the head.",
+          "Self-colour Grade 12.9 socket screws come lightly oiled and will rust outdoors; do NOT electroplate 12.9 steel cheaply as plating causes hydrogen embrittlement (sudden snapping under load) — specify A4 stainless instead.",
+          "Check metric vs imperial (BA/BSW/UNC/UNF) carefully on older machine repairs; ParkerTools range is primarily metric DIN/ISO."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Grub screw",
+            "meaning": "A headless screw with a hex Allen socket used to lock pulleys, gears, or handrail fittings onto a bar or shaft."
+          },
+          {
+            "term": "Class 12.9",
+            "meaning": "Ultra-high-tensile alloy steel (1220 MPa tensile strength), standard on black self-colour socket cap screws."
+          }
+        ],
+        "aliases": [
+          "Allen bolts",
+          "Cap head screws",
+          "Grub screws",
+          "Countersunk Allen screws"
+        ],
+        "ecomm_facets": [
+          "Head Style (Cap / Countersunk / Button / Grub)",
+          "Thread Size (M3–M24)",
+          "Length (mm)",
+          "Grade / Material (12.9 / 10.9 / A2 / A4)",
+          "Pack Quantity"
+        ],
+        "pairs_with": [
+          "Hex Allen keys & bit sockets",
+          "fix-nut",
+          "fix-was"
+        ]
+      },
+      {
+        "id": "fix-stu",
+        "category": "fix",
+        "code": "STU",
+        "name": "Studding & Connectors",
+        "url": "https://www.parkertools.co.uk/class/FIX/STU/Studding-%26-Connectors",
+        "icon_hint": "bolt",
+        "what_it_is": "Long metal rods threaded from end to end with no head at all, which you cut to whatever length the job needs. Connectors are extra-long nuts that join two rods together end-to-end like coupling train carriages.",
+        "used_for": "Hanging overhead cable trays, air ducts, and pipework from ceilings, plus custom-length masonry anchor studs and structural tie rods.",
+        "who_uses_it": "M&E (Mechanical & Electrical) contractors, HVAC (heating & ventilation) installers, plumbers, and steel fabricators.",
+        "types": [
+          {
+            "name": "Metric threaded rod (DIN 975 / 976)",
+            "note": "Normally stocked in 1-metre and 3-metre lengths across M6 to M30 (often sold in bundles of 5, 10, or 25 lengths)."
+          },
+          {
+            "name": "Hex studding connectors (DIN 6334)",
+            "note": "Extra-deep hex nuts (typically 3x thread diameter long) that join two rods end-to-end or adapt rod down to eye-nuts."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Rod length (1 m vs 3 m)",
+            "explain": "1 m fits standard vans and parcels easily; 3 m saves cuts on tall ceiling drops but triggers long-length courier surcharges."
+          },
+          {
+            "spec": "Grade (4.8 mild steel vs 8.8 high-tensile)",
+            "explain": "4.8 BZP is standard for M&E ceiling hangers (M8/M10); 8.8 or A4 stainless is needed for heavy resin-anchored tie rods."
+          },
+          {
+            "spec": "Finish (BZP, HDG, A2/A4)",
+            "explain": "BZP is painted yellow/green/blue at the tips by mills to identify grade (e.g. yellow tip = 8.8, red/green = A2/A4) — check colour codes on goods-in!"
+          }
+        ],
+        "brands": [
+          "JCP",
+          "ParkerTools Trade Stock"
+        ],
+        "buyer_tips": [
+          "Shipping length trap: 3-metre lengths cannot travel on standard next-day parcel networks without bulky-freight charges or cutting; confirm 1 m vs 3 m with buyers and bundle quantities (e.g. 10x 1 m).",
+          "Cutting threaded rod leaves a crushed burr on the end — remind installers (or cross-sell) a chamfering tool, flap disc, or thread-cleaning nut spun on BEFORE cutting.",
+          "Never use standard short hex nuts to join two threaded rods — only deep DIN 6334 studding connectors provide safe thread engagement on both halves."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Studding (All-thread)",
+            "meaning": "Continuous threaded steel bar with no head, cut on site to make custom-length hangers or tie bolts."
+          },
+          {
+            "term": "DIN 6334 connector",
+            "meaning": "A long six-sided coupling nut used to join two lengths of threaded rod securely end-to-end."
+          }
+        ],
+        "aliases": [
+          "Threaded rod",
+          "All-thread",
+          "Stud bar",
+          "Rod couplers"
+        ],
+        "ecomm_facets": [
+          "Diameter (M6–M30)",
+          "Length (1m / 3m / Connector)",
+          "Grade (4.8 / 8.8)",
+          "Material & Finish (BZP / HDG / A2 / A4)",
+          "Pack / Bundle Quantity"
+        ],
+        "pairs_with": [
+          "fix-nut",
+          "fix-was",
+          "fix-res"
+        ]
+      },
+      {
+        "id": "fix-res",
+        "category": "fix",
+        "code": "RES",
+        "name": "Resin & Resin Studs",
+        "url": "https://www.parkertools.co.uk/class/FIX/RES/Resin-%26-Resin-Studs",
+        "icon_hint": "glue",
+        "what_it_is": "Strong two-part glue injected into a drilled concrete or brick hole to cement a threaded metal rod firmly in place — far stronger than a plastic wall plug. Because it sets chemically rather than pushing outwards, it will not crack the concrete near an edge.",
+        "used_for": "Anchoring heavy steel columns, cantilever gates, balconies, racking, and balustrades close to concrete edges or into porous brickwork.",
+        "who_uses_it": "Steel erectors, gate and railing fabricators, builders, and civil engineering contractors.",
+        "types": [
+          {
+            "name": "Polyester (styrene-free) resin cartridges",
+            "note": "Economical all-rounder for brickwork, blockwork, and light-to-medium concrete jobs; fast cure in warm weather."
+          },
+          {
+            "name": "Vinylester / Pure Epoxy structural resin",
+            "note": "High-strength ETA-approved (European Technical Assessment) resin for cracked concrete, wet/flooded holes, diamond-cored holes, and heavy steelwork."
+          },
+          {
+            "name": "Chisel-point resin studs & perforated sleeves",
+            "note": "Pre-cut 45° chisel-tipped studs (5.8/8.8 BZP, HDG, or A4) with nut and washer; plastic/mesh sleeves stop resin oozing away inside hollow bricks."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Cartridge size & gun fit (300 ml vs 380/410 ml)",
+            "explain": "300 ml coaxial tubes fit a heavy-duty standard silicone/skeleton gun; 380–410 ml side-by-side cartridges REQUIRE a dedicated twin-plunger applicator gun."
+          },
+          {
+            "spec": "Shelf life & storage temp",
+            "explain": "Resin typically expires 12–18 months from manufacture and spoils in freezing sheds or hot vans — FIFO (First-In, First-Out) stock rotation is vital."
+          },
+          {
+            "spec": "Approval & curing temperature",
+            "explain": "Cold UK winter concrete slows curing dramatically; check winter-grade cure tables and whether the job demands an ETA Option 1 cracked-concrete certificate."
+          }
+        ],
+        "brands": [
+          "Fischer",
+          "JCP",
+          "Hilti",
+          "Rawlplug"
+        ],
+        "buyer_tips": [
+          "Shelf-life & hazmat trap: Never overbuy slow-moving resin sizes (expiry write-offs hurt margin), and check courier rules as some hardeners carry limited-quantity ADR (hazardous road transport) restrictions.",
+          "Always cross-sell spare mixer nozzles (resin cures inside the nozzle in minutes during tea breaks), hole blow-out pumps, and wire cleaning brushes — dusty holes cause 90% of pull-out failures.",
+          "Check cartridge format before picking: sending a 410 ml cartridge to a customer who only owns a 300 ml caulking gun guarantees an urgent site complaint."
+        ],
+        "glossary_terms": [
+          {
+            "term": "ETA (European Technical Assessment)",
+            "meaning": "An independent European safety certificate proving a resin or anchor holds stated loads in cracked or uncracked concrete."
+          },
+          {
+            "term": "Resin sleeve (Perforated sleeve)",
+            "meaning": "A mesh plastic or steel tube pushed into hollow brick so injected resin forms a solid sausage instead of falling inside the cavity."
+          }
+        ],
+        "aliases": [
+          "Chemical anchor",
+          "Anchor resin",
+          "Injection mortar",
+          "Threaded resin studs"
+        ],
+        "ecomm_facets": [
+          "Resin Chemistry (Polyester / Vinylester / Epoxy)",
+          "Cartridge Volume (300ml / 380–410ml / 585ml)",
+          "Stud Diameter & Length",
+          "Base Material (Cracked Concrete / Hollow Brick)",
+          "Approval (ETA Option 1 / Option 7)"
+        ],
+        "pairs_with": [
+          "SDS+ masonry drill bits",
+          "Blow-out pumps & wire brushes",
+          "Resin applicator guns"
+        ]
+      },
+      {
+        "id": "fix-cav",
+        "category": "fix",
+        "code": "CAV",
+        "name": "Cavity Fixings",
+        "url": "https://www.parkertools.co.uk/class/FIX/CAV/Cavity-Fixings",
+        "icon_hint": "wall",
+        "what_it_is": "Clever expanding anchors designed for hollow walls, plasterboard, or closed steel box sections where you can only reach the front side. Like opening an umbrella inside a letterbox, the back wings flare out behind the surface so the fixing cannot pull back through.",
+        "used_for": "Two very different worlds: hanging radiators/TVs on hollow plasterboard walls, AND bolting steel plates onto closed hollow steel tubes (RHS/SHS) where you cannot get a spanner inside.",
+        "who_uses_it": "Steel fabricators and erectors (hollow section bolts), plus shopfitters, plumbers, and electricians (plasterboard anchors).",
+        "types": [
+          {
+            "name": "Hollow steel blind bolts (Blind Bolt, BoxBolt, Hollo-Bolt)",
+            "note": "Heavy structural bolts from Blind Bolt UK or Lindapter that expand inside closed steel box sections (SHS/RHS) using only one-sided access."
+          },
+          {
+            "name": "Hollow wall metal anchors & spring toggles",
+            "note": "Metal Molly-style anchors (expanded with a setting tool) and spring-wing toggles for hanging heavy radiators or cabinets onto plasterboard."
+          },
+          {
+            "name": "Self-drilling plasterboard & universal plugs (Fischer DuoPower / Rosett)",
+            "note": "Spiral zinc/nylon plugs or smart expanding nylon plugs for fast light-to-medium wall fixtures."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Grip / wall thickness range (mm)",
+            "explain": "Every cavity fixing only works inside a specific thickness window (e.g. 12.5 mm single plasterboard vs 25 mm double board, or 6–20 mm steel wall)."
+          },
+          {
+            "spec": "Cavity depth behind the wall",
+            "explain": "Spring toggles and Hollo-Bolts need empty air space behind the hole for their wings or sleeves to open."
+          },
+          {
+            "spec": "Shear vs pull-out load rating",
+            "explain": "Plasterboard holds light static weight well but fails under vibrating loads; steel blind bolts carry structural steelwork loads."
+          }
+        ],
+        "brands": [
+          "Blind Bolt",
+          "Lindapter",
+          "Fischer",
+          "Rawlplug"
+        ],
+        "buyer_tips": [
+          "ParkerTools critical distinction: Always separate 'Hollow Steelwork Cavity Fixings' (Blind Bolts, Lindapter Hollo-Bolts, BoxBolts) from 'Plasterboard Cavity Fixings' in site search and filters — a steel erector searching 'cavity fixing' does NOT want plastic wall plugs.",
+          "For metal hollow-wall anchors, always cross-sell the dedicated setting gun; tightening them with a screwdriver alone often chews up soft plasterboard.",
+          "On Lindapter Hollo-Bolts and Blind Bolts, check the exact steel wall thickness + bracket thickness ('clamping thickness') before quoting — one size up or down will not grip."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Blind fixing (One-sided fixing)",
+            "meaning": "An anchor installed and tightened completely from the front when the back of a tube or wall cannot be reached with a spanner."
+          },
+          {
+            "term": "SHS / RHS",
+            "meaning": "Square Hollow Section / Rectangular Hollow Section — closed steel box-section tubes commonly joined using Hollo-Bolts or BoxBolts."
+          }
+        ],
+        "aliases": [
+          "Plasterboard fixings",
+          "Hollo-Bolts",
+          "Blind bolts",
+          "Spring toggles"
+        ],
+        "ecomm_facets": [
+          "Base Material (Plasterboard / Hollow Steel Section)",
+          "Bolt / Screw Diameter",
+          "Clamping / Wall Thickness Range",
+          "Finish (BZP / HDG / JS500 / A4)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "HSS metal drill bits",
+          "Setting pliers",
+          "fix-was"
+        ]
+      },
+      {
+        "id": "fix-hda",
+        "category": "fix",
+        "code": "HDA",
+        "name": "Holding Down Bolts & Accessories",
+        "url": "https://www.parkertools.co.uk/class/FIX/HDA/Holding-Down-Bolt/Accessories",
+        "icon_hint": "anchor",
+        "what_it_is": "Long anchor bolts cast deep into wet concrete foundations before the concrete sets, sticking up to bolt down steel columns or heavy machinery. They come with flared sleeves or cones that create wiggle room so site teams can line up heavy steel frames cleanly.",
+        "used_for": "Anchoring structural steel building columns, portal frames, lamp posts, gantries, and heavy factory machines to concrete pad foundations.",
+        "who_uses_it": "Groundworkers, civil engineers, steelwork fabricators, and structural steel erectors.",
+        "types": [
+          {
+            "name": "Square-head holding down bolt + square washer + hex nut",
+            "note": "Long Grade 8.8 or 4.6 threaded bolt dropped through an anchor plate at the base of the concrete pour, normally supplied as a complete set."
+          },
+          {
+            "name": "Plastic / cardboard foundation bolt cones & tubes",
+            "note": "Tapered sleeves slipped around the top of the bolt before pouring concrete; once concrete hardens, the cone leaves a hollow pocket so the bolt can wiggle slightly to align with column holes."
+          },
+          {
+            "name": "Loose anchor plates & indented foundation bolts",
+            "note": "Steel square anchor plates stop the bolt spinning or pulling out of wet concrete; indented bolts grip directly in grouted pockets."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Diameter & length (M16 to M36, 300 mm to 900 mm+)",
+            "explain": "Must be long enough to embed deep in the concrete pad plus protrude above the grout gap, column baseplate, washer, and nut."
+          },
+          {
+            "spec": "Steel grade (8.8 vs 4.6)",
+            "explain": "Grade 8.8 high-tensile is the structural standard for modern portal frames; check engineer drawings carefully."
+          },
+          {
+            "spec": "Finish (Self-colour vs HDG)",
+            "explain": "Concrete protects the buried lower shaft, so self-colour is common, while exposed damp bays or coastal sites specify HDG."
+          }
+        ],
+        "brands": [
+          "JCP",
+          "ParkerTools Structural Stock"
+        ],
+        "buyer_tips": [
+          "Kit vs loose trap: Clarify whether the listed SKU includes the bolt, hex nut, washer, anchor plate, AND plastic cone — missing cones delay a concrete pour on site.",
+          "Heavy & awkward freight: M24–M36 holding down bolts in 600–900 mm lengths are very heavy per box (often 20–30 kg+); watch pallet weights and delivery lead times when steel erectors order 100+ sets.",
+          "High-attach upsell: Steel erectors buying holding down bolts almost always need steel/plastic shims (Packers & Wedges) and non-shrink cementitious grout to level the column baseplate."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Foundation cone (Bolt box)",
+            "meaning": "A tapered plastic or cardboard sleeve cast around a holding down bolt to leave a grout-fillable wiggle pocket in cured concrete."
+          },
+          {
+            "term": "Anchor plate",
+            "meaning": "A thick square steel plate sitting under the buried bolt head inside concrete to prevent pull-out."
+          }
+        ],
+        "aliases": [
+          "Foundation bolts",
+          "HD bolts",
+          "Cast-in anchor bolts",
+          "Holding down cones"
+        ],
+        "ecomm_facets": [
+          "Diameter (M16–M36)",
+          "Overall Length (mm)",
+          "Grade (4.6 / 8.8)",
+          "Finish (Self-Colour / HDG)",
+          "Kit Contents (With Cone & Plate / Bolt Only)"
+        ],
+        "pairs_with": [
+          "fix-pnw",
+          "fix-was",
+          "Non-shrink structural grout"
+        ]
+      },
+      {
+        "id": "fix-cep",
+        "category": "fix",
+        "code": "CEP",
+        "name": "CE Assembled Preload - HSFG",
+        "url": "https://www.parkertools.co.uk/class/FIX/CEP/CE-Assembled-Preload-HSFG",
+        "icon_hint": "bolt",
+        "what_it_is": "Heavy-duty certified structural bolt kits engineered to be stretched tight with a calibrated wrench so massive steel frames stay locked together by pure friction. Think of them like safety-critical bridge bolts where any slipping between beams is unacceptable.",
+        "used_for": "Bridges, crane beams, wind turbines, high-rise moment frames, and dynamically loaded steel structures where joint slip is forbidden.",
+        "who_uses_it": "Specialist structural steelwork contractors, bridge/rail engineers, and heavy civil fabricators.",
+        "types": [
+          {
+            "name": "EN 14399-3 System HR (High-strength, long thread)",
+            "note": "UK industry preference: designed so the bolt yields before the nut strips if over-tightened. Always Class 10.9 bolt + Class 10 nut + hardened washers."
+          },
+          {
+            "name": "EN 14399-4 System HV (Shorter thread, nut strips first)",
+            "note": "Common in mainland Europe and some OEM steel packages; visually similar to HR but uses different washer thicknesses and tightening behaviour."
+          },
+          {
+            "name": "Load-indicating washers (DTI - Direct Tension Indicators)",
+            "note": "Special bumped washers that squash down as the bolt reaches exact preload tension, checked with a feeler gauge."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Standard & System (EN 14399 HR vs HV)",
+            "explain": "NEVER mix HR and HV components; UK BS EN 1090-2 projects normally specify System HR unless stated otherwise."
+          },
+          {
+            "spec": "K-class (K0, K1, K2 lubrication factor)",
+            "explain": "Factory-applied thread lubrication rating controlling how torque converts into clamping stretch — essential for calibrated torque wrenches."
+          },
+          {
+            "spec": "Grade & Coating (10.9 HDG or Sherardised / Black)",
+            "explain": "Class 10.9 steel (1000 MPa tensile); bolts, overtapped nuts, and chamfered hardened washers are tested as one batch."
+          }
+        ],
+        "brands": [
+          "JCP",
+          "ParkerTools Certified Stock"
+        ],
+        "buyer_tips": [
+          "Zero-tolerance compliance rule: Every EN 14399 kit MUST come sealed from one manufacturer with its matching bolt, nut, and chamfered hardened washers, plus full EN 10204 3.1 / DoP batch certificates. Never split or re-bag open boxes.",
+          "Shelf/storage warning: Do NOT wipe off the factory wax/moly lubricant or let boxes get wet/rusty in the warehouse — altered thread friction invalidates the K-class certification.",
+          "Always confirm HR vs HV and exact K-class (e.g. K1/K2) with the buyer before ordering non-stock sizes — returns are costly on certified mill lots."
+        ],
+        "glossary_terms": [
+          {
+            "term": "HSFG (High-Strength Friction Grip)",
+            "meaning": "Preloaded bolts tightened to high tension so steel plates clamp together by friction rather than relying on the bolt shank touching the hole."
+          },
+          {
+            "term": "EN 14399 (HR / HV)",
+            "meaning": "The mandatory European standard for preloaded structural bolting kits, covering Class 10.9 bolts, nuts, and hardened washers tested as one lot."
+          }
+        ],
+        "aliases": [
+          "HSFG bolts",
+          "Preloaded structural bolts",
+          "EN 14399 bolts",
+          "10.9 structural assemblies"
+        ],
+        "ecomm_facets": [
+          "System (HR EN 14399-3 / HV EN 14399-4)",
+          "Diameter (M12–M36)",
+          "Length (mm)",
+          "Finish (HDG / Black)",
+          "K-Class (K0 / K1 / K2)"
+        ],
+        "pairs_with": [
+          "Calibrated torque wrenches",
+          "DTI load-indicating washers",
+          "Impact sockets"
+        ]
+      },
+      {
+        "id": "fix-anc",
+        "category": "fix",
+        "code": "ANC",
+        "name": "Anchors",
+        "url": "https://www.parkertools.co.uk/class/FIX/ANC/Anchors",
+        "icon_hint": "anchor",
+        "what_it_is": "Heavy-duty metal fasteners that grip inside a hole drilled into solid concrete, brick, or stone so you can bolt brackets, handrails, or steelwork to a building. Unlike plastic wall plugs, they rely on metal wedges or threads biting straight into the masonry.",
+        "used_for": "Bolting handrails, mezzanine baseplates, pallet racking, cladding rails, door frames, and machinery into concrete or brickwork.",
+        "who_uses_it": "Builders, steel erectors, warehouse racking fitters, handrail installers, and M&E contractors.",
+        "types": [
+          {
+            "name": "Throughbolt (Torque-controlled wedge anchor)",
+            "note": "Hammered straight through the steel plate into a same-size concrete hole; tightening the nut pulls a wedge clip tight. Solid concrete only."
+          },
+          {
+            "name": "Concrete screw / Ankerbolt (Screwbolt / Thunderbold)",
+            "note": "Hardened threaded screw that cuts its own thread straight into concrete with an impact wrench — fast, removable, and works closer to edges."
+          },
+          {
+            "name": "Sleeve anchor / Shield anchor (Rawlbolt) & Drop-in anchor",
+            "note": "Sleeve/shield anchors expand gently for brick and block; drop-in anchors sit flush inside a concrete ceiling to take threaded M&E rods."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Hole / drill diameter vs thread size",
+            "explain": "Throughbolts match thread size (M10 bolt = 10 mm drill); shield and drop-in anchors need a MUCH larger hole (e.g. M10 Rawlbolt = 16 mm drill)."
+          },
+          {
+            "spec": "Base material & ETA approval",
+            "explain": "Cracked concrete (seismic/overhead) requires ETA Option 1 anchors; non-cracked concrete uses Option 7; hollow block needs resin sleeves or frame fixings."
+          },
+          {
+            "spec": "Fixture thickness vs overall length",
+            "explain": "An M10 x 100 throughbolt is 100 mm total, NOT 100 mm max bracket thickness — check 'max fixture thickness' on the box."
+          }
+        ],
+        "brands": [
+          "Fischer",
+          "JCP",
+          "Hilti",
+          "Rawlplug"
+        ],
+        "buyer_tips": [
+          "The #1 site mistake: Buying expansion throughbolts for hollow concrete blocks or soft brick — the wedge splits the brick or spins uselessly; steer customers to resin + sleeves or concrete screws.",
+          "Remember drill bit pairing: An M10 concrete screw uses an 8 mm or 10 mm drill bit depending on brand (check exact hole size on datasheet!), and drop-in anchors require a dedicated steel setting punch.",
+          "Indoor vs coastal: Zinc-plated (BZP) anchors rust fast behind outdoor balustrades; always flag A4 stainless steel for exterior handrails and balconies."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Throughbolt",
+            "meaning": "A concrete wedge anchor pushed straight through the fixture hole into concrete, expanding as the nut is tightened."
+          },
+          {
+            "term": "Max fixture thickness",
+            "meaning": "The thickest steel plate or timber beam an anchor can clamp once its required depth is buried inside the concrete."
+          }
+        ],
+        "aliases": [
+          "Throughbolts",
+          "Rawlbolts",
+          "Concrete screws",
+          "Sleeve anchors"
+        ],
+        "ecomm_facets": [
+          "Anchor Type (Throughbolt / Concrete Screw / Shield / Sleeve / Drop-In)",
+          "Thread / Drill Diameter",
+          "Length & Max Fixture Thickness",
+          "Finish (BZP / HDG / A4 Stainless)",
+          "Approval (ETA Option 1 / Option 7)"
+        ],
+        "pairs_with": [
+          "SDS+ masonry drill bits",
+          "Drop-in setting tools",
+          "Hole blow-out pumps"
+        ]
+      },
+      {
+        "id": "fix-pnw",
+        "category": "fix",
+        "code": "P&W",
+        "name": "Packers & Wedges",
+        "url": "https://www.parkertools.co.uk/class/FIX/P&W/Packers-%26-Wedges",
+        "icon_hint": "box",
+        "what_it_is": "Thin colour-coded plastic shims and tapered wedges slipped under steel plates, machinery, or door frames to make them perfectly level before bolting down. Think of them like precision-measured beer mats under a wobbly table leg.",
+        "used_for": "Plumbing and levelling steel columns, window/door frames, timber battens, cladding rails, and industrial machinery baseplates.",
+        "who_uses_it": "Steel erectors, window/glazing fitters, carpenters, dryliners, and machinery installers.",
+        "types": [
+          {
+            "name": "Horseshoe / U-slot plastic shims (e.g. Broadfix)",
+            "note": "Colour-coded by thickness (1 mm to 20 mm) with an open slot so you can slide them around an existing bolt without undoing it."
+          },
+          {
+            "name": "Flat glazing & frame packers",
+            "note": "Solid rectangular plastic shims in 1–6 mm steps for spacing window glass units, timber battens, and kitchen units."
+          },
+          {
+            "name": "Folding / tapered wedges & steel shims",
+            "note": "Interlocking angled plastic wedges for fine-tuning gaps, plus solid galvanised or stainless steel horseshoe shims for heavy structural steel columns."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Thickness & colour code (1 mm – 20 mm)",
+            "explain": "Colour coding lets fitters grab the exact thickness at a glance (e.g. Broadfix: 1 mm green, 2 mm black, 3 mm white, 5 mm blue, 10 mm brown)."
+          },
+          {
+            "spec": "Compressive load strength (tonnes)",
+            "explain": "Structural polypropylene/nylon shims are crush-tested (often 10–25+ tonnes) so they do not squash flat under steelwork — cheap polystyrene packers crumble."
+          },
+          {
+            "spec": "Slot width (for bolts up to M24)",
+            "explain": "U-shaped horseshoe shims must have a slot wide enough to straddle M12, M16, M20, or M24 holding-down bolts."
+          }
+        ],
+        "brands": [
+          "Broadfix",
+          "JCP",
+          "Timco"
+        ],
+        "buyer_tips": [
+          "Plastic vs steel shim trap: Structural engineers sometimes ban plastic shims permanently under heavily loaded steel columns (or demand fireproof steel shims) — check whether the spec calls for steel horseshoe shims or plastic Broadfix packers.",
+          "Mixed-thickness trade tubs and assortment bags outsell single-thickness bags on repeat e-commerce orders because fitters always combine 1, 2, 3, and 5 mm shims on site.",
+          "Low-value, high-volume item: Watch pack sizes (bags of 50/100 vs trade tubs of 200–1000) so unit pricing stays clear on product titles."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Horseshoe shim (U-packer)",
+            "meaning": "A U-shaped levelling spacer designed to slide around a bolt shaft without removing the bolt or nut."
+          },
+          {
+            "term": "Compressive load",
+            "meaning": "How much crushing weight a packer can hold before it squashes thinner or splits."
+          }
+        ],
+        "aliases": [
+          "Plastic shims",
+          "Horseshoe packers",
+          "Glazing packers",
+          "Levelling wedges"
+        ],
+        "ecomm_facets": [
+          "Style (Horseshoe / Flat / Wedge / Steel Shim)",
+          "Thickness (mm or Assorted)",
+          "Width x Length (mm)",
+          "Material (Plastic / Galvanised Steel)",
+          "Pack Quantity"
+        ],
+        "pairs_with": [
+          "fix-hda",
+          "fix-anc",
+          "Spirit levels"
+        ]
+      },
+      {
+        "id": "fix-scr",
+        "category": "fix",
+        "code": "SCR",
+        "name": "Screws",
+        "url": "https://www.parkertools.co.uk/class/FIX/SCR/Screws",
+        "icon_hint": "screw",
+        "what_it_is": "Pointed threaded fasteners that cut their own grip straight into wood, plastic, or sheet metal using a screwdriver or drill driver — no separate nut needed.",
+        "used_for": "Timber framing, decking, drywall, roofing/cladding sheets, electrical backboxes, and fastening thin sheet metal.",
+        "who_uses_it": "Carpenters, joiners, roofers, dryliners, steel cladding erectors, and general builders.",
+        "types": [
+          {
+            "name": "Woodscrews (single-thread / SPAX-style)",
+            "note": "Deep sharp threads with serrated or cut tips (like SPAX Wirox) that drive cleanly into timber without splitting or pre-drilling."
+          },
+          {
+            "name": "Self-drilling Tek screws (light & heavy section)",
+            "note": "Have a miniature drill-bit tip that drills and threads straight into steel purlins or cladding in one pass — choose tip length to match steel thickness."
+          },
+          {
+            "name": "Drywall, decking & masonry screws",
+            "note": "Black phosphate bugle-head drywall screws, green/coated outdoor decking screws, and concrete frame screws."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Gauge / Diameter x Length (e.g. 5.0 x 80 mm)",
+            "explain": "Modern trade screws use metric mm (4.0, 5.0, 6.0 mm), though older buyers still ask for imperial gauges (No. 8 ≈ 4.0 mm, No. 10 ≈ 5.0 mm)."
+          },
+          {
+            "spec": "Drive recess (Pozi PZ2, Torx TX20/TX25, Hex)",
+            "explain": "Torx star drives (T-Star) grip far better without slipping ('cam-out') than Pozi cross-heads; Tek screws usually use an 8 mm hex washer head."
+          },
+          {
+            "spec": "Coating (Yellow/Zinc, Wirox, Exterior Green, A2/A4)",
+            "explain": "Standard zinc/yellow passivated screws rust fast outdoors; external timber and oak (tannic acid!) need exterior-coated or stainless screws."
+          }
+        ],
+        "brands": [
+          "SPAX",
+          "Timco",
+          "Forgefix",
+          "JCP"
+        ],
+        "buyer_tips": [
+          "Tek screw tip-length trap: Light-section Tek screws (#3 point, up to ~5 mm steel) burn out instantly on heavy 12 mm structural beams (which need #5 heavy-section points) — always highlight max steel thickness in titles and filters.",
+          "Oak & outdoor decking warning: Tannic acid in oak and pressure-treated timber eats standard zinc screws; specify A2 or A4 stainless screws to stop black staining and snapped heads.",
+          "Match the driver bit! Every box of Torx (TX) or Pozidriv (PZ) screws is an easy cross-sell for impact-rated screwdriver bits (PZ2, TX20, TX25, 8 mm magnetic nut setter)."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Tek screw (Self-drilling screw)",
+            "meaning": "A hardened metal screw with a built-in drill-bit tip that bores its own hole into steel purlins or sheeting in one operation."
+          },
+          {
+            "term": "Pozi (PZ) vs Torx (TX)",
+            "meaning": "Screw head slot shapes: Pozi is an 8-point cross drive (PZ2 most common), while Torx is a 6-point star drive (TX20/TX25) that resists slipping."
+          }
+        ],
+        "aliases": [
+          "Woodscrews",
+          "Tek screws",
+          "Self-drilling screws",
+          "Decking & drywall screws"
+        ],
+        "ecomm_facets": [
+          "Application (Wood / Steel Tek / Drywall / Decking)",
+          "Diameter (mm)",
+          "Length (mm)",
+          "Drive Type (PZ / Torx TX / Hex)",
+          "Finish (Zinc / Exterior / A2 / A4)"
+        ],
+        "pairs_with": [
+          "Impact driver bits (PZ2 / TX20 / TX25)",
+          "8mm magnetic hex nut drivers",
+          "Wall plugs"
+        ]
+      }
+    ]
+  }
+]

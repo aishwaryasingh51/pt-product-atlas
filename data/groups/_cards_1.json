@@ -1,0 +1,222 @@
+{
+  "categories": {
+    "abr": {
+      "tagline": "Everyday discs, sandpaper, and wire brushes for cutting, smoothing, and cleaning."
+    },
+    "qra": {
+      "tagline": "Modular glass and stainless railings that bolt together without welding."
+    },
+    "vf": {
+      "tagline": "Heavy pipe joints, bolted rings, and taps for industrial pipelines."
+    }
+  },
+  "subcategories": {
+    "abr-cu2": {
+      "tagline": "Thin gritty wheels that slice cleanly through steel, bolts, and sheet.",
+      "analogy": "Spinning stone pizza cutters on a power grinder that wear down as they slice.",
+      "key_points": [
+        { "text": "Sell in trade tins or boxes, never single discs.", "warn": false },
+        { "text": "Thin discs cut sheet metal faster with less heat.", "warn": false },
+        { "text": "Resin discs expire after three years and can shatter.", "warn": true }
+      ]
+    },
+    "abr-san": {
+      "tagline": "Gritty sheets, belts, and flap wheels for smoothing welds and paint.",
+      "analogy": "Heavy industrial nail files that erase weld lumps, flaky rust, and old paint.",
+      "key_points": [
+        { "text": "Lower grit numbers strip fast; higher numbers polish smooth.", "warn": false },
+        { "text": "Heavy duty blue flaps outlast standard grit on tough steel.", "warn": false },
+        { "text": "Fibre sanding discs need a separate rubber backing pad.", "warn": true }
+      ]
+    },
+    "abr-gri": {
+      "tagline": "Thick solid abrasive wheels built to shave down heavy metal welds.",
+      "analogy": "Power metal erasers tough enough to push sideways and flatten lumpy welds.",
+      "key_points": [
+        { "text": "Thick discs handle heavy sideways pressure without snapping.", "warn": false },
+        { "text": "Bench stones sharpen blunt drill bits and workshop chisels.", "warn": false },
+        { "text": "Never let buyers grind sideways with thin cutting discs.", "warn": true }
+      ]
+    },
+    "abr-wir": {
+      "tagline": "Spinning metal bristles that scrub off rust, paint, and weld crust.",
+      "analogy": "Powered steel scouring pads that clean dirty metal without chewing solid steel.",
+      "key_points": [
+        { "text": "Twisted wire hits hard; wavy wire flexes over curves.", "warn": false },
+        { "text": "Always pair wire brushes with full face safety visors.", "warn": false },
+        { "text": "Plain steel brushes leave rust stains on stainless steel.", "warn": true }
+      ]
+    },
+    "abr-dia": {
+      "tagline": "Steel blades edged with industrial diamonds for concrete, brick, and tile.",
+      "analogy": "Circular bread knives encrusted with diamond crumbs that never shrink with age.",
+      "key_points": [
+        { "text": "No shelf expiry date, unlike resin metal cutting discs.", "warn": false },
+        { "text": "Always cross sell dust masks when buyers cut concrete.", "warn": false },
+        { "text": "Hard concrete needs soft bonds; soft tarmac needs hard.", "warn": true }
+      ]
+    },
+    "qra-alu": {
+      "tagline": "Heavy aluminium floor channels holding frameless glass walls without metal posts.",
+      "analogy": "Deep metal picture frame tracks bolted to floors to grip giant glass panes.",
+      "key_points": [
+        { "text": "Available in top bolted or balcony side mounted channels.", "warn": false },
+        { "text": "Long profiles need careful crating to protect brushed finishes.", "warn": false },
+        { "text": "Channels cannot grip glass without separate rubber wedge kits.", "warn": true }
+      ]
+    },
+    "qra-qea": {
+      "tagline": "Rubber wedges, end caps, and trim strips for aluminium glass channels.",
+      "analogy": "The rubber shims and snap on trim that lock glass neatly into rails.",
+      "key_points": [
+        { "text": "Rubber wedges lock and tilt glass upright without hammering.", "warn": false },
+        { "text": "Snap on metal strips hide ugly floor anchor bolts.", "warn": false },
+        { "text": "Wedges must match exact glass thickness and channel series.", "warn": true }
+      ]
+    },
+    "qra-qga": {
+      "tagline": "Spare rubber pads, safety pins, and bolts inside individual glass clamps.",
+      "analogy": "Custom shoe insoles inside metal clamps so every glass thickness fits tightly.",
+      "key_points": [
+        { "text": "One metal clamp fits many glass sizes using rubbers.", "warn": false },
+        { "text": "Safety pins stop heavy glass panes slipping down stairs.", "warn": false },
+        { "text": "Most glass clamps arrive empty with no rubbers included.", "warn": true }
+      ]
+    },
+    "qra-qie": {
+      "tagline": "Indoor stainless wall standoffs and floor clamps for floating frameless glass.",
+      "analogy": "Chunky steel wall buttons that make glass stair panels appear to float.",
+      "key_points": [
+        { "text": "Built strictly for dry indoor lobbies and office stairs.", "warn": false },
+        { "text": "Check anchor bolts separately for concrete or steel stairs.", "warn": false },
+        { "text": "Toughened glass holes must be drilled before heat treatment.", "warn": true }
+      ]
+    },
+    "qra-qiz": {
+      "tagline": "Budget zinc alloy brackets plated to match indoor stainless stair posts.",
+      "analogy": "Stainless lookalike metal clips that save money on dry indoor staircases.",
+      "key_points": [
+        { "text": "Costs far less than solid stainless for domestic stairs.", "warn": false },
+        { "text": "Rear shape must match flat walls or round posts.", "warn": false },
+        { "text": "Blisters and corrodes fast outdoors or in damp bathrooms.", "warn": true }
+      ]
+    },
+    "qra-qig": {
+      "tagline": "Solid indoor stainless steel clips holding glass panels between stair posts.",
+      "analogy": "Commercial grade steel jaws bolting glass safely onto busy indoor stairs.",
+      "key_points": [
+        { "text": "Stronger and safer for public buildings than zinc clips.", "warn": false },
+        { "text": "Join glass panels inline or round corners without posts.", "warn": false },
+        { "text": "Will develop brown rust spots if installed outdoors.", "warn": true }
+      ]
+    },
+    "qra-qrz": {
+      "tagline": "Affordable zinc handrail brackets, elbows, and end caps for dry interiors.",
+      "analogy": "Budget lookalike plumbing elbows that glue indoor stair handrails together cleanly.",
+      "key_points": [
+        { "text": "Glues together cleanly on site without needing a welder.", "warn": false },
+        { "text": "Always cross sell metal adhesive and surface cleaner spray.", "warn": false },
+        { "text": "Internal connectors fail if pipe wall thickness differs.", "warn": true }
+      ]
+    },
+    "qra-qin": {
+      "tagline": "Solid indoor stainless handrail tubes, upright posts, and brackets for stairs.",
+      "analogy": "Adult steel Lego kits that assemble sturdy commercial handrails without welding.",
+      "key_points": [
+        { "text": "Available pre assembled as floor or side bolted posts.", "warn": false },
+        { "text": "Slotted top rails cap directly onto glass panel edges.", "warn": false },
+        { "text": "Horizontal infill bars often fail home child safety checks.", "warn": true }
+      ]
+    },
+    "qra-qoe": {
+      "tagline": "Weatherproof coastal grade stainless mounts for outdoor frameless glass balconies.",
+      "analogy": "Salt proof marine hardware letting balcony glass float safely in sea air.",
+      "key_points": [
+        { "text": "Marine grade steel stops salt rust near coasts and pools.", "warn": false },
+        { "text": "Cross sell stainless protector spray to stop salt streaks.", "warn": false },
+        { "text": "Never use cheap plated bolts or rust streaks appear.", "warn": true }
+      ]
+    },
+    "qra-qoc": {
+      "tagline": "Heavy weatherproof stainless clips holding glass panels on outdoor balcony posts.",
+      "analogy": "All weather steel hands gripping balcony glass through wind, rain, and salt.",
+      "key_points": [
+        { "text": "Built to survive outdoor rain, frost, and coastal salt.", "warn": false },
+        { "text": "Check whether buyer also needs rubbers and marine bolts.", "warn": false },
+        { "text": "Never mix indoor and outdoor grades on one balcony.", "warn": true }
+      ]
+    },
+    "qra-qou": {
+      "tagline": "Weatherproof marine stainless handrail tubes, posts, and bends for external balconies.",
+      "analogy": "Rust proof outdoor handrail kits built to stay shiny beside the seaside.",
+      "key_points": [
+        { "text": "External balcony railings must stand taller than indoor stairs.", "warn": false },
+        { "text": "Mirror polish sheds coastal sea salt better than brushed.", "warn": false },
+        { "text": "Cutting stainless tubes with standard discs causes edge rust.", "warn": true }
+      ]
+    },
+    "qra-qac": {
+      "tagline": "Metal glue, glazing rubbers, hollow tube inserts, and stainless cleaning sprays.",
+      "analogy": "The glue, rivets, and polish installers forget until already on site.",
+      "key_points": [
+        { "text": "Hollow post inserts create bolt threads without rear access.", "warn": false },
+        { "text": "Protector spray prevents coastal rust staining after installation.", "warn": false },
+        { "text": "Metal glues expire on shelves so rotate stock regularly.", "warn": true }
+      ]
+    },
+    "vf-wld": {
+      "tagline": "Bevelled steel elbows, tees, and caps welded directly into permanent pipelines.",
+      "analogy": "Heavy metal pipe bends welded seamless like permanent motorway junctions.",
+      "key_points": [
+        { "text": "Forms one continuous leak proof pipe with no threads.", "warn": false },
+        { "text": "Commercial buyers often need batch metal quality test certificates.", "warn": false },
+        { "text": "Fitting wall thickness must match pipe wall thickness exactly.", "warn": true }
+      ]
+    },
+    "vf-fln": {
+      "tagline": "Bolted metal pipe rings joining big pipes to pumps and valves.",
+      "analogy": "Flat bolt together connector plates letting engineers unbolt heavy pipes for repairs.",
+      "key_points": [
+        { "text": "Always cross sell a seal gasket and matching bolts.", "warn": false },
+        { "text": "Blanking discs bolt onto open pipe ends to seal.", "warn": false },
+        { "text": "European, American, and legacy British bolt patterns never match.", "warn": true }
+      ]
+    },
+    "vf-hwt": {
+      "tagline": "Extra thick forged steel pipe joints built for extreme industrial pressures.",
+      "analogy": "Armoured forged steel pipe elbows built where ordinary iron fittings would burst.",
+      "key_points": [
+        { "text": "Hammer forged solid steel handles extreme pressure and vibration.", "warn": false },
+        { "text": "Push in welded joints remove thread leaks on pipes.", "warn": false },
+        { "text": "British and American pipe threads jam and leak together.", "warn": true }
+      ]
+    },
+    "vf-mir": {
+      "tagline": "Affordable screw on iron pipe joints in black or zinc silver.",
+      "analogy": "Everyday screw together iron plumbing joints for factory air, water, and heating.",
+      "key_points": [
+        { "text": "Silver zinc coated fittings prevent rust on air lines.", "warn": false },
+        { "text": "Always cross sell thread sealing tape and pipe wrenches.", "warn": false },
+        { "text": "Never sell silver zinc coated iron for gas pipes.", "warn": true }
+      ]
+    },
+    "vf-stf": {
+      "tagline": "Rust proof stainless screw on pipe joints for food and water.",
+      "analogy": "Food safe screw together stainless joints that never taint clean factory liquids.",
+      "key_points": [
+        { "text": "Ideal for breweries, food factories, and clean water lines.", "warn": false },
+        { "text": "Cross sell drinking water approved thread tape and sealants.", "warn": false },
+        { "text": "Dry stainless threads seize solid without tape or paste.", "warn": true }
+      ]
+    },
+    "vf-va1": {
+      "tagline": "Pipeline levers, handwheels, and flaps that stop, regulate, or block flow.",
+      "analogy": "Industrial water taps and one way gates controlling factory pipes safely.",
+      "key_points": [
+        { "text": "Three piece valves let teams swap seals without cutting.", "warn": false },
+        { "text": "Check valves stop pumps from pushing fluid backwards.", "warn": false },
+        { "text": "Yellow levers mean gas; blue approvals mean drinking water.", "warn": true }
+      ]
+    }
+  }
+}

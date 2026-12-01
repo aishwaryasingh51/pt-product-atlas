@@ -1,0 +1,1033 @@
+{
+  "sit-snr": {
+    "sold_as": "Flat-pack bays, add-on shelves, or boxes of 10–50 plastic bins.",
+    "enquiry_checklist": [
+      {
+        "ask": "Complete starter bay or add-on extension?",
+        "why": "Add-on bays share uprights and cannot stand alone."
+      },
+      {
+        "ask": "Weight per shelf (kg UDL)?",
+        "why": "Uniform load rating prevents beam collapse under boxed bolts."
+      },
+      {
+        "ask": "Dry indoor store or damp workshop?",
+        "why": "Chipboard decks swell in damp; oily shops need steel."
+      },
+      {
+        "ask": "System brand if matching existing racks?",
+        "why": "Slot pitches vary; mixing brands voids load ratings."
+      }
+    ],
+    "spec_examples": [
+      "300 kg / 500 kg UDL",
+      "1800 x 1200 x 600 mm",
+      "Galvanised steel / 18 mm chipboard"
+    ],
+    "buyer_tips": [
+      "Confirm complete bay versus component SKUs before raising supplier purchase orders.",
+      "Book pallet or tail-lift delivery for multi-bay racking orders over 30 kg.",
+      "Check supplier lead times on bulk plastic picking bins and louvre panels."
+    ]
+  },
+  "sit-oil": {
+    "sold_as": "Aerosols, 500g tubs, 400g grease cartridges, 5L/20L drums, 205L barrels.",
+    "enquiry_checklist": [
+      {
+        "ask": "Soluble coolant concentrate or neat cutting oil?",
+        "why": "Using neat oil in water sumps ruins machine cutters."
+      },
+      {
+        "ask": "Machining mild steel, stainless, or aluminium?",
+        "why": "Aluminium stains easily unless coolant is non-staining grade."
+      },
+      {
+        "ask": "Container size: spray, 5L, 20L, or 205L?",
+        "why": "205L barrels need pallet freight and drum pumps."
+      },
+      {
+        "ask": "Do they need a COSHH SDS sheet?",
+        "why": "UK workshops legally require Safety Data Sheets for chemicals."
+      }
+    ],
+    "spec_examples": [
+      "16-section UK COSHH SDS PDF",
+      "RF 1.0 / 5%–8% mix",
+      "500 g tub / 20 L drum"
+    ],
+    "buyer_tips": [
+      "Check ADR hazardous courier charges and MOQs on 20L and 205L drums.",
+      "Request current COSHH Safety Data Sheets from Castrol, Fuchs, and Rocol.",
+      "Monitor batch expiry dates on soluble coolants; avoid unheated winter storage.",
+      "Book tail-lift pallet delivery for 205L barrels and full drum pallets."
+    ]
+  },
+  "sit-cl1": {
+    "sold_as": "5kg/10kg compressed bales, 6-roll paper packs, or wipe tubs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Wiping oil, grease, or paint solvents?",
+        "why": "Coloured rags bleed dye when soaked in thinners."
+      },
+      {
+        "ask": "Must wipes be low-lint or white?",
+        "why": "Pre-paint prep and stainless steel cannot tolerate fabric fluff."
+      },
+      {
+        "ask": "Need centre-feed rolls or wet-wipe tubs?",
+        "why": "Site vans without sinks need pre-moistened bucket wipes."
+      }
+    ],
+    "spec_examples": [
+      "10 kg bale / 6x150m 2-ply",
+      "White low-lint / solvent-safe"
+    ],
+    "buyer_tips": [
+      "Buy 10kg rags and 6-pack blue rolls by pallet for freight savings.",
+      "Rotate wet-wipe tub stock FIFO and check batch shelf-life dates regularly.",
+      "Verify recycled rag suppliers metal-detect and remove zips and buttons."
+    ]
+  },
+  "sit-ha4": {
+    "sold_as": "4L/5L freestanding pump tubs or 2L/4L wall dispenser cartridges.",
+    "enquiry_checklist": [
+      {
+        "ask": "Freestanding pump tub or wall cartridge?",
+        "why": "Deb wall cartridges only fit matching Deb Stoko dispensers."
+      },
+      {
+        "ask": "Removing workshop grease or paint and resin?",
+        "why": "Cured paint and sealants need specialist solvent-free cleansers."
+      },
+      {
+        "ask": "Is a matching dispenser also needed?",
+        "why": "Refill cartridges are useless without the proprietary wall bracket."
+      }
+    ],
+    "spec_examples": [
+      "4 L pump / 2 L cartridge",
+      "Cornmeal scrub, solvent-free"
+    ],
+    "buyer_tips": [
+      "Never buy Deb refill cartridges without checking dispenser model compatibility first.",
+      "Track 30-month shelf life and keep water-based gels in heated warehouse bays.",
+      "Hold COSHH Safety Data Sheets and check carton MOQs with Deb."
+    ]
+  },
+  "sit-rop": {
+    "sold_as": "100m–220m coils, cut lengths, or packs of 100 cable ties.",
+    "enquiry_checklist": [
+      {
+        "ask": "Rope/wire diameter and length needed?",
+        "why": "Grips and thimbles must match exact cable diameter."
+      },
+      {
+        "ask": "For lashing loads or overhead lifting?",
+        "why": "Standard wire rope is not LOLER-certified for lifting."
+      },
+      {
+        "ask": "Indoor use or outdoor UV exposure?",
+        "why": "Natural white nylon cable ties turn brittle in sunlight."
+      },
+      {
+        "ask": "Galvanised or marine stainless wire rope?",
+        "why": "Coastal and external jobs require 316 stainless steel."
+      }
+    ],
+    "spec_examples": [
+      "6 mm x 220 m coil",
+      "Non-lifting lashing only"
+    ],
+    "buyer_tips": [
+      "Confirm supplier unit pricing: per metre versus full 220m coil packs.",
+      "Order UV-stabilised black cable ties in bulk; slow natural stock degrades.",
+      "Never source uncertified hardware rope against overhead LOLER lifting enquiries."
+    ]
+  },
+  "sit-pac": {
+    "sold_as": "Boxes of 6 wrap rolls, 25m/50m sheeting, or 50–100 sacks.",
+    "enquiry_checklist": [
+      {
+        "ask": "Pallet wrap: hand or machine rolls?",
+        "why": "Extended cores fit hands; flush cores need a dispenser."
+      },
+      {
+        "ask": "Clear film or opaque black wrap?",
+        "why": "Black wrap hides high-value copper and tools in transit."
+      },
+      {
+        "ask": "What micron thickness or gauge needed?",
+        "why": "Sharp steel corners tear thin film and cheap sacks."
+      }
+    ],
+    "spec_examples": [
+      "25 mu wrap / 250 mu DPM",
+      "Extended core 400mm x 300m"
+    ],
+    "buyer_tips": [
+      "Verify 30% recycled content status to avoid UK Plastic Packaging Tax.",
+      "Order stretch wrap in 6-roll boxes and bulk rubble sacks by pallet.",
+      "Check FIBC dumpy bag SWL certification before quoting scrap or aggregate buyers."
+    ]
+  },
+  "sit-br1": {
+    "sold_as": "Single brooms, head-only SKUs, or bundles of 6–12.",
+    "enquiry_checklist": [
+      {
+        "ask": "Sweeping fine dry dust or wet mud?",
+        "why": "Soft coco suits indoor dust; stiff bassine handles wet yards."
+      },
+      {
+        "ask": "Complete broom or head only?",
+        "why": "Many trade heads ship without handles or stay brackets."
+      },
+      {
+        "ask": "Head width: 12-inch or wide 24-inch?",
+        "why": "Wide platform heads require a metal stay bracket."
+      }
+    ],
+    "spec_examples": [
+      "18 inch / 450 mm",
+      "Head + 5ft handle + stay"
+    ],
+    "buyer_tips": [
+      "Confirm on supplier quotes whether handles and stay brackets are included.",
+      "Watch carrier length surcharges on pre-assembled 4ft and 5ft handles.",
+      "Order PVC-bristle brooms for welding bays; natural fibres scorch near sparks."
+    ]
+  },
+  "sit-pl4": {
+    "sold_as": "Boxes of 10 PTFE spools or single drain-rod sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Sealing water, air, or gas pipes?",
+        "why": "Gas requires thicker yellow BS EN 751-3 PTFE tape."
+      },
+      {
+        "ask": "Drinking water supply requiring WRAS approval?",
+        "why": "Potable mains water legally requires WRAS-certified tape and paste."
+      },
+      {
+        "ask": "Single spool or trade box of 10?",
+        "why": "Trade packs cut unit cost and carriage per spool."
+      }
+    ],
+    "spec_examples": [
+      "BS EN 751-3 Gas / WRAS Water",
+      "12 mm x 12 m x 0.2 mm"
+    ],
+    "buyer_tips": [
+      "Keep yellow gas PTFE strictly separate from white water PTFE in stores.",
+      "Purchase PTFE tape in boxes of 10 spools to protect margin.",
+      "Verify current WRAS approval certificates on supplier quotes for drinking water."
+    ]
+  },
+  "sit-spi": {
+    "sold_as": "Packs of 100–200 pads, 20L granule bags, or wheeled kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Spill liquid: oil, chemical, or coolant?",
+        "why": "White/blue repels rain for oil; grey soaks up water."
+      },
+      {
+        "ask": "Litre capacity or drum count needed?",
+        "why": "UK bunds must hold 110% of the largest drum."
+      },
+      {
+        "ask": "Indoor workshop floor or outdoor yard?",
+        "why": "Rain ruins universal grey pads used outdoors on diesel."
+      }
+    ],
+    "spec_examples": [
+      "White Oil / Yellow Hazmat / Grey",
+      "50 L kit / 225 L drum bund"
+    ],
+    "buyer_tips": [
+      "Quote palletised tail-lift freight on 20L clay granules and bunded drum pallets.",
+      "Confirm 110% sump capacity compliance before ordering 2-drum or 4-drum bunds.",
+      "Check BS 7959-3 colour coding with suppliers so oil/maintenance SKUs never mix."
+    ]
+  },
+  "sit-hin": {
+    "sold_as": "Single units, paired hinges, or trade boxes of 5–10.",
+    "enquiry_checklist": [
+      {
+        "ask": "Indoor sheltered use or outdoor gate?",
+        "why": "Outdoor gates need HDG or stainless; BZP rusts quickly."
+      },
+      {
+        "ask": "What padlock shackle diameter will fit?",
+        "why": "A 10mm padlock shackle cannot pass through an 8mm staple."
+      },
+      {
+        "ask": "Standard screws or concealed security fixings?",
+        "why": "Exposed screws on hasps are easily unscrewed by thieves."
+      }
+    ],
+    "spec_examples": [
+      "HDG (Hot-Dip Galvanised) / 316 SS",
+      "10 mm / 12 mm bore"
+    ],
+    "buyer_tips": [
+      "Verify whether tee hinges are priced per single leaf or per pair.",
+      "Check supplier finish codes carefully: HDG outdoor stock versus BZP indoor stock.",
+      "Confirm matching coach bolts or security fixings are stocked alongside heavy hasps."
+    ]
+  },
+  "sit-ant": {
+    "sold_as": "500ml pump bottles, 750ml sprays, 5L drums, or wipe tubs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Alcohol gel or alcohol-free surface spray?",
+        "why": "Alcohol gels are flammable; sprays suit canteen worktops."
+      },
+      {
+        "ask": "Need EN 1276 or EN 14476?",
+        "why": "Site welfare audits require proven bactericidal and virucidal standards."
+      },
+      {
+        "ask": "Freestanding bottles or wall dispenser cartridges?",
+        "why": "Cartridges only fit matching brand wall dispensers."
+      }
+    ],
+    "spec_examples": [
+      "EN 1276 & EN 14476",
+      "70% Ethanol, Class 3 flammable"
+    ],
+    "buyer_tips": [
+      "Check flammable courier limits before ordering multi-case 5L alcohol sanitiser batches.",
+      "Monitor 24-month expiry dates; alcohol evaporation weakens biocidal strength over time.",
+      "Hold supplier COSHH SDS sheets and verify dispenser cartridge compatibility before ordering."
+    ]
+  },
+  "sit-buc": {
+    "sold_as": "Single units or nested trade stacks of 5–10.",
+    "enquiry_checklist": [
+      {
+        "ask": "Rigid 14L bucket or flexi tub?",
+        "why": "Flexi tubs release dried plaster and carry two-handed."
+      },
+      {
+        "ask": "Hot materials requiring galvanised steel?",
+        "why": "Plastic buckets melt around hot welding stubs or ash."
+      },
+      {
+        "ask": "Are internal litre markings needed?",
+        "why": "Resin and plaster mixes need accurate volume gauges."
+      }
+    ],
+    "spec_examples": [
+      "14 L rigid / 42 L LDPE",
+      "Galvanised steel wire bail"
+    ],
+    "buyer_tips": [
+      "Order buckets and flexi tubs in nested stacks of 10 to cut freight.",
+      "Verify virgin LDPE on winter flexi-tub orders; cheap recycled plastic cracks frosty.",
+      "Keep galvanised steel buckets stocked for fabrication shops handling hot stub ends."
+    ]
+  },
+  "sit-ca3": {
+    "sold_as": "25m reels, cut lengths, pre-packed security chains, or packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Security lock-up, utility, or plastic barrier?",
+        "why": "Only case-hardened 10mm+ chain resists manual bolt croppers."
+      },
+      {
+        "ask": "For lashing/locking or overhead crane lifting?",
+        "why": "Commercial chain and shackles are never LOLER lifting-certified."
+      },
+      {
+        "ask": "Padlock shackle diameter and clearance?",
+        "why": "Thick 12mm chain links jam small closed-shackle padlocks."
+      }
+    ],
+    "spec_examples": [
+      "10 mm / 13 mm case-hardened",
+      "Utility / Security (Non-LOLER)"
+    ],
+    "buyer_tips": [
+      "Confirm supplier pricing per metre versus full bucket or 25m drum.",
+      "Never raise POs on commercial chain against overhead LOLER lifting requests.",
+      "Match heavy security chain stock with long-clearance Kasp padlocks and D-shackles."
+    ]
+  },
+  "sit-ma7": {
+    "sold_as": "Singles or boxes of 10–12 aerosols, pens, or chalk.",
+    "enquiry_checklist": [
+      {
+        "ask": "Handheld spraying or wheeled applicator cart?",
+        "why": "Inverted-only cans will not spray in hand-held jobs."
+      },
+      {
+        "ask": "Temporary surveyor paint or permanent floor line?",
+        "why": "Temporary chalk-based paint washes away within weeks outdoors."
+      },
+      {
+        "ask": "Marking oily steel, hot weld, or tarmac?",
+        "why": "Hot steel needs soapstone; oily steel needs valve paint pens."
+      },
+      {
+        "ask": "Specific NJUG utility colour required?",
+        "why": "Groundworkers buy exact colours for gas, water, or electric."
+      }
+    ],
+    "spec_examples": [
+      "Semi-permanent / Epoxy line",
+      "Oily steel valve-pen / Soapstone"
+    ],
+    "buyer_tips": [
+      "Buy marking aerosols in 12-can cases; check ADR flammable aerosol courier limits.",
+      "Check inverted-only versus 360-degree valve specs before ordering spray paint batches.",
+      "Stock core NJUG utility colours: yellow, blue, red, black, and green."
+    ]
+  },
+  "sit-ace": {
+    "sold_as": "Single units shipped direct from manufacturer or pallet freight.",
+    "enquiry_checklist": [
+      {
+        "ask": "Electrical work needing non-conductive fibreglass (GRP)?",
+        "why": "Many M&E sites ban conductive aluminium ladders completely."
+      },
+      {
+        "ask": "Must it meet EN 131 Professional?",
+        "why": "UK trade sites confiscate DIY non-professional ladders at induction."
+      },
+      {
+        "ask": "Required working height and closed length?",
+        "why": "Closed length must fit inside the customer's van."
+      }
+    ],
+    "spec_examples": [
+      "EN 131 Professional (150 kg)",
+      "Stabiliser bar fitted (>3 m)",
+      "8-tread (2.5m working height)"
+    ],
+    "buyer_tips": [
+      "Only source EN 131 Professional 150kg ladders; never buy DIY non-professional grades.",
+      "Check Lyte Ladders direct drop-ship lead times and long-length carrier surcharges.",
+      "Confirm EN 131 stabiliser bars are boxed with extension ladders over 3m.",
+      "Verify delivery access and tail-lift fees on podiums and triple-section ladders."
+    ]
+  },
+  "sit-clm": {
+    "sold_as": "750ml trigger sprays, 5L jerrycans, or 25L/200L workshop drums.",
+    "enquiry_checklist": [
+      {
+        "ask": "Cleaning workshop floors, steel, or vans?",
+        "why": "Strong caustic TFR permanently stains bare aluminium bodies."
+      },
+      {
+        "ask": "Concentrate to dilute or ready-to-use?",
+        "why": "Neat concentrates need dilution ratios and measuring pumps."
+      },
+      {
+        "ask": "Are solvent-resistant trigger bottles needed?",
+        "why": "Solvent degreasers perish standard water trigger seals rapidly."
+      }
+    ],
+    "spec_examples": [
+      "1:20 dilution, alkaline pH 12",
+      "COSHH SDS + Viton trigger"
+    ],
+    "buyer_tips": [
+      "Hold COSHH Safety Data Sheets and check ADR rules on 25L drums.",
+      "Check pallet delivery rates and MOQs on heavy 25L chemical jerrycans.",
+      "Source Viton-seal chemical sprayers alongside solvent degreasers to prevent leaky bottle claims."
+    ]
+  },
+  "sit-det": {
+    "sold_as": "500ml/1L bottles or 2x5L / 4x5L trade cases.",
+    "enquiry_checklist": [
+      {
+        "ask": "Floor cleaning or canteen dishwashing use?",
+        "why": "Mess rooms require food-safe, unperfumed catering detergents."
+      },
+      {
+        "ask": "Concentrate 5L drums or ready-to-use sprays?",
+        "why": "Concentrates save money when dosed via pelican pumps."
+      },
+      {
+        "ask": "Need 30ml drum dosing pumps too?",
+        "why": "Without pumps cleaners waste triple the chemical per bucket."
+      }
+    ],
+    "spec_examples": [
+      "1:50 concentrate (5 L drum)",
+      "Unperfumed food-area compliant"
+    ],
+    "buyer_tips": [
+      "Order 5L detergents in standard 2x5L or 4x5L outer supplier cases.",
+      "Keep COSHH SDS files and CLP labels current for commercial site buyers.",
+      "Stock matching 30ml pelican dosing pumps for every 5L concentrate SKU."
+    ]
+  },
+  "sit-dif": {
+    "sold_as": "750ml trigger bottles or 2x5L / 4x5L bulk cases.",
+    "enquiry_checklist": [
+      {
+        "ask": "Chlorine bleach, QAC, or pine disinfectant?",
+        "why": "Bleach mixed with acid descaler releases deadly chlorine gas."
+      },
+      {
+        "ask": "Required kill standard: EN 1276?",
+        "why": "Site welfare audits check certified bacterial kill rates."
+      },
+      {
+        "ask": "Bleach-sensitive stainless steel or fabric nearby?",
+        "why": "Non-bleach QAC formulas avoid staining and steel corrosion."
+      }
+    ],
+    "spec_examples": [
+      "BS EN 1276 (5-min contact)",
+      "Never mix bleach with acid"
+    ],
+    "buyer_tips": [
+      "Rotate sodium hypochlorite bleach stock FIFO; active strength drops after 6–12 months.",
+      "Segregate bleach and acid descalers safely in warehouse storage and pallet loads.",
+      "Verify current COSHH SDS sheets and EN 1276 test claims from suppliers."
+    ]
+  },
+  "sit-pad": {
+    "sold_as": "Single blister packs, boxes of 6, or keyed-alike sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Need Keyed Alike or Keyed Different?",
+        "why": "Site managers often want one key opening every lock."
+      },
+      {
+        "ask": "Shackle diameter and internal clearance needed?",
+        "why": "Thick shrouded shackles often fail to clear container lockboxes."
+      },
+      {
+        "ask": "Required CEN security grade (1–6)?",
+        "why": "Insurers specify high CEN ratings for tool containers."
+      },
+      {
+        "ask": "Exposed outdoor gate or indoor locker?",
+        "why": "Outdoor gates need weatherproof brass or shrouded stainless shackles."
+      }
+    ],
+    "spec_examples": [
+      "CEN Grade 4, 10 mm shackle",
+      "Keyed Alike (KA) 4-pack"
+    ],
+    "buyer_tips": [
+      "Check Kasp MOQs and lead times on custom Keyed Alike (KA) batches.",
+      "Keep KA and KD SKU codes strictly separated during goods-in receiving.",
+      "Verify exact shackle clearance specs when quoting padlocks for Van Vaults."
+    ]
+  },
+  "sit-raw": {
+    "sold_as": "Single 333mm (13-inch) or 1m precision-ground steel rods.",
+    "enquiry_checklist": [
+      {
+        "ask": "Metric mm or imperial inch diameter?",
+        "why": "6.00mm and 1/4-inch (6.35mm) differ by 0.35mm."
+      },
+      {
+        "ask": "333mm (13-inch) or 1m bar length?",
+        "why": "Standard UK Stubs silver steel comes in 333mm lengths."
+      },
+      {
+        "ask": "Workshop tool steel or bulk structural?",
+        "why": "Structural beams and hollow sections go via ParkerSteel."
+      }
+    ],
+    "spec_examples": [
+      "6.00 mm / 1/4 in (6.35 mm)",
+      "BS 1407 annealed, 333 mm"
+    ],
+    "buyer_tips": [
+      "Store silver steel lightly oiled indoors; it is carbon steel, not stainless.",
+      "Check bar length (333mm versus 1m) on supplier POs before confirming price.",
+      "Route bulk structural steel section enquiries straight to ParkerSteel trade sales."
+    ]
+  },
+  "sit-ssa": {
+    "sold_as": "Singles, 10-packs of cones, or palletised barrier bundles.",
+    "enquiry_checklist": [
+      {
+        "ask": "Roadside work requiring Chapter 8 compliance?",
+        "why": "UK street works legally mandate Chapter 8 reflective sleeves."
+      },
+      {
+        "ask": "Hot-work welding blanket or area barrier?",
+        "why": "Spark screens need certified heat and molten-metal ratings."
+      },
+      {
+        "ask": "Delivery site has forklift or tail-lift?",
+        "why": "Weighted barriers and cone pallets require tail-lift haulage."
+      }
+    ],
+    "spec_examples": [
+      "Chapter 8 / BS 8442 sleeve",
+      "BS EN 13501-1 A1 fire blanket"
+    ],
+    "buyer_tips": [
+      "Quote palletised haulage and tail-lift fees upfront on Chapter 8 barriers.",
+      "Check supplier MOQs and bulk pallet discounts on weighted traffic cones.",
+      "Verify fire-blanket EN certifications before issuing POs for hot-work permits."
+    ]
+  },
+  "sit-sse": {
+    "sold_as": "Individual heavy steel chests shipped via tail-lift pallet.",
+    "enquiry_checklist": [
+      {
+        "ask": "Going inside a van or site?",
+        "why": "Van Sliders need exact wheel-arch width and height clearance."
+      },
+      {
+        "ask": "Does tool insurance require Sold Secure?",
+        "why": "Many insurers refuse theft claims without Sold Secure chests."
+      },
+      {
+        "ask": "Delivery address accepts pallet tail-lift lorry?",
+        "why": "Site chests weigh 35kg–115kg and cannot go normal parcel."
+      }
+    ],
+    "spec_examples": [
+      "2mm steel, Sold Secure Gold",
+      "1170 x 590 x 490mm, 68 kg"
+    ],
+    "buyer_tips": [
+      "Always book tail-lift pallet haulage; Van Vaults exceed standard parcel weight limits.",
+      "Confirm Van Vault direct drop-ship lead times and unloading access with customers.",
+      "Verify Sold Secure accreditation certificates when quoting corporate fleet van rollouts."
+    ]
+  },
+  "sit-ski": {
+    "sold_as": "100ml/150ml pocket tubes, 1L cartridges, or 6-pack boxes.",
+    "enquiry_checklist": [
+      {
+        "ask": "Pre-work barrier, after-work restore, or SPF?",
+        "why": "Each stage serves a separate HSE skin-care step."
+      },
+      {
+        "ask": "Workers painting or powder-coating steelwork?",
+        "why": "Painters strictly need silicone-free creams to avoid paint fisheyes."
+      },
+      {
+        "ask": "Pocket tubes or 1L wall cartridges?",
+        "why": "1L refills only fit matching Deb Stoko dispensers."
+      }
+    ],
+    "spec_examples": [
+      "Silicone-free, oil/water barrier",
+      "100 ml tube / 1 L cartridge"
+    ],
+    "buyer_tips": [
+      "Verify silicone-free status on supplier datasheets before quoting fabrication or paint shops.",
+      "Check 24–30 month expiry dates on SPF sun creams before seasonal bulk buys.",
+      "Order 1L cartridges alongside matching Deb Stoko wall dispensers; avoid dead stock."
+    ]
+  },
+  "pos-mag": {
+    "sold_as": "Single machine in carry case with strap and coolant tank.",
+    "enquiry_checklist": [
+      {
+        "ask": "110V site plug or 230V workshop?",
+        "why": "UK commercial construction sites ban 230V corded portable drills."
+      },
+      {
+        "ask": "Largest hole diameter and plate thickness?",
+        "why": "Determines machine capacity and 19mm Weldon vs MT2/MT3 spindle."
+      },
+      {
+        "ask": "Drilling narrow H-beam webs needing low-profile?",
+        "why": "Standard upright mag drills will not fit tight beam webs."
+      },
+      {
+        "ask": "Need cutters, pilot pins, and fluid?",
+        "why": "Machines rarely ship with annular cutters or cutting fluid."
+      }
+    ],
+    "spec_examples": [
+      "35 mm dia x 50 mm depth",
+      "110 V CTE yellow 16A plug",
+      "19 mm Weldon / MT2",
+      "10,000 N (1,020 kg) force"
+    ],
+    "buyer_tips": [
+      "Confirm 110V CTE versus 230V SKU before raising Rotabroach or HMT purchase orders.",
+      "Check supplier box contents: pilot pins and annular cutters usually buy separately.",
+      "Verify MT2/MT3 versus 19mm Weldon chuck type when quoting machine plus cutters.",
+      "Check Rotabroach direct lead times on heavy 75mm–100mm geared mag drills."
+    ]
+  },
+  "pos-grd": {
+    "sold_as": "Single tool boxed with guard, handle, and flange wrench.",
+    "enquiry_checklist": [
+      {
+        "ask": "110V site plug or 230V workshop?",
+        "why": "UK commercial construction sites ban 230V corded grinders."
+      },
+      {
+        "ask": "Disc size: 115mm, 125mm, or 230mm?",
+        "why": "Guard and discs must match exact machine diameter."
+      },
+      {
+        "ask": "Site rule requires dead-man paddle switch?",
+        "why": "Tier-1 UK sites often ban lock-on slide switches."
+      },
+      {
+        "ask": "Die grinder collet: 6mm or 1/4-inch?",
+        "why": "Metric 6mm burrs slip dangerously inside 1/4-inch imperial collets."
+      }
+    ],
+    "spec_examples": [
+      "125 mm (5 in) / 230 mm",
+      "110 V 16A / 230 V 13A",
+      "Dead-man paddle switch",
+      "Anti-restart + soft start"
+    ],
+    "buyer_tips": [
+      "Stock 110V paddle-switch anti-restart models heavily for Tier-1 commercial steel sites.",
+      "Verify 6mm metric collet inclusion on die grinder POs instead of 1/4-inch.",
+      "Check 115mm versus 125mm manufacturer part numbers closely; codes look nearly identical.",
+      "Buy M14 wire brushes and 125mm discs in box quantities for margin."
+    ]
+  },
+  "pos-sds": {
+    "sold_as": "Single tool in carry case with depth stop and handle.",
+    "enquiry_checklist": [
+      {
+        "ask": "110V site plug or 230V workshop?",
+        "why": "UK construction sites mandate 110V CTE yellow plugs."
+      },
+      {
+        "ask": "SDS-Plus, SDS-Max, or 13mm chuck?",
+        "why": "SDS-Plus and SDS-Max drill shanks are completely incompatible."
+      },
+      {
+        "ask": "Anchor hole diameter range in concrete?",
+        "why": "Holes over 26mm need higher-Joule SDS-Max hammers."
+      },
+      {
+        "ask": "Need chiselling mode (3-mode roto-stop)?",
+        "why": "2-mode drills only drill and cannot run chisels."
+      }
+    ],
+    "spec_examples": [
+      "SDS-Plus (10 mm) / SDS-Max",
+      "2.7 J / 8.5 J impact",
+      "110 V CTE 16A / 230 V",
+      "3-Mode (with roto-stop)"
+    ],
+    "buyer_tips": [
+      "Verify 110V versus 230V and SDS-Plus versus SDS-Max before raising Bosch/Makita POs.",
+      "Check whether heavy SDS-Max breakers ship as single heavy parcel or pallet.",
+      "Confirm safety clutch and anti-vibration HAV ratings on commercial contractor tenders.",
+      "Verify chuck adapters are stocked if quoting 13mm twist drills on SDS."
+    ]
+  },
+  "pos-saw": {
+    "sold_as": "Single saw; check whether a starter blade is boxed.",
+    "enquiry_checklist": [
+      {
+        "ask": "TCT dry-cut saw or abrasive cut-off?",
+        "why": "TCT blades shatter dangerously on high-RPM abrasive saws."
+      },
+      {
+        "ask": "110V site plug or 230V workshop?",
+        "why": "Large 110V chop saws often need 32A plugs."
+      },
+      {
+        "ask": "Cutting mild steel, stainless, or aluminium?",
+        "why": "Stainless steel rapidly destroys standard mild-steel TCT blades."
+      },
+      {
+        "ask": "Mitre cuts (45 degrees) required?",
+        "why": "Quick-release swivel vices save fabrication time on frames."
+      }
+    ],
+    "spec_examples": [
+      "TCT 1,450 RPM vs Abrasive 3,800",
+      "355 mm x 25.4 mm bore",
+      "0°–45° quick-release vice",
+      "110 V 32A / 230 V 13A"
+    ],
+    "buyer_tips": [
+      "Check supplier specs for 16A versus 32A plug on 110V 355mm chop saws.",
+      "Confirm whether a 355mm blade is included in the box before quoting.",
+      "Never mix low-RPM TCT blades and high-RPM abrasive wheels on machine quotes.",
+      "Book pallet or heavy-parcel haulage for 25kg boxed chop saws."
+    ]
+  },
+  "pos-snd": {
+    "sold_as": "Single tool; drums, mixing paddles, or pads vary by SKU.",
+    "enquiry_checklist": [
+      {
+        "ask": "110V site plug or 230V workshop?",
+        "why": "Site mixers need 110V; fab shop polishers usually 230V."
+      },
+      {
+        "ask": "Polishing stainless steel needing low RPM?",
+        "why": "High-RPM grinders burn and discolour brushed stainless steel."
+      },
+      {
+        "ask": "Mixing thick epoxy or mortar?",
+        "why": "Ordinary drills burn out; high-torque M14 mixers last."
+      },
+      {
+        "ask": "Requires M-Class dust extractor connection?",
+        "why": "UK HSE mandates M-Class extraction for wood/masonry dust."
+      }
+    ],
+    "spec_examples": [
+      "600–3,000 RPM variable",
+      "100x100 mm drum / 150 mm pad",
+      "35 mm / 36 mm M-Class port",
+      "110 V site / 230 V shop"
+    ],
+    "buyer_tips": [
+      "Confirm whether M14 mixing paddles or satiniser drums ship inside the box.",
+      "Verify 110V versus 230V voltage on paddle mixers before placing supplier orders.",
+      "Order dedicated iron-free stainless abrasives separately to prevent cross-contamination rust.",
+      "Check M-Class vacuum port adapter sizes when quoting sanders with extractors."
+    ]
+  },
+  "pos-110": {
+    "sold_as": "Individual transformers, single 14m/25m leads, or cable reels.",
+    "enquiry_checklist": [
+      {
+        "ask": "Intermittent tool load or continuous lighting?",
+        "why": "3.3kVA transformers handle only ~1.65kVA on continuous loads."
+      },
+      {
+        "ask": "16A or 32A yellow socket/plug needed?",
+        "why": "32A splitter boxes will not fit 16A transformer sockets."
+      },
+      {
+        "ask": "Heavy tools needing 2.5mm² extension cable?",
+        "why": "Thin 1.5mm² cable over 25m starves mag drills."
+      }
+    ],
+    "spec_examples": [
+      "3.3 kVA intermittent (1.65 cont.)",
+      "2x 16A / 1x 32A yellow",
+      "2.5 mm² Arctic cable, 14 m",
+      "BS EN 61558 / IP44"
+    ],
+    "buyer_tips": [
+      "Check pallet weight limits on 5kVA and 10kVA transformers before booking couriers.",
+      "Verify 16A versus 32A plug configurations when quoting transformers with splitter boxes.",
+      "Stock 2.5mm² heavy-duty 110V leads over 1.5mm² for mag-drill and grinder accounts.",
+      "Confirm Defender MOQs and carton quantities on 14m and 25m extension leads."
+    ]
+  },
+  "wel-mig": {
+    "sold_as": "5kg or 15kg wire spools; tips in packs of 10–25.",
+    "enquiry_checklist": [
+      {
+        "ask": "Wire diameter: 0.8mm, 1.0mm, or 1.2mm?",
+        "why": "Must match the customer's wire liner and contact tip."
+      },
+      {
+        "ask": "Spool weight: 5kg mini or 15kg full?",
+        "why": "Small workshop welders cannot fit industrial 15kg reels."
+      },
+      {
+        "ask": "Torch series: MB15, MB25, or MB36?",
+        "why": "Contact tips, shrouds, and diffusers differ by torch series."
+      },
+      {
+        "ask": "Mild steel, stainless, or aluminium wire?",
+        "why": "Each alloy needs its own wire grade and shielding gas."
+      }
+    ],
+    "spec_examples": [
+      "0.8 mm / 1.0 mm ER70S-6",
+      "5 kg D200 / 15 kg D300",
+      "MB25 M6 / MB36 M8",
+      "Blue 0.8mm / Red 1.0–1.2mm"
+    ],
+    "buyer_tips": [
+      "Compare SWP and Super 6 pallet pricing on fast-moving 15kg ER70S-6 wire.",
+      "Always check torch series before ordering boxes of contact tips and shrouds.",
+      "Request batch/3.1 test certificates when quoting coded structural welding fabricators.",
+      "Store mild steel MIG wire dry and rotate FIFO to prevent surface rust."
+    ]
+  },
+  "wel-arc": {
+    "sold_as": "1kg, 2.5kg, or 5kg cartons and vacuum-sealed Vac-Pacs.",
+    "enquiry_checklist": [
+      {
+        "ask": "General E6013 or structural low-hydrogen E7018?",
+        "why": "Structural steel specs demand crack-resistant E7018 basic electrodes."
+      },
+      {
+        "ask": "Rod diameter: 2.5mm, 3.2mm, or 4.0mm?",
+        "why": "Small 130A inverters cannot run thick 4.0mm rods."
+      },
+      {
+        "ask": "Standard carton or airtight vacuum pack?",
+        "why": "E7018 rods absorb atmospheric moisture fast once opened."
+      }
+    ],
+    "spec_examples": [
+      "E6013 rutile / E7018 low-H",
+      "2.5 mm / 3.2 mm (100–140A)",
+      "5 kg carton / Vac-Pac"
+    ],
+    "buyer_tips": [
+      "Buy fast-moving 3.2mm E6013 and E7018 rods in 20kg master cartons or pallets.",
+      "Request EN 10204 3.1 batch certificates on E7018 orders for structural steel erectors.",
+      "Store electrodes in dry heated bays; damp E7018 Vac-Pacs cause customer rejects."
+    ]
+  },
+  "wel-gwc": {
+    "sold_as": "Single regulators, arrestor pairs, nozzles, or boxed cutting sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Fuel gas: Acetylene or Propane?",
+        "why": "Regulators, hoses, and ANM/PNM nozzles are not interchangeable."
+      },
+      {
+        "ask": "Using 200-bar or 300-bar cylinders?",
+        "why": "UK Oxygen/Argon cylinders fill to 300 bar today."
+      },
+      {
+        "ask": "Need regulator-end and torch-end arrestors?",
+        "why": "UK BCGA CP7 mandates arrestors with 5-year replacement."
+      },
+      {
+        "ask": "Fitting size: 3/8 BSP or 1/4?",
+        "why": "Torch hose tail threads must match twin hose fittings."
+      }
+    ],
+    "spec_examples": [
+      "Acetylene (ANM) vs Propane (PNM)",
+      "300-bar Oxygen / Argon rated",
+      "EN ISO 5175-1, 5-yr CP7",
+      "RH Oxygen / LH notched Fuel"
+    ],
+    "buyer_tips": [
+      "Check manufacture date stamps on flashback arrestors; UK BCGA CP7 enforces 5-year replacement.",
+      "Only source 300-bar rated Oxygen and Argon regulators for modern UK cylinders.",
+      "Verify ANM (Acetylene) versus PNM (Propane) nozzle specs before placing Super 6 POs.",
+      "Confirm complete boxed cutting kit contents include twin arrestors, hose, and nozzles."
+    ]
+  },
+  "wel-so3": {
+    "sold_as": "400ml aerosols (cases of 12), 300g tubs, or 5L refills.",
+    "enquiry_checklist": [
+      {
+        "ask": "Painting or galvanising steel after welding?",
+        "why": "Silicone anti-spatter causes severe fisheye craters in paint."
+      },
+      {
+        "ask": "Need non-flammable spray for enclosed booths?",
+        "why": "Factory fire rules often mandate water-based CO2 aerosols."
+      },
+      {
+        "ask": "Potable water job needing lead-free solder?",
+        "why": "UK drinking water pipes legally ban leaded 60/40 solder."
+      }
+    ],
+    "spec_examples": [
+      "Silicone-free paintable",
+      "Non-flammable CO2 / water-based",
+      "UN1950 Class 2.1, 24m shelf"
+    ],
+    "buyer_tips": [
+      "Verify silicone-free status on anti-spatter SDS sheets before ordering for fabricators.",
+      "Check ADR aerosol courier limits and case MOQs on 12-can boxes.",
+      "Hold COSHH SDS files and monitor shelf-life dates on Crackseeker NDT sprays.",
+      "Order lead-free plumbing solder separately from specialist electronics leaded solder."
+    ]
+  },
+  "wel-too": {
+    "sold_as": "Individual clamps, magnets, hammers, or boxed multi-tool sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Welder output amps: 200A, 400A, or 600A?",
+        "why": "Undersized earth clamps overheat and cause weak erratic arcs."
+      },
+      {
+        "ask": "Dinse plug: 10-25 or large 35-50?",
+        "why": "Small 9mm Dinse pins will not lock 13mm sockets."
+      },
+      {
+        "ask": "Switchable magnets or fixed red magnets?",
+        "why": "Switchable magnets release grinding swarf and filings effortlessly."
+      }
+    ],
+    "spec_examples": [
+      "400 A / 600 A solid brass",
+      "Dinse 35-50 (13 mm pin)",
+      "30 kg pull, on/off switch"
+    ],
+    "buyer_tips": [
+      "Confirm Dinse 10-25 (9mm) versus 35-50 (13mm) on replacement lead POs.",
+      "Source solid brass G-clamp earth clamps for industrial 300A+ trade accounts.",
+      "Verify copper cable gauge (25mm² versus 50mm²) on pre-made welding lead quotes."
+    ]
+  },
+  "wel-inv": {
+    "sold_as": "Single machine; verify bare power source versus ready-to-weld kit.",
+    "enquiry_checklist": [
+      {
+        "ask": "Supply: 13A, 16A/32A blue, 400V, or 110V?",
+        "why": "200A single-phase welders blow domestic 13A UK plugs instantly."
+      },
+      {
+        "ask": "Processes needed: MIG, Stick, or TIG?",
+        "why": "Multi-process sets vary by torch and feeder capability."
+      },
+      {
+        "ask": "Running off a petrol/diesel site generator?",
+        "why": "Non-PFC inverters blow circuit boards on spiky generator power."
+      },
+      {
+        "ask": "Welding aluminium with TIG?",
+        "why": "Aluminium TIG strictly requires AC/DC output, not DC-only."
+      }
+    ],
+    "spec_examples": [
+      "60% @ 160 A (40°C EN 60974-1)",
+      "230 V 16A blue CEEform",
+      "PFC generator-friendly",
+      "AC/DC (for aluminium TIG)"
+    ],
+    "buyer_tips": [
+      "Always check supplier quotes: power source only versus boxed torch and regulator.",
+      "Verify 40°C EN 60974-1 duty cycles, input plug rating, and PFC generator approval.",
+      "Confirm SIP and SWP pallet delivery lead times on 3-phase 400V machines.",
+      "Flag plug requirements clearly on POs: 13A domestic versus 16A/32A blue CEEform."
+    ]
+  },
+  "wel-tig": {
+    "sold_as": "Packs of 10 tungstens, 5kg rod tubes, single torches/cups.",
+    "enquiry_checklist": [
+      {
+        "ask": "Torch series: WP9/20 or WP17/18/26?",
+        "why": "Collets, gas lenses, and ceramic cups never swap series."
+      },
+      {
+        "ask": "Tungsten diameter: 1.6mm, 2.4mm, or 3.2mm?",
+        "why": "Collet and gas lens bore must match tungsten exactly."
+      },
+      {
+        "ask": "Welding AC aluminium or DC stainless?",
+        "why": "Gold/Blue lanthanated excels on both without radioactive thorium."
+      },
+      {
+        "ask": "Confirm customer has 100% Pure Argon?",
+        "why": "MIG Argon/CO2 gas destroys TIG tungsten tips instantly."
+      }
+    ],
+    "spec_examples": [
+      "Gold WL15 / Blue WL20 lanthanated",
+      "WP17 / WP18 / WP26 large",
+      "2.4 mm tungsten & collet",
+      "100% Pure Argon required"
+    ],
+    "buyer_tips": [
+      "Shift tungsten stock from radioactive Red WT20 to Gold WL15 or Blue WL20.",
+      "Double-check WP9/20 versus WP17/18/26 torch codes on every collet and cup PO.",
+      "Buy 1.6mm and 2.4mm stainless/aluminium TIG filler rods in 5kg sealed master tubes.",
+      "Request 3.1 alloy certificates on 316L/308L TIG rods for food/pipework fabricators."
+    ]
+  }
+}

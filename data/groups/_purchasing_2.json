@@ -1,0 +1,781 @@
+{
+  "fix-cen": {
+    "sold_as": "Boxes of 10–100 matched sets; priced per 100 or box.",
+    "enquiry_checklist": [
+      {
+        "ask": "Thread diameter and exact bolt length?",
+        "why": "Sets structural grip length and prevents costly site returns."
+      },
+      {
+        "ask": "Finish: HDG galvanised or BZP?",
+        "why": "Outdoor steelwork requires hot-dip galvanised zinc corrosion protection."
+      },
+      {
+        "ask": "Are DoP and batch certificates required?",
+        "why": "Fabricators cannot sign off BS EN 1090 frames without lot paperwork."
+      },
+      {
+        "ask": "Total quantity of sets required?",
+        "why": "Full-box and pallet breaks cut unit cost significantly."
+      }
+    ],
+    "spec_examples": [
+      "M16 x 80mm",
+      "Grade 8.8 SB",
+      "HDG (Hot-Dip Galvanised)"
+    ],
+    "buyer_tips": [
+      "Buy matched bolt, nut, and washer sets from one certified manufacturer only.",
+      "Request the DoP and batch certificate alongside every supplier delivery note.",
+      "Check pricing UOM carefully: suppliers quote per 100, per 1,000, or per box.",
+      "HDG nuts are factory-overtapped; never substitute standard BZP nuts or threads jam."
+    ]
+  },
+  "fix-was": {
+    "sold_as": "Bulk boxes of 100–1,000; priced per 100 or 1,000.",
+    "enquiry_checklist": [
+      {
+        "ask": "Matching bolt diameter from M4 to M36?",
+        "why": "Washer bore must clear the bolt shaft without excess play."
+      },
+      {
+        "ask": "Form A/B/C, penny, spring, or hardened?",
+        "why": "Thin penny washers crush under structural nuts; hardened ones do not."
+      },
+      {
+        "ask": "Finish: BZP, HDG, or A2/A4 stainless?",
+        "why": "Mixing zinc washers with stainless bolts causes rapid galvanic rust."
+      },
+      {
+        "ask": "Box quantity or bulk weight needed?",
+        "why": "Per-1,000 pricing drops sharply on full carton quantities."
+      }
+    ],
+    "spec_examples": [
+      "M12 (13mm hole)",
+      "DIN 125 Form A",
+      "HDG Hardened Steel"
+    ],
+    "buyer_tips": [
+      "Verify whether quotes are per 100, per 1,000, or per kilogram on bulk lines.",
+      "Never substitute soft mild-steel washers where EN 14399 hardened structural washers are specified.",
+      "Match washer finish to bolts; keep A2/A4 stainless separate from zinc-plated stock.",
+      "Stock square plate washers alongside holding-down bolts to save repeat supplier carriage."
+    ]
+  },
+  "fix-nut": {
+    "sold_as": "Boxes of 50–1,000; quoted per 100 or 1,000 pieces.",
+    "enquiry_checklist": [
+      {
+        "ask": "Thread size and coarse or fine pitch?",
+        "why": "Metric coarse is standard; fine pitch will not fit standard bolts."
+      },
+      {
+        "ask": "Full hex, half-nut, nyloc, or flange type?",
+        "why": "Nylocs fail above 120°C; hot equipment needs all-metal locknuts."
+      },
+      {
+        "ask": "Required strength: Class 8 or Class 10?",
+        "why": "Nut class must match or exceed the paired bolt grade."
+      },
+      {
+        "ask": "Finish: BZP, HDG overtapped, or stainless?",
+        "why": "Standard nuts jam on thick zinc coatings; HDG needs overtapping."
+      }
+    ],
+    "spec_examples": [
+      "M10 x 1.5mm Coarse",
+      "Class 8",
+      "HDG Overtapped"
+    ],
+    "buyer_tips": [
+      "Never pair standard BZP nuts with HDG bolts; order factory-overtapped HDG nuts instead.",
+      "Confirm supplier UOM (per 100 vs per 1,000) before raising purchase orders.",
+      "Buy Class 10 nuts for Grade 10.9 bolts; Class 8 strips under load.",
+      "On large M12+ stainless orders, check supplier stock of anti-seize to prevent galling."
+    ]
+  },
+  "fix-bol": {
+    "sold_as": "Boxes of 10–200; priced per 100 or per box.",
+    "enquiry_checklist": [
+      {
+        "ask": "Part-threaded bolt or fully threaded setscrew?",
+        "why": "DIN 931 bolts carry higher shear; DIN 933 threads to the head."
+      },
+      {
+        "ask": "Diameter and under-head length in millimetres?",
+        "why": "Incorrect length misses full nut engagement or fouls tight brackets."
+      },
+      {
+        "ask": "Strength grade: 4.6, 8.8, or 10.9?",
+        "why": "Grade 4.6 is half as strong as 8.8; never downgrade."
+      },
+      {
+        "ask": "Finish, and are nuts required separately?",
+        "why": "DIN 931/933 usually exclude nuts; carriage bolts often include them."
+      }
+    ],
+    "spec_examples": [
+      "M10 x 60mm (DIN 933)",
+      "Grade 8.8 High-Tensile",
+      "BZP (Bright Zinc Plated)"
+    ],
+    "buyer_tips": [
+      "Check whether supplier SKUs are bolt-only or bolt-and-nut before quoting customers.",
+      "When customers ask for fully threaded bolts, source DIN 933 setscrews.",
+      "Verify pricing unit carefully: JCP and bulk wholesalers price per 100, not each.",
+      "Request 3.1 mill certificates upfront if fabricators require traceable Grade 8.8/10.9 stock."
+    ]
+  },
+  "fix-css": {
+    "sold_as": "Boxes of 25–200; priced per 100 or per box.",
+    "enquiry_checklist": [
+      {
+        "ask": "Cap, countersunk, button, or grub screw?",
+        "why": "Head style sets Allen key size, clearance, and measurement method."
+      },
+      {
+        "ask": "Metric thread size and exact length?",
+        "why": "Countersunk lengths include the head; cap heads measure under-head."
+      },
+      {
+        "ask": "Grade 12.9 self-colour, 10.9, or A2/A4?",
+        "why": "12.9 alloy steel rusts outdoors and risks snapping if zinc-plated."
+      },
+      {
+        "ask": "For grub screws, which point style?",
+        "why": "Cup, flat, cone, and dog points grip shafts very differently."
+      }
+    ],
+    "spec_examples": [
+      "Grade 12.9 Self-Colour",
+      "M8 x 25mm Overall (DIN 7991)",
+      "Cup Point (DIN 916)"
+    ],
+    "buyer_tips": [
+      "Never request electroplated Grade 12.9 screws; plating causes hydrogen embrittlement and sudden snapping.",
+      "Double-check countersunk length versus cap-head length before ordering non-stock boxes.",
+      "Verify metric DIN/ISO versus older imperial BSW/UNC threads on machinery spares.",
+      "Watch MOQ on unusual lengths; pack quantities drop from 200 to 25 above M12."
+    ]
+  },
+  "fix-stu": {
+    "sold_as": "Bundles of 5–25 rods (1m or 3m); priced per length.",
+    "enquiry_checklist": [
+      {
+        "ask": "Diameter and 1m or 3m rod length?",
+        "why": "Three-metre lengths trigger long-freight surcharges on standard parcel carriers."
+      },
+      {
+        "ask": "Strength grade: 4.8 mild or 8.8 high-tensile?",
+        "why": "4.8 suits light M&E hangers; structural ties need 8.8 or A4."
+      },
+      {
+        "ask": "Finish: BZP, HDG, or A2/A4 stainless?",
+        "why": "Colour-coded rod tips identify grade and prevent mix-ups at goods-in."
+      },
+      {
+        "ask": "Do they need DIN 6334 connectors?",
+        "why": "Standard short hex nuts cannot safely join two rods end-to-end."
+      }
+    ],
+    "spec_examples": [
+      "M10 x 1m (Bundle of 10)",
+      "Grade 4.8 Mild Steel",
+      "BZP (Bright Zinc Plated)"
+    ],
+    "buyer_tips": [
+      "Factor long-length courier surcharges into 3m rod margins, or consolidate onto steel deliveries.",
+      "Check mill tip colour codes on goods-in (yellow = 8.8, red/green = A2/A4).",
+      "Always clarify price per 1m/3m length versus price per bundle of 10.",
+      "Confirm bundle MOQs with suppliers before quoting odd single-length M20–M30 orders."
+    ]
+  },
+  "fix-res": {
+    "sold_as": "Single cartridges or boxes of 10–12; studs packed 10–25.",
+    "enquiry_checklist": [
+      {
+        "ask": "Polyester, vinylester, or pure epoxy chemistry?",
+        "why": "Cracked or flooded concrete needs ETA-approved vinylester or epoxy."
+      },
+      {
+        "ask": "300ml silicone gun or 380–410ml twin?",
+        "why": "Side-by-side 410ml cartridges will not fit standard 300ml caulking guns."
+      },
+      {
+        "ask": "Do they need ETA Option 1 approval?",
+        "why": "Structural steel erectors require ETA certificates for building control sign-off."
+      },
+      {
+        "ask": "Stud size, finish, and spare nozzles?",
+        "why": "Nozzles cure solid in minutes; installers always need spares."
+      }
+    ],
+    "spec_examples": [
+      "410ml Coaxial/Twin Cartridge",
+      "12–18 Months (5–25°C Storage)",
+      "ETA Option 1 (-10°C Winter Cure)"
+    ],
+    "buyer_tips": [
+      "Enforce strict FIFO stock rotation; resin expires in 12–18 months, causing costly write-offs.",
+      "Check ADR dangerous-goods shipping rules; hardener packs face parcel carrier hazmat restrictions.",
+      "Compare Fischer, JCP, and Rawlplug equivalents carefully on ETA Option 1 approvals.",
+      "Order extra mixer nozzles at 2–3 per cartridge; shortages stall site work."
+    ]
+  },
+  "fix-cav": {
+    "sold_as": "Plasterboard packs of 20–100; steel blind bolts per 5–25.",
+    "enquiry_checklist": [
+      {
+        "ask": "Plasterboard wall or hollow steel box section?",
+        "why": "Steel erectors need Lindapter Hollo-Bolts or Blind Bolts, not wall plugs."
+      },
+      {
+        "ask": "Exact wall and bracket clamping thickness?",
+        "why": "One size wrong prevents the rear sleeve from clamping tight."
+      },
+      {
+        "ask": "Empty cavity depth behind the hole?",
+        "why": "Toggles and blind-bolt legs need clear space to flare open."
+      },
+      {
+        "ask": "Required load rating and finish?",
+        "why": "Structural box sections demand ETA-rated zinc-flake or HDG finishes."
+      }
+    ],
+    "spec_examples": [
+      "3–22mm Clamping Range",
+      "Min 35mm Cavity Clearance",
+      "ETA Structural / 12kN Shear"
+    ],
+    "buyer_tips": [
+      "Separate Lindapter/Blind Bolt steelwork stock from Fischer/Rawlplug plasterboard anchors on purchase orders.",
+      "Confirm exact clamping thickness (Size 1/2/3) before ordering non-returnable Lindapter boxes.",
+      "Check lead times on larger M16–M20 Blind Bolts; specialist sizes are made to order.",
+      "Stock matching setting pliers alongside metal hollow-wall anchors to avoid order splits."
+    ]
+  },
+  "fix-hda": {
+    "sold_as": "Matched sets or bulk pallets; priced per bolt set.",
+    "enquiry_checklist": [
+      {
+        "ask": "Diameter and length from M16 to M36?",
+        "why": "Must cover foundation embedment plus baseplate, grout, and nut."
+      },
+      {
+        "ask": "Grade 8.8 high-tensile or 4.6 mild steel?",
+        "why": "Portal frame engineers specify 8.8; never downgrade without sign-off."
+      },
+      {
+        "ask": "Full kit with cone and plate?",
+        "why": "Missing foundation cones or anchor plates stop concrete pours immediately."
+      },
+      {
+        "ask": "Finish: self-colour or HDG galvanised?",
+        "why": "Damp or coastal sites require HDG to protect exposed threads."
+      }
+    ],
+    "spec_examples": [
+      "M24 x 600mm",
+      "Grade 8.8 Structural",
+      "Self-Colour (with Plastic Cone)"
+    ],
+    "buyer_tips": [
+      "Confirm whether supplier price includes nut, washer, anchor plate, and plastic cone.",
+      "Watch pallet weights; M24–M36 boxes exceed 25kg and require tail-lift or pallet freight.",
+      "Check lead times early on 750mm+ lengths, as non-standard bars require mill threading.",
+      "Request Grade 8.8 test certificates upfront for commercial portal-frame groundworks orders."
+    ]
+  },
+  "fix-cep": {
+    "sold_as": "Factory-sealed certified boxes of 10–50 sets; priced per 100.",
+    "enquiry_checklist": [
+      {
+        "ask": "EN 14399 System HR or System HV?",
+        "why": "UK builds normally use HR; HR and HV parts never mix."
+      },
+      {
+        "ask": "Required K-class: K0, K1, or K2?",
+        "why": "Factory lubrication rating controls calibrated torque-to-tension wrench settings."
+      },
+      {
+        "ask": "Diameter, length, and HDG or black?",
+        "why": "Sets must come from one tested batch with chamfered hardened washers."
+      },
+      {
+        "ask": "Are 3.1 certs and DTI washers needed?",
+        "why": "Bridge and rail jobs mandate full EN 10204 3.1 traceability."
+      }
+    ],
+    "spec_examples": [
+      "EN 14399-3 System HR",
+      "K1 / K2 Lubricated",
+      "Class 10.9 HDG"
+    ],
+    "buyer_tips": [
+      "Never split sealed boxes or mix components; batch traceability and DoP compliance break immediately.",
+      "Verify HR vs HV and exact K-class before placing non-returnable mill orders.",
+      "Store dry in sealed cartons; moisture or wiped lubricant invalidates K-class certification.",
+      "Demand EN 10204 3.1 and DoP paperwork with the supplier's dispatch confirmation."
+    ]
+  },
+  "fix-anc": {
+    "sold_as": "Boxes of 10–100; priced per 100 or per box.",
+    "enquiry_checklist": [
+      {
+        "ask": "Throughbolt, concrete screw, shield, or drop-in?",
+        "why": "Wedge anchors crack hollow block; concrete screws work closer to edges."
+      },
+      {
+        "ask": "Concrete, brick, or cracked ETA Option 1?",
+        "why": "Overhead and seismic steelwork legally requires ETA Option 1 anchors."
+      },
+      {
+        "ask": "Thread diameter and plate fixture thickness?",
+        "why": "Stated anchor length is total, not maximum clampable steel thickness."
+      },
+      {
+        "ask": "Finish: BZP, HDG, or A4 stainless?",
+        "why": "Outdoor handrails and balconies rust rapidly unless A4 marine stainless."
+      }
+    ],
+    "spec_examples": [
+      "M10 Thread / 10mm Drill (Throughbolt)",
+      "ETA Option 1 Cracked Concrete",
+      "100mm Overall (25mm Max Fixture)"
+    ],
+    "buyer_tips": [
+      "Cross-reference Fischer, Hilti, Rawlplug, and JCP equivalents carefully on ETA Option 1 certs.",
+      "Check exact drill diameter; M10 shield/drop-in anchors need larger holes than throughbolts.",
+      "Verify box quantities (10, 25, 50, or 100) before comparing supplier unit prices.",
+      "Stock matching steel setting punches for drop-in ceiling anchors to prevent site delays."
+    ]
+  },
+  "fix-pnw": {
+    "sold_as": "Bags of 50–100 or tubs of 200–1,000; per pack.",
+    "enquiry_checklist": [
+      {
+        "ask": "Plastic Broadfix shims or structural steel shims?",
+        "why": "Some steelwork engineers ban plastic shims under permanent heavy columns."
+      },
+      {
+        "ask": "Single thickness or mixed colour-coded tub?",
+        "why": "Site erectors combine 1–10mm thicknesses to plumb baseplates quickly."
+      },
+      {
+        "ask": "Required slot width for bolt size?",
+        "why": "Horseshoe slots must straddle M12–M24 holding-down bolts without binding."
+      },
+      {
+        "ask": "Minimum compressive crush load in tonnes?",
+        "why": "Cheap polystyrene packers crumble; structural nylon/PP holds 10–25+ tonnes."
+      }
+    ],
+    "spec_examples": [
+      "5mm Blue (1–20mm Colour-Coded)",
+      "20 Tonne Compressive Load",
+      "26mm Slot (Fits M24 Bolt)"
+    ],
+    "buyer_tips": [
+      "Check pack size carefully (bag of 50 vs tub of 1,000) when comparing quotes.",
+      "Carry steel horseshoe shims alongside Broadfix plastic packs for fire-rated structural jobs.",
+      "Bulk pallet buys on mixed tubs cut unit cost dramatically on low-margin shims."
+    ]
+  },
+  "fix-scr": {
+    "sold_as": "Trade boxes or tubs of 100–1,000; priced per box.",
+    "enquiry_checklist": [
+      {
+        "ask": "Timber, drywall, decking, or steel Tek?",
+        "why": "Heavy 12mm steel beams burn out light #3 Tek tips."
+      },
+      {
+        "ask": "Screw diameter and length in millimetres?",
+        "why": "Older buyers quote imperial gauges; confirm exact metric equivalent first."
+      },
+      {
+        "ask": "Drive type: Pozi, Torx, or Hex?",
+        "why": "Torx TX and 8mm hex heads prevent cam-out on impact drivers."
+      },
+      {
+        "ask": "Indoors, treated timber, or coastal outdoors?",
+        "why": "Treated wood and oak eat standard zinc; specify Wirox or stainless."
+      }
+    ],
+    "spec_examples": [
+      "5.0 x 80mm (No. 10 x 3in)",
+      "Torx TX25 (T-Star Plus)",
+      "SPAX Wirox / A4 Stainless"
+    ],
+    "buyer_tips": [
+      "Verify #3 light-section vs #5 heavy-section Tek drill capacity before ordering cladding screws.",
+      "Watch outer carton quantities; trade tubs and boxes vary between 100 and 1,000 pieces.",
+      "Source SPAX, Timco, or JCP equivalents with UKCA/CE EN 14592 timber approvals.",
+      "Specify A2/A4 stainless for oak or external decking to avoid corrosion claims."
+    ]
+  },
+  "fix-snt": {
+    "sold_as": "Boxes of 25–200; priced per 100 or per pack.",
+    "enquiry_checklist": [
+      {
+        "ask": "Removable pin drive or permanent one-way?",
+        "why": "Clutch heads and shear nuts cannot be unscrewed for servicing."
+      },
+      {
+        "ask": "Which exact security bit is needed?",
+        "why": "Proprietary Hafren or Kinmar drives fail without the matching driver."
+      },
+      {
+        "ask": "Metric machine thread or self-tapping screw?",
+        "why": "Machine threads fit nuts; self-tappers cut into sheet or wall plugs."
+      },
+      {
+        "ask": "Material: A2, A4 marine, or BZP?",
+        "why": "Outdoor council furniture and coastal sites require rustproof stainless steel."
+      }
+    ],
+    "spec_examples": [
+      "6-Lobe Pin Torx (TX25H)",
+      "M6 x 30mm Machine Thread",
+      "A4 (316) Marine Stainless"
+    ],
+    "buyer_tips": [
+      "Always order matching security bits (Hafren/Pin-Hex/2-Hole) alongside screws; bits are rarely included.",
+      "Check Hafren MOQs and lead times on proprietary high-security drives before promising dispatch.",
+      "Verify removable vs permanent shear-nut spec before ordering non-stock council packs."
+    ]
+  },
+  "fix-ri2": {
+    "sold_as": "Boxes of 100–500 rivets; hand tools sold singly.",
+    "enquiry_checklist": [
+      {
+        "ask": "Rivet diameter and combined sheet thickness?",
+        "why": "Wrong grip range leaves joints loose or prevents tail expansion."
+      },
+      {
+        "ask": "Aluminium, steel, or A2/A4 stainless body?",
+        "why": "Dissimilar rivet and sheet metals corrode quickly outdoors."
+      },
+      {
+        "ask": "Dome, large flange, or countersunk head?",
+        "why": "Large flanges stop pull-through on soft plastic or thin sheet."
+      },
+      {
+        "ask": "Do they need a lazy-tong riveter?",
+        "why": "Small plier guns jam or break on 4.8mm stainless steel rivets."
+      }
+    ],
+    "spec_examples": [
+      "4.8mm x 6.5–9.5mm Grip",
+      "A2 Stainless Body & Mandrel",
+      "Large Flange Open Head"
+    ],
+    "buyer_tips": [
+      "Check box quantities (100, 250, or 500) and UOM (per 100 vs per box).",
+      "Pair 4.8mm stainless rivets with heavy lazy-tong tools, never light plier riveters.",
+      "Verify 4.9mm/5.0mm drill bit availability for 4.8mm rivets to avoid fitting complaints."
+    ]
+  },
+  "fix-gic": {
+    "sold_as": "Sold singly or boxes of 10–50 bare clamps.",
+    "enquiry_checklist": [
+      {
+        "ask": "Lindapter Type A, B, AF, or flange?",
+        "why": "Type AF carries CE/UKCA structural slip resistance for heavy beams."
+      },
+      {
+        "ask": "Bolt size and beam flange thickness?",
+        "why": "Wrong tail depth tilts the clamp and drops its rated grip."
+      },
+      {
+        "ask": "Are bolts and packing pieces needed?",
+        "why": "Lindapter clamps ship bare without Grade 8.8/10.9 bolts or packers."
+      },
+      {
+        "ask": "Finish: HDG, BZP, or zinc-flake Geomet?",
+        "why": "Outdoor girders demand HDG or Geomet coatings to match steelwork."
+      }
+    ],
+    "spec_examples": [
+      "M16 (Grade 8.8/10.9)",
+      "10–18mm Flat Flange",
+      "HDG (Hot-Dip Galvanised)"
+    ],
+    "buyer_tips": [
+      "Lindapter clamps are bare cast heads; quote bolts, nuts, washers, and packers separately.",
+      "Verify exact Lindapter Type A/B/AF model and flange thickness before placing special orders.",
+      "Check Lindapter factory lead times and box MOQs on M20–M24 Type AF clamps."
+    ]
+  },
+  "fix-flo": {
+    "sold_as": "Boxes of 25–100 assemblies; priced per pack or 100.",
+    "enquiry_checklist": [
+      {
+        "ask": "Solid chequer plate or open-mesh grating?",
+        "why": "Solid plate uses FloorFast; open grating requires GratingFast saddle clips."
+      },
+      {
+        "ask": "Plate thickness, flange thickness, and bar pitch?",
+        "why": "Grating bar pitch (30mm vs 41mm) sets the exact clip width."
+      },
+      {
+        "ask": "Finish: HDG, BZP, or A4 stainless?",
+        "why": "Food plants and coastal walkways require A4 marine stainless fixings."
+      },
+      {
+        "ask": "Are floor holes countersunk or plain?",
+        "why": "Raised bolt heads on flat walkways create serious site trip hazards."
+      }
+    ],
+    "spec_examples": [
+      "Solid Chequer Plate (FloorFast)",
+      "3–12mm Plate / 6–15mm Flange",
+      "HDG (Hot-Dip Galvanised)"
+    ],
+    "buyer_tips": [
+      "Confirm grating bar pitch (30mm or 41mm) before ordering GratingFast clips from Lindapter.",
+      "Verify whether FloorFast SKUs include the stepped body, collar, and countersunk socket bolt.",
+      "Check lead times on A4 stainless FloorFast variants, which often carry factory MOQs."
+    ]
+  },
+  "fix-ass": {
+    "sold_as": "Boxes of 10–100 assembled sets; priced per 100.",
+    "enquiry_checklist": [
+      {
+        "ask": "Diameter and length from M10 to M30?",
+        "why": "Must match the steelwork drawing schedule for full thread engagement."
+      },
+      {
+        "ask": "Standard 8.8 or certified 8.8SB EN 15048?",
+        "why": "CE/UKCA structural jobs require 8.8SB with full batch DoP paperwork."
+      },
+      {
+        "ask": "Finish: BZP indoor or HDG outdoor?",
+        "why": "Pre-assembled HDG sets guarantee properly overtapped nuts that spin freely."
+      },
+      {
+        "ask": "Bolt, nut, and one or two washers?",
+        "why": "Some steel fabricators specify washers under both head and nut."
+      }
+    ],
+    "spec_examples": [
+      "M16 x 50mm",
+      "Grade 8.8 (Non-CE Convenience Pack)",
+      "HDG (Pre-Matched Overtapped Nut)"
+    ],
+    "buyer_tips": [
+      "Clarify if buyers need certified EN 15048 (CE Non-Preload) or uncertified Grade 8.8 packs.",
+      "Check whether supplier assemblies include one flat washer or two before raising POs.",
+      "Confirm price per 100 sets versus per box across JCP and ParkerTools stock."
+    ]
+  },
+  "fix-ri3": {
+    "sold_as": "Boxes of 100–500 inserts; setting tools sold singly.",
+    "enquiry_checklist": [
+      {
+        "ask": "Internal bolt thread from M4 to M12?",
+        "why": "Sets both bolt fit and required mandrel size on setting tool."
+      },
+      {
+        "ask": "Sheet thickness and exact drilled hole size?",
+        "why": "Oversized holes or wrong grip ranges let rivet nuts spin loose."
+      },
+      {
+        "ask": "Knurled round, hex body, or closed-end?",
+        "why": "Knurled or hex bodies resist spinning; closed-ends seal out moisture."
+      },
+      {
+        "ask": "Steel, aluminium, or stainless, plus setter tool?",
+        "why": "Standard pop-rivet guns cannot pull threaded blind rivet nuts."
+      }
+    ],
+    "spec_examples": [
+      "M8 Internal Thread",
+      "0.5–3.0mm Grip (11.0mm Hole)",
+      "Zinc-Plated Steel Knurled"
+    ],
+    "buyer_tips": [
+      "Check box quantities (100, 250, 500) and UOM (per 100 vs per 1,000).",
+      "Verify buyers own a threaded-mandrel rivnut setter, not a standard pop-rivet gun.",
+      "Keep spare M4–M10 replacement mandrels in stock; steel and stainless inserts snap mandrels."
+    ]
+  },
+  "fix-bnc": {
+    "sold_as": "Trade boxes or tubs of 50–500; priced per pack.",
+    "enquiry_checklist": [
+      {
+        "ask": "Concrete, brick, treated timber, or light steel?",
+        "why": "Masonry, structural timber, and cladding each need dedicated thread designs."
+      },
+      {
+        "ask": "Required screw length and embedment depth?",
+        "why": "Must pass through render or battens deep into solid substrate."
+      },
+      {
+        "ask": "Indoor BZP or 1,000hr exterior/stainless finish?",
+        "why": "Treated timber chemicals rapidly corrode standard zinc-plated site screws."
+      }
+    ],
+    "spec_examples": [
+      "7.5mm Concrete Frame Screw",
+      "100mm Length (50mm Embedment)",
+      "1,000hr Exterior Zinc-Flake"
+    ],
+    "buyer_tips": [
+      "Consolidate full-carton orders with Fischer, JCP, and SPAX to hit free-carriage thresholds.",
+      "Check tub vs cardboard box packaging; site buyers reject flimsy retail cartons.",
+      "Cross-compare Fischer, JCP, and Hilti equivalents to protect margin on bulk frame fixings."
+    ]
+  },
+  "fix-sfi": {
+    "sold_as": "Boxes of 25–100 clips or nuts; priced per 100.",
+    "enquiry_checklist": [
+      {
+        "ask": "Mounting to I-beam, Z-purlin, strut, or deck?",
+        "why": "Thin roof purlins and Unistrut channels take completely different clip styles."
+      },
+      {
+        "ask": "Drop rod size from M6 to M12?",
+        "why": "Must match the threaded studding hanging pipework or cable trays."
+      },
+      {
+        "ask": "For strut nuts, shallow 21mm or 41mm?",
+        "why": "Zebedee spring length differs between shallow and deep strut channel."
+      },
+      {
+        "ask": "Is BS 7671 all-steel fire compliance needed?",
+        "why": "Overhead wiring above escape routes legally bans plastic wall plugs."
+      }
+    ],
+    "spec_examples": [
+      "M10 Drop Rod Thread",
+      "150kg SWL / BS 7671 All-Steel",
+      "1.5–5mm Z-Purlin Lip"
+    ],
+    "buyer_tips": [
+      "Verify short-spring (21mm) vs long-spring (41mm) Zebedee channel nuts before raising POs.",
+      "Check per-100 UOM carefully; Lindapter, Fischer, and JCP quote channel nuts per 100.",
+      "Never substitute nylon plugs or clips on M&E escape-route fire-rated support orders."
+    ]
+  },
+  "fix-nai": {
+    "sold_as": "Combi packs (1,000–3,300 nails + cells) or bulk tubs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Exact nail gun brand and model?",
+        "why": "Collation angles (34° vs 21°) and fuel stems are gun-specific."
+      },
+      {
+        "ask": "Nail length, shank type, and finish?",
+        "why": "Outdoor roofing and fencing demand HDG or stainless ring-shank nails."
+      },
+      {
+        "ask": "First-fix framing or second-fix brads?",
+        "why": "16G angled and straight finish brads are not interchangeable."
+      },
+      {
+        "ask": "Are gas fuel cells included in pack?",
+        "why": "Fuel cells expire after 18–24 months and carry UN1950 restrictions."
+      }
+    ],
+    "spec_examples": [
+      "34° Clipped D-Head (IM350+)",
+      "3.1 x 90mm HDG Ring Shank",
+      "IM350+ Short Stem (24-Month Expiry)"
+    ],
+    "buyer_tips": [
+      "HAZMAT RULE: Fuel cells are UN1950 aerosols; book ADR-compliant road couriers, never air.",
+      "Enforce strict FIFO rotation; fuel cells expire within 18–24 months and misfire.",
+      "Compare Paslode OEM versus Firmahold/JCP equivalents while confirming exact gun stem fit."
+    ]
+  },
+  "fix-swf": {
+    "sold_as": "Boxes of 10–50 bolts; high-value items priced each.",
+    "enquiry_checklist": [
+      {
+        "ask": "Lindapter Hollo-Bolt or Blind Bolt type?",
+        "why": "Each brand uses different hole sizes and shear load ratings."
+      },
+      {
+        "ask": "Thread size and total clamping thickness?",
+        "why": "Too short a sleeve flares inside the tube wall, failing completely."
+      },
+      {
+        "ask": "Have they drilled the oversized clearance hole?",
+        "why": "An M12 Hollo-Bolt needs a 20mm hole, not 12mm."
+      },
+      {
+        "ask": "Finish and ETA structural approval needed?",
+        "why": "Primary structural hollow sections require ETA-certified HDG, Sheraplex, or stainless."
+      }
+    ],
+    "spec_examples": [
+      "Size 2 (22–41mm Clamping)",
+      "20mm Hole (for M12 Bolt)",
+      "HDG + ETA Approved"
+    ],
+    "buyer_tips": [
+      "Verify Lindapter Size 1/2/3 clamping thickness before ordering; special finishes carry factory MOQs.",
+      "Always check pricing unit (each vs box of 10/25) on Lindapter and Blind Bolt.",
+      "Confirm ETA certificate requirements upfront on M12–M20 primary hollow-section steel orders."
+    ]
+  },
+  "fix-sf": {
+    "sold_as": "Ready-to-hang wire kits in packs of 10; anchors boxed.",
+    "enquiry_checklist": [
+      {
+        "ask": "Wire rope kit or threaded rod hanger?",
+        "why": "Wire kits install up to 80% faster without site hacksawing."
+      },
+      {
+        "ask": "Required Safe Working Load per point?",
+        "why": "Overhead loads (15–325kg) demand certified 5:1 safety-factor ratings."
+      },
+      {
+        "ask": "Drop length and top end fixing?",
+        "why": "Loop, stud, toggle, and shot-fired ends suit different roof structures."
+      },
+      {
+        "ask": "Drop-in anchors and setting punch needed?",
+        "why": "Unpunched drop-in ceiling anchors pull straight out under load."
+      }
+    ],
+    "spec_examples": [
+      "45kg SWL (5:1 Factor)",
+      "2mm Wire Rope (Gripple No. 2)",
+      "3m Drop (Stud End)"
+    ],
+    "buyer_tips": [
+      "Verify Gripple pack size (packs of 10 kits) versus loose anchors before raising POs.",
+      "Stock matching steel setting punches alongside every M6–M12 drop-in concrete ceiling anchor.",
+      "Confirm BS 7671 all-metal fire compliance on every overhead lighting and cable-tray order."
+    ]
+  },
+  "fix-th1": {
+    "sold_as": "Single full repair kits or insert refill packs (10–50).",
+    "enquiry_checklist": [
+      {
+        "ask": "Full kit or refill insert pack?",
+        "why": "First-time users need the oversized STI tap, drill, and mandrel."
+      },
+      {
+        "ask": "Exact thread standard, diameter, and pitch?",
+        "why": "Metric coarse, metric fine, UNC, UNF, and BSP never interchange."
+      },
+      {
+        "ask": "Insert length: 1D, 1.5D, or 2D?",
+        "why": "1.5D is standard; shallow blind holes or soft castings vary."
+      }
+    ],
+    "spec_examples": [
+      "M8 x 1.25mm Metric Coarse",
+      "1.5D (12mm Installed Length)",
+      "M8 STI Tap + 8.3mm Drill"
+    ],
+    "buyer_tips": [
+      "Verify Metric Coarse vs Fine or UNC/UNF pitch; wrong STI kits cannot be returned.",
+      "Order Rocol RTD tapping compound alongside kits to prevent snapping expensive STI taps.",
+      "Compare Recoil and Helicoil insert pack counts (10, 20, or 50) when quoting refills."
+    ]
+  }
+}

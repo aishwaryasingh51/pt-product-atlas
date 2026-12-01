@@ -1,0 +1,2381 @@
+{
+  "category": {
+    "id": "sit",
+    "code": "SIT",
+    "name": "Site & Workshop",
+    "url": "https://www.parkertools.co.uk/group/SIT/Site-%26-Workshop",
+    "summary": "Site & Workshop is the everyday housekeeping, safety, and security kit that keeps a workshop or building site running smoothly. It covers everything from ladders, lockable steel tool safes, and heavy-duty shelving to metal-cutting oils, spill-control pads, tough hand cleaners, brooms, and raw steel rods.",
+    "product_count": null,
+    "brands": [
+      "D E B",
+      "Rocol",
+      "Castrol",
+      "Fuchs Oil",
+      "Van Vault",
+      "Lyte Ladders",
+      "Kasp",
+      "Faithfull",
+      "Parker Tools Pro",
+      "Hafren Security",
+      "Stanley"
+    ],
+    "subcategories": [
+      {
+        "id": "sit-snr",
+        "code": "S&R",
+        "category": "sit",
+        "name": "Storage & Racking",
+        "url": "https://www.parkertools.co.uk/class/SIT/S&R/Storage-%26-Racking",
+        "product_count": null,
+        "aliases": [
+          "workshop shelving",
+          "slotted angle racking",
+          "pallet racking",
+          "small parts bins"
+        ],
+        "what_it_is": "Strong metal shelving, wall storage panels, and clip-on plastic bins — like heavy-duty garage racking built to hold boxes of bolts, steel parts, and power tools without sagging. Keeping stock off the floor stops trip hazards and makes finding parts fast.",
+        "used_for": "Storing boxed fasteners, steel offcuts, power tools, and consumables off the floor so workshops stay safe and stock is easy to pick.",
+        "who_uses_it": "Steel fabricators, engineering workshops, warehouse/stores managers, maintenance fitters, and site managers.",
+        "types": [
+          {
+            "name": "Boltless Longspan Shelving",
+            "note": "Clip-together steel uprights and chipboard or steel decks for bulky boxed stock and hand-loaded parts."
+          },
+          {
+            "name": "Slotted Angle & Frame Components",
+            "note": "Pre-punched steel angle sections, gusset/tension plates, adjustable feet, and castors (e.g. Moresecure, Varley) for custom benches and racks."
+          },
+          {
+            "name": "Louvre Panels & Linbins",
+            "note": "Wall-mounted steel backing panels with clip-on plastic picking bins for nuts, bolts, washers, and electrical terminals."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "UDL (Uniformly Distributed Load)",
+            "explain": "Maximum safe weight per shelf when spread evenly across the whole deck (e.g. 200 kg to 600 kg UDL) — dropping a heavy point load in the middle can buckle the beam."
+          },
+          {
+            "spec": "Frame Dimensions (H x W x D)",
+            "explain": "Height, width, and depth in millimetres — determines whether standard Euro containers or bulk fastener cartons fit cleanly."
+          },
+          {
+            "spec": "Deck Material",
+            "explain": "Chipboard/MDF (Medium-Density Fibreboard, indoor dry use only) vs galvanised steel (wipe-clean, oil- and moisture-resistant)."
+          }
+        ],
+        "brands": [
+          "Parker Tools Pro",
+          "Stanley",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Never mix beams, uprights, or tension plates from different racking systems (e.g. Moresecure vs generic slotted angle) — slot pitches vary and mixing voids load ratings.",
+          "Check whether the listing is for a complete bay (4 uprights + shelves) or an add-on extension bay/spare component, as e-commerce buyers frequently misorder missing end frames.",
+          "Chipboard decks swell and sag in damp site containers or oily machine shops — steer buyers toward galvanised steel shelves or seal the boards."
+        ],
+        "ecomm_facets": [
+          "Load Capacity (kg UDL)",
+          "Bay Width x Depth x Height",
+          "Number of Shelves",
+          "Deck Material (Steel vs Chipboard)",
+          "Complete Bay vs Component"
+        ],
+        "pairs_with": [
+          "sit-sse",
+          "sit-buc",
+          "han-tbc",
+          "fix-anc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "UDL (Uniformly Distributed Load)",
+            "meaning": "The rated weight a shelf can safely hold only when spread evenly from left to right and front to back."
+          },
+          {
+            "term": "SEMA (Storage Equipment Manufacturers' Association)",
+            "meaning": "UK industry body setting design, safety, and inspection rules for commercial steel racking."
+          }
+        ],
+        "icon_hint": "warehouse-racking"
+      },
+      {
+        "id": "sit-oil",
+        "code": "OIL",
+        "category": "sit",
+        "name": "Oils, Greases, Compounds",
+        "url": "https://www.parkertools.co.uk/class/SIT/OIL/Oils%2C-Greases%2C-Compounds",
+        "product_count": null,
+        "aliases": [
+          "cutting oil",
+          "coolant fluid",
+          "tapping paste",
+          "grease cartridge"
+        ],
+        "what_it_is": "Workshop liquids, pastes, and greases that keep metal machines running smoothly and stop drill bits from overheating or snapping. Think of cutting fluid as cooking oil for metal: it cools and lubricates the blade while you drill or saw steel.",
+        "used_for": "Cooling and lubricating HSS (High-Speed Steel) drills, mag-drill annular cutters, CNC (Computer Numerical Control) lathes, bandsaws, and site plant bearings.",
+        "who_uses_it": "CNC machinists, steel fabricators, maintenance engineers, agricultural mechanics, and structural steel erectors.",
+        "types": [
+          {
+            "name": "Water-Miscible Soluble Cutting Fluids",
+            "note": "Concentrates such as Fuchs Ecocool and Castrol Almaredge mixed with water (typically 4% to 10%) for CNC sumps, bandsaws, and mag-drill coolant bottles."
+          },
+          {
+            "name": "Neat Cutting Oils, Compounds & Sprays",
+            "note": "Ready-to-use heavy-duty pastes and liquids like Rocol RTD (Reaming, Tapping, Drilling) applied straight onto taps, reamers, and drill bits on stainless or tough steel."
+          },
+          {
+            "name": "Greases & Maintenance Lubricants",
+            "note": "400 g cartridge greases (lithium EP2 = Extreme Pressure grade 2), penetrating oils, and slideway oils for bearings, hinges, and site machinery."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "COSHH & SDS (Safety Data Sheet)",
+            "explain": "Under UK COSHH (Control of Substances Hazardous to Health) law, buyers must hold the 16-section SDS covering skin/eye hazards, PPE (Personal Protective Equipment), and spill disposal."
+          },
+          {
+            "spec": "Refractometer Factor (RF) & Dilution %",
+            "explain": "Soluble coolants are checked with an optical refractometer (reading Brix); multiplying the reading by the fluid's RF gives true % strength so sumps do not rust tools or irritate skin."
+          },
+          {
+            "spec": "Pack Size & Container Type",
+            "explain": "Handy 300 ml–500 ml aerosols/squeeze bottles for site vans vs 5 L, 20 L, or 205 L drums (requiring drum taps/pumps) for workshop machines."
+          }
+        ],
+        "brands": [
+          "Rocol",
+          "Castrol",
+          "Fuchs Oil",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Always attach or link the downloadable PDF SDS on the product page and keep batch shelf-life dates visible — water-mix coolants degrade if stored freezing or over 12–24 months.",
+          "Flag clearly whether a cutting fluid is 'Neat / Ready-to-Use' or 'Soluble Concentrate (dilute with water)' — pouring neat oil into a bandsaw coolant tank or straight water onto a tap ruins cutters.",
+          "Cross-check drum Hazmat/ADR (dangerous goods road transport) shipping rules and MOQ (Minimum Order Quantity) on 20 L and 205 L Fuchs/Castrol drums so carriage costs do not wipe out margin."
+        ],
+        "ecomm_facets": [
+          "Product Type (Soluble Coolant / Neat Cutting / Grease)",
+          "Container Size (Aerosol / 5L / 20L / 205L)",
+          "Target Material (Steel / Stainless / Aluminium)",
+          "Brand",
+          "Application Method (Sump / Hand-Applied / Grease Gun)"
+        ],
+        "pairs_with": [
+          "sit-spi",
+          "sit-ha4",
+          "sit-ski",
+          "pta-mca"
+        ],
+        "glossary_terms": [
+          {
+            "term": "COSHH (Control of Substances Hazardous to Health)",
+            "meaning": "UK law requiring employers to assess and control health risks from oils, coolants, and chemicals, including keeping SDS files and providing skin care."
+          },
+          {
+            "term": "RTD (Reaming, Tapping, Drilling)",
+            "meaning": "Rocol's famous extreme-pressure metal-cutting lubricant range used when hand-tapping threads or drilling hard metals."
+          },
+          {
+            "term": "Brix / Refractometer",
+            "meaning": "A pocket optical tool that measures coolant concentration in a machine sump so operators avoid rust (too weak) or dermatitis (too strong)."
+          }
+        ],
+        "icon_hint": "oil-can"
+      },
+      {
+        "id": "sit-cl1",
+        "code": "CL1",
+        "category": "sit",
+        "name": "Cloths, Rags & Wipes",
+        "url": "https://www.parkertools.co.uk/class/SIT/CL1/Cloths%2C-Rags-%26-Wipes",
+        "product_count": null,
+        "aliases": [
+          "workshop rags",
+          "blue roll",
+          "t-shirt wipers",
+          "hand wipes"
+        ],
+        "what_it_is": "Bulk bags of soft cotton rags, big rolls of workshop paper towel, and tubs of heavy-duty wet wipes. They work like industrial kitchen roll for mopping up grease, oil, paint, and grime from steel, tools, and hands.",
+        "used_for": "Degreasing steel before welding or painting, wiping excess cutting oil off machined parts, and cleaning hands on vans without running water.",
+        "who_uses_it": "Welders, fabricators, painters, vehicle mechanics, plumbers, and janitorial teams.",
+        "types": [
+          {
+            "name": "Mixed Coloured T-Shirt Rags",
+            "note": "Soft, absorbent recycled cotton rags packed in 5 kg or 10 kg compressed bales for oily workshop clean-up."
+          },
+          {
+            "name": "White Cotton / Low-Lint Cloths",
+            "note": "Bleached or lint-free cloths used when wiping surfaces with thinners or solvents where dye bleed or fluff would ruin paint."
+          },
+          {
+            "name": "Centre-Feed Paper Rolls & Tub Wipes",
+            "note": "2-ply blue paper rolls for bench dispensers and pre-moistened heavy-duty hand/tool wipes in resealable buckets for site vans."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Pack Weight or Sheet Count",
+            "explain": "Rags are sold by weight (e.g. 5 kg or 10 kg bale); wet wipes and paper rolls are sold by wipe count or roll length/ply (e.g. 6 rolls x 150 m, 2-ply)."
+          },
+          {
+            "spec": "Lint & Dye Fastness",
+            "explain": "Coloured rags can bleed dye when soaked in cellulose thinners or acetone — solvent prep requires white or low-lint non-woven cloths."
+          }
+        ],
+        "brands": [
+          "D E B",
+          "Parker Tools Pro",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Check wet-wipe tubs for shelf life and lid-seal quality — dried-out wipe buckets in slow-moving warehouse bays are a common customer return.",
+          "Make sure recycled T-shirt rags are metal-detected/button-free (de-zipped) so they do not scratch machined surfaces or glass.",
+          "Sell 10 kg rag bales and 6-pack blue rolls as high-frequency add-ons alongside cutting oils, paints, and sealants."
+        ],
+        "ecomm_facets": [
+          "Format (Cotton Rag Bale / Paper Roll / Wet Wipe Tub)",
+          "Pack Size / Weight",
+          "Colour / Dye-Free",
+          "Low-Lint (Yes/No)"
+        ],
+        "pairs_with": [
+          "sit-oil",
+          "sit-ha4",
+          "coa-coa",
+          "sit-spi"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Centre-Feed Roll",
+            "meaning": "A coreless paper towel roll where sheets pull cleanly from the middle inside a wall dispenser."
+          },
+          {
+            "term": "Low-Lint",
+            "meaning": "Fabric engineered not to shed tiny loose fibres onto wet paint, stainless steel, or precision threads."
+          }
+        ],
+        "icon_hint": "cleaning-wipe"
+      },
+      {
+        "id": "sit-ha4",
+        "code": "HA4",
+        "category": "sit",
+        "name": "Hand Cleaners",
+        "url": "https://www.parkertools.co.uk/class/SIT/HA4/Hand-Cleaners",
+        "product_count": null,
+        "aliases": [
+          "swarfega",
+          "gritty hand wash",
+          "heavy duty hand gel",
+          "deb hand cleanser"
+        ],
+        "what_it_is": "Tough industrial soaps and gritty scrubbing gels designed to lift thick oil, grease, soot, and paint off workers' hands. Unlike normal household hand wash, they cut through stubborn workshop muck without leaving skin dry and cracked.",
+        "used_for": "Washing ingrained workshop grime, cutting oil, and bitumastic/sealant residue off hands at break times and shift end (Step 2 of the Deb 3-step skin care routine).",
+        "who_uses_it": "Mechanics, steel fabricators, welders, groundworkers, painters, and site welfare managers.",
+        "types": [
+          {
+            "name": "Heavy-Duty Beaded Gels (Polygrain / Cornmeal Scrub)",
+            "note": "Thick cleansers with natural biodegradable scrubbers (like Deb Swarfega / Solopol) that lift deep grease from knuckles and nails."
+          },
+          {
+            "name": "Specialist Paint, Ink & Resin Cleansers",
+            "note": "Solvent-free specialist scrubs (e.g. Deb Kresto Special) designed to shift cured sealants, adhesives, and industrial coatings."
+          },
+          {
+            "name": "Light-Duty / Washroom Foam Soaps",
+            "note": "Gentle foaming cleansers for site cabins, offices, and general dirt."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Cartridge vs Pump Bottle Format",
+            "explain": "2 L or 4 L sealed cartridges only fit matching wall dispensers (e.g. Deb Stoko dispensers); 4 L/5 L pump tubs sit freestanding on sinks."
+          },
+          {
+            "spec": "Scrub Type & Solvent-Free Rating",
+            "explain": "Modern UK sites prefer natural cornmeal/walnut-shell scrubbers (no banned plastic microbeads) and petroleum-solvent-free formulas to prevent dermatitis."
+          }
+        ],
+        "brands": [
+          "D E B",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Biggest purchasing trap: Deb Stoko 2 L and 4 L wall cartridges are dispenser-proprietary — never let a buyer order refill cartridges unless they already have (or also buy) the matching Deb dispenser.",
+          "Track expiry dates (typically 30 months unopened) and avoid storing water-based gels in unheated sheds where freeze-thaw splits the emulsion.",
+          "Bundle Hand Cleaners (Step 2 Cleanse) with Skin Protection pre-work barrier and post-work restore creams (sit-ski) to sell complete HSE-compliant washroom kits."
+        ],
+        "ecomm_facets": [
+          "Soil Level (Light / Heavy Oil & Grease / Paint & Resin)",
+          "Pack Format (Pump Tub / Wall Cartridge)",
+          "Volume (ml / L)",
+          "Abrasive / Beaded (Yes/No)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "sit-ski",
+          "sit-cl1",
+          "sit-ant",
+          "sit-oil"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Occupational Dermatitis",
+            "meaning": "Painful, cracked, inflamed skin caused by repeated contact with oils, coolants, cement, or harsh solvents — a major UK HSE (Health and Safety Executive) enforcement focus."
+          },
+          {
+            "term": "Deb 3-Step Programme",
+            "meaning": "Deb Stoko's workplace standard: 1. Protect (pre-work barrier), 2. Cleanse (hand cleaner), 3. Restore (after-work moisturiser)."
+          }
+        ],
+        "icon_hint": "hand-wash"
+      },
+      {
+        "id": "sit-rop",
+        "code": "ROP",
+        "category": "sit",
+        "name": "Rope, Wire, String & Ties",
+        "url": "https://www.parkertools.co.uk/class/SIT/ROP/Rope%2C-Wire%2C-String-%26-Ties",
+        "product_count": null,
+        "aliases": [
+          "polyprop rope",
+          "wire rope grips",
+          "brick line",
+          "cable ties"
+        ],
+        "what_it_is": "Strong synthetic ropes, braided steel cables with metal clamps, builder's string lines, and plastic zip ties. Everything tradespeople use to tie down loads on vans, pull tight fence lines, or mark out straight walls.",
+        "used_for": "Tying down sheets and loads, setting straight masonry lines, tensioning strainer wires on fences, and bundling cables or scaffolding tags.",
+        "who_uses_it": "Fencers, groundworkers, roofers, bricklayers, electricians, and agricultural contractors.",
+        "types": [
+          {
+            "name": "Polypropylene & Braided Synthetic Rope",
+            "note": "Lightweight, rot-proof blue or white coil rope that floats on water for general site lashing and tarpaulins."
+          },
+          {
+            "name": "Steel Wire Rope & Grips / Thimbles",
+            "note": "Galvanised or 316 stainless steel cable with U-bolt rope grips and thimbles for catenary wires, gates, and stays (NOT for overhead lifting unless certified)."
+          },
+          {
+            "name": "Builder's Line & Nylon Cable Ties",
+            "note": "High-visibility twisted/braided nylon line reels and UV-resistant black or natural nylon zip ties."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Diameter (mm) & Coil Length (m)",
+            "explain": "Rope and wire diameter must match rope grips, thimbles, and pulleys exactly (e.g. 6 mm wire rope needs 6 mm grips)."
+          },
+          {
+            "spec": "Lifting vs Non-Lifting Rating",
+            "explain": "Standard hardware rope and wire grips are for lashing/guying only — overhead lifting falls under LOLER (Lifting Operations and Lifting Equipment Regulations) and requires certified slings."
+          }
+        ],
+        "brands": [
+          "Faithfull",
+          "Parker Tools Pro",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "Put a clear safety disclaimer on non-certified wire rope and bulldog grips: 'Not for overhead lifting' — prevents catastrophic misuse on steel erection sites.",
+          "Stock UV-stabilised black nylon cable ties alongside standard natural (white) ties; natural nylon goes brittle and snaps outdoors in sunlight within months.",
+          "Check reel vs cut-length pricing units (per metre vs 220 m coil) so e-commerce customers do not expect a full coil at a per-metre price."
+        ],
+        "ecomm_facets": [
+          "Material (Polypropylene / Galvanised Steel / Stainless / Nylon)",
+          "Diameter (mm)",
+          "Length / Pack Quantity",
+          "Finish / Colour"
+        ],
+        "pairs_with": [
+          "sit-ca3",
+          "sit-pac",
+          "saf-lst",
+          "sit-hin"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Bulldog Grip (Wire Rope Clip)",
+            "meaning": "A U-bolt and saddle clamp used to form an eye loop in wire rope; always fit the saddle on the live (load-bearing) side, never 'saddle a dead horse'."
+          },
+          {
+            "term": "LOLER",
+            "meaning": "Lifting Operations and Lifting Equipment Regulations — UK law governing any gear used to hoist suspended loads."
+          }
+        ],
+        "icon_hint": "rope-coil"
+      },
+      {
+        "id": "sit-pac",
+        "code": "PAC",
+        "category": "sit",
+        "name": "Packing Materials",
+        "url": "https://www.parkertools.co.uk/class/SIT/PAC/Packing-Materials",
+        "product_count": null,
+        "aliases": [
+          "pallet wrap",
+          "tarpaulin & polythene",
+          "rubble sacks",
+          "strapping & tape"
+        ],
+        "what_it_is": "Giant rolls of cling-film-style pallet wrap, thick plastic dust sheets, tough rubble sacks, and massive one-tonne aggregate bags. Basically the heavy-duty wrapping and bagging gear needed to ship steel pallets safely and haul away site rubbish.",
+        "used_for": "Wrapping steelwork pallets for haulage, bagging masonry waste, protecting freshly poured concrete or stored materials from rain, and sealing dispatch cartons.",
+        "who_uses_it": "Warehouse dispatch teams, groundworkers, builders, roofers, and steel fabricators.",
+        "types": [
+          {
+            "name": "Stretch Pallet Wrap & Strapping",
+            "note": "Clear or black cast/blown stretch film rolls (400 mm / 500 mm wide) and polypropylene strapping with metal seals."
+          },
+          {
+            "name": "Sheeting, Tarpaulins & DPM (Damp Proof Membrane)",
+            "note": "Clear or black heavy-gauge polythene rolls and eyeleted tarpaulins for temporary weatherproofing."
+          },
+          {
+            "name": "Rubble Sacks & Bulk Dumpy Bags",
+            "note": "Thick LDPE (Low-Density Polyethylene) rubble bags and 1-tonne woven tonne bags for aggregate, scrap, and site waste."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Film Gauge / Thickness (Microns or Gauge)",
+            "explain": "Higher micron rating (e.g. 20–25 mu pallet wrap, 125 mu / 500 gauge polythene, 250 mu / 1000 gauge heavy DPM) resists tearing on sharp steel corners."
+          },
+          {
+            "spec": "Extended Core vs Flush Core (Pallet Wrap)",
+            "explain": "Extended-core rolls have built-in cardboard handles for hand wrapping; flush-core rolls need a handheld dispenser or pallet wrapper."
+          }
+        ],
+        "brands": [
+          "Parker Tools Pro",
+          "Everbuild",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Black opaque pallet wrap hides high-value copper/tool pallets from thieves in transit better than clear wrap — call this out in e-commerce copy.",
+          "Check UK Plastic Packaging Tax rules on stretch film and rubble sacks (minimum 30% recycled content exemption) when sourcing from suppliers.",
+          "Avoid mixing up lightweight garden bin bags with heavy-duty builder's rubble sacks — sharp brick edges shred thin bags immediately."
+        ],
+        "ecomm_facets": [
+          "Product Type (Pallet Wrap / Rubble Sacks / Sheeting / Tape)",
+          "Thickness (Microns / Gauge)",
+          "Roll Width & Length",
+          "Colour (Clear / Black)"
+        ],
+        "pairs_with": [
+          "sit-rop",
+          "sit-buc",
+          "sit-snr",
+          "sit-ma7"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Micron (mu)",
+            "meaning": "One thousandth of a millimetre — the standard thickness measurement for plastic films and sacks (100 mu equals roughly 400 gauge)."
+          },
+          {
+            "term": "FIBC (Bulk / Dumpy Bag)",
+            "meaning": "Flexible Intermediate Bulk Container — large woven polypropylene 4-loop sack rated for up to 1,000 kg of sand, gravel, or scrap."
+          }
+        ],
+        "icon_hint": "package-box"
+      },
+      {
+        "id": "sit-br1",
+        "code": "BR1",
+        "category": "sit",
+        "name": "Brooms",
+        "url": "https://www.parkertools.co.uk/class/SIT/BR1/Brooms",
+        "product_count": null,
+        "aliases": [
+          "yard brush",
+          "coco broom",
+          "platform broom",
+          "stiff sweeping brush"
+        ],
+        "what_it_is": "Tough outdoor and indoor sweeping brushes with wooden handles and bristles ranging from soft coconut fibre to stiff plastic. Built to sweep fine concrete dust, sharp metal shavings, and wet yard mud without falling apart.",
+        "used_for": "Sweeping fine workshop dust, concrete grit, swarf (metal shavings), wet mud, and yard debris across factory floors, driveways, and scaffolds.",
+        "who_uses_it": "Builders, groundworkers, workshop apprentices, landscapers, and janitorial staff.",
+        "types": [
+          {
+            "name": "Soft Coco Brooms",
+            "note": "Natural coconut fibre bristles ideal for fine dry dust on smooth concrete, timber, and indoor workshop floors."
+          },
+          {
+            "name": "Stiff Bassine & Polypropylene Yard Brooms",
+            "note": "Coarse, water-resistant bristles for heavy grit, wet leaves, tarmac, and rough outdoor site paths."
+          },
+          {
+            "name": "Wide Platform Brooms (18\"–24\")",
+            "note": "Extra-wide broom heads fitted with a metal stay bracket so wide warehouse aisles can be swept fast."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Head Width (Inches / mm)",
+            "explain": "12\"–13\" for tight spaces and vans; 18\"–24\" platform heads for open yards and fabrication bays."
+          },
+          {
+            "spec": "Head Only vs Complete with Handle & Stay",
+            "explain": "Many trade brooms are sold as 'head only' or require a separate 23 mm/28 mm ash handle and metal support stay."
+          }
+        ],
+        "brands": [
+          "Faithfull",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Always check and state clearly in the title whether a broom includes the handle and metal stay bracket — 'head only' surprises cause annoying small-order returns.",
+          "Warn buyers not to use natural coco or bassine brooms near hot welding spatter or oil puddles; synthetic PVC or heat-safe sweeping is needed around hot metal.",
+          "Watch out for shipping length surcharges on 4 ft–5 ft pre-assembled broom handles; many suppliers ship heads and handles boxed separately."
+        ],
+        "ecomm_facets": [
+          "Bristle Type (Soft Coco / Stiff Bassine / PVC)",
+          "Head Width (12\" / 18\" / 24\")",
+          "Includes Handle (Yes / Head Only)",
+          "Indoor vs Outdoor"
+        ],
+        "pairs_with": [
+          "sit-buc",
+          "sit-clm",
+          "sit-pac",
+          "han-gat"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Bassine",
+            "meaning": "A stiff, dark natural palm fibre that stays rigid even when sweeping wet outdoor yards."
+          },
+          {
+            "term": "Stay Bracket",
+            "meaning": "A metal V-shaped brace bolted between the broom head and wooden handle to stop wide heads snapping at the socket."
+          }
+        ],
+        "icon_hint": "broom"
+      },
+      {
+        "id": "sit-pl4",
+        "code": "PL4",
+        "category": "sit",
+        "name": "Plumbing Accessories",
+        "url": "https://www.parkertools.co.uk/class/SIT/PL4/Plumbing-Accessories",
+        "product_count": null,
+        "aliases": [
+          "ptfe tape",
+          "plumbers consumables",
+          "thread seal tape",
+          "drain rods & plungers"
+        ],
+        "what_it_is": "Everyday pipe-fitting sundries — mainly thin white or yellow sealing tape, jointing paste, and drain-clearing tools. Think of thread tape like a stretchy plastic gasket you wrap around pipe threads so water or gas joints never drip.",
+        "used_for": "Sealing threaded BSP (British Standard Pipe) brass, malleable iron, and stainless pipe joints, air lines, and valves without leaks.",
+        "who_uses_it": "Plumbers, M&E (Mechanical & Electrical) pipefitters, compressed-air installers, and facilities maintenance engineers.",
+        "types": [
+          {
+            "name": "Standard Water PTFE Tape (White Spool)",
+            "note": "Thin WRAS-approved (Water Regulations Advisory Scheme) tape for potable water and general threaded fittings."
+          },
+          {
+            "name": "Gas PTFE Tape (Yellow Spool, BS EN 751-3)",
+            "note": "Thicker, higher-density single-wrap tape legally required for natural gas and LPG (Liquefied Petroleum Gas) threaded pipework."
+          },
+          {
+            "name": "Drain Unblocking & Site Pipe Sundries",
+            "note": "Drain rods, plungers, flux brushes, and pipe-freezing/testing sundries for maintenance teams."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "BS EN 751-3 / WRAS Approval",
+            "explain": "Gas tape must meet BS EN 751-3 Class GRp (usually yellow spool); drinking water tape needs WRAS approval so it does not taint supply."
+          },
+          {
+            "spec": "Tape Width & Thickness (e.g. 12 mm x 12 m x 0.075 mm)",
+            "explain": "Thicker 0.2 mm gas tape seals in one turn, whereas thin 0.075 mm water tape needs multiple wraps."
+          }
+        ],
+        "brands": [
+          "Everbuild",
+          "Faithfull",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Never let a buyer confuse thin white water PTFE with thicker yellow BS EN 751-3 gas PTFE — using water tape on gas lines is dangerous and fails Gas Safe inspection.",
+          "PTFE tape is an ultra-high-attach basket builder: cross-sell it on every Valve & Fitting (V&F) malleable iron and stainless fitting product page.",
+          "Buy PTFE in trade boxes of 10 spools for e-commerce value — single-spool postage costs more than the tape itself."
+        ],
+        "ecomm_facets": [
+          "Media Type (Water / Gas / Air & Steam)",
+          "Approval (WRAS / BS EN 751-3)",
+          "Tape Width & Length",
+          "Pack Quantity"
+        ],
+        "pairs_with": [
+          "vf-mir",
+          "vf-stf",
+          "vf-va1",
+          "han-bp"
+        ],
+        "glossary_terms": [
+          {
+            "term": "PTFE (Polytetrafluoroethylene)",
+            "meaning": "A slick, chemically inert white plastic film wrapped around pipe threads to lubricate the joint and seal microscopic gaps."
+          },
+          {
+            "term": "WRAS (Water Regulations Advisory Scheme)",
+            "meaning": "UK certification proving a fitting, compound, or tape is safe for contact with public drinking water."
+          }
+        ],
+        "icon_hint": "pipe-wrench"
+      },
+      {
+        "id": "sit-spi",
+        "code": "SPI",
+        "category": "sit",
+        "name": "Spillage Absorbent",
+        "url": "https://www.parkertools.co.uk/class/SIT/SPI/Spillage-Absorbent",
+        "product_count": null,
+        "aliases": [
+          "spill kits",
+          "oil absorbent granules",
+          "spill pads & socks",
+          "bunded spill pallets"
+        ],
+        "what_it_is": "Heavy-duty sponges, pads, sausages, floor granules, and drip trays that soak up oil, coolant, or chemical leaks before they cause slips or wash into drains. Colour-coded bags let crews grab the right soak-up material in seconds during a spill.",
+        "used_for": "Catching hydraulic oil bursts, coolant drips under machines, fuel spills in yards, and storing 205 L oil/chemical drums legally inside secondary containment.",
+        "who_uses_it": "Plant hire depots, CNC workshops, HGV/fleet garages, environmental health officers, and construction sites.",
+        "types": [
+          {
+            "name": "Oil & Fuel Absorbents (White or Blue — Hydrophobic)",
+            "note": "Repels water and floats on puddles/watercourses while soaking up diesel, petrol, hydraulic oil, and lubricating oil."
+          },
+          {
+            "name": "Chemical / Hazmat Absorbents (Yellow)",
+            "note": "Chemically inert polypropylene for acids, alkalis, pickling paste, and aggressive solvents (land use only; absorbs water too)."
+          },
+          {
+            "name": "General Maintenance Absorbents (Grey or Black) & Granules",
+            "note": "Universal indoor absorbents for water-mix cutting fluids, mild coolants, and mixed workshop drips, plus clay/wood-fibre floor granules and bunded drum pallets."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "BS 7959-3 UK Colour Code",
+            "explain": "White/Blue = Oil-only (water-repellent); Yellow = Chemical/Hazmat; Grey/Black = General Maintenance. Picking the wrong colour causes chemical reactions or wasted pads in rain."
+          },
+          {
+            "spec": "Absorption / Sump Capacity (Litres)",
+            "explain": "Spill kits are rated by total litres absorbed (e.g. 20 L van kit to 240 L wheelie-bin kit); drum bunds must hold at least 110% of the largest drum or 25% of total stored volume under UK law."
+          }
+        ],
+        "brands": [
+          "Parker Tools Pro",
+          "Rocol",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Make the UK colour-code rule (White/Blue = Oil & Fuel, Yellow = Chemicals, Grey = Maintenance/Coolants) the #1 filter and banner on this category — buyers regularly pick grey pads for outdoor diesel spills where rainwater ruins them.",
+          "Check UK Oil Storage Regulations before quoting bunded pallets: a 2-drum or 4-drum pallet must have >=110% of single largest drum capacity (minimum ~225 L sump).",
+          "Volumetric shipping trap: 20 L clay granule bags are heavy and spill pallets/wheelie kits are bulky — check palletised freight thresholds for trade orders."
+        ],
+        "ecomm_facets": [
+          "Spill Type / Colour (White/Blue Oil / Yellow Chemical / Grey Maintenance)",
+          "Format (Granules / Pads / Socks / Full Kit / Spill Pallet)",
+          "Capacity (Litres)"
+        ],
+        "pairs_with": [
+          "sit-oil",
+          "sit-br1",
+          "sit-pac",
+          "sit-ssa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Hydrophobic",
+            "meaning": "Water-repellent — white/blue oil absorbents push water away so they only soak up hydrocarbons, even in heavy rain."
+          },
+          {
+            "term": "Bund / Secondary Containment",
+            "meaning": "A leak-proof sump tray under oil or chemical drums that catches 100%+ of contents if a drum splits."
+          },
+          {
+            "term": "BS 7959-3",
+            "meaning": "The British Standard defining test methods and colour-coding for UK liquid spill sorbents."
+          }
+        ],
+        "icon_hint": "droplet-shield"
+      },
+      {
+        "id": "sit-hin",
+        "code": "HIN",
+        "category": "sit",
+        "name": "Hinges, Bolts, Hasp & Staples",
+        "url": "https://www.parkertools.co.uk/class/SIT/HIN/Hinges%2C-Bolts%2C-Hasp-%26-Staples",
+        "product_count": null,
+        "aliases": [
+          "gate hardware",
+          "tower bolts",
+          "hasp and staple",
+          "tee hinges"
+        ],
+        "what_it_is": "Sturdy metal gate hinges, sliding door bolts, and fold-over padlock brackets. Basically the heavy ironmongery that lets a site gate swing smoothly and lock shut securely.",
+        "used_for": "Hanging timber or steel site compound gates, securing site cabin doors, and fitting padlock points to tool cupboards.",
+        "who_uses_it": "Fencers, carpenters, builders, fabricators, and facilities maintenance teams.",
+        "types": [
+          {
+            "name": "Heavy-Duty Hasp & Staples",
+            "note": "Hinged metal straps folding over a staple loop to accept a padlock; look for concealed screw heads when closed."
+          },
+          {
+            "name": "Brenton Bolts & Tower Bolts",
+            "note": "Sliding lockable gate bolts (Brenton bolts have a padlock hole; tower bolts lock vertically into a keeper)."
+          },
+          {
+            "name": "Tee Hinges, Band & Hook Hinges",
+            "note": "Surface-mounted hinges in black Japanned (indoor/sheltered), BZP (Bright Zinc Plated), or HDG (Hot-Dip Galvanised, outdoor) finishes."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Corrosion Finish (Black / BZP / HDG / Stainless)",
+            "explain": "Black Japanned paint and thin BZP rust rapidly outdoors; external gates and coastal sites need HDG (Hot-Dip Galvanised, dipped in molten zinc) or 304/316 stainless steel."
+          },
+          {
+            "spec": "Staple Bore Diameter (mm)",
+            "explain": "Must be wider than the shackle of the padlock bought to lock it (e.g. a 10 mm shackle padlock will not pass through an 8 mm staple)."
+          }
+        ],
+        "brands": [
+          "Kasp",
+          "Faithfull",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Avoid recommending unshrouded hasps with exposed wood screws for outdoor security — a burglar can unscrew them in seconds even with a £50 padlock fitted. Use carriage bolts or concealed-screw hasps.",
+          "Note that this subcategory is duplicated across Hand Tools (han-hin) and Site & Workshop (sit-hin) — ensure product feeds stay synced so prices and stock do not diverge.",
+          "Cross-sell matching HDG coach bolts or security screws and a weatherproof padlock sized to the staple hole."
+        ],
+        "ecomm_facets": [
+          "Hardware Type (Hasp & Staple / Tee Hinge / Brenton Bolt / Tower Bolt)",
+          "Finish (HDG / BZP / Black / Stainless)",
+          "Length / Size (mm / Inches)",
+          "Staple Hole Size (mm)"
+        ],
+        "pairs_with": [
+          "sit-pad",
+          "sit-sse",
+          "fix-scr",
+          "fix-st"
+        ],
+        "glossary_terms": [
+          {
+            "term": "HDG (Hot-Dip Galvanised)",
+            "meaning": "Steel dipped into molten zinc for a thick, matte-grey, long-life rustproof coating suited to UK rain and external gates."
+          },
+          {
+            "term": "BZP (Bright Zinc Plated)",
+            "meaning": "Shiny electro-plated zinc finish for dry indoor or light sheltered use — thinner than HDG."
+          }
+        ],
+        "icon_hint": "door-hinge"
+      },
+      {
+        "id": "sit-ant",
+        "code": "ANT",
+        "category": "sit",
+        "name": "Antibacterial",
+        "url": "https://www.parkertools.co.uk/class/SIT/ANT/Antibacterial",
+        "product_count": null,
+        "aliases": [
+          "hand sanitiser",
+          "antibac spray",
+          "alcohol hand gel",
+          "welfare cabin sanitiser"
+        ],
+        "what_it_is": "Fast-acting germ-killing hand gels, foams, and surface sprays for site cabins, vans, and canteens. Handy when crews need to sanitise hands or wipe down shared lunch tables without a sink nearby.",
+        "used_for": "Sanitising hands where soap and water are unavailable, and wiping down shared canteen tables, door handles, and welfare facilities.",
+        "who_uses_it": "Site welfare managers, janitorial cleaners, utility crews in vans, and office/warehouse supervisors.",
+        "types": [
+          {
+            "name": "Alcohol Hand Sanitiser Gels & Foams",
+            "note": "70%+ ethanol/alcohol fast-drying gels and foams (e.g. Deb Cutan / InstantFOAM) in pocket bottles, pump bottles, or wall cartridges."
+          },
+          {
+            "name": "Antibacterial Surface Sprays & Wipes",
+            "note": "Ready-to-use multi-surface sprays for canteen worktops, tool counters, and vehicle cabs."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN 1276 / EN 14476 Certification",
+            "explain": "EN 1276 proves bactericidal (kills bacteria) performance; EN 14476 proves virucidal performance against enveloped viruses."
+          },
+          {
+            "spec": "Active Biocide & Flash Point",
+            "explain": "Alcohol sanitisers are flammable (Class 3 liquid) — bulk cartons have storage limits and cannot sit next to welding bays or grinders."
+          }
+        ],
+        "brands": [
+          "D E B",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Watch shelf life closely (usually 24–36 months): alcohol evaporates from poorly sealed pumps, dropping active % below effective biocidal strength.",
+          "Remember that hand sanitiser does NOT work on visibly oily or mud-caked hands — buyers need heavy-duty hand cleaner (sit-ha4) first.",
+          "Check flammable courier/storage rules on multi-case 5 L alcohol sanitiser orders."
+        ],
+        "ecomm_facets": [
+          "Format (Hand Gel / Foam / Surface Spray / Wipes)",
+          "Alcohol vs Alcohol-Free",
+          "Volume (ml / L)",
+          "EN Standard (EN 1276 / EN 14476)"
+        ],
+        "pairs_with": [
+          "sit-ha4",
+          "sit-dif",
+          "sit-det",
+          "sit-cl1"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN 1276",
+            "meaning": "The standard European laboratory test proving a chemical product kills 99.999% of common bacteria within a set contact time."
+          },
+          {
+            "term": "BPR (Biocidal Products Regulation)",
+            "meaning": "UK/GB law requiring disinfectants and sanitisers to use approved active ingredients and accurate label claims."
+          }
+        ],
+        "icon_hint": "hand-sanitiser"
+      },
+      {
+        "id": "sit-buc",
+        "code": "BUC",
+        "category": "sit",
+        "name": "Buckets & Tubs",
+        "url": "https://www.parkertools.co.uk/class/SIT/BUC/Buckets-%26-Tubs",
+        "product_count": null,
+        "aliases": [
+          "flexi tub",
+          "builders bucket",
+          "gorilla tub",
+          "mortar tub"
+        ],
+        "what_it_is": "Thick builder's buckets and bendy two-handled plastic tubs that can take heavy knocks on site. Think of them as tough mixing bowls and carry-alls for wet mortar, tile adhesive, rubble, and loose tools.",
+        "used_for": "Mixing plaster, mortar, tile adhesive, or concrete; hauling brick rubble, offcut bolts, or tools; and soaking brushes.",
+        "who_uses_it": "Builders, plasterers, tilers, groundworkers, landscapers, and fencers.",
+        "types": [
+          {
+            "name": "Rigid 14 L / 3-Gallon Builder's Buckets",
+            "note": "Thick-walled plastic buckets with internal litre/gallon graduations and sturdy steel wire handles (often yellow or black)."
+          },
+          {
+            "name": "Flexible Two-Handle Tubs (26 L – 42 L+)",
+            "note": "Squashable LDPE tubs that flex so dried plaster cracks cleanly out and two-handed carrying feels balanced."
+          },
+          {
+            "name": "Galvanised Steel Buckets",
+            "note": "Fire-resistant metal buckets for hot materials, welding stub ends, or heavy industrial abuse."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Capacity (Litres) & Wall Material",
+            "explain": "14 L–15 L for standard builder's buckets; 26 L–42 L+ for flexi tubs. Recycled black plastic can be slightly more brittle in hard frost than virgin LDPE."
+          },
+          {
+            "spec": "Handle Attachment",
+            "explain": "Galvanised wire handles with grip sleeves outlast cheap clip-in plastic handles when lifting wet concrete."
+          }
+        ],
+        "brands": [
+          "Faithfull",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Buckets nest tightly inside one another, making them cheap to stock in bulk — set sensible MOQs (e.g. stacks of 5 or 10) for e-commerce rather than shipping single empty buckets in oversized cartons.",
+          "Highlight internal litre/gallon gauge markings for tilers and plasterers mixing resin/water ratios accurately.",
+          "Cross-sell mixing paddles, trowels, rubble sacks, and sponges."
+        ],
+        "ecomm_facets": [
+          "Type (Rigid Bucket / Flexi Tub / Galvanised)",
+          "Capacity (Litres)",
+          "Colour",
+          "Graduated Markings (Yes/No)"
+        ],
+        "pairs_with": [
+          "sit-br1",
+          "sit-pac",
+          "han-bp",
+          "coa-se3"
+        ],
+        "glossary_terms": [
+          {
+            "term": "LDPE (Low-Density Polyethylene)",
+            "meaning": "A tough, bendy plastic used for flexi tubs so they bounce back when squashed and release dried mortar easily."
+          }
+        ],
+        "icon_hint": "bucket"
+      },
+      {
+        "id": "sit-ca3",
+        "code": "CA3",
+        "category": "sit",
+        "name": "Chains & Accessories",
+        "url": "https://www.parkertools.co.uk/class/SIT/CA3/Chains-%26-Accessories",
+        "product_count": null,
+        "aliases": [
+          "security chain",
+          "welded link chain",
+          "quick links & shackles",
+          "barrier chain"
+        ],
+        "what_it_is": "Thick welded steel chains, bolt-cutter-resistant security chains, screw-shut connector links, and bright plastic barrier chains. Used to lock expensive machinery to gates or cordon off walkways — though not for overhead crane lifting.",
+        "used_for": "Chaining generators, ladders, and site gates to anchor points, hanging workshop fixtures, and cordoning off walkways with red/white plastic chain.",
+        "who_uses_it": "Site managers, security teams, fencers, agricultural workers, and warehouse facilities teams.",
+        "types": [
+          {
+            "name": "Hardened Security Chain (Square/Hex Link)",
+            "note": "Case-hardened boron/alloy steel chain (10 mm+ link thickness) with a fabric sleeve to defeat bolt croppers when paired with a heavy padlock."
+          },
+          {
+            "name": "General Utility & Plastic Barrier Chain",
+            "note": "BZP/HDG mild-steel welded chain for gates and light hanging, plus high-vis plastic link chain for temporary walkways."
+          },
+          {
+            "name": "D-Shackles, Quick Links & Carbine Hooks",
+            "note": "Threaded connector links for joining chain ends without welding."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Link Wire Diameter (mm) & Grade",
+            "explain": "Security chains need >=10 mm–13 mm hardened links to resist manual bolt croppers; mild-steel 4 mm–6 mm utility chain cuts easily."
+          },
+          {
+            "spec": "Lifting vs Utility Rating",
+            "explain": "General utility chain and commercial shackles are NOT rated for overhead crane/hoist lifting (which requires stamped Grade 80/100 LOLER-certified chain)."
+          }
+        ],
+        "brands": [
+          "Kasp",
+          "Faithfull",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Always pair security chain specs with matching padlock shackle clearance — a 12 mm thick chain link often will not fit onto a small closed-shackle padlock.",
+          "Label commercial mild-steel chain and shackles unmistakably as 'Not for Overhead Lifting' to prevent site compliance liability.",
+          "Note that Chains & Accessories also appears under Hand Tools (han-ca3); keep descriptions aligned across both groups."
+        ],
+        "ecomm_facets": [
+          "Chain Type (Hardened Security / Mild Steel Utility / Plastic Barrier)",
+          "Link Diameter (mm)",
+          "Length (m)",
+          "Finish (Sleeved / HDG / BZP / Stainless)"
+        ],
+        "pairs_with": [
+          "sit-pad",
+          "sit-sse",
+          "sit-rop",
+          "saf-lst"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Quick Link (Maillon)",
+            "meaning": "An oval metal chain link with a threaded hex collar that screws shut to join two chain lengths or anchor loops."
+          },
+          {
+            "term": "Case-Hardened Steel",
+            "meaning": "Steel heat-treated to give an ultra-hard outer skin that blunts hacksaws and bolt croppers while keeping a tough, non-brittle core."
+          }
+        ],
+        "icon_hint": "chain-link"
+      },
+      {
+        "id": "sit-ma7",
+        "code": "MA7",
+        "category": "sit",
+        "name": "Marking",
+        "url": "https://www.parkertools.co.uk/class/SIT/MA7/Marking?form=CH0",
+        "product_count": null,
+        "aliases": [
+          "line marking spray",
+          "welders chalk",
+          "paint marker pen",
+          "chalk line"
+        ],
+        "what_it_is": "Upside-down spray paint cans, opaque paint pens, chalk snap-lines, and heat-proof chalk sticks. Like industrial highlighters and crayons made to leave bright, clear marks on rough tarmac, wet grass, or oily dark steel.",
+        "used_for": "Spraying utility/excavation lines on tarmac and grass, marking weld positions on raw steel, and numbering structural beams on site.",
+        "who_uses_it": "Groundworkers, steel fabricators, surveyors, warehouse managers, and welders.",
+        "types": [
+          {
+            "name": "Spot & Line Marking Aerosols",
+            "note": "360-degree or inverted-nozzle spray cans (temporary surveyor spot paint vs permanent epoxy warehouse floor line paint)."
+          },
+          {
+            "name": "Valve-Action Paint Markers & Deep-Hole Pens",
+            "note": "Opaque oil-based paint pens that write clearly on oily, rusty, or dark mill-scale steel, plus long-nib deep-hole markers for drill templates."
+          },
+          {
+            "name": "French Chalk & Chalk Line Reels",
+            "note": "Heat-resistant flat soapstone sticks for welders and powdered chalk snap-lines for carpenters and builders."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Permanent vs Semi-Permanent Paint",
+            "explain": "Surveyor spot paint fades after weeks outdoors; car-park/warehouse line paint uses durable resin that resists forklift tyres."
+          },
+          {
+            "spec": "Surface Compatibility (Oily / Hot / Wet)",
+            "explain": "Standard felt-tip pens clog instantly on greasy or hot steel — metalworkers need xylene-free valve paint markers or soapstone chalk."
+          }
+        ],
+        "brands": [
+          "Everbuild",
+          "Faithfull",
+          "Stanley",
+          "Rustoleum",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Check nozzle orientation before buying line-marking cans: 'inverted' cans only fit wheeled floor-marking applicators, whereas 360-degree nozzles work by hand too.",
+          "Watch UK NJUG (National Joint Utilities Group, now Street Works UK) underground utility colour codes (Yellow = Gas, Black or Red = Electricity, Blue = Water, Grey / Green / White / Purple = Telecoms/Comms) — groundworkers order specific colours by box quantity.",
+          "Because Marking also lives under Coatings & Sealants (coa-ma7), keep aerosol vs pen categorisation clean for site search."
+        ],
+        "ecomm_facets": [
+          "Marker Type (Line Spray / Spot Paint / Paint Pen / Chalk)",
+          "Colour",
+          "Permanence (Temporary / Permanent)",
+          "Surface (Tarmac & Grass / Steel / Timber)"
+        ],
+        "pairs_with": [
+          "sit-ssa",
+          "han-ta3",
+          "coa-coa",
+          "wel-too"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Soapstone / French Chalk",
+            "meaning": "A soft natural stone stick that leaves crisp white marks on steel and will not burn off near a welding torch."
+          },
+          {
+            "term": "Inverted Nozzle",
+            "meaning": "An aerosol valve engineered to spray cleanly while the can is pointed upside down toward the ground."
+          }
+        ],
+        "icon_hint": "spray-marker"
+      },
+      {
+        "id": "sit-ace",
+        "code": "ACE",
+        "category": "sit",
+        "name": "Access & Support Equipment",
+        "url": "https://www.parkertools.co.uk/class/SIT/ACE/Access-%26-Support-Equipment",
+        "product_count": null,
+        "aliases": [
+          "stepladders",
+          "extension ladders",
+          "fibreglass steps",
+          "podium steps & trestles"
+        ],
+        "what_it_is": "Trade-grade stepladders, long extension ladders, fold-out work platforms, and non-conductive fibreglass steps. Built far tougher than DIY home ladders so tradespeople can work safely off the ground all day.",
+        "used_for": "Safe working at height for M&E (Mechanical & Electrical) cable-tray runs, warehouse picking, steelwork bolting, roof access, and decorating.",
+        "who_uses_it": "Electricians, M&E installers, roofers, painters, warehouse teams, and builders.",
+        "types": [
+          {
+            "name": "Fibreglass (GRP) Swingback & Platform Steps",
+            "note": "Non-conductive fibreglass stiles (up to 30,000 V insulated) specified by UK electricians and commercial sites to prevent electrocution near live boards."
+          },
+          {
+            "name": "Aluminium Extension, Combination & Platform Ladders",
+            "note": "Lightweight double/triple-section leaning ladders and wide-tread steps for general construction and site maintenance."
+          },
+          {
+            "name": "Work Platforms, Hop-Ups & Podium Steps",
+            "note": "Low-level fold-out aluminium hop-ups and guarded podium platforms where standing with both hands free is safer than balancing on a rung."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN 131 Professional vs Non-Professional",
+            "explain": "EN 131 Professional is tested to 50,000 durability cycles and 150 kg max total load for commercial/trade sites; EN 131 Non-Professional is DIY-only and banned on most UK construction sites."
+          },
+          {
+            "spec": "Stabiliser Bar Requirement (>3 m)",
+            "explain": "Under updated EN 131, leaning ladders over 3 metres long must have a wider base stabiliser bar fitted to prevent sideways tip-over."
+          },
+          {
+            "spec": "Treads / Rungs & Working Height",
+            "explain": "Tread count includes the top platform on platform steps; never confuse closed ladder length with safe maximum standing/working height."
+          }
+        ],
+        "brands": [
+          "Lyte Ladders",
+          "Faithfull",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Biggest compliance trap: NEVER supply EN 131 Non-Professional ladders to trade accounts — principal contractors routinely confiscate or ban non-pro ladders at site inductions.",
+          "Steer electrical and facilities buyers straight to Lyte GRP fibreglass steps — many M&E sites now mandate fibreglass-only ladders regardless of whether live work is planned.",
+          "Check carrier length limits and tail-lift delivery fees on 3-section extension ladders and towers; long-length surcharges can shock online checkout buyers if not built into shipping."
+        ],
+        "ecomm_facets": [
+          "Ladder Type (Platform Step / Swingback / Extension / Hop-Up / Podium)",
+          "Material (Fibreglass GRP / Aluminium)",
+          "Standard (EN 131 Professional)",
+          "Number of Treads / Closed Length",
+          "Max Load (150 kg)"
+        ],
+        "pairs_with": [
+          "sit-ssa",
+          "sit-ca3",
+          "han-tbc",
+          "pow-lit"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN 131 Professional",
+            "meaning": "The European & British safety standard for trade/commercial ladders rated to 150 kg total load and heavy daily site use."
+          },
+          {
+            "term": "GRP (Glass Reinforced Plastic / Fibreglass)",
+            "meaning": "A strong composite material that does not conduct electricity, essential for ladders used near electrical panels or overhead power."
+          }
+        ],
+        "icon_hint": "ladder"
+      },
+      {
+        "id": "sit-clm",
+        "code": "CLM",
+        "category": "sit",
+        "name": "Cleaning & Maintenance",
+        "url": "https://www.parkertools.co.uk/class/SIT/CLM/Cleaning-%26-Maintenance",
+        "product_count": null,
+        "aliases": [
+          "degreaser",
+          "workshop housekeeping",
+          "car & van care",
+          "industrial cleaner"
+        ],
+        "what_it_is": "Strong workshop floor degreasers, van-washing detergents, and general cleaning sprays. Designed to dissolve baked-on hydraulic oil, road grime, and machine grease far faster than household cleaners.",
+        "used_for": "Degreasing greasy steel plate and workshop floors, washing site vans and plant machinery, and keeping toolrooms clean.",
+        "who_uses_it": "Plant maintenance mechanics, janitorial staff, fabrication shop supervisors, and fleet drivers.",
+        "types": [
+          {
+            "name": "Heavy-Duty Workshop & Engine Degreasers",
+            "note": "Water-based alkaline or solvent degreasers in 5 L/25 L drums and trigger sprays for cutting oil, hydraulic grime, and carbon."
+          },
+          {
+            "name": "Fleet & Van Maintenance Cleaners",
+            "note": "Traffic-film removers (TFR), screenwash, and pressure-washer detergents for commercial vans and site plant."
+          },
+          {
+            "name": "Housekeeping Hardware",
+            "note": "Squeegees, dustpans, trigger sprayers, and mops for washrooms and workshops."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Dilution Ratio & pH (Acidity/Alkalinity)",
+            "explain": "Strong caustic/high-pH TFR or floor degreasers can etch bare aluminium or strip paint if used neat without diluting."
+          },
+          {
+            "spec": "COSHH / SDS Sheet & Trigger Resistance",
+            "explain": "Solvent degreasers need solvent-resistant Viton-seal sprayers and an accessible SDS."
+          }
+        ],
+        "brands": [
+          "Rocol",
+          "D E B",
+          "Everbuild",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Warn buyers before using high-caustic traffic-film removers on bare aluminium van bodies or alloy toolboxes — it leaves permanent white etching.",
+          "Make sure trigger spray bottles bought alongside solvent degreasers have chemical-resistant seals; standard water triggers perish in days.",
+          "Cross-sell heavy-duty nitrile gloves (saf-glo) and goggles (saf-eye) whenever concentrated cleaners are sold."
+        ],
+        "ecomm_facets": [
+          "Application (Floor & Machine Degreaser / Vehicle Care / Janitorial)",
+          "Pack Size (Trigger / 5L / 25L)",
+          "Concentrate vs Ready-to-Use"
+        ],
+        "pairs_with": [
+          "sit-det",
+          "sit-dif",
+          "sit-cl1",
+          "sit-br1"
+        ],
+        "glossary_terms": [
+          {
+            "term": "TFR (Traffic Film Remover)",
+            "meaning": "A concentrated alkaline detergent sprayed through pressure washers to lift road oil and grime off vans and plant."
+          }
+        ],
+        "icon_hint": "spray-bottle"
+      },
+      {
+        "id": "sit-det",
+        "code": "DET",
+        "category": "sit",
+        "name": "Detergents",
+        "url": "https://www.parkertools.co.uk/class/SIT/DET/Detergents?form=DE2",
+        "product_count": null,
+        "aliases": [
+          "washing up liquid",
+          "floor cleaner concentrate",
+          "site cabin detergent",
+          "machine wash detergent"
+        ],
+        "what_it_is": "Concentrated liquid soaps and floor cleaners made for site canteens, mess rooms, and washroom floors. A small capful diluted in a mop bucket keeps welfare cabins clean and grease-free.",
+        "used_for": "Daily mopping of welfare cabin floors, washing canteen dishes, and general degreasing of painted surfaces without harsh solvent fumes.",
+        "who_uses_it": "Janitorial contractors, site welfare officers, warehouse cleaners, and office facilities managers.",
+        "types": [
+          {
+            "name": "Neutral Floor & Multi-Surface Detergents",
+            "note": "5 L concentrated pine, citrus, or neutral cleaners safe on vinyl, sealed concrete, and tiled welfare floors."
+          },
+          {
+            "name": "Catering & Dishwashing Liquids",
+            "note": "Food-safe washing-up liquids for site mess rooms and portable welfare units."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Dilution Rate (e.g. 1:50 or 1:100)",
+            "explain": "Concentrated 5 L drums dramatically cut cost-per-bucket and plastic waste when dosed via a pelican pump."
+          },
+          {
+            "spec": "Food-Safe / Unperfumed Option",
+            "explain": "Welfare canteens prefer fragrance-free or food-area compliant detergents."
+          }
+        ],
+        "brands": [
+          "D E B",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Include 30 ml pelican dosing pumps for 5 L concentrate drums as an add-on — cleaners otherwise glug neat detergent straight into mop buckets, tripling usage.",
+          "Check CLP (Classification, Labelling and Packaging) hazard symbols on 5 L concentrates and ensure COSHH data sheets are linked on the web page.",
+          "Never store unlabelled decanted spray bottles on site — cross-sell printed trigger bottles."
+        ],
+        "ecomm_facets": [
+          "Surface (Floors / Dishes / Multi-Purpose)",
+          "Volume (500 ml / 5 L)",
+          "Concentrate vs Ready-to-Use"
+        ],
+        "pairs_with": [
+          "sit-dif",
+          "sit-ant",
+          "sit-clm",
+          "sit-buc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Pelican Pump",
+            "meaning": "A screw-on hand pump fitted to a 5 L chemical drum that dispenses an exact measured 25 ml or 30 ml shot every press."
+          }
+        ],
+        "icon_hint": "detergent-bottle"
+      },
+      {
+        "id": "sit-dif",
+        "code": "DIF",
+        "category": "sit",
+        "name": "Disinfectants",
+        "url": "https://www.parkertools.co.uk/class/SIT/DIF/Disinfectants?form=DIF",
+        "product_count": null,
+        "aliases": [
+          "bleach & pine disinfectant",
+          "toilet cleaner",
+          "virucidal disinfectant",
+          "drain & yard disinfectant"
+        ],
+        "what_it_is": "Strong pine, bleach, and germ-killing liquids for sanitising site toilets, showers, drains, and outdoor yards. They wipe out odours and bacteria in busy shared washrooms.",
+        "used_for": "Sanitising portable chemical toilets, site showers, boot-wash areas, waste bins, and outdoor gullies.",
+        "who_uses_it": "Janitorial teams, site welfare cleaners, agricultural yards, and facilities managers.",
+        "types": [
+          {
+            "name": "Pine & Fresh-Scent General Disinfectants",
+            "note": "5 L water-dilutable disinfectants for floors, bins, drains, and general odour control."
+          },
+          {
+            "name": "Chlorine Bleach & Toilet Descalers",
+            "note": "Heavy-duty sanitising and bleaching liquids for WC bowls and stubborn stains (must never be mixed with acid descalers)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "BS EN 1276 / EN 13697 Efficacy",
+            "explain": "Confirms proven bacterial kill rate at the stated dilution and contact time (e.g. 5 minutes)."
+          },
+          {
+            "spec": "Chemical Incompatibility Warning",
+            "explain": "Bleach (sodium hypochlorite) mixed with acid toilet descaler releases deadly chlorine gas — keep clear warnings on both SKUs."
+          }
+        ],
+        "brands": [
+          "D E B",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "CRITICAL SAFETY CHECK: Never pack or recommend bleach-based disinfectants alongside acid descalers without clear warning labels — mixing them creates toxic chlorine gas in enclosed site toilets.",
+          "Clarify that disinfectants kill germs on *clean* surfaces; heavy mud or grease must be washed off with detergent first.",
+          "Check shelf life on sodium hypochlorite bleach products, as active chlorine strength drops steadily after 6–12 months."
+        ],
+        "ecomm_facets": [
+          "Active Type (Pine / QAC / Chlorine Bleach)",
+          "Volume (750 ml / 5 L)",
+          "EN Standard (EN 1276)"
+        ],
+        "pairs_with": [
+          "sit-det",
+          "sit-ant",
+          "sit-clm",
+          "sit-buc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Contact Time",
+            "meaning": "How long a disinfectant must stay wet on a surface (typically 1 to 5 minutes) to actually kill germs before wiping dry."
+          },
+          {
+            "term": "QAC (Quaternary Ammonium Compound)",
+            "meaning": "A widely used non-bleach disinfectant chemical that does not stain clothes or corrode stainless steel."
+          }
+        ],
+        "icon_hint": "disinfectant"
+      },
+      {
+        "id": "sit-pad",
+        "code": "PAD",
+        "category": "sit",
+        "name": "Padlocks & Locks",
+        "url": "https://www.parkertools.co.uk/class/SIT/PAD/Padlocks-%26-Locks?form=GL4",
+        "product_count": null,
+        "aliases": [
+          "heavy duty padlocks",
+          "keyed alike locks",
+          "shrouded padlock",
+          "combination padlock"
+        ],
+        "what_it_is": "Heavy-duty brass, hardened-steel, and weatherproof padlocks — from simple combo locks to shrouded locks that hide the metal loop from bolt croppers. Used to lock site gates, shipping containers, toolboxes, and power switches.",
+        "used_for": "Securing site compounds, tool chests, Van Vaults, perimeter gates, and electrical isolators during maintenance.",
+        "who_uses_it": "Site managers, electricians (LOTO), van owners, fencers, and warehouse supervisors.",
+        "types": [
+          {
+            "name": "Closed-Shackle / Shrouded Security Padlocks",
+            "note": "Hardened steel body shields almost the entire shackle so bolt croppers cannot get a bite (ideal for containers and gates)."
+          },
+          {
+            "name": "Weatherproof / Marine Brass & Covered Padlocks",
+            "note": "Keyhole dust covers and plastic jackets with stainless shackles for outdoor gates exposed to rain and mud."
+          },
+          {
+            "name": "Keyed-Alike Sets & Combination Locks",
+            "note": "Multiple padlocks opened by one common key (huge time saver for site supervisors) or keyless 4-wheel combo locks."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "CEN Security Rating (Grades 1–6) & Shackle Diameter",
+            "explain": "CEN (European Committee for Standardisation) rates padlocks from 1 (low) to 6 (maximum drill/crop resistance); shackle diameter (mm) must fit the hasp or chain."
+          },
+          {
+            "spec": "Keyed Different vs Keyed Alike",
+            "explain": "Keyed Different (KD) = each lock has unique keys; Keyed Alike (KA) = every lock in the batch uses the exact same key."
+          }
+        ],
+        "brands": [
+          "Kasp",
+          "Faithfull",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Biggest e-commerce compatibility trap: shackle diameter AND vertical/horizontal clearance — a thick shrouded padlock often physically cannot thread through standard chain links or container lockboxes.",
+          "Keep clear separation between Keyed Alike (KA) and Keyed Different (KD) SKUs; trade buyers love KA sets for locking 10 site gates with one key.",
+          "Note that Padlocks & Locks also sits under Hand Tools (han-pad); verify both URLs show identical stock and CEN ratings."
+        ],
+        "ecomm_facets": [
+          "Security Rating (CEN Grade / Heavy / Standard)",
+          "Lock Style (Closed Shackle / Open Shackle / Long Shackle / Combination)",
+          "Body Width & Shackle Diameter (mm)",
+          "Keying (Keyed Different / Keyed Alike)",
+          "Weatherproof (Yes/No)"
+        ],
+        "pairs_with": [
+          "sit-hin",
+          "sit-ca3",
+          "sit-sse",
+          "han-tbc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Closed-Shackle (Shrouded)",
+            "meaning": "A padlock body raised around the U-shaped loop so thieves cannot fit bolt-cropper jaws onto the metal."
+          },
+          {
+            "term": "Keyed Alike (KA)",
+            "meaning": "A set of padlocks machined to all open with the same key, avoiding bulky keyrings on site."
+          }
+        ],
+        "icon_hint": "padlock"
+      },
+      {
+        "id": "sit-raw",
+        "code": "RAW",
+        "category": "sit",
+        "name": "Raw Material",
+        "url": "https://www.parkertools.co.uk/class/SIT/RAW/Raw-Material",
+        "product_count": null,
+        "aliases": [
+          "silver steel bar",
+          "stubs silver steel",
+          "ground round bar",
+          "tool steel stock"
+        ],
+        "what_it_is": "Smooth, precision-polished high-carbon steel rods sold in short workshop lengths rather than giant building beams. Machinists turn these straight bars on lathes to make custom pins, punches, and repair shafts.",
+        "used_for": "Turning custom dowel pins, arbors, drift punches, keyways, and precision repair shafts on workshop lathes (can be hardened and tempered after machining).",
+        "who_uses_it": "Toolmakers, maintenance machinists, model engineers, and steel fabricators.",
+        "types": [
+          {
+            "name": "Imperial & Metric Ground Silver Steel Bar",
+            "note": "Precision-ground high-carbon chromium-vanadium tool steel (BS 1407, commonly Stubs Silver Steel) sold in 330 mm (13\") or 1 m lengths."
+          },
+          {
+            "name": "Workshop Key Steel & Shim/Section Offcuts",
+            "note": "Square/rectangular keyway steel and small-format metal stock for machine repairs (distinct from bulk structural steel bought from ParkerSteel)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Metric vs Imperial Diameter (mm vs Inches)",
+            "explain": "Machinists specify exact ground tolerances (e.g. 6.00 mm vs 1/4\" = 6.35 mm) — a 0.35 mm mismatch will not fit a bearing bore or reamed hole."
+          },
+          {
+            "spec": "BS 1407 Supply Condition",
+            "explain": "Supplied annealed (soft for easy turning/drilling) with a bright ground finish, ready to flame-harden and temper afterwards."
+          }
+        ],
+        "brands": [
+          "Parker Tools Pro",
+          "Eclipse"
+        ],
+        "buyer_tips": [
+          "Despite the name 'Silver Steel', it is NOT stainless steel and contains no silver — it is high-carbon tool steel that rusts quickly if stored damp without light oil protection.",
+          "Check exact bar length (standard UK Stubs silver steel comes in 13\" / 333 mm lengths, NOT 1 m or 3 m) so customers are not caught short on shaft jobs.",
+          "For bulk mild-steel beams, hollow sections, sheet, or mesh, direct customers to parent company ParkerSteel rather than this workshop bar class."
+        ],
+        "ecomm_facets": [
+          "Material (Silver Steel BS 1407 / Key Steel)",
+          "System (Metric mm / Imperial Inches)",
+          "Diameter / Cross-Section",
+          "Bar Length (333 mm / 1 m)"
+        ],
+        "pairs_with": [
+          "sit-oil",
+          "han-cal",
+          "pta-tap",
+          "pta-laa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Silver Steel (BS 1407)",
+            "meaning": "A bright-ground high-carbon tool steel (named for its shiny polish, not silver content) loved by machinists because it machines easily and hardens well."
+          },
+          {
+            "term": "Annealed",
+            "meaning": "Heat-treated to leave metal soft enough to cut, drill, or turn on a lathe before final hardening."
+          }
+        ],
+        "icon_hint": "metal-rod"
+      },
+      {
+        "id": "sit-ssa",
+        "code": "SSA",
+        "category": "sit",
+        "name": "Site Safety",
+        "url": "https://www.parkertools.co.uk/class/SIT/SSA/Site-Safety",
+        "product_count": null,
+        "aliases": [
+          "site barriers & cones",
+          "hazard tape",
+          "hot work mats",
+          "safety equipment"
+        ],
+        "what_it_is": "Physical crowd and hazard controls for live work areas — such as road barriers, reflective traffic cones, hazard tape, and fire-proof welding blankets. While personal safety gear protects one worker's body, site safety gear walls off danger for everyone nearby.",
+        "used_for": "Cordoning off excavations and overhead steel erection, preventing hot-work sparks during cutting/welding, and protecting workers and pedestrians around live sites.",
+        "who_uses_it": "Site safety officers, groundworkers, steel erectors, M&E contractors, and warehouse supervisors.",
+        "types": [
+          {
+            "name": "Barriers, Traffic Cones & Warning Tapes",
+            "note": "Interlocking Chapter 8 road barriers, reflective cones, and red/white or black/yellow barrier tapes."
+          },
+          {
+            "name": "Non-Hot-Work & Fire Safety Gear",
+            "note": "Fire blankets, welding screens, and no-hot-work mechanical connection gear to eliminate spark hazards on occupied buildings."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Chapter 8 / BS 8442 Reflectivity",
+            "explain": "Street-works cones and barriers in the UK must meet Chapter 8 high-visibility reflective sleeve standards."
+          },
+          {
+            "spec": "Fire / Heat Resistance Rating",
+            "explain": "Hot-work blankets and screens must carry verified BS EN ratings for molten weld spatter."
+          }
+        ],
+        "brands": [
+          "JSP",
+          "Defender",
+          "Parker Tools Pro",
+          "Lindapter"
+        ],
+        "buyer_tips": [
+          "Separate 'Site Safety' (area barriers, cones, site hazard controls) clearly from 'Safety' PPE (hard hats, boots, gloves under SAF) in search facets so buyers find the right section quickly.",
+          "Check palletised freight costs on bulky Chapter 8 barriers and weighted cone bases — single-unit carriage can exceed product price.",
+          "Cross-sell safety signs (saf-sin), first aid kits (saf-fir), and hi-vis clothing (saf-rfc)."
+        ],
+        "ecomm_facets": [
+          "Product Type (Barriers / Cones / Hazard Tape / Hot-Work Protection)",
+          "Compliance (Chapter 8 / EN Standard)",
+          "Colour / Visibility",
+          "Indoor vs Outdoor"
+        ],
+        "pairs_with": [
+          "saf-sin",
+          "saf-fir",
+          "sit-ma7",
+          "sit-spi"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Chapter 8",
+            "meaning": "Part of the UK Department for Transport Traffic Signs Manual setting mandatory rules for cones, barriers, and high-vis signs on roadsides."
+          },
+          {
+            "term": "Hot Work",
+            "meaning": "Any job creating sparks, flames, or intense heat (welding, grinding, oxy-cutting) that requires fire permits and spark screening."
+          }
+        ],
+        "icon_hint": "traffic-cone"
+      },
+      {
+        "id": "sit-sse",
+        "code": "SSE",
+        "category": "sit",
+        "name": "Site Security",
+        "url": "https://www.parkertools.co.uk/class/SIT/SSE/Site-Security?form=RTU",
+        "product_count": null,
+        "aliases": [
+          "van vault",
+          "site tool box",
+          "steel tool safe",
+          "van security chest"
+        ],
+        "what_it_is": "Heavy steel treasure chests, van drawer units, and bolt-down site safes built like mini bank vaults for tools. They stop thieves breaking into vans or site cabins and walking off with expensive drills and copper.",
+        "used_for": "Locking away high-value cordless kits, laser levels, copper pipe, and hand tools inside commercial vans or bolted onto site concrete floors.",
+        "who_uses_it": "Self-employed tradespeople, fleet van managers, site foremen, electricians, and plumbers.",
+        "types": [
+          {
+            "name": "Van Security Boxes & Drawers (e.g. Van Vault 2, Slider)",
+            "note": "Low-profile steel chests and pull-out drawer units with anti-pick locks designed to bolt between van wheel arches."
+          },
+          {
+            "name": "Heavy-Duty Site Chests (e.g. Van Vault 4-Site)",
+            "note": "Large 2 mm+ steel site trunks with forklift skids, gas-strut lids, and power-cable pass-through ports for charging batteries inside."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Steel Gauge & Lock Standard (Vaultlock / 5-Lever Deadlock)",
+            "explain": "Look for >=1.5 mm–2 mm sheet steel, flush-fitted anti-crowbar lids, and Sold Secure / Secured by Design accreditation for tool insurance."
+          },
+          {
+            "spec": "External Dimensions & Weight (kg)",
+            "explain": "A loaded steel site box can exceed 80–120 kg empty — check exact van floor footprint and payload before dispatch."
+          }
+        ],
+        "brands": [
+          "Van Vault",
+          "Kasp"
+        ],
+        "buyer_tips": [
+          "Van Vault boxes are heavy (35 kg–115 kg) and ship on tail-lift pallets — never offer standard next-day parcel shipping rates without checking weight bands.",
+          "Remind buyers to measure van bulkhead-to-wheel-arch width and wheel-arch height before ordering Van Vault Slider drawer units.",
+          "Highlight Sold Secure / Secured by Design badges on product pages: many UK trade tool insurers refuse theft claims unless tools were locked in an approved bolted steel safe."
+        ],
+        "ecomm_facets": [
+          "Application (In-Van Chest / Van Drawer Slider / On-Site Trunk)",
+          "External Dimensions (W x D x H mm)",
+          "Accreditation (Sold Secure / Secured by Design)",
+          "Weight (kg)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "sit-pad",
+          "sit-ca3",
+          "fix-anc",
+          "han-tbc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Sold Secure",
+            "meaning": "An independent UK attack-testing certification recognised by insurers to prove a tool safe resists crowbars, drills, and saws."
+          },
+          {
+            "term": "5-Lever Deadlock",
+            "meaning": "A high-security internal bolt lock (like a front-door mortice lock) recessed inside the chest so thieves cannot attack it externally."
+          }
+        ],
+        "icon_hint": "vault-safe"
+      },
+      {
+        "id": "sit-ski",
+        "code": "SKI",
+        "category": "sit",
+        "name": "Skin Protection",
+        "url": "https://www.parkertools.co.uk/class/SIT/SKI/Skin-Protection",
+        "product_count": null,
+        "aliases": [
+          "barrier cream",
+          "after work cream",
+          "deb stoko protect & restore",
+          "sunscreen site cream"
+        ],
+        "what_it_is": "Protective hand creams and outdoor sun creams for tradespeople: pre-work barrier cream before messy jobs, soothing after-work moisturiser, and high-factor sunblock. Think of barrier cream as an invisible coat that stops oil and cement soaking deep into skin creases.",
+        "used_for": "Applying before handling cutting oils, solvents, cement, or fibreglass (to make washing off easier and shield pores), then replenishing natural skin moisture at the end of a shift.",
+        "who_uses_it": "Machinists, painters, mechanics, builders, outdoor groundworkers, and roofers.",
+        "types": [
+          {
+            "name": "Pre-Work Barrier Creams (Step 1: Protect)",
+            "note": "Water-resistant or universal creams (e.g. Deb Stokoderm Protect) applied to clean dry hands before gloves or oily work."
+          },
+          {
+            "name": "After-Work Conditioning Creams (Step 3: Restore)",
+            "note": "Non-greasy moisturisers (e.g. Deb Stokolan Light/Classic) that repair dry, chapped skin after frequent washing."
+          },
+          {
+            "name": "Outdoor UV Sun Creams (SPF 30 / 50+)",
+            "note": "Water-resistant UVA/UVB skin protection for roofers, fencers, and steel erectors working outdoors in summer."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Silicone-Free Formulation",
+            "explain": "Essential for bodyshops, painters, and fabricators — silicone from hand cream transfers onto bare steel and causes paintwork 'fisheye' defects."
+          },
+          {
+            "spec": "Tube vs Wall Cartridge Compatibility",
+            "explain": "100 ml pocket tubes fit toolboxes; 1 L cartridges require matching Deb Stoko wall dispensers."
+          }
+        ],
+        "brands": [
+          "D E B"
+        ],
+        "buyer_tips": [
+          "CRITICAL PAINTER/FABRICATOR TRAP: Always verify and highlight 'Silicone-Free' on barrier and restore creams — silicone contamination ruins wet paint adhesion on fabricated steelwork.",
+          "Make clear that barrier cream is NOT a 'liquid glove' and does not replace nitrile PPE gloves under COSHH — it works alongside gloves and makes ingrained grease wash off safely.",
+          "Monitor 24–30 month shelf-life dates on SPF sun creams and cartridge refills, and pair Step 1 & Step 3 here directly with Step 2 Hand Cleaners (sit-ha4)."
+        ],
+        "ecomm_facets": [
+          "Deb 3-Step Stage (Step 1 Protect / Step 3 Restore / UV Sun Cream)",
+          "Format (100 ml Tube / 1 L Cartridge)",
+          "Silicone-Free (Yes/No)",
+          "Contaminant Type (Oils & Greases / Water-Based / Universal)"
+        ],
+        "pairs_with": [
+          "sit-ha4",
+          "saf-glo",
+          "sit-oil",
+          "sit-ant"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Barrier Cream",
+            "meaning": "A pre-work cream that fills skin creases so oil, soot, and paint sit on top and rinse off cleanly without harsh scrubbing."
+          },
+          {
+            "term": "Silicone-Free",
+            "meaning": "A formulation containing zero silicone oils, preventing craters ('fisheyes') when workers touch steel before painting or powder coating."
+          }
+        ],
+        "icon_hint": "hand-cream"
+      }
+    ]
+  },
+  "trades": [
+    {
+      "name": "Agriculture",
+      "code": "AGRICULTURE",
+      "url": "https://parkertools.co.uk/range?trade=AGRICULTURE",
+      "relevant_category_ids": [
+        "fix",
+        "han",
+        "pow",
+        "wel",
+        "sit",
+        "saf",
+        "kee",
+        "pta"
+      ],
+      "plain_note": "Farmers and agricultural engineers maintain tractors, barns, livestock fencing, and grain machinery on-site. They reliably buy high-tensile bolts, greases, MIG/arc welding gear, heavy hand tools, spill kits, wire rope, and weatherproof PPE."
+    },
+    {
+      "name": "Building & Construction",
+      "code": "CONSTRUCTION",
+      "url": "https://parkertools.co.uk/range?trade=CONSTRUCTION",
+      "relevant_category_ids": [
+        "fix",
+        "pow",
+        "pta",
+        "han",
+        "abr",
+        "coa",
+        "saf",
+        "sit"
+      ],
+      "plain_note": "General builders and site contractors erect structures, pour concrete, fit timber, and manage daily site compliance. They buy masonry anchors, screws, cordless power tools, diamond blades, EN 131 Professional ladders, Van Vaults, and full PPE."
+    },
+    {
+      "name": "Carpentry",
+      "code": "CARPENTRY",
+      "url": "https://parkertools.co.uk/range?trade=CARPENTRY",
+      "relevant_category_ids": [
+        "fix",
+        "pow",
+        "pta",
+        "han",
+        "abr",
+        "coa",
+        "saf",
+        "sit"
+      ],
+      "plain_note": "Carpenters and joiners cut and fix roof trusses, stud walls, flooring, doors, and bespoke timber structures. They buy woodscrews (like SPAX), nailer pins and fuel cells, circular/mitre saw blades, wood drill bits, clamps, levels, and wood adhesives."
+    },
+    {
+      "name": "Electrical",
+      "code": "ELECTRICAL",
+      "url": "https://parkertools.co.uk/range?trade=ELECTRICAL",
+      "relevant_category_ids": [
+        "pow",
+        "pta",
+        "han",
+        "fix",
+        "saf",
+        "sit"
+      ],
+      "plain_note": "Commercial and industrial electricians wire distribution boards, cable trays, lighting, and site power. They rely on VDE (1,000 V insulated) hand tools, hole saws and cone cutters, SDS (Slotted Drive System) drills, cable-tray suspension fixings, and non-conductive GRP fibreglass steps."
+    },
+    {
+      "name": "Fencing & Barriers",
+      "code": "FENCING",
+      "url": "https://parkertools.co.uk/range?trade=FENCING",
+      "relevant_category_ids": [
+        "kee",
+        "fix",
+        "han",
+        "sit",
+        "saf",
+        "pow"
+      ],
+      "plain_note": "Fencing contractors install perimeter security fencing, agricultural stock netting, and tubular pedestrian guardrails. They buy Kee Klamp and Key Clamp tube fittings, HDG (Hot-Dip Galvanised) coach bolts, wire rope, fencing pliers, post-hole tools, and padlocks."
+    },
+    {
+      "name": "Gardening & Landscaping",
+      "code": "GARDENING",
+      "url": "https://parkertools.co.uk/range?trade=GARDENING",
+      "relevant_category_ids": [
+        "han",
+        "abr",
+        "fix",
+        "sit",
+        "saf",
+        "pow",
+        "pta"
+      ],
+      "plain_note": "Landscapers and grounds maintenance crews lay paving slabs, build timber sleepers, and clear outdoor grounds. They buy spades, rakes, diamond paving blades, outdoor timber/masonry fixings, brooms, buckets, rope, and waterproof safety boots."
+    },
+    {
+      "name": "Ground Work",
+      "code": "GROUNDWORK",
+      "url": "https://parkertools.co.uk/range?trade=GROUNDWORK",
+      "relevant_category_ids": [
+        "fix",
+        "abr",
+        "pow",
+        "pta",
+        "han",
+        "saf",
+        "sit"
+      ],
+      "plain_note": "Groundworkers dig foundations, lay drainage, pour concrete slabs, and prepare roads before steel goes up. They buy holding-down bolts, concrete anchors, diamond discs for disc cutters, site barriers, line-marking spray, shovels, and S3 safety wellies/boots."
+    },
+    {
+      "name": "Janitorial",
+      "code": "JANITORIAL",
+      "url": "https://parkertools.co.uk/range?trade=JANITORIAL",
+      "relevant_category_ids": [
+        "sit",
+        "saf"
+      ],
+      "plain_note": "Janitorial and facilities hygiene teams keep factory washrooms, site welfare cabins, and warehouse floors clean and compliant. They buy Deb hand cleaners and barrier creams, detergents, disinfectants, antibac gels, blue-roll wipes, brooms, rubble bags, and gloves."
+    },
+    {
+      "name": "Metal Fabrication",
+      "code": "METALFABS",
+      "url": "https://parkertools.co.uk/range?trade=METALFABS",
+      "relevant_category_ids": [
+        "wel",
+        "abr",
+        "pta",
+        "pow",
+        "han",
+        "coa",
+        "qra",
+        "kee",
+        "sit",
+        "saf"
+      ],
+      "plain_note": "Steel fabricators cut, drill, grind, weld, and prime structural steel, gates, staircases, and architectural metalwork in the shop. They are ParkerTools' core customer, buying cutting/flap discs, mag-drill cutters, carbide burrs, MIG/TIG consumables, Carver clamps, cutting fluids, and zinc primers."
+    },
+    {
+      "name": "Painting & Decorating",
+      "code": "PAINTING",
+      "url": "https://parkertools.co.uk/range?trade=PAINTING",
+      "relevant_category_ids": [
+        "coa",
+        "abr",
+        "sit",
+        "saf",
+        "han"
+      ],
+      "plain_note": "Industrial painters and decorators prepare surfaces and apply protective primers, topcoats, and sealants to steelwork and buildings. They buy Sigma and Rust-Oleum coatings, thinners, brushes/rollers, sanding sheets, silicone-free Deb skin creams, masking supplies, and respirators."
+    },
+    {
+      "name": "Plumbing",
+      "code": "PLUMBING",
+      "url": "https://parkertools.co.uk/range?trade=PLUMBING",
+      "relevant_category_ids": [
+        "vf",
+        "han",
+        "pow",
+        "pta",
+        "fix",
+        "coa",
+        "sit",
+        "saf"
+      ],
+      "plain_note": "Plumbers and M&E pipefitters install domestic and commercial water, heating, gas, and industrial process pipework. They buy malleable iron and stainless pipe fittings, valves, PTFE tape, pipe wrenches, hole saws, solder/flux, and pipe sealants."
+    },
+    {
+      "name": "Roofing",
+      "code": "ROOFING",
+      "url": "https://parkertools.co.uk/range?trade=ROOFING",
+      "relevant_category_ids": [
+        "fix",
+        "coa",
+        "pow",
+        "pta",
+        "han",
+        "saf",
+        "sit",
+        "kee"
+      ],
+      "plain_note": "Industrial cladding roofers and slaters fit profiled steel roof sheets, flashings, gutters, and flat-roof edge protection. They buy self-drilling TEK screws with EPDM (weather-seal rubber) washers, impact drivers, tin snips, roof sealants, EN 131 ladders, and KeeGuard roof edge rails."
+    },
+    {
+      "name": "Steel Erection",
+      "code": "STLERECTION",
+      "url": "https://parkertools.co.uk/range?trade=STLERECTION",
+      "relevant_category_ids": [
+        "fix",
+        "pow",
+        "pta",
+        "han",
+        "saf",
+        "sit",
+        "abr",
+        "wel"
+      ],
+      "plain_note": "Steel erectors bolt together structural steel frames, mezzanines, and portal buildings on construction sites. They buy CE-marked HSFG (High-Strength Friction Grip) and non-preload structural bolt assemblies, Lindapter girder clamps, Blind Bolts, podger spanners, 3/4\" impact wrenches, and fall/PPE gear."
+    }
+  ],
+  "brands": [
+    {
+      "name": "Abracs",
+      "url": "https://www.parkertools.co.uk/range?brand=ABR",
+      "known_for": "A leading UK trade abrasives brand supplying competitive, reliable cutting discs, grinding wheels, flap discs, and wire brushes for metal fabrication.",
+      "category_ids": [
+        "abr",
+        "pta"
+      ]
+    },
+    {
+      "name": "Base Footwear",
+      "url": "https://www.parkertools.co.uk/class/SAF/SFW/Protective-Footwear?brand=BAS",
+      "known_for": "A premium Italian-engineered safety footwear brand famous for ergonomic comfort, anti-fatigue soles, and lightweight EN ISO 20345 S3 work boots.",
+      "category_ids": [
+        "saf"
+      ]
+    },
+    {
+      "name": "Blind Bolts",
+      "url": "https://www.parkertools.co.uk/class/FIX/CAV/Cavity-Fixings?form=BLI&brand=BLI",
+      "known_for": "A UK specialist manufacturer of high-strength structural blind fasteners that lock steel hollow sections securely from one side when rear access is impossible.",
+      "category_ids": [
+        "fix"
+      ]
+    },
+    {
+      "name": "Bosch",
+      "url": "https://www.parkertools.co.uk/range?brand=BO6",
+      "known_for": "A tier-one German industrial power tool and accessory brand known for Bosch Professional 18V cordless tools, SDS drills, GOP multi-tools, and laser levels.",
+      "category_ids": [
+        "pow",
+        "pos",
+        "pta",
+        "han"
+      ]
+    },
+    {
+      "name": "C K Tools",
+      "url": "https://www.parkertools.co.uk/range?brand=CKT",
+      "known_for": "A trusted German-engineered trade hand-tool brand especially popular with UK electricians for VDE-insulated (1,000 V) pliers, screwdrivers, and tool bags.",
+      "category_ids": [
+        "han",
+        "pta"
+      ]
+    },
+    {
+      "name": "Carver",
+      "url": "https://www.parkertools.co.uk/class/HAN/VCC/Clamps-%26-Vices?brand=CAR",
+      "known_for": "An iconic British industrial clamping specialist famous for heavy-duty T-bar rack clamps used in high-pressure welding and steel fabrication.",
+      "category_ids": [
+        "han",
+        "wel"
+      ]
+    },
+    {
+      "name": "Castrol",
+      "url": "https://www.parkertools.co.uk/tools-product/0417726/Castrol-Almaredge-230K-Cutting-Oil?form=CU3&brand=CAS&hierID=1004115",
+      "known_for": "A globally recognised premium lubricants brand supplying industrial metalworking coolants such as Castrol Almaredge soluble cutting oil for CNC and bandsaw machining.",
+      "category_ids": [
+        "sit",
+        "pta"
+      ]
+    },
+    {
+      "name": "CT1",
+      "url": "https://www.parkertools.co.uk/class/COA/SE3/Sealants-%26-Adhesives?brand=CT1",
+      "known_for": "A premium UK hybrid-polymer sealant and construction adhesive brand famous as a high-bond grab adhesive and waterproof sealant that even works underwater.",
+      "category_ids": [
+        "coa"
+      ]
+    },
+    {
+      "name": "D E B",
+      "url": "https://www.parkertools.co.uk/group/SIT/Site-%26-Workshop?brand=DEB",
+      "known_for": "Deb Stoko (part of SC Johnson), the UK market leader in industrial hand care — famous for Swarfega heavy-duty hand cleaners, pre-work barrier creams, after-work moisturisers, and wall dispensers.",
+      "category_ids": [
+        "sit"
+      ]
+    },
+    {
+      "name": "Defender",
+      "url": "https://www.parkertools.co.uk/range?brand=DEF",
+      "known_for": "A leading UK site-electrics brand known for 110 V yellow site transformers, festoon lighting, rugged LED floodlights, and IP-rated cable reels.",
+      "category_ids": [
+        "pow",
+        "pta",
+        "sit"
+      ]
+    },
+    {
+      "name": "Dronco Discs",
+      "url": "https://www.parkertools.co.uk/group/ABR/Abrasives?brand=DR6",
+      "known_for": "A premium German manufacturer (now part of Osborn) of high-performance industrial cutting discs, grinding wheels, and diamond blades.",
+      "category_ids": [
+        "abr"
+      ]
+    },
+    {
+      "name": "Eclipse",
+      "url": "https://www.parkertools.co.uk/group/HAN/Hand-Tools?brand=ECL",
+      "known_for": "A historic Sheffield engineering brand famous for hacksaw frames and blades, magnetic welding clamps, engineer's vices, and silver steel/marking tools.",
+      "category_ids": [
+        "han",
+        "pta",
+        "sit",
+        "wel"
+      ]
+    },
+    {
+      "name": "Everbuild",
+      "url": "https://www.parkertools.co.uk/class/COA/SE3/Sealants-%26-Adhesives?form=FOA&brand=EVE",
+      "known_for": "A major UK trade consumables brand (owned by Sika) offering broad value-to-trade ranges of silicones, expanding foams, adhesives, fillers, and building chemicals.",
+      "category_ids": [
+        "coa",
+        "sit"
+      ]
+    },
+    {
+      "name": "Faithfull",
+      "url": "https://www.parkertools.co.uk/range?brand=FAI",
+      "known_for": "A well-established UK mid-tier trade brand supplying dependable everyday hand tools, site lights, brooms, buckets, and workshop accessories at fair prices.",
+      "category_ids": [
+        "han",
+        "sit",
+        "pta",
+        "abr"
+      ]
+    },
+    {
+      "name": "Fischer Fixings",
+      "url": "https://www.parkertools.co.uk/range?brand=FIS",
+      "known_for": "A tier-one German structural fixing specialist renowned for ETA-approved (European Technical Assessment) chemical resin anchors, sleeve anchors, and nylon wall plugs.",
+      "category_ids": [
+        "fix"
+      ]
+    },
+    {
+      "name": "Fuchs Oil",
+      "url": "https://www.parkertools.co.uk/tools-product/1244965/Fuchs-Ecocool-MB/SD-Cutting-Oil?form=CU3&brand=FUC&hierID=1004119",
+      "known_for": "The world's largest independent lubricant maker, supplying industrial metalworking coolants (notably Fuchs Ecocool water-mix cutting fluids) and greases.",
+      "category_ids": [
+        "sit",
+        "pta"
+      ]
+    },
+    {
+      "name": "G & J Hall",
+      "url": "https://www.parkertools.co.uk/range?brand=HAL",
+      "known_for": "A historic Sheffield cutting-tool manufacturer famous for Conecut stepped sheet-metal cone drills, HSS drill bits, taps, dies, and engineering cutters.",
+      "category_ids": [
+        "pta",
+        "han"
+      ]
+    },
+    {
+      "name": "Garryson",
+      "url": "https://www.parkertools.co.uk/range?brand=GAR",
+      "known_for": "Part of ATA Group, a UK precision specialist famous for industrial tungsten carbide rotary burrs, mounted points, and abrasive flap wheels.",
+      "category_ids": [
+        "pta",
+        "abr"
+      ]
+    },
+    {
+      "name": "Hafren Security",
+      "url": "https://www.parkertools.co.uk/range?brand=HAF",
+      "known_for": "A specialist UK supplier of tamper-resistant anti-theft security screws, shear nuts, one-way bolts, and matching security driver bits.",
+      "category_ids": [
+        "fix",
+        "han",
+        "pta",
+        "sit"
+      ]
+    },
+    {
+      "name": "Hilti",
+      "url": "https://www.parkertools.co.uk/group/FIX/Fixings?brand=HI2",
+      "known_for": "A top-tier commercial construction engineering brand renowned for safety-critical ETA-certified heavy-duty concrete anchors, chemical resins, and fastening systems.",
+      "category_ids": [
+        "fix",
+        "pow",
+        "pta"
+      ]
+    },
+    {
+      "name": "Holemaker-Technology",
+      "url": "https://www.parkertools.co.uk/range?brand=HMT",
+      "known_for": "A specialist UK structural-steel tooling innovator famous for VersaDrive impact-rated step drills, taps, reamers, and magnetic broaching cutters.",
+      "category_ids": [
+        "pta",
+        "pow"
+      ]
+    },
+    {
+      "name": "JCP",
+      "url": "https://www.parkertools.co.uk/range?brand=JCP",
+      "known_for": "JCP Construction Products, a UK trade specialist (Owlett-Jaton group) supplying ETA-approved masonry anchors, resin capsules, throughbolts, and structural fixings.",
+      "category_ids": [
+        "fix"
+      ]
+    },
+    {
+      "name": "JRP",
+      "url": "https://www.parkertools.co.uk/range?brand=JRP",
+      "known_for": "Jaton Riveting Products, a trade-quality UK supplier of ISO 9001 blind pop rivets, blind rivet nuts, and manual/ratchet riveting tools.",
+      "category_ids": [
+        "fix",
+        "han"
+      ]
+    },
+    {
+      "name": "JSP",
+      "url": "https://www.parkertools.co.uk/range?brand=JSP",
+      "known_for": "A leading British industrial PPE manufacturer famous for EVO safety helmets, Force respirators, safety spectacles, ear defenders, and Chapter 8 site barriers.",
+      "category_ids": [
+        "saf",
+        "sit"
+      ]
+    },
+    {
+      "name": "Kasp",
+      "url": "https://www.parkertools.co.uk/group/HAN/Hand-Tools?brand=KAS",
+      "known_for": "A respected UK security brand (Carl Kammerling group) supplying CEN-rated hardened padlocks, keyed-alike lock sets, security chains, and hasp-and-staples.",
+      "category_ids": [
+        "han",
+        "sit"
+      ]
+    },
+    {
+      "name": "Kee Klamp Fittings",
+      "url": "https://www.parkertools.co.uk/group/KEE/Industrial-Handrail?brand=KEE",
+      "known_for": "The original premium British brand of hot-dip galvanised cast-iron slip-on tube clamps, Kee Access DDA (Disability Discrimination Act) handrails, and KeeGuard roof edge protection.",
+      "category_ids": [
+        "kee"
+      ]
+    },
+    {
+      "name": "Key Clamp",
+      "url": "https://www.parkertools.co.uk/keyclamps",
+      "known_for": "Cost-effective galvanised malleable-iron modular tube clamp fittings and matching steel tube for building handrails, barriers, and safety racking without welding.",
+      "category_ids": [
+        "kee"
+      ]
+    },
+    {
+      "name": "King Dick",
+      "url": "https://www.parkertools.co.uk/range?brand=KIN",
+      "known_for": "An iconic British industrial hand-tool manufacturer (founded 1856) prized for heavy-duty forged spanners, podger wrenches, and impact sockets.",
+      "category_ids": [
+        "han",
+        "pta"
+      ]
+    },
+    {
+      "name": "Lindapter",
+      "url": "https://www.parkertools.co.uk/group/FIX/Fixings?brand=LIN",
+      "known_for": "The global leader in no-drill, no-weld structural steelwork clamping systems (Type A/B girder clamps and Hollo-Bolts) approved for hot-work-free connections.",
+      "category_ids": [
+        "fix",
+        "sit"
+      ]
+    },
+    {
+      "name": "Lyte Ladders",
+      "url": "https://www.parkertools.co.uk/tools-product/1039938/Glass-Fibre-Platform-D/D-Steps-BSEN131?form=LC6&brand=LYT&hierID=1004041",
+      "known_for": "A premier British ladder manufacturer producing BS EN 131 Professional aluminium extension ladders, platform steps, and non-conductive fibreglass steps for trade sites.",
+      "category_ids": [
+        "sit"
+      ]
+    },
+    {
+      "name": "Makita",
+      "url": "https://www.parkertools.co.uk/range?brand=MAK",
+      "known_for": "A tier-one Japanese power-tool brand widely used across UK trades for its 18V LXT and 40V XGT cordless grinders, drills, impact wrenches, and saw accessories.",
+      "category_ids": [
+        "pow",
+        "pos",
+        "pta"
+      ]
+    },
+    {
+      "name": "Milwaukee",
+      "url": "https://www.parkertools.co.uk/range?brand=MIW",
+      "known_for": "A heavy-duty industrial power-tool brand dominant in UK steelwork and M&E trades via its M12/M18 FUEL high-torque impact wrenches, grinders, and Shockwave bits.",
+      "category_ids": [
+        "pow",
+        "pta",
+        "han"
+      ]
+    },
+    {
+      "name": "Mitutoyo",
+      "url": "https://www.parkertools.co.uk/class/HAN/CAL/Calipers-%26-Micrometers?brand=MIT",
+      "known_for": "The gold-standard Japanese metrology brand for high-precision digital vernier calipers, external micrometers, and dial test indicators in engineering workshops.",
+      "category_ids": [
+        "han"
+      ]
+    },
+    {
+      "name": "Parker Tools Pro",
+      "url": "https://www.parkertools.co.uk/range?brand=PA3",
+      "known_for": "ParkerTools' own private-label trade range delivering strong-margin, reliable fixings, resin studs, industrial primers/thinners, hand tools, and site consumables.",
+      "category_ids": [
+        "fix",
+        "coa",
+        "han",
+        "sit",
+        "abr",
+        "pta"
+      ]
+    },
+    {
+      "name": "Plasti-kote",
+      "url": "https://www.parkertools.co.uk/class/COA/COA/Coatings%2C-Thinners-%26-Cleaners?brand=PL",
+      "known_for": "A fast-drying aerosol spray-paint brand used for quick touch-ups, colour coding, and general maintenance coatings across workshops and sites.",
+      "category_ids": [
+        "coa"
+      ]
+    },
+    {
+      "name": "Portwest Clothing",
+      "url": "https://www.parkertools.co.uk/range?brand=POR",
+      "known_for": "A huge global workwear and PPE brand providing EN-certified high-visibility jackets, flame-resistant welding clothing, gloves, boots, and safety eyewear.",
+      "category_ids": [
+        "saf"
+      ]
+    },
+    {
+      "name": "Premier Diamond Products",
+      "url": "https://www.parkertools.co.uk/range?brand=PDP",
+      "known_for": "A specialist UK trade supplier of high-performance diamond cutting blades, cup grinding wheels, and dry/wet diamond core drills for concrete and masonry.",
+      "category_ids": [
+        "abr",
+        "pta"
+      ]
+    },
+    {
+      "name": "Q-Railing",
+      "url": "https://www.parkertools.co.uk/group/QRA/Balustrade-%26-Balcony?brand=QRA",
+      "known_for": "A premium European architectural balustrade specialist famous for modular Easy Glass frameless channels, 304/316 stainless clamps, and balcony railings.",
+      "category_ids": [
+        "qra"
+      ]
+    },
+    {
+      "name": "Record",
+      "url": "https://www.parkertools.co.uk/range?brand=RE1",
+      "known_for": "A classic Sheffield engineering brand (Irwin Record) renowned for heavy cast-iron bench vices, G-clamps, sash clamps, and bolt cutters.",
+      "category_ids": [
+        "han"
+      ]
+    },
+    {
+      "name": "Rocol",
+      "url": "https://www.parkertools.co.uk/range?brand=ROC",
+      "known_for": "A premier Leeds-based industrial lubrication brand famous for RTD metal-cutting compound/liquid, Ultracut coolants, wire-rope lubricants, and maintenance sprays.",
+      "category_ids": [
+        "sit",
+        "pta"
+      ]
+    },
+    {
+      "name": "Rotabroach",
+      "url": "https://www.parkertools.co.uk/group/POW/Power-Tools?brand=ROT",
+      "known_for": "The pioneering Sheffield magnetic-drilling brand (G & J Hall group) famous for portable electromagnetic mag drills and annular broaching cutters.",
+      "category_ids": [
+        "pow",
+        "pta"
+      ]
+    },
+    {
+      "name": "Rustoleum",
+      "url": "https://www.parkertools.co.uk/tools-product/0419125/Rust-Oleum-2.5-Ltr-Combicolour?form=CC1&brand=RUS&hierID=1000146",
+      "known_for": "A market-leading industrial coatings brand famous for CombiColor direct-to-rust metal paint and Hard Hat heavy-duty maintenance aerosols.",
+      "category_ids": [
+        "coa"
+      ]
+    },
+    {
+      "name": "Scruffs",
+      "url": "https://www.parkertools.co.uk/group/SAF/Safety?brand=SCR",
+      "known_for": "A popular UK tradesperson workwear and footwear brand combining modern streetwear styling with tough Cordura-reinforced trousers, hoodies, and S3 boots.",
+      "category_ids": [
+        "saf"
+      ]
+    },
+    {
+      "name": "Sigma",
+      "url": "https://www.parkertools.co.uk/class/COA/COA/Coatings%2C-Thinners-%26-Cleaners?brand=SI1",
+      "known_for": "Sigma Coatings (PPG), a heavy-duty industrial and marine steelwork paint brand stocked on ParkerTools for zinc-phosphate quick-dry primers (e.g. Sigmafast 20) and thinners.",
+      "category_ids": [
+        "coa"
+      ]
+    },
+    {
+      "name": "Specialized Welding Products",
+      "url": "https://www.parkertools.co.uk/range?brand=SWP",
+      "known_for": "SWP, a major UK welding distributor supplying MIG/TIG/Arc welding machines, torches, gas regulators, welding helmets, and fabrication accessories.",
+      "category_ids": [
+        "wel",
+        "saf"
+      ]
+    },
+    {
+      "name": "Stabila",
+      "url": "https://www.parkertools.co.uk/class/HAN/LEV/Levels?form=SPL&brand=ST4",
+      "known_for": "The tier-one German precision measuring brand universally trusted by builders and steel erectors for ultra-accurate box-section spirit levels and laser levels.",
+      "category_ids": [
+        "han"
+      ]
+    },
+    {
+      "name": "Stanley",
+      "url": "https://www.parkertools.co.uk/range?brand=ST8",
+      "known_for": "A global staple hand-tool and storage brand (including FatMax) famous for tape measures, utility knives and blades, levels, hammers, and tool bags.",
+      "category_ids": [
+        "han",
+        "sit"
+      ]
+    },
+    {
+      "name": "Starrett",
+      "url": "https://www.parkertools.co.uk/group/PTA/Power-Tool-Accessories?brand=ST3",
+      "known_for": "A premium precision engineering and cutting brand renowned for bi-metal hole saws, bandsaw/reciprocating blades, and workshop measuring tools.",
+      "category_ids": [
+        "pta",
+        "han"
+      ]
+    },
+    {
+      "name": "Strong Hold",
+      "url": "https://www.parkertools.co.uk/range?brand=STX",
+      "known_for": "Strong Hand Tools (listed as Strong Hold / STX on ParkerTools), supplying heavy-duty magnetic welding squares, quick-lock F-clamps, and fabrication workholding.",
+      "category_ids": [
+        "han",
+        "wel",
+        "sit"
+      ]
+    },
+    {
+      "name": "Super 6",
+      "url": "https://www.parkertools.co.uk/group/WEL/Welding?brand=SU6",
+      "known_for": "A core UK trade welding-consumables brand (from SWP) supplying SG2 mild-steel MIG wire, TIG filler rods, E6013/7018 arc electrodes, and anti-spatter/pickling chemicals.",
+      "category_ids": [
+        "wel"
+      ]
+    },
+    {
+      "name": "SIP",
+      "url": "https://www.parkertools.co.uk/range?brand=SIP",
+      "known_for": "SIP Industrial Products, a well-known UK machinery supplier providing Airmate air compressors, MIG/TIG/inverter welders, battery boosters, space heaters, and pillar drills.",
+      "category_ids": [
+        "pow",
+        "pos",
+        "wel",
+        "pta"
+      ]
+    },
+    {
+      "name": "SPAX",
+      "url": "https://www.parkertools.co.uk/range?brand=SPX",
+      "known_for": "A tier-one German structural woodscrew brand famous for patented T-STAR plus drives and 4CUT points that drive fast without pre-drilling or splitting timber.",
+      "category_ids": [
+        "fix"
+      ]
+    },
+    {
+      "name": "Van Vault",
+      "url": "https://www.parkertools.co.uk/class/SIT/SSE/Site-Security?form=RTU&brand=VAN",
+      "known_for": "The UK market leader in Sold Secure reinforced steel van tool boxes, slide-out drawer units, and heavy-duty bolt-down construction site chests.",
+      "category_ids": [
+        "sit"
+      ]
+    }
+  ]
+}

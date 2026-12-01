@@ -1,0 +1,306 @@
+{
+  "categories": {
+    "pta": {
+      "tagline": "Replaceable blades, bits, batteries, and consumables that keep power tools working."
+    }
+  },
+  "subcategories": {
+    "pta-mca": {
+      "tagline": "Hollow steel cutting rings for heavy magnetic drills on girders.",
+      "analogy": "A tough metal pastry cutter that pops out solid steel plugs instead of dust.",
+      "key_points": [
+        { "text": "Cuts wide bolt holes in structural steel beams fast.", "warn": false },
+        { "text": "Always bundle cooling paste to stop cutters burning out.", "warn": false },
+        { "text": "Guide pins sell separately and stem size must match.", "warn": true }
+      ]
+    },
+    "pta-drm": {
+      "tagline": "Individual twist and stepped bits for boring clean metal holes.",
+      "analogy": "Spiral metal corkscrews built to slice steel without snapping or overheating.",
+      "key_points": [
+        { "text": "Cobalt alloy bits cut stainless steel without burning tips.", "warn": false },
+        { "text": "Stepped cone bits drill thin sheet without grabbing.", "warn": false },
+        { "text": "Check supplier tubes of ten versus single unit pricing.", "warn": true }
+      ]
+    },
+    "pta-hsa": {
+      "tagline": "Toothed cup saws for cutting wide pipe and cable holes.",
+      "analogy": "A toothed cookie cutter carving wide holes for pipes and cables.",
+      "key_points": [
+        { "text": "Cuts clean openings for pipes, cables, and ceiling spotlights.", "warn": false },
+        { "text": "Tungsten teeth cut stainless panels where normal saws overheat.", "warn": false },
+        { "text": "Cups rarely include the drive shaft or centre bit.", "warn": true }
+      ]
+    },
+    "pta-tap": {
+      "tagline": "Hardened steel cutters that carve new screw threads into metal.",
+      "analogy": "Hard steel presses that carve fresh screw grooves inside holes or rods.",
+      "key_points": [
+        { "text": "Taps thread inside holes while dies thread outside rods.", "warn": false },
+        { "text": "Use hardened high-speed steel plus paste on structural steel.", "warn": false },
+        { "text": "Wrong thread spacing or wrong pilot hole ruins parts.", "warn": true }
+      ]
+    },
+    "pta-drc": {
+      "tagline": "Tough hammer drill bits built to smash through brick and concrete.",
+      "analogy": "A spinning miniature jackhammer that pulverises stone and concrete into fine dust.",
+      "key_points": [
+        { "text": "Four-edge tips survive hitting hidden steel reinforcing bars.", "warn": false },
+        { "text": "Certified hole accuracy ensures heavy concrete anchors hold safely.", "warn": false },
+        { "text": "Small and large slotted stems do not fit interchangeably.", "warn": true }
+      ]
+    },
+    "pta-oil": {
+      "tagline": "Cutting pastes, coolants, and greases that stop drill bits burning.",
+      "analogy": "Cooking oil in a hot pan, stopping metal cutters from scorching or seizing.",
+      "key_points": [
+        { "text": "Thick cutting paste clings during overhead drilling and threading.", "warn": false },
+        { "text": "Chuck grease protects hammer toolholders from seizing up dry.", "warn": false },
+        { "text": "Pressurised aerosol sprays face courier bans and cold limits.", "warn": true }
+      ]
+    },
+    "pta-cou": {
+      "tagline": "Cone cutters that sink flat screw heads flush with surfaces.",
+      "analogy": "A tiny funnel shaver letting flat screw heads sit smoothly flush instead of proud.",
+      "key_points": [
+        { "text": "Cobalt cones cut stainless steel cleanly at slow speeds.", "warn": false },
+        { "text": "Clears sharp burrs left behind after drilling metal holes.", "warn": false },
+        { "text": "Metric screws need ninety degree cones, not imperial angles.", "warn": true }
+      ]
+    },
+    "pta-imw": {
+      "tagline": "Tough matte black sockets built for heavy hammering nut guns.",
+      "analogy": "Heavy boxing gloves for bolts, flexing under violent hammer blows without shattering.",
+      "key_points": [
+        { "text": "Deep sockets clear long protruding structural steel bolt threads.", "warn": false },
+        { "text": "Lock pins and rubber rings stop sockets dropping overhead.", "warn": false },
+        { "text": "Never substitute shiny silver hand sockets, they can shatter.", "warn": true }
+      ]
+    },
+    "pta-ele": {
+      "tagline": "Rugged site voltage boxes, weatherproof leads, and bright work lights.",
+      "analogy": "Weatherproof camp lighting and yellow safety boxes stepping mains power down safely.",
+      "key_points": [
+        { "text": "Yellow transformers step mains down to safer site voltage.", "warn": false },
+        { "text": "Cordless floodlights drive high repeat sales of matching batteries.", "warn": false },
+        { "text": "Never send blue mains plugs to yellow site buyers.", "warn": true }
+      ]
+    },
+    "pta-sab": {
+      "tagline": "Toothed cutting blades for circular, reciprocating, jig, and band saws.",
+      "analogy": "Kitchen knives tuned by tooth spacing, from coarse timber rippers to fine steel cutters.",
+      "key_points": [
+        { "text": "Fine tooth counts cut thin metal without stripping teeth.", "warn": false },
+        { "text": "Circular blades must match saw size and centre hole.", "warn": false },
+        { "text": "Never run slow metal blades on fast wood saws.", "warn": true }
+      ]
+    },
+    "pta-bur": {
+      "tagline": "Tiny spinning steel carving heads for grinding welds and metal.",
+      "analogy": "A miniature dentist drill covered in file teeth for carving hard steel welds.",
+      "key_points": [
+        { "text": "Crisscross teeth break steel waste into small safe chips.", "warn": false },
+        { "text": "Wide flutes stop soft aluminium clogging up the teeth.", "warn": false },
+        { "text": "Imperial stems will not fit metric six millimetre collets.", "warn": true }
+      ]
+    },
+    "pta-aga": {
+      "tagline": "Backing pads, quick nuts, spanners, and dust hoods for grinders.",
+      "analogy": "The hubcaps, wheel nuts, and mudguards that hold discs onto a spinning grinder.",
+      "key_points": [
+        { "text": "Backing pads let thin sanding discs press against welds.", "warn": false },
+        { "text": "Vacuum shrouds trap harmful concrete dust on site jobs.", "warn": false },
+        { "text": "Snap lock accessories never fit standard threaded grinder spindles.", "warn": true }
+      ]
+    },
+    "pta-di1": {
+      "tagline": "Diamond rimmed tubes that bore wide holes through brick walls.",
+      "analogy": "A giant stone eating hole punch carving tunnels for pipes and boiler flues.",
+      "key_points": [
+        { "text": "Standard barrels need shafts and extensions for cavity walls.", "warn": false },
+        { "text": "Dry cores cut brick; wet cores need water cooling.", "warn": false },
+        { "text": "Hammer mode shatters diamond teeth instantly; rotary spin only.", "warn": true }
+      ]
+    },
+    "pta-dr5": {
+      "tagline": "Organised tins and cases holding complete runs of drill sizes.",
+      "analogy": "A neat spice rack of drill sizes ready in the van for any hole.",
+      "key_points": [
+        { "text": "Standard metal sets step cleanly in half millimetre sizes.", "warn": false },
+        { "text": "Modular plastic cases click neatly onto van racking stacks.", "warn": false },
+        { "text": "Buyers wear middle sizes fast, so link single refills.", "warn": true }
+      ]
+    },
+    "pta-snt": {
+      "tagline": "Special hollowed driver tips made for anti tamper security screws.",
+      "analogy": "Unique shaped keys designed so ordinary household screwdrivers spin uselessly or get blocked.",
+      "key_points": [
+        { "text": "Hollow tips clear raised pins inside tamperproof screw heads.", "warn": false },
+        { "text": "Always cross sell bits alongside security screws and bolts.", "warn": false },
+        { "text": "Label clearly as driver bits, not actual security screws.", "warn": true }
+      ]
+    },
+    "pta-chp": {
+      "tagline": "Forged steel spikes and spades that lock into powered breakers.",
+      "analogy": "Powered steel crowbars and spades hammering concrete thousands of times every minute.",
+      "key_points": [
+        { "text": "Pointed tips crack concrete while cranked blades lift tiles.", "warn": false },
+        { "text": "Self sharpening ribbed blades stay keen in tough concrete.", "warn": false },
+        { "text": "Match stem size carefully and run rotation stop mode.", "warn": true }
+      ]
+    },
+    "pta-scd": {
+      "tagline": "Replaceable driver tips, magnetic holders, and nut setters for drills.",
+      "analogy": "Disposable razor blades for powered drivers, worn out after thousands of screws.",
+      "key_points": [
+        { "text": "Flexible waisted bits survive violent hammering inside impact drivers.", "warn": false },
+        { "text": "Magnetic hex nut setters drive steel cladding screws fast.", "warn": false },
+        { "text": "Push multi packs or tubs rather than single bits.", "warn": true }
+      ]
+    },
+    "pta-aia": {
+      "tagline": "Hoses, snap couplings, and pressure regulators for compressed air tools.",
+      "analogy": "Heavy duty garden hose fittings feeding compressed air smoothly to workshop tools.",
+      "key_points": [
+        { "text": "Wider hoses feed enough air for heavy air wrenches.", "warn": false },
+        { "text": "Inline units drain water and mist oil into grinders.", "warn": false },
+        { "text": "British and wider European air plugs never click together.", "warn": true }
+      ]
+    },
+    "pta-bch": {
+      "tagline": "Slide on rechargeable battery packs and chargers for cordless tools.",
+      "analogy": "Detachable fuel tanks locked to one tool brand, powering bare machines all shift.",
+      "key_points": [
+        { "text": "Larger capacity packs give longer runtime and extra muscle.", "warn": false },
+        { "text": "Each brand and voltage family stays strictly locked together.", "warn": false },
+        { "text": "Loose lithium packs face strict dangerous goods courier rules.", "warn": true }
+      ]
+    },
+    "pta-gop": {
+      "tagline": "Vibrating plunge blades, scrapers, and pads for oscillating multi tools.",
+      "analogy": "A tiny buzzing toothbrush head swapping between wood saws, scrapers, and sanding pads.",
+      "key_points": [
+        { "text": "Sideways vibration lets blades plunge neatly flush against walls.", "warn": false },
+        { "text": "Hardened teeth cut screws and grout without stripping.", "warn": false },
+        { "text": "Heavy snap blades will not fit basic entry tools.", "warn": true }
+      ]
+    },
+    "pta-cna": {
+      "tagline": "Replacement gripping jaws, keys, and converter shafts for power drills.",
+      "analogy": "Travel plug adaptors for drills, bridging different tool stems and chuck jaws.",
+      "key_points": [
+        { "text": "Replacement metal jaws grip smooth bits firmly without keys.", "warn": false },
+        { "text": "Conical shafts lock heavy cutters into workshop pillar drills.", "warn": false },
+        { "text": "Hammer mode destroys standard jaw chucks on hammer adaptors.", "warn": true }
+      ]
+    },
+    "pta-drl": {
+      "tagline": "Corner heads, depth stops, dust cups, and mixing paddles.",
+      "analogy": "Handy bolt on gadgets turning drills into tight corner reachers or plaster whisks.",
+      "key_points": [
+        { "text": "Right angle heads reach inside tight ceiling joist gaps.", "warn": false },
+        { "text": "Rubber dust boots catch concrete grit when drilling ceilings.", "warn": false },
+        { "text": "Check screw thread versus hex stems on mixing paddles.", "warn": true }
+      ]
+    },
+    "pta-ext": {
+      "tagline": "Reverse turning metal removers that rescue snapped bolts and screws.",
+      "analogy": "A left handed corkscrew biting into snapped studs to wind them backwards.",
+      "key_points": [
+        { "text": "Spin slowly backwards after drilling a centred pilot hole.", "warn": false },
+        { "text": "Reverse drill bits often unwind broken bolts before extracting.", "warn": false },
+        { "text": "Name clearly as bolt extractors, not vacuum dust extractors.", "warn": true }
+      ]
+    },
+    "pta-geb": {
+      "tagline": "Compact seventy millimetre discs for legacy Bosch rotary brushes.",
+      "analogy": "Custom replacement heads kept stocked for an older discontinued kitchen mixer.",
+      "key_points": [
+        { "text": "Strips paint, rust, and mill scale in tight profiles.", "warn": false },
+        { "text": "Seventy millimetre size differs from standard workshop sander pads.", "warn": false },
+        { "text": "Discontinued legacy machine, so avoid buying large excess stock.", "warn": true }
+      ]
+    },
+    "pta-hea": {
+      "tagline": "Portable electric, gas, or diesel heaters and industrial building dryers.",
+      "analogy": "Giant hairdryers and moisture sponges warming cold steel bays and drying wet plaster.",
+      "key_points": [
+        { "text": "Indirect fuel heaters vent exhaust fumes safely outside rooms.", "warn": false },
+        { "text": "Commercial dryers pull moisture out of winter screed builds.", "warn": false },
+        { "text": "Large electric heaters exceed standard plugs and peak seasonally.", "warn": true }
+      ]
+    },
+    "pta-laa": {
+      "tagline": "Spinning work clamps, support cones, and carving cutters for lathes.",
+      "analogy": "Potter's wheel clamps and chisels holding round metal or timber spinning smoothly.",
+      "key_points": [
+        { "text": "Bearing support cones steady long spinning bars without friction.", "warn": false },
+        { "text": "Woodturning clamps are never rated for heavy steel turning.", "warn": false },
+        { "text": "Fix the live site typo and check exact threads.", "warn": true }
+      ]
+    },
+    "pta-nai": {
+      "tagline": "Glued nail strips, fine finishing pins, and gas nailer cartridges.",
+      "analogy": "Giant stapler strips and tiny gas canisters firing framing nails instantly.",
+      "key_points": [
+        { "text": "Galvanised or stainless nails prevent outdoor timber rust streaks.", "warn": false },
+        { "text": "Strip angle and wire gauge must match nail gun.", "warn": false },
+        { "text": "Gas fuel cells expire and face flammable courier rules.", "warn": true }
+      ]
+    },
+    "pta-pl6": {
+      "tagline": "Double edged replacement blades, guides, and bags for wood planers.",
+      "analogy": "Lawnmower drum blades shaving thin curls off wooden doors for clean fits.",
+      "key_points": [
+        { "text": "Flip dull reversible strips over for a second edge.", "warn": false },
+        { "text": "Tungsten strips survive grit while steel finishes softwoods cleanly.", "warn": false },
+        { "text": "Planer drums need two blades, so promote paired packs.", "warn": true }
+      ]
+    },
+    "pta-prw": {
+      "tagline": "Spray lances, turbo nozzles, and reinforced hoses for jet washers.",
+      "analogy": "A magnifying lens for water, focusing pressure to blast caked mud away.",
+      "key_points": [
+        { "text": "Spinning turbo nozzles strip caked mud off plant machinery.", "warn": false },
+        { "text": "Suction kits draw tank water when sites lack taps.", "warn": false },
+        { "text": "Brand bayonet clips never interchange, check exact machine model.", "warn": true }
+      ]
+    },
+    "pta-roa": {
+      "tagline": "Spinning timber carving cutters, guide rings, and kitchen worktop jigs.",
+      "analogy": "A miniature precision milling machine carving neat hinge pockets and kitchen worktop joints.",
+      "key_points": [
+        { "text": "Bearing guided cutters follow templates cleanly for flush edges.", "warn": false },
+        { "text": "Tungsten tips resist abrasive glues inside laminated chipboard worktops.", "warn": false },
+        { "text": "Six millimetre stems slip dangerously inside quarter inch clamps.", "warn": true }
+      ]
+    },
+    "pta-saa": {
+      "tagline": "Sanding discs, cloth belts, and replacement pads for powered sanders.",
+      "analogy": "Replaceable sandpaper skins smoothing rough timber, filler, and painted steelwork.",
+      "key_points": [
+        { "text": "Open mesh discs extract dust across any sander pattern.", "warn": false },
+        { "text": "Low grit numbers strip fast; high grits polish smoothly.", "warn": false },
+        { "text": "Mismatched dust holes cause returns; cross sell backing pads.", "warn": true }
+      ]
+    },
+    "pta-stn": {
+      "tagline": "Folding saw benches, roller tripods, and pedestals for long materials.",
+      "analogy": "Sturdy steel extra hands holding long beams level at waist height for solo cuts.",
+      "key_points": [
+        { "text": "Adjustable roller stands support heavy steel bars during cutting.", "warn": false },
+        { "text": "Quick brackets clip saws cleanly onto folding site frames.", "warn": false },
+        { "text": "Long frames and heavy pedestals incur oversized delivery surcharges.", "warn": true }
+      ]
+    },
+    "pta-drw": {
+      "tagline": "Flat paddles, deep spiral augers, and hinge bits for timber.",
+      "analogy": "Sharp wood slicing corkscrews pulling neatly through joists without splintering timber.",
+      "key_points": [
+        { "text": "Flat paddle bits bore rapid joist holes for cables.", "warn": false },
+        { "text": "Rim guided hinge bits bore flat pockets in doors.", "warn": false },
+        { "text": "Never twist heavy wood augers using standard impact drivers.", "warn": true }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>ParkerTools Product Atlas</title>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/">&#129520; Product Atlas</a>
+    <div class="search-wrap">
+      <input id="q" type="search" placeholder="Search products, specs, brands, jargon...  ( press / )" autocomplete="off" aria-label="Search">
+      <div id="results" class="results" hidden></div>
+    </div>
+  </div>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#/" data-r="home">Home</a>
+    <a href="#/brands" data-r="brands">Brands</a>
+    <a href="#/decode" data-r="decode">Decode</a>
+    <a href="#/glossary" data-r="glossary">Glossary</a>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">Offline learning aid. Not an official ParkerTools product. Check specs on the live site before ordering.</footer>
+<script src="data/catalogue.js"></script>
+<script>
+if (typeof window.CATALOGUE === 'undefined') {
+  document.write('<script src="data/sample.js"><\/script>');
+}
+</script>
+<script src="assets/app.js"></script>
+</body>
+</html>

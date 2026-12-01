@@ -1,0 +1,1269 @@
+[
+  {
+    "id": "han",
+    "code": "HAN",
+    "name": "Hand Tools",
+    "url": "https://www.parkertools.co.uk/group/HAN/Hand-Tools",
+    "icon_hint": "spanner",
+    "summary": "Everyday muscle-powered tools that workers hold in their hands to measure, mark, grip, hit, cut, tighten, and lock things on site or in the workshop. Unlike power tools, they need no plug or battery, making them the bread-and-butter essentials every tradesperson carries daily.",
+    "brands": [
+      "King Dick",
+      "Mitutoyo",
+      "Starrett",
+      "Stabila",
+      "Carver",
+      "Record",
+      "Eclipse",
+      "C K Tools",
+      "Stanley",
+      "Faithfull",
+      "Estwing",
+      "Kasp",
+      "Hafren Security",
+      "Rothenberger"
+    ],
+    "subcategories": [
+      {
+        "id": "han-ta3",
+        "category": "han",
+        "code": "TA3",
+        "name": "Tape Measures & Rules",
+        "url": "https://www.parkertools.co.uk/class/HAN/TA3/Tape-Measures-%26-Rules",
+        "icon_hint": "measure",
+        "what_it_is": "Retractable metal tapes and rigid steel rulers used to measure lengths before anyone cuts or drills. Think of a tape measure as a pocket-sized roll-up ruler with a clever hook on the end that shifts slightly to stay accurate whether you push or pull it.",
+        "used_for": "Measuring steel beams, timber, pipework, sheet metal, and room dimensions for cutting and layout.",
+        "who_uses_it": "Every trade: steel fabricators, joiners, builders, electricians, plumbers, and workshop engineers.",
+        "types": [
+          {
+            "name": "Pocket tape measure (3m–10m)",
+            "note": "Spring-loaded steel blade in a tough case. Look for wide blades (25mm–32mm) for longer 'standout' before the tape bends."
+          },
+          {
+            "name": "Long / surveyor's tape (20m–100m)",
+            "note": "Open-reel fibreglass or coated steel tape for measuring large site layouts and steelwork grids."
+          },
+          {
+            "name": "Rigid steel rule (150mm–1000mm)",
+            "note": "Flat stainless steel ruler etched with fine 0.5mm and 1mm markings for bench marking-out."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Accuracy class (EC Class I vs Class II)",
+            "explain": "Legal EU/UK manufacturing tolerance. EC Class I is ±(0.1 + 0.1×L) mm (around ±0.6mm at 5m) for precision fabrication; EC Class II is ±(0.3 + 0.2×L) mm (±1.3mm at 5m) for general building."
+          },
+          {
+            "spec": "Scale markings (Metric-only vs Dual)",
+            "explain": "UK steelwork drawings are strictly metric (mm/m); older maintenance jobs sometimes ask for dual metric/imperial (feet and inches)."
+          },
+          {
+            "spec": "Blade coating & magnet hook",
+            "explain": "Nylon or Mylar coatings prevent swarf scratching off numbers; magnetic end hooks clip onto steel beams for one-person measuring."
+          }
+        ],
+        "brands": [
+          "Stanley",
+          "Starrett",
+          "Stabila",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Never mix EC Class II tapes with Class I tapes on precision structural steelwork—differing tolerances across a 10m span cause bolt-hole mismatches.",
+          "Check if the buyer wants metric-only blades: dual metric/imperial tapes clutter the edge and cause misreads on UK fabrication drawings.",
+          "Note that EC Class I/II is a factory rating, not a UKAS calibration certificate; ISO 9001 workshops may still require traceable calibration."
+        ],
+        "glossary_terms": [
+          {
+            "term": "True zero hook",
+            "meaning": "The loose-riveted metal hook at the tape tip that slides by its own thickness so inside and outside measurements match."
+          },
+          {
+            "term": "Standout",
+            "meaning": "How far a tape blade extends horizontally in mid-air before buckling under its own weight."
+          }
+        ],
+        "aliases": [
+          "Tape",
+          "Retractable rule",
+          "Steel ruler",
+          "FatMax"
+        ],
+        "ecomm_facets": [
+          "Length (m / mm)",
+          "Accuracy class (EC Class I / II)",
+          "Scale (Metric / Dual)",
+          "Blade width",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-sqb",
+          "han-lev",
+          "han-cal"
+        ]
+      },
+      {
+        "id": "han-spn",
+        "category": "han",
+        "code": "SPN",
+        "name": "Spanners & Wrenches",
+        "url": "https://www.parkertools.co.uk/class/HAN/SPN/Spanners-%26-Wrenches",
+        "icon_hint": "spanner",
+        "what_it_is": "Solid metal bars with shaped jaws or rings on the ends that grip nuts and bolts so you can turn them tight or undo them. Unlike an adjustable wrench, a fixed spanner fits one exact nut size snugly so it will not slip and round off the corners.",
+        "used_for": "Tightening structural steel bolts, assembling machinery, pipework flanges, and vehicle or plant maintenance.",
+        "who_uses_it": "Steel erectors, fabricators, mechanical fitters, plant mechanics, and maintenance engineers.",
+        "types": [
+          {
+            "name": "Combination spanner",
+            "note": "Open-ended U-jaw on one end and a closed 12-point ring on the other; standard workshop go-to (available with or without a ratchet mechanism)."
+          },
+          {
+            "name": "Podger spanner",
+            "note": "Long tapered spike on one end and a ratcheting socket or open jaw on the other. Steel erectors jam the spike into girder holes to line beams up before bolting."
+          },
+          {
+            "name": "Adjustable & pipe wrenches",
+            "note": "Moveable jaw for odd-sized fittings (adjustable spanner) or toothed jaws that bite round steel pipe (Stillson/pipe wrench)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Sizing system (Metric mm vs AF Imperial)",
+            "explain": "Metric sizes match bolt threads (e.g. 17mm or 19mm spanner for M10/M12 bolts); AF (Across Flats, in inches like 1/2\" or 3/4\") is for older imperial US/UK machinery."
+          },
+          {
+            "spec": "Jaw profile (6-point vs 12-point)",
+            "explain": "6-point grips flat sides harder on seized bolts; 12-point engages every 30° in tight spaces."
+          },
+          {
+            "spec": "Material & finish",
+            "explain": "Chrome Vanadium (Cr-V) steel with satin or mirror finish; black phosphate/heavy-forged steel for scaffolding and podgers."
+          }
+        ],
+        "brands": [
+          "King Dick",
+          "Supertool",
+          "Faithfull",
+          "Record",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "Watch the Metric vs AF (imperial) trap: a 19mm metric spanner is close to 3/4\" AF (19.05mm) but slightly loose on smaller sizes, rounding bolt heads.",
+          "For steel erectors buying podger spanners (King Dick or Supertool), check if they need a tethered hole for working at height.",
+          "Check M-bolt-to-spanner size charts: UK structural M16, M20, and M24 bolts use 24mm, 30mm, and 36mm spanners respectively."
+        ],
+        "glossary_terms": [
+          {
+            "term": "AF (Across Flats)",
+            "meaning": "Spanner jaw width measured between two parallel flat sides of a hex nut, usually indicating imperial inch sizes."
+          },
+          {
+            "term": "Podger",
+            "meaning": "A steel erector's spanner featuring a long pointed handle used to lever heavy steel plates until bolt holes align."
+          }
+        ],
+        "aliases": [
+          "Wrench",
+          "Podger",
+          "Shifter (adjustable spanner)",
+          "Ring spanner"
+        ],
+        "ecomm_facets": [
+          "Size (mm / AF inch)",
+          "Spanner type",
+          "Single vs Set",
+          "Ratcheting (Yes/No)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "fix-bolts",
+          "han-pun",
+          "Tether lanyards"
+        ]
+      },
+      {
+        "id": "han-pun",
+        "category": "han",
+        "code": "PUN",
+        "name": "Punches, Pin Drifts & Scribers",
+        "url": "https://www.parkertools.co.uk/class/HAN/PUN/Punches%2C-Pin-Drifts-%26-Scribers",
+        "icon_hint": "tool",
+        "what_it_is": "Hardened steel rods hit with a hammer to make starter dimples, knock out stuck pins, or scratch layout lines onto bare metal. A centre punch acts like a tiny dart making a dent so a drill bit stays put instead of skating sideways across smooth steel.",
+        "used_for": "Marking drill points on steel plate, driving out dowel or roll pins, lining up bolt holes, and scribing cut lines.",
+        "who_uses_it": "Metal fabricators, machinists, plant mechanics, steel erectors, and joiners (nail punches).",
+        "types": [
+          {
+            "name": "Centre & automatic punches",
+            "note": "Pointed tip makes a dimple for drill bits; automatic versions click internally with one hand—no hammer needed."
+          },
+          {
+            "name": "Parallel pin punches & drifts",
+            "note": "Flat-tipped cylindrical rods used to tap pins cleanly out of machine housings; tapered drifts align heavy steel holes."
+          },
+          {
+            "name": "Carbide / hardened scribers",
+            "note": "Pen-shaped steel rod with a super-hard tip that scratches razor-thin layout lines onto steel without wiping off."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Tip diameter (e.g. 2mm–10mm)",
+            "explain": "Pin punches must be slightly smaller than the pin they push so the punch does not wedge stuck in the hole."
+          },
+          {
+            "spec": "Tip hardness (HRC)",
+            "explain": "Heat-treated hardened tool steel or tungsten carbide tips (for scribers) resist blunting on tough mild or stainless steel."
+          },
+          {
+            "spec": "Overall length",
+            "explain": "Standard (100–150mm) for bench work; long-series drifts (200mm+) for deep recessed machinery pins."
+          }
+        ],
+        "brands": [
+          "Eclipse",
+          "Starrett",
+          "Faithfull",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "Never substitute a tapered nail punch for a parallel pin punch—tapered punches swell inside split roll pins and jam solid.",
+          "Always cross-sell safety glasses and ball-pein hammers: hardened punch heads can chip or mushroom over time.",
+          "Automatic centre punches are hugely popular for overhead or cramped site drilling where swinging a hammer is awkward."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Pin drift",
+            "meaning": "A tough steel rod tapered or parallel-ground used to knock pins out or pull misaligned bolt holes into line."
+          },
+          {
+            "term": "Scriber",
+            "meaning": "A sharp needle-tipped metalworking pen used to scratch permanent guide lines onto metal instead of pencil or ink."
+          }
+        ],
+        "aliases": [
+          "Centre punch",
+          "Pin punch",
+          "Barrel drift",
+          "Metal scriber"
+        ],
+        "ecomm_facets": [
+          "Tool type",
+          "Tip diameter (mm)",
+          "Single vs Set",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-ha1",
+          "han-sqb",
+          "Safety glasses"
+        ]
+      },
+      {
+        "id": "han-fil",
+        "category": "han",
+        "code": "FIL",
+        "name": "Files",
+        "url": "https://www.parkertools.co.uk/class/HAN/FIL/Files",
+        "icon_hint": "file",
+        "what_it_is": "Ridged strips of very hard steel that shave away tiny slivers of metal, wood, or plastic by rubbing back and forth—like a reusable metal nail file built for heavy workshop tasks. They smooth sharp cut edges so steel beams and pipes are safe to handle.",
+        "used_for": "Deburring freshly sawn steel, enlarging tight holes or keyways, sharpening saw teeth, and shaping metal parts.",
+        "who_uses_it": "Metal fabricators, machinists, toolmakers, maintenance fitters, and locksmiths.",
+        "types": [
+          {
+            "name": "Engineer's files (Flat, Half-Round, Round, Square)",
+            "note": "Different cross-section shapes to reach flat edges, curved inner bores ('rat-tail' round files), or square slots."
+          },
+          {
+            "name": "Needle file sets",
+            "note": "Tiny 100–160mm precision files for fine deburring, key cutting, and delicate model or electrical work."
+          },
+          {
+            "name": "Wood rasps",
+            "note": "Coarse individual teeth designed to tear away soft timber quickly—never use on metal."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Coarseness grade (Bastard, Second, Smooth)",
+            "explain": "Bastard cut is coarse for fast material removal; Second cut is medium general-purpose; Smooth cut leaves a fine finish."
+          },
+          {
+            "spec": "Tooth pattern (Single vs Double cut)",
+            "explain": "Double-cut criss-cross teeth chew hard steel faster; single-cut parallel teeth leave a smoother edge and sharpen tools."
+          },
+          {
+            "spec": "Blade length (inch / mm)",
+            "explain": "Commonly 150mm (6\"), 200mm (8\"), 250mm (10\"), or 300mm (12\"), measured from tip to shoulder (excluding the pointed handle tang)."
+          }
+        ],
+        "brands": [
+          "Eclipse",
+          "Faithfull",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "Crucial safety trap: many industrial engineer's files are sold 'unhandled' (just a bare pointed metal tang). Always check the listing and cross-sell matching wooden or plastic file handles so a user doesn't impale their palm.",
+          "File cards (wire cleaning brushes) should be paired alongside files—clogged steel filings ('pinning') ruin the surface finish.",
+          "Explain 'Bastard cut' clearly on product pages so newcomers know it simply means coarse-grade metal removal."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Tang",
+            "meaning": "The narrow tapered spike at the end of a file blade designed to press firmly inside a separate handle."
+          },
+          {
+            "term": "Bastard cut",
+            "meaning": "The coarsest standard grade of engineer's file teeth, used for heavy, rapid metal shaping."
+          }
+        ],
+        "aliases": [
+          "Engineer's file",
+          "Rat-tail file",
+          "Deburring file",
+          "Needle files"
+        ],
+        "ecomm_facets": [
+          "Profile shape",
+          "Cut grade (Bastard / Second / Smooth)",
+          "Length (mm / inch)",
+          "Handled vs Unhandled",
+          "Brand"
+        ],
+        "pairs_with": [
+          "File handles",
+          "Wire brushes",
+          "han-vcc"
+        ]
+      },
+      {
+        "id": "han-sqb",
+        "category": "han",
+        "code": "SQB",
+        "name": "Squares & Bevels",
+        "url": "https://www.parkertools.co.uk/class/HAN/SQB/Squares-%26-Bevels",
+        "icon_hint": "measure",
+        "what_it_is": "L-shaped and hinged metal guides that help workers draw dead-straight right angles or copy tricky slanted angles before cutting. Think of them as a tough metal corner ruler that guarantees your frame or weld joins cleanly at ninety degrees.",
+        "used_for": "Checking that welded steel corners are truly square, marking 90° and 45° cut lines, and transferring roof or stair angles.",
+        "who_uses_it": "Steel fabricators, welders, machinists, carpenters, roofers, and builders.",
+        "types": [
+          {
+            "name": "Engineer's try square",
+            "note": "Fixed 90° solid steel blade and heavy stock ground to tight tolerances (e.g. BS 939) for metalworking accuracy."
+          },
+          {
+            "name": "Combination square",
+            "note": "Sliding ruler inside a cast head that checks 90° and 45°, measures depth, and often holds a tiny spirit level and scriber."
+          },
+          {
+            "name": "Sliding bevel & roofing square",
+            "note": "Lockable swinging blade (sliding bevel) to copy any odd angle, or triangular rafter/speed square for quick timber cuts."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Blade length (e.g. 150mm–600mm)",
+            "explain": "Short 150mm squares fit toolboxes and machine tables; 300mm–600mm roofing/rafter squares span wide timber and steel plates."
+          },
+          {
+            "spec": "Accuracy grade (e.g. BS 939 Grade B)",
+            "explain": "British Standard accuracy for engineer's squares; workshop Grade B is standard trade precision, Grade A is inspection-room grade."
+          },
+          {
+            "spec": "Blade material",
+            "explain": "Hardened steel or satin-chrome stainless steel prevents rust and reduces workshop glare when reading etched markings."
+          }
+        ],
+        "brands": [
+          "Starrett",
+          "Faithfull",
+          "Stanley",
+          "Eclipse"
+        ],
+        "buyer_tips": [
+          "Starrett combination squares are the gold standard for steel fabricators because the cast head resists wear; cheaper unbranded squares slip out of true after one drop.",
+          "Check whether the customer wants an engineer's square (plain ungraduated blade for pure 90° checking) or a graduated try/combination square.",
+          "Large builders' framing/roofing squares are awkward shapes for parcel couriers—check packaging dims to avoid bending."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Stock",
+            "meaning": "The thick handle edge of a square that rests firmly against the side of your steel beam or timber."
+          },
+          {
+            "term": "Sliding bevel",
+            "meaning": "An adjustable hinged blade that locks at any angle so you can copy an existing slope onto a new piece."
+          }
+        ],
+        "aliases": [
+          "Try square",
+          "Combi square",
+          "Speed square",
+          "Framing square"
+        ],
+        "ecomm_facets": [
+          "Square type",
+          "Blade length (mm)",
+          "Graduated (Yes/No)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-pun",
+          "han-ta3",
+          "han-snc"
+        ]
+      },
+      {
+        "id": "han-snc",
+        "category": "han",
+        "code": "S&C",
+        "name": "Sawing & Cutting",
+        "url": "https://www.parkertools.co.uk/class/HAN/S&C/Sawing-%26-Cutting",
+        "icon_hint": "saw",
+        "what_it_is": "Hand-powered saws, snips, and utility knives for slicing through metal bar, plastic pipe, plasterboard, packaging, and timber without needing electricity. From metal-cutting hacksaws to heavy-duty shears for sheet steel, there is a specialist cutter for every material.",
+        "used_for": "Cutting steel conduit, threaded rod, copper/plastic pipe, sheet metal flashing, timber studs, and site packaging.",
+        "who_uses_it": "Fabricators, electricians, plumbers, roofers, joiners, dryliners, and warehouse packers.",
+        "types": [
+          {
+            "name": "Hacksaws & junior hacksaws",
+            "note": "Tensioned metal frames holding replaceable fine-toothed blades (300mm full-size or 150mm junior) for cutting steel, threaded bar, and pipe."
+          },
+          {
+            "name": "Tin snips & aviation snips",
+            "note": "Heavy compound-action scissors for sheet steel and ductwork—colour-coded handles show cut direction (yellow = straight, red = left, green = right)."
+          },
+          {
+            "name": "Utility knives & wood saws",
+            "note": "Retractable or fixed-blade Stanley-style knives for packaging/plasterboard, plus hardpoint panel saws for timber."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Blade length & tension",
+            "explain": "Full-size hacksaw frames take 300mm (12\") blades; high-tension frames keep blades stiff for dead-straight cuts through thick steel."
+          },
+          {
+            "spec": "Cut capacity & jaw action",
+            "explain": "Aviation snips state maximum gauge in mild vs stainless steel (e.g. 1.2mm mild / 0.7mm stainless)."
+          },
+          {
+            "spec": "Knife safety mechanism",
+            "explain": "Auto-retracting spring knives pull the blade back immediately when pressure lifts—often mandatory in warehouses and factories."
+          }
+        ],
+        "brands": [
+          "Stanley",
+          "Eclipse",
+          "Starrett",
+          "Faithfull",
+          "C K Tools"
+        ],
+        "buyer_tips": [
+          "UK Legal Compliance (Offensive Weapons Act 2019): Knives, utility knives, and many saws sold online require robust 18+ age verification at checkout (no simple tick-box), '18+ Bladed Article' outer box labelling, and strict age-verified courier handover (never left in a safe place or locker).",
+          "Warehouse and logistics corporate buyers increasingly specify auto-retracting safety knives rather than standard locking Stanley knives to cut injury claims.",
+          "Always pair hacksaw frames with spare 300mm bi-metal blades—most frames ship with just one general-purpose blade."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Aviation snips",
+            "meaning": "Compound-leverage metal shears whose handle colour tells you whether they curve left (red), right (green), or cut straight (yellow)."
+          },
+          {
+            "term": "Hardpoint saw",
+            "meaning": "A disposable wood hand saw whose teeth are induction-hardened to stay sharp much longer instead of being resharpened."
+          }
+        ],
+        "aliases": [
+          "Hacksaw",
+          "Stanley knife",
+          "Tin snips",
+          "Hand saw"
+        ],
+        "ecomm_facets": [
+          "Tool type",
+          "Material cut (Metal / Wood / Plastic)",
+          "Blade length",
+          "Age-restricted (18+)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-bld",
+          "han-fil",
+          "Cut-resistant gloves"
+        ]
+      },
+      {
+        "id": "han-bnp",
+        "category": "han",
+        "code": "B&P",
+        "name": "Building & Plumbing Tools",
+        "url": "https://www.parkertools.co.uk/class/HAN/B&P/Building-%26-Plumbing",
+        "icon_hint": "pipe",
+        "what_it_is": "Specialist hand tools built for bricklaying, plastering, and fitting water or gas pipes cleanly. Think of trowels that scoop and smooth wet mortar like icing a cake, alongside rotary cutters that slice copper pipe without leaving jagged edges.",
+        "used_for": "Laying bricks, pointing mortar, cutting copper/plastic water pipes, bending pipework, and pressure-testing gas or heating systems.",
+        "who_uses_it": "Plumbers, heating engineers, bricklayers, groundworkers, general builders, and maintenance teams.",
+        "types": [
+          {
+            "name": "Pipe cutters & benders",
+            "note": "Wheel-style copper pipe slices (15mm/22mm automatic or adjustable) and ratcheting plastic pipe shears for leak-free joints."
+          },
+          {
+            "name": "Plumbing test & valve tools",
+            "note": "U-gauge manometers (for gas pressure checks), radiator bleed keys, basin wrenches, and manhole lifting keys."
+          },
+          {
+            "name": "Bricklaying & plastering tools",
+            "note": "Brick trowels, pointing trowels, hawks, brick lines, and bolsters for cutting blocks and spreading mortar."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Pipe diameter compatibility",
+            "explain": "UK domestic plumbing centres on 15mm, 22mm, and 28mm copper/PEX pipe; industrial plastic/steel runs larger."
+          },
+          {
+            "spec": "Trowel blade length & pattern",
+            "explain": "London pattern (wider heel) vs Philadelphia pattern brick trowels, typically 10\"–12\" long."
+          },
+          {
+            "spec": "Manometer pressure range",
+            "explain": "Measured in millibars (mbar)—commonly 0–30 mbar or 0–60 mbar for UK Gas Safe domestic tightness testing."
+          }
+        ],
+        "brands": [
+          "Rothenberger",
+          "Faithfull",
+          "Silverline",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "Check UK metric pipe sizes vs older imperial BSP plumbing fittings—copper pipe cutters for 15mm and 22mm are the highest-volume plumbing lines.",
+          "Stock spare cutter wheels alongside Rothenberger pipe slices; tradespeople burn through wheels quickly and re-order multiples.",
+          "Heavy cast-iron manhole lifting keys and long bolsters should be checked for courier weight bands."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Manometer (U-gauge)",
+            "meaning": "A clear liquid-filled tube gauge used by heating engineers to measure gas pipe pressure and check for leaks."
+          },
+          {
+            "term": "Pipe slice",
+            "meaning": "A compact ring-shaped cutter that spins around a copper pipe in tight spaces to cut it square without a hacksaw."
+          }
+        ],
+        "aliases": [
+          "Pipe slice",
+          "Brick trowel",
+          "Manometer",
+          "Basin wrench"
+        ],
+        "ecomm_facets": [
+          "Trade (Plumbing / Building)",
+          "Tool type",
+          "Pipe capacity (mm)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "Spare cutter wheels",
+          "PTFE thread tape",
+          "han-lev"
+        ]
+      },
+      {
+        "id": "han-bld",
+        "category": "han",
+        "code": "BLD",
+        "name": "Blades",
+        "url": "https://www.parkertools.co.uk/class/HAN/BLD/Blades?form=HAK",
+        "icon_hint": "cut",
+        "what_it_is": "Replaceable cutting edges that slot into hand saws, scrapers, and utility knives once the old edge goes blunt. Instead of throwing away a whole tool, workers pop in a fresh razor-sharp blade in seconds.",
+        "used_for": "Replacing worn teeth on hacksaws and trimming knives for cutting steel, plastics, cables, carpet, and packaging.",
+        "who_uses_it": "Fabricators, warehouse teams, electricians, builders, decorators, and site maintenance staff.",
+        "types": [
+          {
+            "name": "Bi-metal hacksaw blades (300mm)",
+            "note": "Flexible spring-steel back welded to super-hard teeth—bends without snapping into dangerous shards when cutting awkward steel."
+          },
+          {
+            "name": "Trapezoid & hook utility blades",
+            "note": "Standard two-notch blades for Stanley-style knives; hooked blades slice roofing felt or cable sheathing without nicking wires."
+          },
+          {
+            "name": "Snap-off blades (9mm / 18mm / 25mm)",
+            "note": "Scored segmented blades where you snap off the blunt tip to reveal a fresh sharp point."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Teeth Per Inch (18, 24, 32 TPI)",
+            "explain": "18 TPI = coarse teeth for thick solid mild steel; 24 TPI = general all-rounder; 32 TPI = fine teeth for thin tubing and sheet metal (always keep at least 3 teeth touching the metal)."
+          },
+          {
+            "spec": "Pack size & dispenser",
+            "explain": "Knife blades sell in 5, 10, or 100-blade bulk wall dispensers; hacksaw blades sell in singles, 10-packs, or 100-tubs."
+          },
+          {
+            "spec": "Snap-off blade width",
+            "explain": "Must match the knife body width exactly: 9mm (light craft), 18mm (standard trade), or 25mm (heavy-duty)."
+          }
+        ],
+        "brands": [
+          "Starrett",
+          "Stanley",
+          "Eclipse",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "UK Legal Trap (Offensive Weapons Act 2019): Loose utility knife blades and replacement blades are strictly 18+ age-restricted items! Checkout must run verified 18+ age checks, boxes need bladed-article labelling, and couriers cannot leave them unattended.",
+          "Teach buyers the 3-tooth rule for hacksaw blades: selling 18 TPI blades for thin conduit strips all the teeth in two strokes—recommend 24 or 32 TPI instead.",
+          "100-pack trade dispensers are high-margin repeat sellers for factory and warehouse accounts; check unit price per blade vs 10-packs."
+        ],
+        "glossary_terms": [
+          {
+            "term": "TPI (Teeth Per Inch)",
+            "meaning": "How many saw teeth fit in one inch; higher TPI means finer teeth for thinner metal or smoother cuts."
+          },
+          {
+            "term": "Bi-metal",
+            "meaning": "Two steels bonded together: a tough bendy spine so the blade won't shatter, plus ultra-hard cutting teeth."
+          }
+        ],
+        "aliases": [
+          "Stanley blades",
+          "Hacksaw blades",
+          "Knife blades",
+          "Bi-metal blades"
+        ],
+        "ecomm_facets": [
+          "Blade type",
+          "TPI (18 / 24 / 32)",
+          "Length / Width",
+          "Pack quantity",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-snc",
+          "Blade disposal tins",
+          "Cut-resistant gloves"
+        ]
+      },
+      {
+        "id": "han-vcc",
+        "category": "han",
+        "code": "VCC",
+        "name": "Clamps & Vices",
+        "url": "https://www.parkertools.co.uk/class/HAN/VCC/Clamps-%26-Vices",
+        "icon_hint": "clamp",
+        "what_it_is": "Mechanical extra hands that squeeze and lock metal or wood tightly in place so it cannot wobble while you saw, drill, glue, or weld. Clamps are portable and clip straight onto the work; vices bolt permanently onto a workbench or drill table.",
+        "used_for": "Holding steel sections square for tack-welding, clamping timber while glue dries, and securing parts on a workbench for filing or sawing.",
+        "who_uses_it": "Welders, steel fabricators, machinists, joiners, mechanics, and assembly workshops.",
+        "types": [
+          {
+            "name": "Carver rack clamps",
+            "note": "Heavy-duty steel bar clamps built specifically for welding—the tightening screw is shielded away from weld spatter so molten sparks never jam the thread."
+          },
+          {
+            "name": "G-clamps & F-clamps",
+            "note": "G-shaped cast-iron screw clamps for high clamping force in small areas, or sliding-bar F-clamps for fast wide reach."
+          },
+          {
+            "name": "Bench & drill vices",
+            "note": "Heavy cast-iron or ductile-iron jaws bolted to a bench (Record engineer's vices) or pillar drill bed."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Jaw opening & throat depth",
+            "explain": "Opening is the widest piece you can grab; throat depth is how far back from the edge the jaws can reach."
+          },
+          {
+            "spec": "Clamping force (kN / kg)",
+            "explain": "Carver rack clamps deliver massive clamping loads (often 600kg to 2,000kg+) without flexing under heat."
+          },
+          {
+            "spec": "Vice jaw width",
+            "explain": "Measured in inches or mm (commonly 4\"/100mm, 5\"/125mm, or 6\"/150mm) to match bench size and workload."
+          }
+        ],
+        "brands": [
+          "Carver",
+          "Record",
+          "Eclipse",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Always steer welders toward Carver rack clamps rather than standard F-clamps or plastic quick-grips—plastic melts and exposed screw threads seize with weld spatter.",
+          "Carver clamp jaws and bars are often bought as modular parts (bars plus separate movable/fixed jaws)—check the SKU carefully so you don't ship jaws with no bar!",
+          "Bench vices are very heavy (15–35 kg+): factor pallet or heavy-parcel shipping surcharges into trade quotes."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Throat depth",
+            "meaning": "The distance from the clamping pad to the spine of the clamp, showing how far inward from an edge it can grip."
+          },
+          {
+            "term": "Weld spatter",
+            "meaning": "Hot droplets of molten metal thrown off during welding that stick to and ruin exposed clamp threads."
+          }
+        ],
+        "aliases": [
+          "G-clamp",
+          "Carver clamp",
+          "Bench vice",
+          "Welding clamp"
+        ],
+        "ecomm_facets": [
+          "Clamp / Vice type",
+          "Max jaw capacity (mm)",
+          "Throat depth (mm)",
+          "Clamping force",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-fil",
+          "han-sqb",
+          "Soft vice jaw pads"
+        ]
+      },
+      {
+        "id": "han-ha1",
+        "category": "han",
+        "code": "HA1",
+        "name": "Hammers",
+        "url": "https://www.parkertools.co.uk/class/HAN/HA1/Hammers",
+        "icon_hint": "hammer",
+        "what_it_is": "Weighted heads on sturdy handles designed to deliver controlled blows for driving nails, tapping metal into shape, or knocking stubborn parts loose. Different heads stop you damaging delicate surfaces or bouncing off hard steel.",
+        "used_for": "Framing timber, chiselling brick, straightening steelwork, assembling machinery, and hitting punches or chisels.",
+        "who_uses_it": "Carpenters, bricklayers, steel fabricators, mechanical fitters, and site labourers.",
+        "types": [
+          {
+            "name": "Claw hammer",
+            "note": "Flat face for driving nails plus a curved V-claw on the back for pulling bent nails out."
+          },
+          {
+            "name": "Club (lump) & sledge hammers",
+            "note": "Short-handled 2.5lb–4lb block-headed hammers for hitting bolsters/masonry chisels, up to 14lb long-handled demolition sledges."
+          },
+          {
+            "name": "Ball-pein & dead-blow / soft-face mallets",
+            "note": "Ball-pein engineers' hammers strike metal punches safely; dead-blow hammers hold internal steel shot inside rubber/nylon faces so they hit hard without bouncing or denting."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Head weight (oz / lb / kg)",
+            "explain": "Claw hammers are in ounces (16oz general, 20oz–24oz framing); club and sledge hammers are in pounds (2.5lb–14lb)."
+          },
+          {
+            "spec": "Shaft material",
+            "explain": "One-piece forged steel (e.g. Estwing) virtually never snaps; fibreglass absorbs shock; hickory wood feels balanced but can break on mis-hits."
+          },
+          {
+            "spec": "Face type (Smooth vs Milled / Soft)",
+            "explain": "Milled waffle faces grip framing nails but scar finished surfaces; nylon/copper faces protect machined steel shafts."
+          }
+        ],
+        "brands": [
+          "Estwing",
+          "Faithfull",
+          "C K Tools",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "Never recommend a hardened steel claw hammer for striking cold chisels or steel punches—claw faces are heat-treated differently and can chip dangerously; sell a ball-pein or club hammer instead.",
+          "Estwing leather-grip and vinyl-grip one-piece forged hammers are flagship repeat sellers; keep 16oz and 20oz curved/straight claw in deep stock.",
+          "Dead-blow or copper/rawhide mallets are a must-sell for fitters working on aluminium, stainless, or painted assemblies."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Ball-pein",
+            "meaning": "An engineer's hammer with a rounded dome on the back of the head used for shaping metal rivets and striking punches."
+          },
+          {
+            "term": "Dead-blow",
+            "meaning": "A hollow-headed hammer partially filled with steel shot so all energy transfers into the hit with zero rebound."
+          }
+        ],
+        "aliases": [
+          "Lump hammer",
+          "Club hammer",
+          "Ball-pein",
+          "Mallet"
+        ],
+        "ecomm_facets": [
+          "Hammer type",
+          "Head weight (oz / lb)",
+          "Shaft material",
+          "Face style",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-pun",
+          "Safety glasses",
+          "Cold chisels"
+        ]
+      },
+      {
+        "id": "han-snt",
+        "category": "han",
+        "code": "S&T",
+        "name": "Security Fastener Tools",
+        "url": "https://www.parkertools.co.uk/class/HAN/S&T/Security-Fasteners",
+        "icon_hint": "bolt",
+        "what_it_is": "Special shaped screwdriver bits and wrenches made solely to fit tamper-resistant screws that ordinary screwdrivers cannot turn. Think of them as the special keys needed to install or remove anti-theft screws on public benches, fencing, and prison or school panels.",
+        "used_for": "Installing and servicing anti-vandal brackets, security fencing, public signage, electrical enclosures, and railway or custodial fittings.",
+        "who_uses_it": "Security installers, fencing contractors, facilities maintenance engineers, shopfitters, and M&E teams.",
+        "types": [
+          {
+            "name": "Pin Torx & Pin Hex bits / keys",
+            "note": "Star-shaped (Torx) or 6-sided (Hex) tips with a hollow centre hole that slides over the tamper pin inside a security screw."
+          },
+          {
+            "name": "2-Hole (Pig Nose / Snake Eyes) & Tri-Wing bits",
+            "note": "Twin-prong or three-bladed specialist driver tips matching architectural security screws."
+          },
+          {
+            "name": "Security bit sets & drivers",
+            "note": "Mixed cases holding 1/4\" hex insert bits plus a driver handle for maintenance engineers encountering unknown tamper screws."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Drive pattern & size",
+            "explain": "Exact match is mandatory—e.g. TX20H (Pin Torx), #6/#8/#10 Snake Eyes, or Tri-Wing sizes."
+          },
+          {
+            "spec": "Shank fitment (1/4\" hex vs L-key)",
+            "explain": "1/4\" hex insert bits fit standard magnetic bit holders and hand drivers; L-keys give leverage without a driver."
+          },
+          {
+            "spec": "One-way vs Two-way compatibility",
+            "explain": "Clutch-head 'one-way' security screws drive in with a flat blade but physically cannot be unscrewed—require screw extractors instead."
+          }
+        ],
+        "brands": [
+          "Hafren Security",
+          "Faithfull",
+          "C K Tools"
+        ],
+        "buyer_tips": [
+          "Watch the category confusion trap: ParkerTools has S&T under Fixings (the screws themselves) AND S&T under Hand Tools (the driver bits/keys). Always verify whether the customer wants the fastener or the driver tool.",
+          "Two-hole (Snake Eyes) and Tri-Wing bits snap easily if used on an impact driver—warn buyers to use hand drivers or torque-controlled drills.",
+          "Whenever a customer buys Hafren Security screws from Fixings, cross-sell the exact matching Hafren driver bit from this group."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Pin Torx (Tamper Torx)",
+            "meaning": "A 6-point star screw head with a solid metal post in the middle that blocks standard Torx bits."
+          },
+          {
+            "term": "Snake Eyes (Pig Nose)",
+            "meaning": "A flat screw head with two small round pin holes requiring a twin-pronged spanner driver bit."
+          }
+        ],
+        "aliases": [
+          "Tamperproof bits",
+          "Anti-vandal driver bits",
+          "Pin Torx keys",
+          "Hafren driver bits"
+        ],
+        "ecomm_facets": [
+          "Head profile (Pin Torx / Pin Hex / 2-Hole)",
+          "Bit size",
+          "Single bit vs Set",
+          "Brand"
+        ],
+        "pairs_with": [
+          "fix-snt",
+          "Magnetic bit holders",
+          "Screwdriver handles"
+        ]
+      },
+      {
+        "id": "han-tnl",
+        "category": "han",
+        "code": "T&L",
+        "name": "Torches, Lamps & Batteries",
+        "url": "https://www.parkertools.co.uk/class/HAN/T&L/Torches%2C-Lamps-%26-Batteries",
+        "icon_hint": "light",
+        "what_it_is": "Portable, rugged work lights and the batteries that power them so tradespeople can see clearly inside dark lofts, trenches, plant rooms, and machinery. Unlike household torches, trade lamps survive drops onto concrete, rain, and oil splashes.",
+        "used_for": "Lighting dark ceiling voids, inspecting welds and pipework, hands-free head lighting on ladders, and replacing batteries in meters or torches.",
+        "who_uses_it": "Electricians, plumbers, mechanics, steel inspectors, facilities engineers, and site workers.",
+        "types": [
+          {
+            "name": "Inspection & pocket torches",
+            "note": "Slim magnetic or pocket-clip LED lights aimed into engine bays, fuse boards, and tight pipe runs."
+          },
+          {
+            "name": "Headlamps & area work lamps",
+            "note": "Elastic strap headlamps (often clips onto hard hats) and folding rechargeable floodlights for hands-free work."
+          },
+          {
+            "name": "Trade batteries (AA, AAA, C, D, 9V, Lithium)",
+            "note": "Bulk boxes of alkaline cells and specialist button/lithium cells for lasers, testers, and torches."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Brightness (Lumens) & runtime",
+            "explain": "Lumens measure total light output (200–1,000+ lm for torches); always check runtime on high vs eco mode."
+          },
+          {
+            "spec": "IP & IK protection ratings",
+            "explain": "IP65/IP67 means dust-tight and rain/waterproof; IK07–IK08 rates drop/impact survival on concrete."
+          },
+          {
+            "spec": "Power source & ATEX rating",
+            "explain": "USB-C rechargeable Li-ion vs disposable cells; ATEX Zone 0/1 certification is legally required in explosive gas or dust atmospheres."
+          }
+        ],
+        "brands": [
+          "C K Tools",
+          "Faithfull",
+          "Silverline",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "Shelf-life & battery shipping trap: disposable alkaline and lithium batteries have expiry dates (rotate stock FIFO) and loose Li-ion packs face strict UK courier/air-freight limits.",
+          "Never substitute a standard LED torch for a utility or petrochemical worker asking for 'intrinsically safe' or ATEX lighting—a spark can cause an explosion.",
+          "Headlamps need silicone-lined straps or helmet clips if worn over construction hard hats."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Lumen",
+            "meaning": "The standard unit measuring how much visible light a torch or lamp actually puts out."
+          },
+          {
+            "term": "ATEX",
+            "meaning": "Safety certification proving an electrical torch will not ignite flammable gas, vapour, or dust in hazardous zones."
+          }
+        ],
+        "aliases": [
+          "Inspection light",
+          "Head torch",
+          "Work lamp",
+          "Bulk batteries"
+        ],
+        "ecomm_facets": [
+          "Light type (Torch / Headlamp / Floodlight)",
+          "Power source (Rechargeable / Battery)",
+          "Brightness (Lumens)",
+          "IP rating",
+          "Brand"
+        ],
+        "pairs_with": [
+          "Hard hats",
+          "Multimeters & testers",
+          "USB charging cables"
+        ]
+      },
+      {
+        "id": "han-pad",
+        "category": "han",
+        "code": "PAD",
+        "name": "Padlocks & Locks",
+        "url": "https://www.parkertools.co.uk/class/HAN/PAD/Padlocks-%26-Locks",
+        "icon_hint": "🔒",
+        "what_it_is": "Portable metal locks with a U-shaped bar or hidden pin that snap through chains, gates, and toolboxes to keep thieves out. From light brass luggage-style locks to massive hardened-steel container locks, size and steel toughness stop bolt croppers and grinders.",
+        "used_for": "Securing shipping containers, site compound gates, tool chests, van doors, plant machinery, and electrical lock-off isolation points.",
+        "who_uses_it": "Site managers, facilities teams, electricians (lock-out/tag-out), hauliers, fabricators, and builders.",
+        "types": [
+          {
+            "name": "Open & closed-shackle security padlocks",
+            "note": "Hardened steel or brass bodies; 'closed-shackle' shields the U-bar inside raised body shoulders so bolt croppers cannot reach it."
+          },
+          {
+            "name": "Discus & container locks",
+            "note": "Round stainless discus locks or heavy shutter/straight-shackle block locks built for shipping container lockboxes."
+          },
+          {
+            "name": "Combination & safety lockout padlocks",
+            "note": "Keyless 4-dial locks for shared site gates, or bright plastic-bodied padlocks for electrical safe-isolation (LOTO)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Security ratings (CEN & Sold Secure)",
+            "explain": "BS EN 12320 (CEN) grades 1–6 (4–6 = high/maximum industrial security); Sold Secure (Bronze, Silver, Gold, Diamond) is tested against real attack tools and required by UK insurers."
+          },
+          {
+            "spec": "Keying option (KD vs KA vs MK)",
+            "explain": "Keyed to Differ (KD = unique key per lock), Keyed Alike (KA = one key opens every lock in the batch), or Master Keyed (MK)."
+          },
+          {
+            "spec": "Shackle diameter & clearance",
+            "explain": "Bar thickness (e.g. 8mm–14mm) must fit through the customer's hasp, chain link, or gate eye."
+          }
+        ],
+        "brands": [
+          "Kasp",
+          "Faithfull",
+          "Silverline"
+        ],
+        "buyer_tips": [
+          "Huge purchasing trap: if a site manager orders 10 padlocks, ask whether they want Keyed to Differ (KD) or Keyed Alike (KA)—shipping 10 KD locks when they wanted one shared key causes instant returns.",
+          "Check shackle diameter against the chain or hasp & staple: a tough 12mm CEN Grade 5 padlock will not physically thread through a standard 8mm chain link.",
+          "For outdoor coastal sites (like Kent ports/yards), steer buyers toward marine-grade stainless steel or weather-shrouded Kasp locks to stop cylinders seizing."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Closed shackle",
+            "meaning": "A padlock body with raised metal shoulders guarding the U-bar so thieves cannot get bolt croppers around it."
+          },
+          {
+            "term": "Keyed Alike (KA)",
+            "meaning": "A batch of padlocks cut to work with the exact same key, saving site staff from carrying huge keyrings."
+          }
+        ],
+        "aliases": [
+          "Container lock",
+          "Discus padlock",
+          "Keyed alike padlock",
+          "LOTO lock"
+        ],
+        "ecomm_facets": [
+          "Lock type",
+          "CEN / Sold Secure grade",
+          "Keying (KD / KA / Combo)",
+          "Body width & shackle size",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-hin",
+          "han-ca3",
+          "Lockout tags"
+        ]
+      },
+      {
+        "id": "han-cal",
+        "category": "han",
+        "code": "CAL",
+        "name": "Calipers & Micrometers",
+        "url": "https://www.parkertools.co.uk/class/HAN/CAL/Calipers-%26-Micrometers",
+        "icon_hint": "measure",
+        "what_it_is": "Precision metal-measuring instruments used when a tape measure is far too clumsy and a fraction of a millimetre matters. Calipers slide like pincers to measure widths and hole depths, while micrometers wind a super-fine screw like a precision clamp to measure down to a hundredth of a millimetre.",
+        "used_for": "Checking machined shaft diameters, plate and tube wall thickness, drill bit sizes, and precision tolerances in engineering workshops.",
+        "who_uses_it": "CNC machinists, toolmakers, quality control inspectors, mechanical fitters, and steel fabricators.",
+        "types": [
+          {
+            "name": "Digital & vernier calipers",
+            "note": "Slide jaws measure outside width, inside bore, depth, and step—usually to 0.01mm (digital) or 0.02mm (vernier scale)."
+          },
+          {
+            "name": "External micrometers",
+            "note": "C-shaped frame with a precision screw spindle (typically 0–25mm, 25–50mm, 50–75mm ranges) for ultra-accurate thickness checks."
+          },
+          {
+            "name": "Internal & depth micrometers",
+            "note": "Specialist micrometers for measuring exact inside cylinder bores or blind pocket depths."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Measuring range & resolution",
+            "explain": "Calipers commonly cover 0–150mm (6\"), 0–200mm, or 0–300mm; micrometers cover 25mm steps at 0.01mm or 0.001mm resolution."
+          },
+          {
+            "spec": "IP coolant resistance",
+            "explain": "Machining coolant destroys unsealed electronics—specify IP67 coolant-proof digital models (like Mitutoyo Absolute) for CNC shops."
+          },
+          {
+            "spec": "Calibration certificate (UKAS vs Manufacturer)",
+            "explain": "Factory inspection slips verify build accuracy, whereas ISO 9001/AS9100 audited firms often demand an accredited UKAS (ISO/IEC 17025) calibration certificate."
+          }
+        ],
+        "brands": [
+          "Mitutoyo",
+          "Starrett",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "UKAS Calibration Trap: Adding a UKAS certificate to a Mitutoyo caliper or micrometer costs extra and adds 3–7 days lab lead time—confirm before promising next-day dispatch!",
+          "Micrometers cover small 25mm windows (e.g. 25–50mm); unlike a caliper, a 25–50mm micrometer cannot measure anything under 25mm without a separate 0–25mm tool.",
+          "Include spare SR44 silver-oxide coin cells as a cross-sell—cheap alkaline LR44 batteries leak and ruin expensive Mitutoyo calipers."
+        ],
+        "glossary_terms": [
+          {
+            "term": "UKAS calibration",
+            "meaning": "An official UK laboratory certificate proving a measuring tool's exact accuracy against national standards for quality audits."
+          },
+          {
+            "term": "Vernier scale",
+            "meaning": "A clever secondary sliding scale etched on non-digital calipers letting you read fractions of a millimetre without batteries."
+          }
+        ],
+        "aliases": [
+          "Vernier",
+          "Digital caliper",
+          "Micrometer",
+          "Clock caliper"
+        ],
+        "ecomm_facets": [
+          "Instrument type",
+          "Measuring range (mm)",
+          "Display (Digital / Vernier / Dial)",
+          "IP rating / Coolant proof",
+          "Brand"
+        ],
+        "pairs_with": [
+          "SR44 batteries",
+          "han-sqb",
+          "han-gau"
+        ]
+      },
+      {
+        "id": "han-lev",
+        "category": "han",
+        "code": "LEV",
+        "name": "Levels",
+        "url": "https://www.parkertools.co.uk/class/HAN/LEV/Levels",
+        "icon_hint": "measure",
+        "what_it_is": "Straight metal bars housing tiny liquid tubes with an air bubble inside that tells you when a surface is perfectly flat or upright. Just like balancing a marble on a shelf, when the bubble sits dead centre between the two lines, your beam, wall, or pipe is dead level.",
+        "used_for": "Levelling steel beams and RSJs, plumbing upright posts, hanging doors, laying bricks, and aligning pipework or cable trays.",
+        "who_uses_it": "Builders, bricklayers, steel erectors, joiners, plumbers, and electricians.",
+        "types": [
+          {
+            "name": "Box-section & ribbed spirit levels",
+            "note": "Tough extruded aluminium beams (600mm–2000mm) built for daily site knocks—Stabila locked-vial levels hold calibration even after drops."
+          },
+          {
+            "name": "Boat / torpedo & magnetic levels",
+            "note": "Compact 200mm–250mm tapered levels with rare-earth magnets on the base that stick hands-free onto steel beams and scaffold poles."
+          },
+          {
+            "name": "Digital & scaffolders' levels",
+            "note": "Read exact angles/slopes in degrees or % (for drainage falls), or heavy-duty magnetic pocket levels with V-grooves for round tube."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Length (mm / ft)",
+            "explain": "250mm boat levels fit tool belts; 600mm–1200mm (2ft–4ft) for general doors/units; 1800mm–2000mm (6ft) for structural steel and walls."
+          },
+          {
+            "spec": "Vial accuracy (e.g. 0.5 mm/m)",
+            "explain": "How small the allowed error is over one metre; 0.5 mm/m (0.029°) in normal position is trade standard for Stabila."
+          },
+          {
+            "spec": "Magnetic base & V-groove",
+            "explain": "Essential for steel fabricators, scaffolders, and M&E installers working hands-free on steelwork or pipe."
+          }
+        ],
+        "brands": [
+          "Stabila",
+          "Stanley",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Shipping damage & length trap: 1800mm (6ft) and 2000mm levels often trigger long-length courier surcharges and bend easily if packed without rigid cardboard tubes.",
+          "Stabila is the gold-standard trade brand because their acrylic vials are epoxy-locked into the frame—cheap levels knock out of true if dropped once.",
+          "Always ask steel fabricators and electricians if they want rare-earth magnetic versions; standard non-magnetic box levels are frustrating on steel columns."
+        ],
+        "glossary_terms": [
+          {
+            "term": "Plumb",
+            "meaning": "Perfectly vertical (straight up and down at 90° to the ground), checked using the upright end vial on a level."
+          },
+          {
+            "term": "Torpedo / Boat level",
+            "meaning": "A short, pointed-end spirit level designed to fit inside tool pouches, tight pipe spaces, and steel frames."
+          }
+        ],
+        "aliases": [
+          "Spirit level",
+          "Boat level",
+          "Torpedo level",
+          "Stabila level"
+        ],
+        "ecomm_facets": [
+          "Length (mm)",
+          "Level type",
+          "Magnetic (Yes/No)",
+          "Accuracy (mm/m)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-ta3",
+          "han-ran",
+          "Level carry bags"
+        ]
+      },
+      {
+        "id": "han-pli",
+        "category": "han",
+        "code": "PLI",
+        "name": "Pliers & Cutters",
+        "url": "https://www.parkertools.co.uk/class/HAN/PLI/Pliers-%26-Cutters",
+        "icon_hint": "cut",
+        "what_it_is": "Pivoting metal jaws with two handles that multiply your hand grip so you can pinch, bend, pull, or snip wire, pins, and pipes. They work just like heavy-duty metal tweezers or scissors built to tackle tough copper cable, spring clips, and steel wire.",
+        "used_for": "Cutting electrical cables, twisting tie wire, gripping nuts or pipes, pulling split pins, and fitting circlips.",
+        "who_uses_it": "Electricians, M&E installers, steel fixers, mechanics, fabricators, and maintenance engineers.",
+        "types": [
+          {
+            "name": "Combination & long-nose pliers",
+            "note": "Combination pliers grip flat/round work and snip wire; snipe/long-nose pliers reach deep inside control panels and tight housings."
+          },
+          {
+            "name": "Side (diagonal) & cable cutters",
+            "note": "Angled jaws for flush-trimming copper wire, cable ties, or hard steel piano wire (check jaw hardness rating)."
+          },
+          {
+            "name": "Water pump (slip-joint), locking & circlip pliers",
+            "note": "Adjustable multi-position jaws for round pipes/glands, locking Mole grips that clamp shut hands-free, and fine-tipped pliers for retaining rings."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Electrical safety (VDE 1000V / BS EN 60900)",
+            "explain": "Insulated handles individually tested at 10,000V and certified safe for up to 1,000V AC live electrical work—look for the double-triangle mark and hand slip guards."
+          },
+          {
+            "spec": "Wire cutting capacity",
+            "explain": "Soft copper cable cutters go blunt and notch instantly if used on hard steel wire or screws—match the jaw spec to the wire type."
+          },
+          {
+            "spec": "Length (mm / inch)",
+            "explain": "160mm–180mm fits pockets for electronics/electrical; 200mm–250mm gives extra leverage for heavy cable and pump pliers."
+          }
+        ],
+        "brands": [
+          "C K Tools",
+          "Stanley",
+          "Faithfull",
+          "Record"
+        ],
+        "buyer_tips": [
+          "Never mix up standard cushioned-grip pliers with certified VDE 1000V (BS EN 60900) pliers—a dipped plastic handle is NOT electrically rated and puts electricians at fatal risk.",
+          "Explain dual-layer VDE handles (e.g. red outer / yellow inner): if the red skin wears through to show yellow, the tool must be scrapped immediately.",
+          "Check circlip plier orientation before ordering: internal circlip pliers squeeze together to close a ring, while external ones open outward."
+        ],
+        "glossary_terms": [
+          {
+            "term": "VDE 1000V (BS EN 60900)",
+            "meaning": "Safety certification proving insulated tools have been individually factory-tested to protect electricians up to 1,000 volts."
+          },
+          {
+            "term": "Mole grips (Locking pliers)",
+            "meaning": "Adjustable pliers with an over-centre lever that locks the jaws tightly onto a bolt or plate like a portable vice."
+          }
+        ],
+        "aliases": [
+          "Snips (side cutters)",
+          "Mole grips",
+          "VDE pliers",
+          "Water pump pliers"
+        ],
+        "ecomm_facets": [
+          "Plier / Cutter type",
+          "VDE 1000V insulated (Yes/No)",
+          "Length (mm)",
+          "Cutting capacity",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-sc1",
+          "Voltage testers",
+          "Cable ties & crimps"
+        ]
+      }
+    ]
+  }
+]

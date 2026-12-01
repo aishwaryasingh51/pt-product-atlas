@@ -1,0 +1,2014 @@
+[
+  {
+    "id": "abr",
+    "code": "ABR",
+    "name": "Abrasives",
+    "url": "https://www.parkertools.co.uk/group/ABR/Abrasives",
+    "summary": "Abrasives are the everyday wear-and-tear discs, belts, brushes, and blades used to cut, smooth, strip rust, and finish metal, stone, and wood. At ParkerTools (part of ParkerSteel Group), this is a high-repeat-order range where fabrication shops and builders buy in trade boxes rather than single pieces.",
+    "product_count": null,
+    "brands": [
+      "Abracs",
+      "Dronco Discs",
+      "Garryson",
+      "Premier Diamond Products",
+      "Bosch",
+      "Makita",
+      "Milwaukee",
+      "Parker Tools Pro"
+    ],
+    "subcategories": [
+      {
+        "id": "abr-cu2",
+        "code": "CU2",
+        "category": "abr",
+        "name": "Cutting Discs",
+        "url": "https://www.parkertools.co.uk/class/ABR/CU2/Cutting-Discs",
+        "product_count": null,
+        "aliases": [
+          "slitting discs",
+          "1mm cutting discs",
+          "zip discs",
+          "angle grinder cut-off wheels",
+          "chop saw blades"
+        ],
+        "what_it_is": "Thin, tough gritty wheels spun at high speed on handheld angle grinders or workshop saws to slice cleanly through metal or stone. Unlike a toothed wood saw, they gradually wear away as they grind a narrow slot straight through the material.",
+        "used_for": "Slicing steel box section, angle iron, rebar (reinforcing bar), sheet metal, bolts, and threaded rod to length on-site or in the fabrication shop.",
+        "who_uses_it": "Steel fabricators, welders, steel erectors, M&E (mechanical and electrical) installers, and general builders.",
+        "types": [
+          {
+            "name": "Ultra-Thin Inox Slitting Discs (0.8mm - 1.6mm)",
+            "note": "Paper-thin discs for fast, burr-free cuts in sheet metal and stainless steel (Inox = stainless steel, free of iron/sulphur contaminants)."
+          },
+          {
+            "name": "Standard Metal Cutting Discs (2.5mm - 3.2mm)",
+            "note": "Thicker, longer-lasting discs for heavy structural steel bar, plate, and pipe where cutting speed matters less than wheel life."
+          },
+          {
+            "name": "Chop Saw / Cut-Off Machine Wheels (300mm - 355mm)",
+            "note": "Large stationary-machine discs used in workshop metal chop saws (abrasive cut-off saws) and petrol disc cutters on-site."
+          },
+          {
+            "name": "Depressed Centre (Type 27) vs Flat (Type 41) Discs",
+            "note": "Flat (Type 41) gives maximum cutting depth; depressed centre (Type 27, stepped hub) gives extra clearance near clamps or edges."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Diameter & Bore Size (mm)",
+            "explain": "Disc width and centre mounting hole: common UK grinder sizes are 115mm (4.5 inch) and 125mm (5 inch) with a 22.23mm bore, or 230mm (9 inch); chop saws typically use 300mm or 355mm with a 25.4mm bore."
+          },
+          {
+            "spec": "Thickness (mm)",
+            "explain": "From 0.8mm/1.0mm (fast thin-section slitting) up to 3.2mm (heavy steel). Thinner discs waste less material and overheat stainless steel less."
+          },
+          {
+            "spec": "Target Material (Steel vs Inox vs Stone)",
+            "explain": "Inox discs are formulated without iron, sulphur, or chlorine so they do not rust-contaminate stainless steel welds; stone discs use Silicon Carbide grain instead of Aluminium Oxide."
+          },
+          {
+            "spec": "Max RPM & EN 12413 Safety Standard",
+            "explain": "RPM (Revolutions Per Minute) rating must meet or exceed the grinder speed, and EN 12413 is the mandatory European/UK safety standard for bonded abrasive wheels."
+          }
+        ],
+        "brands": [
+          "Abracs",
+          "Dronco Discs",
+          "Bosch",
+          "Makita",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "EN 12413 shelf-life trap: Resin-bonded cutting discs absorb atmospheric moisture and expire 3 years from manufacture (stamped MM/YYYY on the metal centre ring). Never accept short-dated warehouse stock or sell expired discs — they can shatter at 13,000 RPM.",
+          "Inox contamination trap: Never let a customer buy standard mild-steel discs for stainless steel jobs; trace iron embeds in the cut edge and causes unsightly rust stains later.",
+          "Sell in trade tins/boxes (10, 25, or 50 packs) rather than singles — single-disc picks kill warehouse margin and tradespeople expect box breaks.",
+          "Match bore sizes carefully on large discs: 300mm petrol Stihl-type saws can have a 20mm bore while workshop chop saws take 25.4mm (reducer rings are often needed)."
+        ],
+        "ecomm_facets": [
+          "Disc Diameter (115mm / 125mm / 230mm / 300mm / 355mm)",
+          "Thickness (1.0mm / 1.2mm / 1.6mm / 3.0mm)",
+          "Material Compatibility (Mild Steel / Inox Stainless / Multi-Material / Stone)",
+          "Bore Size (22.23mm / 25.4mm / 20mm)",
+          "Pack Quantity (Single / Pack of 10 / Tin of 25 / Box of 50)"
+        ],
+        "pairs_with": [
+          "abr-gri",
+          "abr-wir",
+          "pow-grd",
+          "saf-eye",
+          "saf-rep"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Inox",
+            "meaning": "European trade shorthand for stainless steel; Inox-rated discs contain <0.1% iron, sulphur, and chlorine so they do not contaminate stainless surfaces."
+          },
+          {
+            "term": "EN 12413",
+            "meaning": "The UK/European safety standard governing bonded abrasive wheels, specifying speed ratings, strength tests, and the mandatory 3-year resin-bond expiry stamp."
+          },
+          {
+            "term": "Arbor / Bore",
+            "meaning": "The central mounting hole of a disc (22.23mm is the universal standard for 115mm, 125mm, and 230mm angle grinders)."
+          }
+        ],
+        "icon_hint": "cutting-disc"
+      },
+      {
+        "id": "abr-san",
+        "code": "SAN",
+        "category": "abr",
+        "name": "Sanding",
+        "url": "https://www.parkertools.co.uk/class/ABR/SAN/Sanding",
+        "product_count": null,
+        "aliases": [
+          "flap discs",
+          "sandpaper",
+          "sanding belts",
+          "fibre discs",
+          "velcro orbital discs"
+        ],
+        "what_it_is": "Sandpaper sheets, cloth belts, velcro sander pads, and overlapping grinder flap discs where rough grit is glued onto a backing to smooth surfaces down. Think of them as heavy-duty nail files for removing weld lumps, old paint, and rough edges.",
+        "used_for": "Blending weld seams flush, stripping old paint or mill scale (flaky dark oxide crust on hot-rolled steel), keying metal before priming, and sanding timber or filler.",
+        "who_uses_it": "Metal fabricators, stainless steel polishers, decorators, joiners, and automotive/plant maintenance workshops.",
+        "types": [
+          {
+            "name": "Flap Discs (Zirconium / Ceramic / Aluminium Oxide)",
+            "note": "Overlapping abrasive flaps mounted on a fibreglass backing for angle grinders; used heavily in metalwork to grind and finish welds in one step."
+          },
+          {
+            "name": "Hook-and-Loop (Velcro) Orbital Discs",
+            "note": "Perforated round discs with dust-extraction holes (e.g. 8-hole or multi-hole) for random orbital sanders."
+          },
+          {
+            "name": "Sanding Belts & Rolls",
+            "note": "Continuous cloth belts for belt sanders/linishers (machines that smooth metal edges) and tear-off shop rolls for hand sanding."
+          },
+          {
+            "name": "Fibre Sanding Discs",
+            "note": "Heavy vulcanised-fibre discs that require a rubber backing pad and locking nut on an angle grinder for aggressive stock removal."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Grit Size (P-Grade, e.g. P40 to P400)",
+            "explain": "Lower numbers = coarse and fast material removal (P40/P60 for weld blending); higher numbers = fine polishing (P120/P240/P400 for satin finish)."
+          },
+          {
+            "spec": "Grain Type (Aluminium Oxide vs Zirconia vs Ceramic)",
+            "explain": "Aluminium Oxide is economical for wood and mild steel; Zirconia (blue) lasts 3-5x longer on steel/stainless; Ceramic cuts coolest and fastest on hard alloys."
+          },
+          {
+            "spec": "Shape (T27 Flat vs T29 Conical Flap Disc)",
+            "explain": "T27 (flat) is best for smooth finishing on flat plates; T29 (angled/conical) puts more abrasive on the work at a 15-degree angle for aggressive weld removal."
+          },
+          {
+            "spec": "Backing & Hole Pattern",
+            "explain": "Velcro discs must match the sander's dust-hole layout (e.g. 125mm 8-hole vs 150mm multi-hole) or dust extraction clogs immediately."
+          }
+        ],
+        "brands": [
+          "Abracs",
+          "Dronco Discs",
+          "Bosch",
+          "Makita",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Fibre disc hidden requirement: Fibre sanding discs CANNOT be fitted straight onto a grinder — always verify we stock and cross-sell the M14 rubber backing pad + lock nut.",
+          "Priced per disc vs pack of 10: Fabricators burn through P40 and P60 Zirconia flap discs daily; keep high-volume box pricing competitive on 115mm and 125mm P40/P60/P80.",
+          "Hole-pattern returns trap: Random-orbital sanding discs (125mm / 150mm) vary by brand in dust-hole layout; stocking universal multi-hole mesh/paper cuts SKU bloat and returns.",
+          "Avoid moisture exposure in warehouse storage: dampness curls paper-backed sheets and weakens resin/glue joints on sanding belts."
+        ],
+        "ecomm_facets": [
+          "Product Format (Flap Disc / Orbital Disc / Belt / Sheet / Roll / Fibre Disc)",
+          "Grit Grade (P40 / P60 / P80 / P120 / P240)",
+          "Abrasive Grain (Zirconium / Aluminium Oxide / Ceramic / Silicon Carbide)",
+          "Size / Diameter (115mm / 125mm / 150mm / Belt Dimensions)",
+          "Profile (T27 Flat / T29 Conical)"
+        ],
+        "pairs_with": [
+          "abr-gri",
+          "pta-aga",
+          "pta-saa",
+          "coa-coa",
+          "saf-rep"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Zirconia (Zirconium Alumina)",
+            "meaning": "Self-sharpening blue abrasive grain that fractures under pressure to expose fresh sharp edges — ideal for tough steel and stainless weld grinding."
+          },
+          {
+            "term": "T27 vs T29 Flap Disc",
+            "meaning": "T27 has a flat face for smooth blending; T29 has a slightly conical angled face for aggressive stock removal at 15-25 degrees."
+          },
+          {
+            "term": "Mill Scale",
+            "meaning": "The hard, dark blue-grey oxide crust formed on hot-rolled structural steel that must be sanded or ground off before welding or painting."
+          }
+        ],
+        "icon_hint": "sandpaper-flap-disc"
+      },
+      {
+        "id": "abr-gri",
+        "code": "GRI",
+        "category": "abr",
+        "name": "Grinding Discs, Wheels & Stones",
+        "url": "https://www.parkertools.co.uk/class/ABR/GRI/Grinding-Discs%2CWheels-%26-Stones",
+        "product_count": null,
+        "aliases": [
+          "grinding wheels",
+          "DPC grinding discs",
+          "bench grinder stones",
+          "weld grinding discs",
+          "mounted points"
+        ],
+        "what_it_is": "Thick, solid abrasive discs and stone wheels built to take heavy sideways pressure so tradespeople can shave down lumps of metal rather than cut through them. They work like an electric file or sharpening stone for flattening welds and putting an edge back on blunt tools.",
+        "used_for": "Preparing bevelled weld edges, grinding down heavy structural steel welds, removing burrs, and sharpening drill bits, chisels, and lathe tools on a bench grinder.",
+        "who_uses_it": "Structural steel fabricators, coded welders (certified high-strength welders), blacksmiths, toolmakers, and plant fitters.",
+        "types": [
+          {
+            "name": "Depressed Centre (DPC) Grinding Discs (6mm - 7mm)",
+            "note": "Thick Type 27 discs for angle grinders; built to push hard against metal without flexing or snapping."
+          },
+          {
+            "name": "Bench Grinder Vitrified Wheels",
+            "note": "Solid ceramic-bonded stones (grey Aluminium Oxide for steel, green Silicon Carbide for carbide tooling) mounted on twin-wheel workshop bench grinders."
+          },
+          {
+            "name": "Mounted Grinding Points & Flap Wheels",
+            "note": "Small cylindrical or cone-shaped stones on 6mm steel shanks for die grinders (handheld high-speed rotary tools) to clean inside pipe bores."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Disc Thickness (6mm - 7mm for Grinders, 13mm - 25mm+ for Bench Wheels)",
+            "explain": "Grinding discs must be thick enough for side-loading; a thin cutting disc must NEVER be used on its side to grind."
+          },
+          {
+            "spec": "Wheel Grade & Grit (e.g. A24R, 36G, 60G)",
+            "explain": "Bench wheels list grain type (A = Aluminium Oxide, C = Silicon Carbide), grit number (36 coarse, 60 medium, 80 fine), and bond hardness."
+          },
+          {
+            "spec": "Bore & Bushings (Bench Wheels)",
+            "explain": "Bench grinder wheels often have a 31.75mm (1-1/4 inch) bore supplied with plastic reducing bushes to fit 12.7mm, 16mm, 20mm, or 25.4mm spindles."
+          },
+          {
+            "spec": "Max RPM & EN 12413 Certification",
+            "explain": "Resin-bonded discs carry a 3-year EN 12413 expiry; vitrified bench stones do not expire with age like resin, but must be ring-tested (tapped gently for a clear ring, not a dull thud) before mounting."
+          }
+        ],
+        "brands": [
+          "Abracs",
+          "Dronco Discs",
+          "Garryson",
+          "Bosch",
+          "Makita"
+        ],
+        "buyer_tips": [
+          "Bench wheel sizing confusion: Always display wheel Diameter x Width x Bore AND list which plastic reducing bushes are included in the box — this is the #1 reason for bench stone returns.",
+          "Resin vs Vitrified shelf-life: Thick DPC angle-grinder grinding discs have the same 3-year EN 12413 expiry date as cutting discs; vitrified bench wheels do not expire unless dropped/cracked.",
+          "Cross-sell wheel dressers: Customers buying bench grinder stones frequently need a diamond or star-wheel dresser to true up glazed or grooved stones.",
+          "Clear safety messaging on e-commerce listings: explicitly label grinding discs (6mm+) vs cutting discs (1-3mm) so novice buyers do not side-grind with a cutting disc."
+        ],
+        "ecomm_facets": [
+          "Wheel Type (DPC Grinding Disc / Bench Grinder Wheel / Mounted Point)",
+          "Diameter (115mm / 125mm / 150mm / 200mm / 230mm)",
+          "Thickness (6mm / 6.4mm / 20mm / 25mm)",
+          "Material Application (Mild Steel / Stainless Inox / Carbide & Stone)",
+          "Bore Size (22.23mm / 31.75mm with Bushes / 6mm Shank)"
+        ],
+        "pairs_with": [
+          "abr-cu2",
+          "abr-san",
+          "pta-bur",
+          "saf-eye",
+          "saf-her"
+        ],
+        "glossary_terms": [
+          {
+            "term": "DPC (Depressed Centre)",
+            "meaning": "A disc with a recessed central hub so the mounting flange nut sits flush below the grinding face, allowing flat-angle grinding without the nut gouging the metal."
+          },
+          {
+            "term": "Vitrified Bond",
+            "meaning": "A rigid, glass-like ceramic bond fired in a kiln (used on bench grinder wheels) that holds sharp form well but can crack if dropped."
+          },
+          {
+            "term": "Ring Test",
+            "meaning": "A mandatory safety check before fitting a bench grinder wheel: tap lightly with a non-metallic handle — a clear musical ring means intact, a dull thud means an invisible crack."
+          }
+        ],
+        "icon_hint": "grinding-wheel"
+      },
+      {
+        "id": "abr-wir",
+        "code": "WIR",
+        "category": "abr",
+        "name": "Wire Brushes",
+        "url": "https://www.parkertools.co.uk/class/ABR/WIR/Wire-Brushes",
+        "product_count": null,
+        "aliases": [
+          "knotted wire wheels",
+          "cup brushes",
+          "twist knot brushes",
+          "steel scratch brushes",
+          "weld cleaning brushes"
+        ],
+        "what_it_is": "Hand brushes and spinning metal-bristle wheels that attach to drills or grinders to scrub off rust, flaking paint, and crusty weld residue. Think of them as industrial-strength wire scouring pads that clean dirty metal without chewing away the solid steel underneath.",
+        "used_for": "Cleaning weld slag and heat tint between weld passes, stripping heavy rust off structural beams, deburring cut edges, and prepping steel for primer.",
+        "who_uses_it": "Welders, steel fabricators, pipeline fitters, ship/marine repairers, and site maintenance engineers.",
+        "types": [
+          {
+            "name": "Twist-Knot (Twisted) Cup & Bevel/Wheel Brushes",
+            "note": "Wire bundles tightly twisted like rope; aggressive impact action for removing heavy weld slag, scale, and thick rust on angle grinders."
+          },
+          {
+            "name": "Crimped Wire Cup & Wheel Brushes",
+            "note": "Wavy, untwisted flexible bristles; gentler action for light rust, paint stripping, and blending irregular surfaces without gouging."
+          },
+          {
+            "name": "Spindle-Mounted (6mm Shank) End & Wheel Brushes",
+            "note": "Small rotary brushes chucked into cordless drills or die grinders for tight corners, pipe interiors, and bolt holes."
+          },
+          {
+            "name": "Hand Wire Scratch Brushes",
+            "note": "Wooden or plastic-handled manual brushes (3-row, 4-row, or curved welding brushes) for quick bench clean-ups."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Wire Material (Carbon Steel vs Brassed Steel vs Stainless Steel)",
+            "explain": "Standard carbon steel is cheapest for mild steel; Stainless Steel (304/316) MUST be used on stainless steel or aluminium to prevent rust staining; Brass wire is softer/non-sparking."
+          },
+          {
+            "spec": "Mount / Thread Type (M14 Female vs 6mm Shank vs 22.23mm Bore)",
+            "explain": "UK angle grinders almost universally have an M14 spindle thread for cup brushes, whereas drills/die grinders take a 6mm round shank."
+          },
+          {
+            "spec": "Wire Configuration & Gauge (Twist-Knot vs Crimped, e.g. 0.30mm - 0.50mm)",
+            "explain": "Thicker 0.50mm twist-knot wire hits harder and lasts longer on heavy welds; thinner 0.30mm crimped wire flexes smoothly over contours."
+          },
+          {
+            "spec": "Max RPM Rating",
+            "explain": "A 115mm/125mm grinder spins up to 11,000-12,500 RPM, whereas a bench grinder runs around 3,000 RPM and a drill under 3,000 RPM — fitting a low-RPM brush on an angle grinder flings wires out dangerously."
+          }
+        ],
+        "brands": [
+          "Abracs",
+          "Dronco Discs",
+          "Faithfull",
+          "Bosch",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Critical stainless steel rule: Never use a plain steel or brass-coated steel wire brush on stainless steel — microscopic steel particles embed and rust on site. Always stock and signpost Stainless Steel (Inox) brushes separately.",
+          "Thread & RPM compatibility trap: UK angle grinders use M14 x 2.0 thread (US imports use 5/8-11 UNC — avoid accidentally buying US-thread stock). Also verify cup diameter (e.g. 75mm vs 100mm) fits inside standard 115mm/125mm grinder guards.",
+          "High PPE attach opportunity: Wire brushes throw tiny high-speed wire needles — pair every listing with full-face visors or impact-rated safety goggles (EN 166B) and leather welding gauntlets.",
+          "Watch out for 'brassed steel' confusion: brass-coated steel wire is still steel underneath and will rust-contaminate stainless steel; true solid brass wire is much softer and non-sparking."
+        ],
+        "ecomm_facets": [
+          "Brush Style (Twist-Knot Cup / Crimped Cup / Bevel Wheel / Flat Wheel / Shank Brush / Hand Brush)",
+          "Wire Material (Carbon Steel / Stainless Steel Inox / Brass)",
+          "Fitting / Thread (M14 x 2.0 / 6mm Shank / Bench Grinder Bore / Hand)",
+          "Diameter (65mm / 75mm / 100mm / 115mm / 150mm)",
+          "Wire Type (Twist-Knot / Crimped)"
+        ],
+        "pairs_with": [
+          "abr-gri",
+          "wel-arc",
+          "wel-mig",
+          "saf-eye",
+          "saf-glo"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Twist-Knot Wire",
+            "meaning": "Strands of wire twisted tightly together into stiff cables so they hit hard like tiny hammers to knock off welding slag and heavy scale."
+          },
+          {
+            "term": "M14 Thread",
+            "meaning": "The standard 14mm metric spindle thread on almost all UK 115mm, 125mm, and 230mm angle grinders; cup brushes screw straight onto it without a nut."
+          },
+          {
+            "term": "Slag",
+            "meaning": "The glassy crust left over on top of a weld bead (especially from stick/Arc welding) that must be chipped and wire-brushed away before painting or adding a second weld pass."
+          }
+        ],
+        "icon_hint": "wire-brush"
+      },
+      {
+        "id": "abr-dia",
+        "code": "DIA",
+        "category": "abr",
+        "name": "Diamond Cutting & Grinding",
+        "url": "https://www.parkertools.co.uk/class/ABR/DIA/Diamond-Cutting-%26-Grinding",
+        "product_count": null,
+        "aliases": [
+          "diamond blades",
+          "masonry cutting discs",
+          "tarmac & concrete blades",
+          "diamond cup wheels",
+          "tile blades"
+        ],
+        "what_it_is": "Tough steel discs and grinding cups with tiny industrial diamonds baked into the rim so they can slice or flatten concrete, brick, stone, and tiles. Unlike regular gritty discs, diamond blades keep their full width as they work and do not go out of date on the shelf.",
+        "used_for": "Cutting concrete slabs, kerbs, bricks, paving blocks, asphalt, granite, porcelain tiles, and ductile iron pipe, plus grinding down high concrete edges.",
+        "who_uses_it": "Groundworkers, civil engineers, builders, roofers, tilers, and utility/roadworks contractors.",
+        "types": [
+          {
+            "name": "Segmented Diamond Blades",
+            "note": "Slotted rim segments that cool quickly and clear dust fast; best for fast, rough dry cutting of concrete, brick, and blockwork."
+          },
+          {
+            "name": "Turbo Rim Diamond Blades",
+            "note": "Serrated continuous rim for smoother, faster cuts in stone, granite, roof tiles, and cured concrete with less chipping."
+          },
+          {
+            "name": "Continuous Rim (Tile / Porcelain) Blades",
+            "note": "Smooth uninterrupted diamond edge for clean, chip-free cuts in ceramic, porcelain, and marble tiles (often wet-cut)."
+          },
+          {
+            "name": "Diamond Grinding Cup Wheels",
+            "note": "Heavy steel cup discs with brazed diamond blocks for angle grinders to flatten concrete floors, remove screed ridges, or strip epoxy coatings."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Blade Diameter & Bore (mm)",
+            "explain": "115mm/125mm/230mm angle grinders take 22.23mm bore; 300mm/350mm petrol cut-off saws (Stihl/Husqvarna) usually take 20mm or 25.4mm bore (check reducing rings)."
+          },
+          {
+            "spec": "Bond Hardness vs Material Hardness",
+            "explain": "Counter-intuitive rule: HARD materials (flint concrete, granite) need a SOFT metal bond so worn diamonds shed quickly to expose fresh ones; SOFT abrasive materials (asphalt, green concrete) need a HARD bond so the blade does not wear away instantly."
+          },
+          {
+            "spec": "Segment Height (mm)",
+            "explain": "Thickness of the diamond-impregnated rim (e.g. 7mm budget vs 10mm-15mm pro); taller segments give dramatically lower cost-per-cut."
+          },
+          {
+            "spec": "EN 13236 Safety Standard",
+            "explain": "The European/UK safety standard specifically for superabrasive (diamond) products, verifying laser-welded segment strength and maximum RPM."
+          }
+        ],
+        "brands": [
+          "Premier Diamond Products",
+          "Abracs",
+          "Dronco Discs",
+          "Bosch",
+          "Makita"
+        ],
+        "buyer_tips": [
+          "300mm / 350mm bore-size trap: Stihl TS410/TS420 petrol saws take a 20mm bore, whereas Husqvarna/partner saws often take 25.4mm (1 inch). Always stock multi-bore blades with brass reducer bushes or confirm bore size upfront.",
+          "Hard-vs-soft bond returns: If a customer complains a blade 'glazed over and stopped cutting' on hard concrete, they bought a hard-bond asphalt/general blade; if it 'wore out in 10 minutes' on tarmac, they used a concrete blade.",
+          "Stock 'All-In-One' universal blades (like Premier Diamond multi-material laser-welded blades) for builders who switch between concrete, brick, steel lintels, and rebar on-site.",
+          "Silica dust legal hook: Cutting concrete/masonry produces Respirable Crystalline Silica (RCS); pair every diamond blade listing with FFP3 masks/respirators and dust shrouds."
+        ],
+        "ecomm_facets": [
+          "Blade Diameter (115mm / 125mm / 230mm / 300mm / 350mm)",
+          "Bore Size (22.23mm / 20mm / 25.4mm)",
+          "Target Material (Concrete / Asphalt / Porcelain Tile / Multi-Material)",
+          "Rim Type (Segmented / Turbo / Continuous / Grinding Cup)",
+          "Cutting Mode (Wet & Dry / Wet Only)"
+        ],
+        "pairs_with": [
+          "pta-di1",
+          "pta-drc",
+          "saf-rep",
+          "saf-eye",
+          "saf-her"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Laser-Welded Segments",
+            "meaning": "Diamond tips fused to the steel core by laser rather than silver solder; essential for heavy dry cutting because heat will not melt the joint and fling a segment."
+          },
+          {
+            "term": "EN 13236",
+            "meaning": "The UK/European safety standard for diamond and superabrasive cutting/grinding wheels (distinct from EN 12413 for resin discs)."
+          },
+          {
+            "term": "Undercut Protection",
+            "meaning": "Deep drop-segments on asphalt/tarmac blades that stop abrasive sand from wearing away the steel core directly beneath the diamond tip."
+          }
+        ],
+        "icon_hint": "diamond-blade"
+      }
+    ]
+  },
+  {
+    "id": "qra",
+    "code": "QRA",
+    "name": "Balustrade & Balcony",
+    "url": "https://www.parkertools.co.uk/group/QRA/Balustrade-%26-Balcony",
+    "summary": "Modern modular glass-and-metal railings, handrails, and frameless balcony parts designed to bolt or glue together cleanly on-site without welding. At ParkerTools, the range is split simply by where the railing goes — budget indoor zinc or standard indoor stainless steel, weatherproof coastal stainless steel for outdoors, and heavy aluminium floor channels for frameless glass.",
+    "product_count": null,
+    "brands": [
+      "Q-Railing"
+    ],
+    "subcategories": [
+      {
+        "id": "qra-alu",
+        "code": "ALU",
+        "category": "qra",
+        "name": "Aluminium Balustrade Profiles",
+        "url": "https://www.parkertools.co.uk/class/QRA/ALU/Aluminium-Profile-Balustrade",
+        "product_count": null,
+        "aliases": [
+          "glass channel",
+          "balustrade base shoe",
+          "frameless glass profile",
+          "Easy Glass shoe",
+          "U-channel balustrade"
+        ],
+        "what_it_is": "Heavy-duty U-shaped aluminium floor channels that bolt along a balcony edge or staircase so thick glass panels can slot straight inside without needing any upright metal posts. Think of them like a rigid metal picture-frame track gripping the bottom of a glass wall.",
+        "used_for": "Creating seamless, unobstructed frameless glass balustrades on balconies, roof terraces, staircases, and commercial mezzanine floors.",
+        "who_uses_it": "Architectural metalwork fabricators, glazing contractors, staircase specialists, and high-end commercial/residential builders.",
+        "types": [
+          {
+            "name": "Top-Mount Base Shoes (e.g. Easy Glass Prime / Smart / Slim)",
+            "note": "Bolted flat down onto the top surface of a concrete slab or steel beam; simplest to install when deck width allows."
+          },
+          {
+            "name": "Fascia / Side-Mount Base Shoes (e.g. Easy Glass Pro / Smart F-Mount)",
+            "note": "Bolted onto the vertical front face of a balcony slab to maximise usable floor space on narrow terraces."
+          },
+          {
+            "name": "Y-Shaped / Recessed Floor Profiles",
+            "note": "Designed to be cast into or hidden beneath screed, decking, or paving so the glass appears to grow straight out of the floor."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Line Load Rating (kN/m)",
+            "explain": "How much horizontal push force the railing resists per metre: UK domestic dwellings typically need 0.74 kN/m (BS 6180), commercial offices 1.5 kN/m, and crowded public/stadium spaces 3.0 kN/m."
+          },
+          {
+            "spec": "Compatible Glass Thickness (mm)",
+            "explain": "Profiles accept a fixed range of monolithic or laminated toughened glass (typically 12mm to 21.52mm or up to 25.52mm) depending on the rubber wedge kit used."
+          },
+          {
+            "spec": "Profile Length & Finish",
+            "explain": "Usually supplied in 2.5m or 5.0m mill-finish or brushed-anodised aluminium lengths (20+ micron anodising for outdoor durability); cladding covers can match 304/316 stainless."
+          },
+          {
+            "spec": "Anchor Hole Spacing & Substrate",
+            "explain": "Pre-drilled mounting pitch (e.g. 200mm or 400mm centres) dictates how many M10/M12 chemical resin studs or concrete screwbolts are required."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Never ship an aluminium profile without checking the required rubber wedge kit (sold separately in Easy Glass Accessories `qra-qea`) — the channel alone cannot grip the glass.",
+          "Freight & length trap: 2.5m and 5.0m profiles require long-length carrier surcharges and careful cardboard/crate protection so brushed anodised faces do not scratch in transit.",
+          "Drainage & thermal expansion: Outdoor top-mount profiles need drainage blocks/weep gaps (`qra-qea`) so trapped rainwater does not freeze and crack the profile or glass.",
+          "Line-load compliance: Buyers must match profile model + anchor spacing + glass thickness to UK BS 6180 building regulations (e.g. a slim domestic 0.74 kN/m profile fails commercial 1.5 kN/m building sign-off)."
+        ],
+        "ecomm_facets": [
+          "Mounting Style (Top-Mount / Fascia Side-Mount / In-Floor Recessed)",
+          "System Family (Easy Glass Smart / Prime / Pro / Slim / Evo)",
+          "Line Load Rating (0.74 kN/m Domestic / 1.5 kN/m Commercial / 3.0 kN/m Crowd)",
+          "Length (2500mm / 5000mm)",
+          "Finish (Brushed Anodised / Mill Finish / Raw for Powder Coating)"
+        ],
+        "pairs_with": [
+          "qra-qea",
+          "qra-qoe",
+          "qra-qie",
+          "fix-res",
+          "fix-anc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Base Shoe",
+            "meaning": "The heavy U-shaped structural aluminium channel anchored to the floor or slab edge that clamps the bottom edge of frameless glass panels."
+          },
+          {
+            "term": "BS 6180",
+            "meaning": "The British Standard Code of Practice for barriers in and about buildings, setting minimum handrail heights (900mm/1100mm) and horizontal load ratings (kN/m)."
+          },
+          {
+            "term": "Laminated Glass (e.g. 17.52mm / 21.52mm)",
+            "meaning": "Two panes of toughened glass bonded with a 1.52mm plastic PVB/SGP interlayer (e.g. 8mm + 1.52mm + 8mm = 17.52mm) so if one pane breaks, the barrier stays upright."
+          }
+        ],
+        "icon_hint": "aluminium-channel"
+      },
+      {
+        "id": "qra-qea",
+        "code": "QEA",
+        "category": "qra",
+        "name": "Easy Glass Accessories",
+        "url": "https://www.parkertools.co.uk/class/QRA/QEA/Easy-Glass-Accessories",
+        "product_count": null,
+        "aliases": [
+          "Q-disc wedges",
+          "Easy Glass rubber sets",
+          "base shoe end caps",
+          "glass alignment wedges",
+          "aluminium cladding"
+        ],
+        "what_it_is": "The rubber grip wedges, locking inserts, end caps, and clip-on metal trim strips needed to finish an aluminium glass-channel railing. Without these rubber wedges and end caps, the glass pane would rattle inside the metal track instead of locking tightly upright.",
+        "used_for": "Locking and plumbing (adjusting vertical tilt of) frameless glass panes inside aluminium base shoes, sealing open channel ends, and hiding bolt heads with sleek metal cladding.",
+        "who_uses_it": "Glazing installers, balustrade fitters, and architectural steel contractors.",
+        "types": [
+          {
+            "name": "Rubber Wedge & Q-Disc Locking Sets",
+            "note": "Precision EPDM rubber gaskets and eccentric locking discs (Q-disc tool inserts) sized to the exact glass thickness (12mm to 25.52mm)."
+          },
+          {
+            "name": "End Caps & Connector Pins",
+            "note": "Anodised or stainless-effect caps that close off cut ends of base shoes, plus steel alignment pins to keep consecutive profile lengths flush."
+          },
+          {
+            "name": "Cladding & Cover Profiles",
+            "note": "Snap-on decorative strips (304/316 stainless effect or anodised) that conceal anchor bolt recesses along the base shoe."
+          },
+          {
+            "name": "Drainage Blocks & Installation Tools",
+            "note": "Spacers that lift the channel slightly for rainwater runoff, plus Q-disc tightening tools and rubber-wedge driving levers."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Exact Glass Thickness Match (mm)",
+            "explain": "Rubber sets are strictly matched to glass thickness (e.g. 12mm, 15mm, 16.76mm, 17.52mm, 21.52mm); a 0.76mm mismatch stops the glass clamping safely."
+          },
+          {
+            "spec": "Easy Glass Profile System Compatibility",
+            "explain": "Smart, Prime, Pro, Slim, and Up systems use different internal channel widths — Smart Q-disc sets do NOT fit Pro or Prime shoes."
+          },
+          {
+            "spec": "Pack Coverage (Per 2.5m or 5.0m Length)",
+            "explain": "Rubber kits are normally packed to fit one 2.5m or 5.0m profile length; missing one kit stalls an entire site installation."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Biggest purchasing/e-commerce attach item: Whenever a customer orders an `alu` base shoe, they MUST also order the matching rubber wedge kit + end caps + connector pins + Q-disc tool (if their first install).",
+          "System mismatch returns: Clearly tag every accessory with the exact Easy Glass series name (Smart vs Prime vs Pro vs Slim) — buyers regularly order Pro wedges for Smart profiles by mistake.",
+          "Check Q-disc installation tool stock: Installers often forget the dedicated Q-disc alignment/locking tool on their first Smart/Prime job, causing urgent next-day courier calls."
+        ],
+        "ecomm_facets": [
+          "Easy Glass System (Smart / Prime / Pro / Slim / Evo)",
+          "Glass Thickness (12mm / 15mm / 16.76mm / 17.52mm / 21.52mm)",
+          "Component Type (Rubber Wedge Set / End Cap / Cladding / Drainage / Alignment Pin / Tool)",
+          "Profile Length Coverage (2.5m / 5.0m)",
+          "Finish (304 / 316 / Anodised Aluminium)"
+        ],
+        "pairs_with": [
+          "qra-alu",
+          "qra-qie",
+          "qra-qoe",
+          "qra-qac"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Q-disc System",
+            "meaning": "Q-Railing's patented two-part inlay and rotating locking disc inside Easy Glass Smart/Prime channels that lets installers tilt and lock glass panels from one side without heavy hammering."
+          },
+          {
+            "term": "EPDM Rubber",
+            "meaning": "Weather-, UV-, and ozone-resistant synthetic rubber used for outdoor glazing gaskets and wedges so they do not crack or shrink over years of sun exposure."
+          },
+          {
+            "term": "Cladding",
+            "meaning": "A thin decorative metal cover strip snapped over an aluminium base shoe to conceal structural bolts and give a stainless steel appearance."
+          }
+        ],
+        "icon_hint": "balustrade-wedges"
+      },
+      {
+        "id": "qra-qga",
+        "code": "QGA",
+        "category": "qra",
+        "name": "Glass Clamp Accessories",
+        "url": "https://www.parkertools.co.uk/class/QRA/QGA/Glass-Clamp-Accessories",
+        "product_count": null,
+        "aliases": [
+          "clamp rubber inlays",
+          "glass clamp gaskets",
+          "clamp security pins",
+          "M8 clamp bolts",
+          "clamp backing plates"
+        ],
+        "what_it_is": "The spare rubber grip pads, safety pins, and mounting screws that go inside individual glass clamps. Because one metal clamp body fits several thicknesses of glass, installers swap these rubber pads to cushion the glass and stop it slipping.",
+        "used_for": "Preventing metal-on-glass contact inside balustrade clamps, gripping thinner or thicker glass panes securely, and locking glass panels mechanically with safety pins.",
+        "who_uses_it": "Balustrade fabricators, stair builders, glass installers, and architectural metalwork shops.",
+        "types": [
+          {
+            "name": "Rubber Inlay Sets (EPDM)",
+            "note": "Matched pairs of front/back rubber pads sold per glass thickness (e.g. 6mm, 8mm, 8.76mm, 10mm, 10.76mm, 12mm, 12.76mm)."
+          },
+          {
+            "name": "Safety Pins & Security Plates",
+            "note": "Small steel pins inserted through a drilled hole in the glass (or bottom-edge support plates) so heavy glass cannot slip downwards out of a friction clamp."
+          },
+          {
+            "name": "Mounting Bolts & Post Adapters",
+            "note": "M8 stainless socket bolts and curved/flat backing spacers for bolting clamps onto 42.4mm or 48.3mm round posts versus square tube."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Glass Thickness Compatibility (mm)",
+            "explain": "A single metal clamp body (e.g. Model 42 or Model 24) fits multiple glass sizes ONLY by swapping to the exact matching rubber inlay thickness."
+          },
+          {
+            "spec": "Clamp Model & Size Code",
+            "explain": "Q-Railing clamps come in distinct shapes/sizes (Square, D-shape, Small vs Large); rubber inlays are model-specific and not cross-compatible."
+          },
+          {
+            "spec": "Post Profile Adapter (Flat vs 42.4mm vs 48.3mm)",
+            "explain": "Determines whether the back of the clamp sits flush on flat/square bar or curves around standard 42.4mm / 48.3mm handrail posts."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "CRITICAL purchasing trap: Most Q-Railing glass clamps are sold WITHOUT rubber inlays included! Buyers must add the exact rubber inlay set (`qra-qga`) matched to their glass thickness (e.g. 10mm vs 10.76mm laminated) or the clamp is unusable on-site.",
+          "Safety pins vs no-drill: Friction clamps without a bottom shelf or safety pin can slowly creep down over time; strongly recommend safety pins or security bottom plates on elevated stair landings.",
+          "Low-value high-attach SKU: Rubber inlays are cheap (£1–£3) but cause maximum frustration if forgotten — make them a mandatory 'Frequently Bought Together' prompt on every clamp page."
+        ],
+        "ecomm_facets": [
+          "Glass Thickness (6mm / 8mm / 8.76mm / 10mm / 10.76mm / 12mm / 12.76mm)",
+          "Clamp Shape / Model (Square / D-Shaped / Rectangular)",
+          "Accessory Type (Rubber Inlays / Safety Pin / Security Plate / Mounting Bolt)",
+          "Back Mount Type (Flat / 42.4mm Tube / 48.3mm Tube)"
+        ],
+        "pairs_with": [
+          "qra-qiz",
+          "qra-qig",
+          "qra-qoc",
+          "qra-qac"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Rubber Inlay",
+            "meaning": "The compressible black EPDM rubber pad inside a metal glass clamp that cushions the glass and adapts one clamp body to several glass thicknesses."
+          },
+          {
+            "term": "Safety Pin",
+            "meaning": "A small stainless pin that passes through the clamp body into a hole in the glass (or sits under the glass edge) as a mechanical anti-slip backup."
+          },
+          {
+            "term": "Laminated Glass (.76mm)",
+            "meaning": "Two glass sheets bonded by a 0.76mm plastic film (e.g. 10.76mm = two 5mm panes + 0.76mm film), requiring a specific 10.76mm inlay rather than 10mm."
+          }
+        ],
+        "icon_hint": "clamp-gasket"
+      },
+      {
+        "id": "qra-qie",
+        "code": "QIE",
+        "category": "qra",
+        "name": "Indoor Easy Glass 304",
+        "url": "https://www.parkertools.co.uk/class/QRA/QIE/Indoor-Easy-Glass-304",
+        "product_count": null,
+        "aliases": [
+          "304 glass standoffs",
+          "304 glass adapters",
+          "indoor frameless glass fittings",
+          "304 Easy Glass spigots",
+          "stair glass point fixings"
+        ],
+        "what_it_is": "Frameless glass brackets, round wall standoffs, and floor clamp feet made from indoor-grade stainless steel so glass panels appear to float beside stairs or walkways. They are built for dry indoor spaces like office lobbies and home staircases where rain and salt cannot reach.",
+        "used_for": "Mounting frameless glass panels onto the side of indoor concrete/steel stair stringers (point fixings) or standing glass in interior voids and mezzanine walkways.",
+        "who_uses_it": "Interior fit-out contractors, staircase manufacturers, architectural metalworkers, and commercial shopfitters.",
+        "types": [
+          {
+            "name": "Glass Point Fixings / Adapters (MOD 0740–0763)",
+            "note": "Round stainless discs/standoffs that bolt through drilled holes in glass panels to mount them off the side of a wall or stair stringer."
+          },
+          {
+            "name": "304 Glass Spigots / Clamp Shoes",
+            "note": "Short floor-mounted pedestal clamps that grip the bottom edge of glass panes at intervals instead of a continuous channel."
+          },
+          {
+            "name": "304 Base Shoe Cladding & Trim",
+            "note": "Grade 304 brushed stainless steel cover strips and end caps for Easy Glass systems in indoor foyers."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Material Grade: AISI 304 (EN 1.4301)",
+            "explain": "Standard interior-grade stainless steel with good rust resistance in dry heated buildings, but NOT suitable for outdoor rain, coastal air, or indoor swimming pools."
+          },
+          {
+            "spec": "Glass Drilling Diameter & Thickness",
+            "explain": "Point-fixings require precision factory-drilled holes in toughened glass (commonly 16mm–26mm hole diameter) before the glass is toughened."
+          },
+          {
+            "spec": "Standoff Distance (Wall/Stringer Gap)",
+            "explain": "How far the glass sits away from the mounting wall or stair stringer (e.g. 20mm to 50mm standoff spacers) to clear skirting or plaster."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "304 vs 316 boundary rule: Grade 304 looks identical to 316 out of the box, but will tea-stain (develop brown surface rust spots) within months if installed outdoors or near a chlorine indoor pool. Never let a buyer substitute 304 outdoors to save money.",
+          "Glass must be ordered AFTER checking fitting hole specs: Toughened glass CANNOT be drilled on-site — point-fixing hole diameter and edge distance must match the Q-Railing technical sheet before glass manufacture.",
+          "Check substrate fixings separately: Point fixings often include the glass-side washer/bushes but require separate M10/M12 hanger bolts or chemical anchors depending on steel vs concrete stair stringers."
+        ],
+        "ecomm_facets": [
+          "Component Type (Point-Fixing Adapter / Spigot / Base Cladding / Cap)",
+          "Stainless Grade (304 Indoor)",
+          "Glass Thickness (10mm - 21.52mm)",
+          "Finish (Satin Brushed / Mirror Polished)",
+          "Standoff Projection (20mm / 30mm / 40mm / 50mm)"
+        ],
+        "pairs_with": [
+          "qra-alu",
+          "qra-qea",
+          "qra-qin",
+          "qra-qac"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Grade 304 Stainless Steel (1.4301)",
+            "meaning": "The standard indoor stainless steel alloy (18% chromium, 8% nickel); ideal for dry interiors but lacks molybdenum for outdoor/coastal corrosion defence."
+          },
+          {
+            "term": "Glass Adapter / Standoff",
+            "meaning": "A cylindrical stainless bolt-through fitting that holds a glass panel proud of a stair side or balcony edge with an architectural floating look."
+          },
+          {
+            "term": "Tea Staining",
+            "meaning": "Brownish cosmetic surface rust spotting that occurs when Grade 304 stainless steel is mistakenly used in damp, coastal, or chemical atmospheres."
+          }
+        ],
+        "icon_hint": "glass-standoff"
+      },
+      {
+        "id": "qra-qiz",
+        "code": "QIZ",
+        "category": "qra",
+        "name": "Indoor Glass Clamp Zinc",
+        "url": "https://www.parkertools.co.uk/class/QRA/QIZ/Indoor-Glass-Clamp-Zinc",
+        "product_count": null,
+        "aliases": [
+          "Zamac glass clamps",
+          "zinc D clamps",
+          "budget glass clamps",
+          "stainless-effect glass clamps",
+          "indoor glass brackets"
+        ],
+        "what_it_is": "Budget-friendly metal clips cast from a zinc alloy and painted or plated to look like brushed stainless steel, chrome, or matte black. They bolt onto indoor stair posts to hold glass panels tightly in place at a lower cost than solid stainless steel.",
+        "used_for": "Securing toughened glass panels (6mm to 12.76mm) onto vertical staircase posts or walls inside dry residential and commercial buildings at a lower cost than solid stainless steel.",
+        "who_uses_it": "Joiners, staircase fitters, domestic builders, and budget-conscious fabrication shops.",
+        "types": [
+          {
+            "name": "D-Shaped Glass Clamps (e.g. MOD 24 / MOD 25)",
+            "note": "Rounded half-oval profile popular on domestic stairways and tubular 42.4mm handrail posts."
+          },
+          {
+            "name": "Square / Rectangular Glass Clamps (e.g. MOD 42 / MOD 43)",
+            "note": "Crisp boxy profile suited to square tube posts (40x40mm) or flat-mounted architectural designs."
+          },
+          {
+            "name": "Floor / Base Glass Clamps",
+            "note": "Heavier zinc-alloy clamps designed for clamping glass vertically from a tread or low kerb indoors."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Material: Zamac (Die-Cast Zinc Alloy)",
+            "explain": "Cheaper and lighter to cast than solid stainless steel, coated to look like brushed stainless, chrome, or matte black; strictly INDOOR dry use only."
+          },
+          {
+            "spec": "Back Mount Profile (Flat vs 42.4mm vs 48.3mm)",
+            "explain": "Clamps come with either a flat rear face (for walls/square posts) or a curved radius rear (for 42.4mm or 48.3mm round tubes)."
+          },
+          {
+            "spec": "Glass Thickness Range (6mm - 12.76mm)",
+            "explain": "Requires matching EPDM rubber inlays (`qra-qga`) — the zinc clamp body itself covers a range once the right rubbers are fitted."
+          },
+          {
+            "spec": "Finish (Stainless Effect / Raw / Matte Black / Chrome)",
+            "explain": "Coated appearance — raw unlacquered Zamac is also stocked for fabricators who powder-coat clamps to match RAL stair colours."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Zero outdoor tolerance trap: Zamac zinc clamps look almost identical to 304/316 stainless on-screen, but blister and corrode rapidly outdoors or in damp bathrooms. Make 'INDOOR DRY USE ONLY' unmissable in the product title/filters.",
+          "Rubber inlays NOT included: Always prompt buyers to add the matching rubber inlay pack (`qra-qga`) and M8 post mounting screws (`qra-qac` / `qra-qga`) at checkout.",
+          "Raw Zamac for powder coaters: Metalwork shops often search for raw/uncoated zinc clamps so they can stove-enamel or powder-coat them black/grey alongside steel posts."
+        ],
+        "ecomm_facets": [
+          "Clamp Shape (D-Shape / Square / Rectangular)",
+          "Post Mount Type (Flat / 42.4mm Round / 48.3mm Round)",
+          "Finish (Stainless Effect / Matte Black / Chrome / Raw Uncoated)",
+          "Glass Range (6–10mm / 8–12.76mm)",
+          "Environment (Indoor Dry Only — Zinc/Zamac)"
+        ],
+        "pairs_with": [
+          "qra-qga",
+          "qra-qrz",
+          "qra-qin",
+          "qra-qac"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Zamac (Zamak)",
+            "meaning": "A precision die-cast alloy of Zinc, Aluminium, Magnesium, and Copper used to make affordable indoor balustrade fittings that can be plated to mimic stainless steel."
+          },
+          {
+            "term": "D-Clamp",
+            "meaning": "A glass clamp shaped like a capital 'D', flat where it bolts to the post and curved around the front edge."
+          },
+          {
+            "term": "Infill Panel",
+            "meaning": "A sheet of glass clamped between structural metal posts (unlike frameless glass, where the glass itself holds the load)."
+          }
+        ],
+        "icon_hint": "glass-clamp"
+      },
+      {
+        "id": "qra-qig",
+        "code": "QIG",
+        "category": "qra",
+        "name": "Indoor Glass Clamp 304",
+        "url": "https://www.parkertools.co.uk/class/QRA/QIG/Indoor-Glass-Clamp-304",
+        "product_count": null,
+        "aliases": [
+          "304 stainless glass clamps",
+          "304 D clamps",
+          "304 square glass clamps",
+          "interior stainless glass brackets",
+          "glass balustrade clips"
+        ],
+        "what_it_is": "Solid indoor-grade stainless steel brackets that bolt onto stair or landing posts to grip glass infill panels between them. They are stronger and more fire-resistant than zinc-alloy clamps, making them the standard choice for busy indoor commercial stairs.",
+        "used_for": "Clamping thicker or taller toughened/laminated glass infill panels onto indoor staircases, commercial atrium walkways, and public-building balustrades.",
+        "who_uses_it": "Commercial architectural metalworkers, stair builders, shopfitters, and stainless steel fabricators.",
+        "types": [
+          {
+            "name": "Cast 304 D-Clamps & Square Clamps",
+            "note": "Stronger than zinc Zamac clamps; handles heavier public-building loads and genuine stainless steel aesthetics."
+          },
+          {
+            "name": "Heavy-Duty / Large Model Clamps (up to 12.76mm - 17.52mm)",
+            "note": "Oversized clamp bodies for tall commercial balustrade panels where higher clamping surface area is needed."
+          },
+          {
+            "name": "180-Degree & 90-Degree Glass-to-Glass Clamps",
+            "note": "Connector clamps that join two glass panes inline or at a corner without a vertical metal post."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Material Grade: AISI 304 Stainless Steel",
+            "explain": "Solid stainless steel (higher tensile strength and fire resistance than zinc) suited to interior commercial and domestic buildings."
+          },
+          {
+            "spec": "Mounting Face (Flat vs 42.4mm / 48.3mm Radius)",
+            "explain": "Must match the post or wall shape; radius-back clamps wobble dangerously if bolted onto flat square posts."
+          },
+          {
+            "spec": "Glass Thickness & Safety Pin Option",
+            "explain": "Accepts rubber inlays for 6mm–12.76mm (or up to 17.52mm on heavy models) and includes ports for safety pins where building regs require mechanical locking."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Why buy 304 over Zinc (`qra-qiz`)? In commercial interiors, fire-escape stairs, or heavy laminated glass, building inspectors often reject zinc-alloy clamps in favour of solid stainless steel 304.",
+          "Remember rubber inlays & mounting bolts: Just like Zinc clamps, 304 clamp bodies usually require separate rubber inlay sets (`qra-qga`) and M8 stainless Allen bolts.",
+          "Indoor-only warning: Keep 304 clamps out of exterior balconies, damp entrance canopies, and pool halls — route those orders to `qra-qoc` (316 Marine Grade)."
+        ],
+        "ecomm_facets": [
+          "Clamp Shape (D-Shape / Square / Glass-to-Glass 90° or 180°)",
+          "Post Mount Type (Flat / 42.4mm Round / 48.3mm Round)",
+          "Stainless Grade (304 Indoor)",
+          "Finish (Satin Brushed / Mirror Polished)",
+          "Max Glass Thickness (10.76mm / 12.76mm / 17.52mm)"
+        ],
+        "pairs_with": [
+          "qra-qga",
+          "qra-qin",
+          "qra-qac",
+          "fix-css"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Glass-to-Glass Clamp",
+            "meaning": "A two-sided clamp that links neighbouring glass panes directly together (inline 180° or corner 90°) for stiffness without metal posts."
+          },
+          {
+            "term": "Satin Brushed (320 Grit)",
+            "meaning": "The standard fine matte-grain stainless steel finish across Q-Railing parts so clamps, tubes, and handrails match seamlessly."
+          }
+        ],
+        "icon_hint": "stainless-clamp"
+      },
+      {
+        "id": "qra-qrz",
+        "code": "QRZ",
+        "category": "qra",
+        "name": "Indoor Railing Zinc",
+        "url": "https://www.parkertools.co.uk/class/QRA/QRZ/Indoor-Railing-Zinc",
+        "product_count": null,
+        "aliases": [
+          "Zamac handrail brackets",
+          "zinc tube connectors",
+          "stainless-look handrail fittings",
+          "indoor wall brackets",
+          "Zamac elbows and end caps"
+        ],
+        "what_it_is": "Affordable zinc-alloy handrail fittings — wall brackets, corner bends, tube joiners, and end caps — coated to match a brushed stainless-steel look indoors. They let joiners and builders assemble dry indoor stair handrails quickly with glue or small screws instead of welding.",
+        "used_for": "Assembling indoor wall-mounted handrails and post-and-rail staircase balustrades quickly using glue-in or grub-screw joints rather than welding.",
+        "who_uses_it": "Joiners, staircase installers, domestic builders, and light interior contractors.",
+        "types": [
+          {
+            "name": "Wall-Mounted Handrail Brackets",
+            "note": "Saddle brackets that screw to a staircase wall and support a 42.4mm or 48.3mm round (or flat) handrail tube."
+          },
+          {
+            "name": "Tube Elbows, Tees & Variable Connectors",
+            "note": "Slip-in fittings that turn handrails around corners (90°) or adjust to stair pitch angles (0–70°)."
+          },
+          {
+            "name": "End Caps & Cover Flanges",
+            "note": "Domed, flat, or scroll caps to close open tube ends cleanly, plus decorative rosettes to hide floor/wall anchor plates."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Tube Outside Diameter (OD): 42.4mm vs 48.3mm vs 33.7mm",
+            "explain": "Q-Railing handrail tubes follow standard pipe sizes (42.4mm and 48.3mm OD are most common, with 2.0mm wall thickness); fittings MUST match exact OD and wall thickness."
+          },
+          {
+            "spec": "Material: Zamac Zinc Alloy (Indoor Only)",
+            "explain": "Substantially cheaper than 304/316 stainless fittings while matching the satin brushed look indoors."
+          },
+          {
+            "spec": "Joint Method (Adhesive vs Grub Screw)",
+            "explain": "Internal spigot connectors use high-strength stainless/metal glue (Q-glue) or mechanical expansion screws rather than welding."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Tube wall-thickness trap: Internal push-in end caps and elbows are sized specifically for 2.0mm wall tube (or 1.5mm on some ranges). If a customer uses thicker steel tube (like 3.2mm industrial pipe), internal Q-Railing spigots will NOT fit.",
+          "Always cross-sell Q-Railing stainless/metal adhesive + cleaner (`qra-qac`) — push-in connectors loosen without anaerobic retaining glue.",
+          "Strictly indoor only: Never mix Zinc fittings onto an outdoor 316 stainless tube run; the zinc fittings will corrode and stain the stainless tube."
+        ],
+        "ecomm_facets": [
+          "Fitting Type (Wall Bracket / Elbow / Variable Connector / End Cap / Base Flange)",
+          "Tube Diameter (33.7mm / 42.4mm / 48.3mm / Flat Bar)",
+          "Finish (Stainless Effect / Matte Black / Chrome)",
+          "Environment (Indoor Dry Only — Zinc/Zamac)"
+        ],
+        "pairs_with": [
+          "qra-qin",
+          "qra-qiz",
+          "qra-qac",
+          "coa-se3"
+        ],
+        "glossary_terms": [
+          {
+            "term": "OD (Outside Diameter)",
+            "meaning": "The outer width of a round handrail tube (42.4mm and 48.3mm are standard UK/European modular handrail diameters)."
+          },
+          {
+            "term": "Saddle Bracket",
+            "meaning": "A handrail bracket with a curved top cradle ('saddle') shaped to hug the underside of a round handrail tube."
+          }
+        ],
+        "icon_hint": "handrail-bracket"
+      },
+      {
+        "id": "qra-qin",
+        "code": "QIN",
+        "category": "qra",
+        "name": "Indoor Railing 304",
+        "url": "https://www.parkertools.co.uk/class/QRA/QIN/Indoor-Railing-304",
+        "product_count": null,
+        "aliases": [
+          "304 stainless handrail",
+          "42.4mm 304 balusters",
+          "304 railing posts",
+          "Q-line 304 fittings",
+          "indoor stainless balustrade"
+        ],
+        "what_it_is": "Solid indoor-grade stainless steel handrail tubes, ready-made upright posts, elbows, and wall brackets that fit together like adult Lego for indoor stairs and balconies. Built for dry interiors where higher strength and a genuine stainless steel finish are required.",
+        "used_for": "Constructing full post-and-rail or glass-infill balustrades and DDA-compliant (Disability Discrimination Act / Part M) continuous handrails inside commercial and residential buildings.",
+        "who_uses_it": "Architectural metalwork fabricators, commercial fit-out contractors, stair builders, and facility maintenance teams.",
+        "types": [
+          {
+            "name": "Modular Balusters (Pre-Assembled Posts)",
+            "note": "Ready-to-bolt 42.4mm or 48.3mm vertical posts complete with base flange, cover rose, and top handrail saddle (top-mount or side-mount)."
+          },
+          {
+            "name": "Round & Slotted Cap Handrail Tubes (304)",
+            "note": "2.5m or 5.0m satin-brushed stainless tubes, including U-slotted cap rails that press directly onto the top edge of glass panels."
+          },
+          {
+            "name": "304 Elbows, Tees, Brackets & Mid-Rail Bar Holders",
+            "note": "Solid stainless steel connectors, wall brackets, and cross-bar holders (for horizontal 10mm/12mm rod infills)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Material Grade: AISI 304 Stainless Steel",
+            "explain": "Genuine solid stainless steel for interior use where higher strength, fire rating, and durability are needed than zinc alloys."
+          },
+          {
+            "spec": "Tube Size (42.4mm x 2.0mm / 48.3mm x 2.0mm / 12mm Bar)",
+            "explain": "42.4mm is the go-to size for handrails and domestic posts; 48.3mm is favoured for heavier commercial spans and DDA public handrails."
+          },
+          {
+            "spec": "Post Height & Mounting Style (Top vs Fascia Side-Mount)",
+            "explain": "UK building regs require 900mm height on domestic stairs and 1100mm on landings/commercial edges; posts come pre-cut for either floor or side-fascia bolting."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Slotted cap rail rubber gasket check: If selling U-slotted glass cap rails (handrails that sit directly on top of glass), remind buyers to order the matching U-profile glazing rubber (`qra-qac`) sized to glass thickness.",
+          "DDA / Part M UK Building Regs tip: Commercial staircases require continuous warm-to-touch or 40-50mm diameter handrails (42.4mm or 48.3mm fits Part M) with smooth return-to-wall end bends.",
+          "Cross-bar infill warning: Horizontal bar/wire infills (12mm rods) are popular commercially, but UK residential building inspectors often reject horizontal rails because small children can climb them like a ladder."
+        ],
+        "ecomm_facets": [
+          "Component Type (Pre-Made Post / Handrail Tube / Slotted Cap Rail / Elbow / Wall Bracket)",
+          "Tube Diameter (42.4mm / 48.3mm / 12mm Bar)",
+          "Stainless Grade (304 Indoor)",
+          "Mount Style (Top-Mount / Fascia Side-Mount / Wall-Mount)",
+          "Finish (Satin Brushed / Mirror)"
+        ],
+        "pairs_with": [
+          "qra-qig",
+          "qra-qac",
+          "coa-se3",
+          "abr-cu2"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Baluster",
+            "meaning": "The vertical upright post in a railing system that supports the handrail and holds glass clamps or horizontal infill bars."
+          },
+          {
+            "term": "Slotted Cap Rail",
+            "meaning": "A hollow stainless tube with a longitudinal U-shaped slot underneath so it caps directly onto the top edge of frameless glass panels."
+          },
+          {
+            "term": "Approved Document Part M / DDA",
+            "meaning": "UK building regulations governing accessible public buildings, specifying continuous handrail diameters (40-50mm), clearances from walls, and smooth return ends."
+          }
+        ],
+        "icon_hint": "balustrade-post"
+      },
+      {
+        "id": "qra-qoe",
+        "code": "QOE",
+        "category": "qra",
+        "name": "Outdoor Easy Glass 316",
+        "url": "https://www.parkertools.co.uk/class/QRA/QOE/Outdoor-Easy-Glass-316",
+        "product_count": null,
+        "aliases": [
+          "316 marine glass standoffs",
+          "outdoor frameless glass fittings",
+          "316 glass spigots",
+          "external glass point fixings",
+          "coastal Easy Glass 316"
+        ],
+        "what_it_is": "Weatherproof, coastal-grade stainless steel floor clamps, through-glass bolts, and decorative trim covers for frameless outdoor glass balconies. They use a tougher rust-resistant stainless steel blend made specifically to survive UK rain, frost, and salty sea air.",
+        "used_for": "Mounting frameless glass balconies, exterior terrace balustrades, pool surrounds, and external stairways in residential and commercial developments.",
+        "who_uses_it": "Balcony & facade fabricators, glazing contractors, coastal builders, and steel erectors.",
+        "types": [
+          {
+            "name": "316 Point-Fixing Glass Adapters / Standoffs",
+            "note": "Heavy-duty marine-grade stainless discs and spacers bolted through holes in external glass balconies."
+          },
+          {
+            "name": "316 Glass Floor Spigots / Clamp Pedestals",
+            "note": "Outdoor-rated low-profile floor clamps that grip glass sheets from below while letting rainwater wash freely underneath."
+          },
+          {
+            "name": "316 Easy Glass End Caps & Stainless Cladding",
+            "note": "Weatherproof Grade 316 trim and caps for outdoor aluminium Easy Glass base shoes."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Material Grade: AISI 316 (EN 1.4401 / Marine Grade)",
+            "explain": "Contains 2-3% molybdenum to resist pitting corrosion from rain, road de-icing salt, and coastal sea air (essential in Kent/coastal UK)."
+          },
+          {
+            "spec": "Wind & Line Load Engineering",
+            "explain": "Outdoor balconies face high wind loads plus crowd push loads; always verify anchor spacing and glass thickness (typically 17.52mm or 21.52mm laminated toughened)."
+          },
+          {
+            "spec": "Glass Hole & Gasket Specification",
+            "explain": "Includes EPDM isolation washers so the 316 metal bolt never touches raw glass edges directly during thermal expansion."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "ParkerTools Kent coastal relevance: Canterbury and coastal Kent sites (Whitstable, Dover, Folkestone, Thanet) are high-salt zones — ALWAYS specify 316 (`qra-qoe` / `qra-qoc` / `qra-qou`) for any outdoor job within 5+ miles of the sea.",
+          "Fixings material mismatch trap: Never bolt a 316 outdoor fitting to concrete using mild-steel zinc-plated (BZP) anchors — the cheap anchor will rust-streak across the 316 stainless and fail inspection. Cross-sell A4 (316) stainless chemical anchor studs (`fix-res`).",
+          "Maintenance advice for e-commerce listings: Even 316 stainless benefits from Q-Railing stainless protector spray (`qra-qac`) twice a year in coastal zones to prevent salt-crust tea staining."
+        ],
+        "ecomm_facets": [
+          "Component Type (Point-Fixing Adapter / Floor Spigot / End Cap / Cladding)",
+          "Stainless Grade (316 Marine / Outdoor)",
+          "Glass Thickness (12mm - 21.52mm)",
+          "Finish (Satin Brushed / Mirror)",
+          "Mount Style (Concrete / Steel Stringer / Floor)"
+        ],
+        "pairs_with": [
+          "qra-alu",
+          "qra-qea",
+          "qra-qou",
+          "qra-qac",
+          "fix-res"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Grade 316 Stainless Steel (1.4401 / A4)",
+            "meaning": "Marine-grade stainless steel fortified with molybdenum to stop chloride (salt) pitting corrosion outdoors, near coasts, or around swimming pools."
+          },
+          {
+            "term": "Glass Spigot",
+            "meaning": "A short vertical clamp post anchored to a deck or patio that grips the bottom edge of a glass balustrade panel like a pedestal."
+          },
+          {
+            "term": "Galvanic Corrosion",
+            "meaning": "Accelerated rusting that happens when two dissimilar metals (e.g. cheap zinc-plated mild steel bolts against 316 stainless fittings) touch in the presence of rainwater."
+          }
+        ],
+        "icon_hint": "outdoor-glass-spigot"
+      },
+      {
+        "id": "qra-qoc",
+        "code": "QOC",
+        "category": "qra",
+        "name": "Outdoor Glass Clamp 316",
+        "url": "https://www.parkertools.co.uk/class/QRA/QOC/Outdoor-Glass-Clamp-316",
+        "product_count": null,
+        "aliases": [
+          "316 glass clamps",
+          "marine grade D clamps",
+          "external balcony glass clips",
+          "316 square glass clamps",
+          "outdoor glass brackets"
+        ],
+        "what_it_is": "Heavy-duty, weatherproof stainless steel clips that bolt onto outdoor balcony posts to hold glass panels safely in rain, wind, and coastal air. They look like indoor clamps on-screen, but are made from a higher-grade rust-resistant steel built for life outside.",
+        "used_for": "Securing toughened and laminated glass panels between vertical 316 stainless posts on external balconies, garden decking, coastal walkways, and rooftop terraces.",
+        "who_uses_it": "Metal fabricators, balcony contractors, decking/landscaping builders, and marine/coastal tradespeople.",
+        "types": [
+          {
+            "name": "316 D-Shaped & Square Glass Clamps",
+            "note": "Weatherproof versions of Q-Railing's standard clamps (MOD 24 / MOD 42 etc.) for flat, 42.4mm, or 48.3mm outdoor posts."
+          },
+          {
+            "name": "316 Glass-to-Glass Connectors",
+            "note": "External corner and inline glass clamps for stiffening exposed rooftop or windy coastal panels."
+          },
+          {
+            "name": "316 Heavy-Duty Balcony Clamps",
+            "note": "Larger clamp profiles designed for thicker 10.76mm–17.52mm laminated safety glass required on raised drops."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Material Grade: AISI 316 (Marine Stainless)",
+            "explain": "Contains molybdenum for far better resistance to chlorides, salt water, and coastal/marine environments than 304 (A2) stainless — check a chemical compatibility chart before specifying for strong acids or process chemicals — and avoids rusting or staining surrounding stonework."
+          },
+          {
+            "spec": "Back Profile (Flat vs 42.4mm vs 48.3mm)",
+            "explain": "Matches flat/square box posts or round 42.4mm / 48.3mm 316 tubular posts."
+          },
+          {
+            "spec": "Rubber Inlay & Safety Pin Provision",
+            "explain": "Accepts EPDM UV-resistant rubber inlays (`qra-qga`) for 6mm–12.76mm+ glass and supports mechanical safety pins for elevated balconies."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Elevated balcony safety rule: Under UK guidance, any glass panel guarding a drop outside MUST be laminated or include mechanical retention (safety pins or bottom support plates in `qra-qga`) so panes cannot slip out.",
+          "Same-day forgotten parts trap: Never ship 316 clamps without confirming whether the buyer also needs rubber inlays (`qra-qga`) and A4/316 M8 stainless mounting bolts.",
+          "Do not mix 304 and 316 on one site: A customer putting 304 clamps (`qra-qig`) on 316 outdoor posts (`qra-qou`) will see rust streaks exclusively on the clamps after the first winter."
+        ],
+        "ecomm_facets": [
+          "Clamp Shape (D-Shape / Square / Glass-to-Glass)",
+          "Post Mount Type (Flat / 42.4mm Round / 48.3mm Round)",
+          "Stainless Grade (316 Outdoor)",
+          "Glass Thickness Capacity (6–10.76mm / 8–12.76mm / 12–17.52mm)",
+          "Finish (Satin Brushed / Mirror)"
+        ],
+        "pairs_with": [
+          "qra-qga",
+          "qra-qou",
+          "qra-qac",
+          "fix-css"
+        ],
+        "glossary_terms": [
+          {
+            "term": "A4 Stainless Fastener",
+            "meaning": "The bolt/screw naming equivalent of Grade 316 stainless steel (whereas A2 equals Grade 304); outdoor 316 clamps must only be bolted with A4 screws."
+          },
+          {
+            "term": "Toughened vs Laminated Glass",
+            "meaning": "Toughened (tempered) glass is 4-5x stronger and shatters into small pebbles; laminated glass adds a plastic interlayer that holds broken shards in place on raised balconies."
+          }
+        ],
+        "icon_hint": "outdoor-glass-clamp"
+      },
+      {
+        "id": "qra-qou",
+        "code": "QOU",
+        "category": "qra",
+        "name": "Outdoor Railing 316",
+        "url": "https://www.parkertools.co.uk/class/QRA/QOU/Outdoor-Railing-316",
+        "product_count": null,
+        "aliases": [
+          "316 stainless handrail",
+          "outdoor balustrade posts",
+          "marine grade railing system",
+          "external 42.4mm stainless tube",
+          "coastal handrail fittings"
+        ],
+        "what_it_is": "Weatherproof stainless steel handrail tubes, upright balcony posts, corner bends, and wall brackets built for gardens, balconies, and seafront walkways. They use coastal-grade stainless steel so outdoor handrails stay bright and rust-free year after year.",
+        "used_for": "Building external balcony railings, garden stair handrails, coastal promenade barriers, disabled access ramps, and public building exterior balustrades.",
+        "who_uses_it": "Architectural metalwork shops, steel fabricators, civil/commercial contractors, and external decking/landscape specialists.",
+        "types": [
+          {
+            "name": "316 Pre-Assembled Baluster Posts",
+            "note": "1100mm (or 900mm stair) top-mount and side-mount vertical posts ready for exterior decking, concrete balconies, or steel beams."
+          },
+          {
+            "name": "316 Satin Handrail Tubes & U-Slotted Cap Rails",
+            "note": "2.5m/5.0m weatherproof 42.4mm or 48.3mm stainless tubes, plus slotted top rails for glass-balcony edges."
+          },
+          {
+            "name": "316 Wall Brackets, Elbows, Tees & Base Flanges",
+            "note": "All external connectors, adjustable stair elbows, wall brackets, and cover roses in solid 316 stainless steel."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Material Grade: AISI 316 (Marine Grade)",
+            "explain": "Essential for outdoor rain, industrial pollution, coastal salt spray, and chlorinated pool atmospheres."
+          },
+          {
+            "spec": "Post Height & Guarding Regs (1100mm External)",
+            "explain": "UK Building Regulations (Approved Document K) mandate a minimum 1100mm finished barrier height on external balconies and elevated decks (vs 900mm on indoor stairs)."
+          },
+          {
+            "spec": "Tube Size (42.4mm x 2.0mm / 48.3mm x 2.0mm)",
+            "explain": "Standard modular diameters; 48.3mm provides greater stiffness for wider post spacing or 1.5 kN/m commercial loads."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Anchor bolt grade trap: Every 316 outdoor post flange MUST be fixed down using A4 (316) stainless anchor bolts or chemical resin studs (`fix-res`), never zinc-plated or A2 (304) anchors.",
+          "Mirror-polished vs Satin-brushed in coastal areas: Satin brushed (320 grit) looks great inland, whereas mirror-polished 316 sheds salt spray slightly better right on the seafront because microscopic grooves do not trap salt.",
+          "Cut-tube rust prevention: When installers cut 316 handrail tubes with an angle grinder on-site, they MUST use Inox cutting discs (`abr-cu2`) and clean off carbon dust immediately or the cut end will rust."
+        ],
+        "ecomm_facets": [
+          "Component Type (Pre-Made Post / Handrail Tube / Slotted Cap Rail / Elbow / Wall Bracket)",
+          "Tube Diameter (42.4mm / 48.3mm)",
+          "Stainless Grade (316 Outdoor)",
+          "Mount Style (Top-Mount / Fascia Side-Mount / Wall-Mount)",
+          "Finish (Satin Brushed / Mirror Polished)"
+        ],
+        "pairs_with": [
+          "qra-qoc",
+          "qra-qac",
+          "fix-res",
+          "abr-cu2"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Approved Document K",
+            "meaning": "The UK Building Regulation covering protection from falling, requiring 1100mm minimum barrier height on external balconies and no gaps that a 100mm sphere can pass through."
+          },
+          {
+            "term": "Fascia / Side-Mount Post",
+            "meaning": "A balustrade post welded or bolted to a vertical side bracket on the outer edge of a balcony slab rather than standing on top of the floor."
+          }
+        ],
+        "icon_hint": "outdoor-handrail"
+      },
+      {
+        "id": "qra-qac",
+        "code": "QAC",
+        "category": "qra",
+        "name": "Railing Accessories",
+        "url": "https://www.parkertools.co.uk/class/QRA/QAC/Railing-Accessories",
+        "product_count": null,
+        "aliases": [
+          "Q-glue stainless adhesive",
+          "handrail U-channel rubber",
+          "stainless cleaner spray",
+          "M8 rivet nuts",
+          "balustrade assembly consumables"
+        ],
+        "what_it_is": "The everyday fitting supplies — strong metal glue, rubber strips for glass-top handrails, hollow-tube screw inserts, and stainless cleaning sprays — needed to put a modular railing together and keep it spotless. These are the finishing consumables installers often forget until they are already on-site.",
+        "used_for": "Bonding slip-in handrail connectors permanently, lining slotted stainless cap rails onto glass, tapping threads into hollow metal posts, and cleaning/passivating finished stainless steel.",
+        "who_uses_it": "Balustrade installers, architectural metalworkers, glazing teams, and facilities maintenance engineers.",
+        "types": [
+          {
+            "name": "Q-Glue & Retaining Adhesives",
+            "note": "High-strength anaerobic or 2-part metal adhesives formulated specifically to lock Q-Railing elbows, end caps, and connectors without welding."
+          },
+          {
+            "name": "U-Shaped Cap Rail Glazing Rubbers",
+            "note": "Long EPDM rubber channel strips pressed over the top edge of glass panels before pushing on a slotted stainless cap rail."
+          },
+          {
+            "name": "Stainless Rivet Nuts, M8 Bolts & Drill/Tap Kits",
+            "note": "Blind M8 threaded inserts (rivnuts) and stainless screws for fixing glass clamps onto hollow 2.0mm-wall stainless posts."
+          },
+          {
+            "name": "Stainless Steel Cleaner & Protector Sprays",
+            "note": "Non-abrasive cleaning and anti-corrosion sprays (like Q-Cleaner / Q-Ultra-Clean) that remove fingerprints, welding dust, and coastal salt film."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Adhesive Shelf Life & Cure Time",
+            "explain": "Anaerobic and cyanoacrylate Q-glue tubes carry batch expiry dates and require clean, oil-free surfaces (and sometimes activator spray) for full bond strength."
+          },
+          {
+            "spec": "Cap Rail Rubber Glass Thickness (mm)",
+            "explain": "U-shaped glazing rubbers are sized to exact glass thickness (e.g. 12mm vs 15mm vs 17.52mm vs 21.52mm) and slot width."
+          },
+          {
+            "spec": "Rivet Nut Grip Range & Thread (e.g. M8 A4 Stainless)",
+            "explain": "Must match the 2.0mm wall thickness of Q-Railing stainless posts and use A4 (316) inserts outdoors."
+          }
+        ],
+        "brands": [
+          "Q-Railing"
+        ],
+        "buyer_tips": [
+          "Shelf-life & FIFO stock control: Q-glue adhesives degrade if stored too long or in hot rooms — manage stock First-In-First-Out and check expiry dates quarterly.",
+          "The 'missing M8 rivnuts' bottleneck: Fabricators buying loose stainless tube (`qra-qin`/`qra-qou`) and clamps (`qra-qig`/`qra-qoc`) must either drill-and-tap or insert M8 blind rivet nuts (`qra-qac` / `fix-ri3`) to bolt clamps onto hollow 2mm walls.",
+          "High-margin cross-sell: Q-Cleaner and Stainless Protector sprays cost very little compared to the balustrade order and prevent costly site callbacks over tea staining."
+        ],
+        "ecomm_facets": [
+          "Accessory Type (Adhesive / Cap-Rail Rubber / Rivet Nut & Bolt / Cleaner & Spray / Tool)",
+          "Glass Thickness (For Cap-Rail Rubbers)",
+          "Fastener Grade (A2-304 / A4-316)",
+          "Pack / Bottle Size"
+        ],
+        "pairs_with": [
+          "qra-qin",
+          "qra-qou",
+          "qra-qea",
+          "fix-ri3",
+          "coa-coa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Blind Rivet Nut (Rivnut)",
+            "meaning": "A tubular threaded insert compressed into a drilled hole in thin-walled metal tube, creating strong M8 threads where a normal nut cannot fit behind."
+          },
+          {
+            "term": "Passivation / Protector Spray",
+            "meaning": "A chemical treatment that removes surface iron contamination and restores the invisible protective chromium-oxide film on stainless steel."
+          }
+        ],
+        "icon_hint": "adhesive-spray"
+      }
+    ]
+  },
+  {
+    "id": "vf",
+    "code": "V&F",
+    "name": "Valves & Fittings",
+    "url": "https://www.parkertools.co.uk/group/V%26F/Valves-%26-Fittings",
+    "summary": "Heavy-duty pipe connectors, bolted pipe rings, forged high-pressure joints, and shut-off taps used to build and repair industrial water, air, steam, heating, and chemical pipelines. At ParkerTools (ParkerSteel Group), these engineering parts are bought by exact pipe size, thread style, and pressure strength rather than consumer tool brand names.",
+    "product_count": null,
+    "brands": [],
+    "subcategories": [
+      {
+        "id": "vf-wld",
+        "code": "WLD",
+        "category": "vf",
+        "name": "Weld Fittings",
+        "url": "https://www.parkertools.co.uk/class/V&F/WLD/Weld-Fittings",
+        "product_count": null,
+        "aliases": [
+          "butt weld fittings",
+          "weld els",
+          "A234 WPB bends",
+          "schedule 40 pipe fittings",
+          "welded reducers & tees"
+        ],
+        "what_it_is": "Thick metal pipe bends, T-junctions, size reducers, and end caps with sloped edges designed to be welded directly onto the ends of steel pipes. Once welded, they form one continuous, leak-proof industrial pipeline with no screw threads to loosen.",
+        "used_for": "Building permanent, leak-proof high-pressure or high-temperature industrial pipelines for steam, oil, gas, process water, compressed air mains, and plant heating.",
+        "who_uses_it": "Pipefitters, coded pipeline welders, HVAC (heating, ventilation, and air conditioning) contractors, process engineers, and steel fabricators.",
+        "types": [
+          {
+            "name": "90° & 45° Elbows (Long Radius LR vs Short Radius SR)",
+            "note": "Bends that turn the pipe direction; Long Radius (1.5x pipe diameter) gives smoother flow, while Short Radius (1.0x) fits tight plant spaces."
+          },
+          {
+            "name": "Equal & Reducing Tees",
+            "note": "T-junctions that branch a pipeline at 90°, either keeping the same pipe size (Equal) or stepping down the branch size (Reducing)."
+          },
+          {
+            "name": "Concentric & Eccentric Reducers",
+            "note": "Cone fittings stepping between two pipe sizes: Concentric (centred cone) is for vertical pipes; Eccentric (flat on one side) keeps horizontal pipes level on top/bottom to avoid air pockets."
+          },
+          {
+            "name": "Weld Caps & Stub Ends",
+            "note": "Domed caps welded onto the end of a pipe run to seal it permanently."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Nominal Pipe Size (NB in inches / DN in mm)",
+            "explain": "Pipes and weld fittings are ordered by Nominal Bore (e.g. 2 inch / DN50), NOT exact outside diameter — a 2 inch pipe actually measures 60.3mm OD."
+          },
+          {
+            "spec": "Wall Thickness / Schedule (SCH 40 / SCH 80 / STD / XS)",
+            "explain": "Schedule dictates wall thickness and pressure rating: STD/SCH 40 is standard industrial wall; XS/SCH 80 is extra-heavy thick wall. Fitting schedule MUST match the pipe schedule for a clean weld."
+          },
+          {
+            "spec": "Material Spec (ASTM A234 WPB Carbon Steel vs 316L Stainless)",
+            "explain": "ASTM A234 WPB is the universal wrought carbon steel grade for welded pipework (often dual-stamped with EN 10253); 316L is used for corrosive/hygienic lines."
+          },
+          {
+            "spec": "Seamless vs Seam-Welded",
+            "explain": "Seamless fittings have no longitudinal weld seam and are specified for higher-pressure or critical coded-weld lines; welded fittings cost less for standard duty."
+          }
+        ],
+        "brands": [],
+        "buyer_tips": [
+          "Mill Test Certificate (MTC 3.1) requirement: Industrial pipefitters on commercial, NHS, or process sites frequently demand EN 10204 3.1 heat-number traceability certificates — ensure purchasing captures batch heat numbers from suppliers on receipt.",
+          "Nominal Bore vs Actual OD trap: Never confuse 1 inch NB pipe (33.7mm OD) with 1 inch (25.4mm) hydraulic/copper tube — weld fittings follow ASME B16.9 / EN 10253 nominal bore sizing.",
+          "Self-colour (uncoated/oiled) vs red-oxide primer: Carbon steel weld fittings usually arrive oiled or black/red-primed; buyers welding on-site prefer clean bevels free of heavy paint, and must match Schedule (SCH 40 vs SCH 80) so inner bores align."
+        ],
+        "ecomm_facets": [
+          "Fitting Shape (90° Elbow LR / 90° Elbow SR / 45° Elbow / Equal Tee / Reducing Tee / Concentric Reducer / Eccentric Reducer / Cap)",
+          "Nominal Size (1/2\" DN15 up to 12\" DN300+)",
+          "Wall Schedule (SCH 40 STD / SCH 80 XS / SCH 160)",
+          "Material Grade (ASTM A234 WPB Carbon Steel / 316L Stainless)",
+          "Construction (Seamless / Welded)"
+        ],
+        "pairs_with": [
+          "vf-fln",
+          "wel-arc",
+          "wel-tig",
+          "abr-gri"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Nominal Bore (NB / DN)",
+            "meaning": "A rough traditional size label in inches (NB) or millimetres (DN = Diamètre Nominal) for industrial steel pipe; the actual outside diameter is larger and fixed across schedules."
+          },
+          {
+            "term": "Schedule (SCH 40 / SCH 80)",
+            "meaning": "The American/international wall-thickness code for steel pipe and fittings; higher schedule numbers mean thicker walls and higher pressure capacity."
+          },
+          {
+            "term": "EN 10204 3.1 MTC",
+            "meaning": "A Mill Test Certificate signed by the manufacturer's independent QA inspector verifying the exact chemical composition and strength of that specific batch (heat number) of steel."
+          }
+        ],
+        "icon_hint": "pipe-elbow"
+      },
+      {
+        "id": "vf-fln",
+        "code": "FLN",
+        "category": "vf",
+        "name": "Flanges",
+        "url": "https://www.parkertools.co.uk/class/V&F/FLN/Flange?form=PFF",
+        "product_count": null,
+        "aliases": [
+          "pipe flanges",
+          "PN16 flanges",
+          "BS 4504 flanges",
+          "slip-on & weld-neck flanges",
+          "blanking flanges"
+        ],
+        "what_it_is": "Flat metal rings with bolt holes around the edge that get welded or screwed onto the ends of two pipes so you can bolt the pipes together tightly with a seal in between — and unbolt them later for maintenance. They work just like bolted connector plates for joining large pipes to pumps, tanks, and valves.",
+        "used_for": "Connecting steel pipelines to flanged valves, pumps, boilers, tanks, and removable spool sections in plant rooms and water/process mains.",
+        "who_uses_it": "Industrial pipefitters, HVAC plant engineers, water-treatment contractors, and steel fabricators.",
+        "types": [
+          {
+            "name": "Slip-On (SOP) & Plate Flanges",
+            "note": "Slide straight over the outside of the pipe and are fillet-welded inside and out; easiest and cheapest to align on lower/medium-pressure lines."
+          },
+          {
+            "name": "Weld-Neck (WN) Flanges",
+            "note": "Have a long tapered hub butt-welded directly to the pipe end; used for high-pressure, high-temperature, or vibrating critical pipelines."
+          },
+          {
+            "name": "Blind (Blanking) Flanges",
+            "note": "Solid disc flanges with no centre hole, bolted onto the end of a pipe or valve to seal a line off temporarily or permanently."
+          },
+          {
+            "name": "Screwed (BSP Threaded) Boss Flanges",
+            "note": "Feature an internal female BSP thread so they screw onto threaded pipe where welding is prohibited or impractical."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Drilling Standard (BS EN 1092-1 / BS 4504 PN vs ANSI Class 150/300 vs BS 10 Table D/E)",
+            "explain": "DANGER: Bolt hole counts and circle diameters differ completely between European PN16, American ANSI 150lb, and legacy British Table D/E — they DO NOT bolt together."
+          },
+          {
+            "spec": "Pressure Rating (PN6 / PN10 / PN16 / PN40 or Class 150 / 300)",
+            "explain": "PN = Pressure Nominal in bar at 20°C (e.g. PN16 = 16 bar / ~232 psi); PN16 is the dominant UK commercial standard."
+          },
+          {
+            "spec": "Face Type (Raised Face RF vs Flat Face FF)",
+            "explain": "Raised Face concentrates bolt clamping onto a ring gasket (standard on steel PN16/ANSI flanges); Flat Face mates to brittle cast-iron valves to stop them cracking when bolted."
+          },
+          {
+            "spec": "Nominal Pipe Bore (DN / Inches)",
+            "explain": "Must match both the pipe OD (or BSP thread) and the mating valve/pump flange size."
+          }
+        ],
+        "brands": [],
+        "buyer_tips": [
+          "The #1 flange return trap — Drilling standard mismatch: UK buyers regularly confuse PN16 (EN 1092-1 / old BS 4504), ANSI Class 150 (ASME B16.5), and old British BS 10 Table D/E (still found in old UK factories/farms). Always force drilling standard + PN/Class selection on e-commerce listings.",
+          "Raised Face vs Cast Iron Valve trap: Bolting a steel Raised Face flange hard up against a Flat Face cast-iron valve can snap the valve's cast ear — highlight Flat Face vs Raised Face clearly.",
+          "Cross-sell consumables: Every flange joint requires a matching IBC (Inside Bolt Circle) gasket plus the exact number/length of BZP or stainless studbolts/hex bolts (`fix-bol`, `fix-nut`, `fix-was`)."
+        ],
+        "ecomm_facets": [
+          "Flange Type (Slip-On / Plate / Weld-Neck / Blind / BSP Screwed)",
+          "Standard & Rating (PN16 EN 1092-1 / PN10 / PN40 / ANSI 150lb / BS10 Table D or E)",
+          "Nominal Size (DN15 1/2\" up to DN300 12\"+)",
+          "Material (Carbon Steel A105/P250GH / Stainless 316L)",
+          "Face Style (Raised Face RF / Flat Face FF)"
+        ],
+        "pairs_with": [
+          "vf-wld",
+          "vf-va1",
+          "fix-bol",
+          "fix-nut"
+        ],
+        "glossary_terms": [
+          {
+            "term": "PN16 (BS EN 1092-1 / BS 4504)",
+            "meaning": "Pressure Nominal 16 bar (~232 psi) — the standard European/UK flange drilling pattern that replaced the older BS 4504 standard (with identical bolt patterns on common sizes)."
+          },
+          {
+            "term": "PCD (Pitch Circle Diameter)",
+            "meaning": "The diameter of the imaginary circle passing through the centres of all bolt holes on a flange — used to identify unknown legacy flanges on-site."
+          },
+          {
+            "term": "Raised Face (RF) vs Flat Face (FF)",
+            "meaning": "RF has a slight 2mm raised step around the bore to squeeze the gasket tightly; FF is completely flat across the full flange face to protect cast-iron fittings."
+          }
+        ],
+        "icon_hint": "pipe-flange"
+      },
+      {
+        "id": "vf-hwt",
+        "code": "HWT",
+        "category": "vf",
+        "name": "Heavyweight Fittings",
+        "url": "https://www.parkertools.co.uk/class/V&F/HWT/Heavyweight-Fittings",
+        "product_count": null,
+        "aliases": [
+          "Class 3000 forged fittings",
+          "3000lb steel fittings",
+          "socket weld fittings",
+          "high pressure BSP/NPT fittings",
+          "forged steel couplings"
+        ],
+        "what_it_is": "Extra-thick, hammer-forged steel pipe elbows, tees, and couplings built for extreme pressure, heavy vibration, and high heat where ordinary cast-iron fittings could crack or burst. Think of them as the armoured heavy-duty version of everyday screwed pipe joints.",
+        "used_for": "High-pressure hydraulic/pneumatic manifolds, steam tracing, petrochemical lines, boiler blowdown pipes, and heavy plant machinery piping.",
+        "who_uses_it": "Process pipefitters, hydraulic/plant engineers, petrochemical/refinery maintenance teams, and heavy industrial fabricators.",
+        "types": [
+          {
+            "name": "Class 3000 Threaded (BSP or NPT) Forged Fittings",
+            "note": "Heavy elbows, tees, couplings, hex plugs, and unions machined with deep pressure threads from solid forged A105 steel."
+          },
+          {
+            "name": "Class 3000 Socket-Weld (SW) Forged Fittings",
+            "note": "Unthreaded fittings with a recessed pocket; the plain pipe end slides into the socket and is fillet-welded around the collar."
+          },
+          {
+            "name": "Heavy Barrel Nipples & Weldolets/Sockolets",
+            "note": "Thick-walled Schedule 80/160 steel nipples and branch-connection bosses welded onto main pipes."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Pressure Class (Class 2000 / Class 3000 / Class 6000)",
+            "explain": "Class 3000 is the standard heavyweight industrial tier (roughly 200+ bar / 3,000 psi working pressure rating at ambient temperature), vastly stronger than 150lb malleable iron."
+          },
+          {
+            "spec": "Thread Standard: BSP (UK) vs NPT (American)",
+            "explain": "CRITICAL: BSP (55° thread angle) and NPT (60° thread angle, different pitch on most sizes) look similar but WILL jam and leak under high pressure if mixed."
+          },
+          {
+            "spec": "Connection Type (Threaded vs Socket-Weld)",
+            "explain": "Threaded fittings screw on for maintenance access; Socket-Weld fittings eliminate thread-leak paths on toxic/high-vibration lines."
+          },
+          {
+            "spec": "Material Spec (ASTM A105 Carbon Steel vs A182 F316 Stainless)",
+            "explain": "Forged rather than cast, giving a dense, non-porous grain structure certified to ASME B16.11 / BS 3799."
+          }
+        ],
+        "brands": [],
+        "buyer_tips": [
+          "BSP vs NPT compatibility trap: Heavyweight Class 3000 fittings are sold in BOTH UK BSP (BS 21 / EN 10226) and US NPT (ASME B1.20.1) — buyers often grab NPT by mistake for UK equipment or vice-versa. Display thread standard in bold in every title.",
+          "Do not confuse with standard 150lb malleable iron (`vf-mir`): Forged Class 3000 fittings cost 4-8x more than malleable iron and weigh far more; never substitute malleable iron on a high-pressure Class 3000 spec.",
+          "Socket-weld gap rule: Pipefitters leave a 1.6mm expansion gap at the bottom of a socket-weld pocket before welding so thermal expansion does not crack the weld."
+        ],
+        "ecomm_facets": [
+          "Fitting Type (90° Elbow / Tee / Socket / Hex Nipple / Union / Plug / Boss)",
+          "Pressure Class (Class 3000 / Class 6000 / Schedule 80)",
+          "Connection (BSP Threaded / NPT Threaded / Socket Weld)",
+          "Nominal Size (1/4\" / 3/8\" / 1/2\" / 3/4\" / 1\" / 1-1/2\" / 2\")",
+          "Material (Forged Carbon Steel A105 / Stainless 316)"
+        ],
+        "pairs_with": [
+          "vf-va1",
+          "vf-wld",
+          "coa-se3",
+          "wel-arc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BSP vs NPT",
+            "meaning": "BSP (British Standard Pipe, 55° thread angle) is standard in the UK/Europe; NPT (National Pipe Taper, 60° angle) is standard on US/oilfield kit. Mixing them causes cross-threading and dangerous leaks."
+          },
+          {
+            "term": "Class 3000 (3000lb)",
+            "meaning": "An ASME B16.11 pressure rating for heavy forged steel fittings designed to withstand up to ~3,000 psi / 206 bar (depending on size and temperature)."
+          },
+          {
+            "term": "Socket-Weld (SW)",
+            "meaning": "A pipe joint where the pipe slips into a recessed step inside the fitting and is sealed by a fillet weld around the outer edge, avoiding thread leaks."
+          }
+        ],
+        "icon_hint": "forged-fitting"
+      },
+      {
+        "id": "vf-mir",
+        "code": "MIR",
+        "category": "vf",
+        "name": "Malleable Iron Pipe Fittings",
+        "url": "https://www.parkertools.co.uk/class/V&F/MIR/Malleable-Iron-Pipe-Fittings",
+        "product_count": null,
+        "aliases": [
+          "mal iron fittings",
+          "galv pipe fittings",
+          "black iron pipe fittings",
+          "BSPT threaded fittings",
+          "barrel nipples & sockets"
+        ],
+        "what_it_is": "Tough, affordable screw-on iron pipe elbows, tees, and joiners — supplied either bare black for indoor heating and gas pipes or zinc-dipped silver to stop rust outdoors and on air lines. They screw straight onto threaded steel pipework for reliable, everyday factory plumbing and compressed air runs.",
+        "used_for": "Low-to-medium pressure compressed air ring mains, commercial heating & gas pipework, fire-sprinkler lines, water supply, and decorative industrial-style shelving/racking.",
+        "who_uses_it": "Commercial plumbers, heating/gas engineers, factory compressed-air installers, agricultural contractors, and interior/furniture fabricators.",
+        "types": [
+          {
+            "name": "Elbows, Tees & Crosses (Equal & Reducing)",
+            "note": "90° and 45° elbows (including Male/Female street elbows), tees, and 4-way crosses with standard female BSP threads."
+          },
+          {
+            "name": "Sockets, Reducing Bushes & Hexagon Nipples",
+            "note": "Joiners for extending straight threaded BS 1387 / EN 10255 steel pipes or stepping down from e.g. 1\" to 1/2\"."
+          },
+          {
+            "name": "Taper-Seat Unions & Barrel Nipples",
+            "note": "3-piece unions allow a pipe run to be uncoupled without rotating the pipe; steel barrel nipples join two female fittings closely."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Finish: Black (Self-Colour) vs Galvanised (HDG)",
+            "explain": "Black malleable iron is used indoors on closed heating, oil, and gas lines; Galvanised (coated in zinc) is used for compressed air, water, and damp outdoor runs."
+          },
+          {
+            "spec": "Thread Standard: BS EN 10242 / EN 10226 (BSPT Taper Male / BSPP Parallel Female)",
+            "explain": "UK commercial pipe threads from 1/8\" up to 4\" BSP; tapered threads wedge tight using PTFE (Polytetrafluoroethylene) tape or thread sealant."
+          },
+          {
+            "spec": "Pressure Rating (Max 25 bar at 120°C / 16 bar steam)",
+            "explain": "Rated per BS EN 10242 for standard industrial water, air, and heating — typically 25 bar up to 2\"."
+          },
+          {
+            "spec": "Banded vs Beaded Rim",
+            "explain": "Reinforced thickened collar around the female opening (Banded = heavy duty; Beaded = lighter pattern) to stop the fitting splitting when wrenched tight."
+          }
+        ],
+        "brands": [],
+        "buyer_tips": [
+          "Galvanised gas-pipe ban trap: NEVER sell or recommend Galvanised malleable iron fittings for natural gas or LPG pipework — gas additives can flake the zinc coating off and clog regulator valves/burners. Gas lines use BLACK iron only.",
+          "Malleable Iron vs Key Clamp (`kee-kc`) confusion: Both look like cast-iron pipe joints, but Malleable Iron (`vf-mir`) is THREADED for fluid/air pressure pipes, whereas Key Clamps use Allen grub screws for unthreaded structural handrails!",
+          "Cross-sell high-margin consumables: PTFE thread tape, Loctite/Boss-White pipe jointing paste, pipe wrenches (`han-spn`), and BS 1387/EN 10255 barrel nipples."
+        ],
+        "ecomm_facets": [
+          "Finish (Black / Hot-Dip Galvanised)",
+          "Fitting Type (90° Elbow / 45° Elbow / Tee / Socket / Reducing Bush / Hex Nipple / Union / Plug)",
+          "BSP Thread Size (1/4\" / 3/8\" / 1/2\" / 3/4\" / 1\" / 1-1/4\" / 1-1/2\" / 2\" / 3\" / 4\")",
+          "Gender Config (Female-Female / Male-Female / Male-Male)"
+        ],
+        "pairs_with": [
+          "vf-va1",
+          "kee-tub",
+          "coa-se3",
+          "han-spn"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BS EN 10242",
+            "meaning": "The UK/European manufacturing standard for threaded malleable cast iron pipe fittings (design grade EN-GJMW-400-5), ensuring consistent thread depth and 25 bar pressure safety."
+          },
+          {
+            "term": "BSPT vs BSPP",
+            "meaning": "British Standard Pipe Taper (slightly conical male thread that seals by wedging tight) vs Parallel (straight thread that needs an O-ring or washer to seal)."
+          },
+          {
+            "term": "Street Elbow (M/F Elbow)",
+            "meaning": "An elbow with a male thread on one end and a female thread on the other, letting it screw directly into another fitting without needing a separate nipple."
+          }
+        ],
+        "icon_hint": "malleable-iron-tee"
+      },
+      {
+        "id": "vf-stf",
+        "code": "STF",
+        "category": "vf",
+        "name": "Stainless Steel Fittings",
+        "url": "https://www.parkertools.co.uk/class/V&F/STF/Stainless-Steel-Fittings",
+        "product_count": null,
+        "aliases": [
+          "316 BSP fittings",
+          "150lb stainless pipe fittings",
+          "stainless barrel nipples",
+          "stainless elbows & sockets",
+          "316L threaded fittings"
+        ],
+        "what_it_is": "Rust-proof stainless steel screw-on pipe elbows, tees, and connectors made for food factories, breweries, chemical plants, and outdoor water lines. They screw onto threaded pipes just like iron fittings, but will not rust or contaminate clean liquids.",
+        "used_for": "Food and beverage processing, breweries/dairies, chemical dosing, water-treatment plants, marine washdown lines, and outdoor stainless pipework.",
+        "who_uses_it": "Process pipefitters, dairy/food-plant engineers, chemical/water-treatment contractors, and marine engineers.",
+        "types": [
+          {
+            "name": "150lb Cast BSP Elbows, Tees & Crosses",
+            "note": "Investment-cast 316 stainless fittings for medium-pressure (typically up to 16–20 bar) general process pipework."
+          },
+          {
+            "name": "Machined Hex Nipples, Bushes, Plugs & Unions",
+            "note": "CNC-machined from solid 316L barstock with clean, sharp BSP threads and PTFE/Viton union seals."
+          },
+          {
+            "name": "Stainless Barrel Nipples & Hose Tails",
+            "note": "Cut-and-threaded Sch 40 316L pipe nipples and barbed hose-tail adapters for connecting flexible industrial hoses."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Material Grade: 316 / 316L (1.4401 / 1.4404)",
+            "explain": "Low-carbon marine/industrial stainless steel; contains molybdenum for far better resistance to chlorides, salt water, and coastal/marine environments than 304 (A2) stainless — check a chemical compatibility chart before specifying for strong acids or process chemicals."
+          },
+          {
+            "spec": "Pressure Class: 150lb (EN 10241 / BS 1740)",
+            "explain": "Standard commercial threaded pressure tier (~16–20 bar depending on temperature); for 100+ bar hydraulic pressures, forged Class 3000 (`vf-hwt`) is required instead."
+          },
+          {
+            "spec": "Thread Type (BSP Taper Male / BSP Parallel Female)",
+            "explain": "Standard UK British Standard Pipe threads from 1/8\" to 4\"."
+          }
+        ],
+        "brands": [],
+        "buyer_tips": [
+          "Stainless 'galling' (cold-welding) trap: Stainless-on-stainless threads generate huge friction and can lock solid permanently ('gall' or seize) half-way tight! Always warn buyers and cross-sell PTFE tape or nickel anti-seize / WRAS-approved thread sealant.",
+          "WRAS approval for drinking water: Water-board and food-factory buyers often ask for WRAS-certified (Water Regulations Advisory Scheme) PTFE tape and sealants alongside 316 fittings.",
+          "Do not mix carbon-steel tools or fittings: Galvanic corrosion occurs if cheap mild-steel or brass fittings are screwed directly into stainless lines carrying water."
+        ],
+        "ecomm_facets": [
+          "Fitting Type (90° Elbow / Tee / Socket / Hex Nipple / Barrel Nipple / Reducing Bush / Union / Hose Tail)",
+          "BSP Size (1/8\" / 1/4\" / 3/8\" / 1/2\" / 3/4\" / 1\" / 1-1/2\" / 2\"+)",
+          "Material Grade (316 / 316L Stainless)",
+          "Pressure Class (150lb / Sch 40 Nipple)"
+        ],
+        "pairs_with": [
+          "vf-va1",
+          "vf-wld",
+          "coa-se3",
+          "abr-cu2"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Thread Galling",
+            "meaning": "A mechanical seizing where two dry stainless steel threads scrape off their oxide layer and friction-weld together irreversibly; prevented by using PTFE tape or anti-seize paste."
+          },
+          {
+            "term": "150lb Rating",
+            "meaning": "The light-to-medium industrial pressure class for cast BSP threaded fittings (commonly rated around 16–20 bar / 230–300 psi at room temperature)."
+          },
+          {
+            "term": "316L Stainless",
+            "meaning": "The 'L' stands for Low Carbon (<0.03%), which prevents corrosion along welds if a threaded fitting is also tack-welded on-site."
+          }
+        ],
+        "icon_hint": "stainless-fitting"
+      },
+      {
+        "id": "vf-va1",
+        "code": "VA1",
+        "category": "vf",
+        "name": "Valves",
+        "url": "https://www.parkertools.co.uk/class/V&F/VA1/Valves",
+        "product_count": null,
+        "aliases": [
+          "lever ball valves",
+          "gate valves",
+          "non-return check valves",
+          "butterfly valves",
+          "isolating valves"
+        ],
+        "what_it_is": "Mechanical taps, levers, and one-way flaps fitted into a pipeline to turn liquids, air, or gas on and off, adjust flow speed, or stop fluids flowing backwards. From quick quarter-turn lever handles to giant bolted wheel taps, they let engineers safely shut down sections of pipe for repairs.",
+        "used_for": "Isolating plant equipment for maintenance, shutting off compressed air or water mains quickly, preventing backflow on pumps, and regulating HVAC heating circuits.",
+        "who_uses_it": "Commercial plumbers, HVAC/mechanical engineers, process pipefitters, agricultural/irrigation installers, and factory maintenance teams.",
+        "types": [
+          {
+            "name": "Quarter-Turn Ball Valves (1-Piece / 2-Piece / 3-Piece)",
+            "note": "Fast 90° lever shut-off using a drilled rotating ball inside PTFE seats; Full-Bore gives zero flow restriction, and 3-piece valves let engineers service seals without unscrewing the pipe."
+          },
+          {
+            "name": "Gate & Globe Valves",
+            "note": "Multi-turn handwheel valves (brass, bronze, or cast iron); Gate valves open fully with low pressure drop for isolation, while Globe valves regulate/throttle flow rate accurately."
+          },
+          {
+            "name": "Non-Return (Check) Valves (Spring vs Swing)",
+            "note": "One-way automatic valves that stop backflow: Spring checks work horizontally or vertically; Swing checks handle dirty water with low pressure loss."
+          },
+          {
+            "name": "Wafer Butterfly Valves",
+            "note": "Compact disc valves clamped between two pipe flanges (`vf-fln`) on larger pipes (DN50 / 2\" and up) for fast lever or gearbox shut-off."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Body & Seal Material (Brass vs 316 Stainless vs Cast Iron; PTFE vs EPDM vs Viton)",
+            "explain": "Brass suits clean water/air; 316 Stainless contains molybdenum for far better resistance to chlorides, salt water, and coastal/marine environments than 304 (A2) stainless (check a chemical compatibility chart before specifying for strong acids or process chemicals); Viton seals survive hot oils/fuels whereas EPDM swells and fails on oil."
+          },
+          {
+            "spec": "End Connection (BSP Threaded vs Flanged PN16 vs Compression)",
+            "explain": "Must match the pipework — small valves (1/4\"–2\") are usually female BSP threaded; large plant valves (2\"/DN50+) are flanged PN16 or wafer-style."
+          },
+          {
+            "spec": "Pressure & Temperature Rating (PN16 / PN25 / PN40 / PN63)",
+            "explain": "Pressure rating drops sharply as fluid temperature rises (e.g. a PN40 brass ball valve may be safe at 40 bar cold water but limited to much lower pressure on hot steam)."
+          },
+          {
+            "spec": "Approvals (WRAS / Gas MOP5 / Fire-Safe)",
+            "explain": "Yellow-handled valves are certified for Gas (EN 331 / MOP5); blue/WRAS-approved valves are certified safe for UK drinking water; red handles are standard general heating/water."
+          }
+        ],
+        "brands": [],
+        "buyer_tips": [
+          "Handle colour trap (Gas vs Water): Yellow-lever ball valves are specifically certified for gas (EN 331); blue/WRAS-listed valves are legally required for UK potable (drinking) water. Never let customers swap them purely because of price.",
+          "Full Bore vs Reduced Bore trap: Cheap 'reduced bore' ball valves narrow the internal hole by one pipe size, choking pump flow — always state Full Bore vs Reduced Bore clearly.",
+          "Wafer Butterfly Valves need specific flange bolts: Wafer valves sandwich between two PN16 flanges (`vf-fln`) using extra-long studbolts/tie-rods, NOT standard short flange bolts.",
+          "1-piece vs 3-piece stainless ball valves: 3-piece valves cost slightly more upfront but allow maintenance teams to unbolt the middle body and swap PTFE seats in 5 minutes without cutting the pipe."
+        ],
+        "ecomm_facets": [
+          "Valve Type (Ball Valve / Gate Valve / Check Valve / Butterfly Valve / Globe Valve)",
+          "Body Material (Brass / 316 Stainless Steel / Cast Iron / Bronze)",
+          "Connection Size & Type (1/4\"–4\" BSP / PN16 Flanged / Wafer)",
+          "Certification (WRAS Drinking Water / EN 331 Gas / General Industrial)",
+          "Pressure Rating (PN16 / PN25 / PN40 / PN63)"
+        ],
+        "pairs_with": [
+          "vf-fln",
+          "vf-mir",
+          "vf-stf",
+          "coa-se3"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Full Bore vs Reduced Bore",
+            "meaning": "A Full Bore valve's internal hole is the exact same width as the pipe, preventing pressure drop; Reduced Bore has a smaller hole to keep the valve body cheaper and compact."
+          },
+          {
+            "term": "WRAS Approved",
+            "meaning": "Water Regulations Advisory Scheme certification proving a valve or fitting will not leach toxins or taint UK drinking-water supplies."
+          },
+          {
+            "term": "Check / Non-Return Valve",
+            "meaning": "An automatic one-way valve with an arrow on the body that lets fluid flow forward and snaps shut instantly if flow tries to reverse."
+          }
+        ],
+        "icon_hint": "ball-valve"
+      }
+    ]
+  }
+]

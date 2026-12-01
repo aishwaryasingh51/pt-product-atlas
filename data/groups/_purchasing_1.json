@@ -1,0 +1,747 @@
+{
+  "abr-cu2": {
+    "sold_as": "Trade tins or boxes of 10, 25, or 50 discs.",
+    "enquiry_checklist": [
+      {
+        "ask": "What disc diameter and bore size?",
+        "why": "Must match the customer's grinder guard or saw spindle."
+      },
+      {
+        "ask": "What disc thickness do they need?",
+        "why": "Thin 1mm slits sheet; 3mm lasts longer on thick bar."
+      },
+      {
+        "ask": "Mild steel, stainless Inox, or stone?",
+        "why": "Mild-steel discs contaminate stainless steel with rust-causing iron."
+      },
+      {
+        "ask": "Buying single discs or full boxes?",
+        "why": "Full box orders unlock supplier volume breaks and neat stock."
+      }
+    ],
+    "spec_examples": [
+      "125mm × 22.23mm bore (or 355mm × 25.4mm)",
+      "1.0mm Inox / 3.0mm heavy steel",
+      "Inox (Fe/S/Cl free, <0.1% iron)",
+      "12,250 RPM / EN 12413"
+    ],
+    "buyer_tips": [
+      "Check 3-year EN 12413 expiry stamped on centre rings; reject short-dated deliveries.",
+      "Compare Abracs and Dronco box breaks on recurring 115mm/125mm 1mm Inox standing orders.",
+      "Verify 300mm petrol-saw bores (20mm Stihl vs 25.4mm Husqvarna); order reducer rings if needed."
+    ]
+  },
+  "abr-san": {
+    "sold_as": "Packs of 10 flap discs, 50 orbital discs, or rolls.",
+    "enquiry_checklist": [
+      {
+        "ask": "Flap disc, orbital disc, belt, or sheet?",
+        "why": "Each format fits a completely different workshop or handheld sander."
+      },
+      {
+        "ask": "What grit grade and grain type?",
+        "why": "P40/P60 Zirconia grinds welds; P120+ Aluminium Oxide finishes wood."
+      },
+      {
+        "ask": "T27 flat or T29 angled flap?",
+        "why": "T27 suits flat blending; T29 gives aggressive angled weld removal."
+      },
+      {
+        "ask": "What dust-hole pattern on orbital pads?",
+        "why": "Mismatched dust holes clog sanders and trigger customer returns."
+      }
+    ],
+    "spec_examples": [
+      "P40 / P60 / P120",
+      "Zirconia (blue) / Ceramic / Aluminium Oxide",
+      "125mm T29 Conical / T27 Flat",
+      "150mm multi-hole hook-and-loop"
+    ],
+    "buyer_tips": [
+      "Buy universal multi-hole orbital discs to cover Bosch and Makita sanders with fewer SKUs.",
+      "When ordering fibre discs, always stock matching M14 rubber backing pads and lock nuts.",
+      "Store paper-backed sheets and belts dry; warehouse dampness curls backing and weakens joints."
+    ]
+  },
+  "abr-gri": {
+    "sold_as": "Boxes of 10 DPC discs; bench wheels sold singly.",
+    "enquiry_checklist": [
+      {
+        "ask": "Angle grinder DPC, bench stone, or point?",
+        "why": "Machine type dictates wheel thickness, bond type, and RPM rating."
+      },
+      {
+        "ask": "What diameter, width, and spindle bore?",
+        "why": "Bench stones need exact bore size or included reducer bushes."
+      },
+      {
+        "ask": "Grinding steel, stainless, or carbide tools?",
+        "why": "Steel uses grey Aluminium Oxide; carbide needs green Silicon Carbide."
+      },
+      {
+        "ask": "Do they need a wheel dresser?",
+        "why": "Tradespeople regularly forget dressers to true up grooved bench stones."
+      }
+    ],
+    "spec_examples": [
+      "125mm × 6.4mm DPC / 200mm × 25mm bench",
+      "A24R (coarse steel) / 60G (medium)",
+      "31.75mm bore with 12.7–25.4mm bushes",
+      "12,250 RPM / EN 12413"
+    ],
+    "buyer_tips": [
+      "Check 3-year EN 12413 expiry on resin DPC discs; vitrified bench stones never expire.",
+      "Confirm plastic bore-reducer bushes ship inside bench-wheel cartons before booking goods into stock.",
+      "Inspect vitrified bench wheel boxes on arrival for transit drops; cracked stones are scrap."
+    ]
+  },
+  "abr-wir": {
+    "sold_as": "Singles or inner cartons of 5 to 12 brushes.",
+    "enquiry_checklist": [
+      {
+        "ask": "Carbon steel, Inox stainless, or brass?",
+        "why": "Only true stainless wire prevents rust marks on stainless steel."
+      },
+      {
+        "ask": "M14 grinder thread or 6mm drill shank?",
+        "why": "UK angle grinders use M14; drills and die grinders take shanks."
+      },
+      {
+        "ask": "Twist-knot aggressive or crimped light cleaning?",
+        "why": "Twist-knot chips heavy weld slag; crimped removes light paint gently."
+      },
+      {
+        "ask": "What brush diameter fits their guard?",
+        "why": "Oversized cup brushes clash with 115mm or 125mm grinder guards."
+      }
+    ],
+    "spec_examples": [
+      "304 Stainless Inox / Carbon Steel",
+      "M14 × 2.0 female / 6mm shank",
+      "Twist-knot 0.50mm / Crimped 0.30mm",
+      "12,500 RPM max (angle grinder)"
+    ],
+    "buyer_tips": [
+      "Check UK M14 × 2.0 spindle thread on imports; never buy US 5/8-11 UNC stock.",
+      "Separate stainless Inox wire brushes from carbon-steel stock to avoid cross-contamination in bins.",
+      "Never buy brassed-steel wire as solid brass; steel core still rust-stains stainless steel."
+    ]
+  },
+  "abr-dia": {
+    "sold_as": "Sold singly; multi-buy outer cartons of 5 or 10.",
+    "enquiry_checklist": [
+      {
+        "ask": "Blade diameter and exact saw bore?",
+        "why": "Stihl 300mm saws use 20mm bore; Husqvarna often uses 25.4mm."
+      },
+      {
+        "ask": "Cutting concrete, tarmac, granite, or porcelain?",
+        "why": "Hard stone needs soft-bond blades; soft tarmac needs hard-bond blades."
+      },
+      {
+        "ask": "Segmented, turbo, continuous rim, or cup?",
+        "why": "Porcelain needs continuous rim; fast rough concrete cuts need segmented."
+      },
+      {
+        "ask": "Dry cutting or wet water suppression?",
+        "why": "Laser-welded segments are mandatory for heavy dry cutting without shedding."
+      }
+    ],
+    "spec_examples": [
+      "300mm × 20mm / 25.4mm bore",
+      "Soft bond (flint) / Hard bond (asphalt)",
+      "10mm–15mm pro laser-welded segment",
+      "EN 13236 / 5,100 RPM (300mm)"
+    ],
+    "buyer_tips": [
+      "Order multi-bore 300mm/350mm blades or stock 25.4mm-to-20mm brass reducer rings with every delivery.",
+      "Compare Premier Diamond and Abracs volume rebates; universal multi-material blades reduce slow-moving SKUs.",
+      "Diamond blades carry no resin expiry date, unlike EN 12413 cutting discs."
+    ]
+  },
+  "qra-alu": {
+    "sold_as": "Sold per 2.5m or 5.0m profile length.",
+    "enquiry_checklist": [
+      {
+        "ask": "Top-mount, side fascia-mount, or recessed floor?",
+        "why": "Mounting style dictates which base shoe family fits the slab."
+      },
+      {
+        "ask": "Domestic 0.74 or commercial 1.5 kN/m?",
+        "why": "BS 6180 load rating must pass building control sign-off."
+      },
+      {
+        "ask": "What exact glass thickness (mm)?",
+        "why": "Base shoe width and rubber wedge kit depend on glass thickness."
+      },
+      {
+        "ask": "2.5m or 5.0m lengths, and quantity?",
+        "why": "5.0m lengths incur long-length freight surcharges and special packaging."
+      },
+      {
+        "ask": "Concrete, steel, or timber fixing substrate?",
+        "why": "Determines anchor bolt type and whether drainage blocks are needed."
+      }
+    ],
+    "spec_examples": [
+      "0.74 kN/m domestic / 1.5 kN/m commercial",
+      "17.52mm or 21.52mm laminated toughened",
+      "2500mm or 5000mm brushed anodised",
+      "200mm centres, M10/M12 chemical anchors"
+    ],
+    "buyer_tips": [
+      "Never raise a profile PO without matching QEA rubber wedge kits and end caps.",
+      "Check carrier 2.5m/5.0m length surcharges and protective crating before quoting delivered margin.",
+      "Verify Q-Railing UK warehouse lead time on 5.0m fascia profiles before promising next-day delivery.",
+      "Request BS 6180 structural test certificates from Q-Railing when customers quote commercial jobs."
+    ]
+  },
+  "qra-qea": {
+    "sold_as": "Sold as 2.5m/5.0m rubber kits or single caps/tools.",
+    "enquiry_checklist": [
+      {
+        "ask": "Which Easy Glass system (Smart/Prime/Pro/Slim)?",
+        "why": "Rubber wedge kits are NOT interchangeable between Easy Glass families."
+      },
+      {
+        "ask": "What exact glass thickness (mm)?",
+        "why": "Even 0.76mm laminate difference stops Q-disc wedges clamping safely."
+      },
+      {
+        "ask": "2.5m or 5.0m profile length?",
+        "why": "Rubber sets are packed to cover one 2.5m or 5.0m shoe."
+      },
+      {
+        "ask": "Do they need Q-disc fitting tools?",
+        "why": "First-time installers cannot lock Smart/Prime glass without the tool."
+      }
+    ],
+    "spec_examples": [
+      "17.52mm laminated (17.52mm EPDM kit)",
+      "Easy Glass Smart (not Pro)",
+      "1 kit per 5.0m profile"
+    ],
+    "buyer_tips": [
+      "Keep fast-moving 15mm, 17.52mm, and 21.52mm Smart/Prime wedge kits stocked for same-day dispatch.",
+      "Always stock spare Q-disc tightening tools; forgotten tools trigger urgent courier orders.",
+      "Verify cladding grade (304 indoor vs 316 outdoor) matches the project's site environment."
+    ]
+  },
+  "qra-qga": {
+    "sold_as": "Rubber inlays in sets of 2; pins/bolts singly.",
+    "enquiry_checklist": [
+      {
+        "ask": "Which exact Q-Railing clamp model number?",
+        "why": "D-clamps and square clamps take completely different rubber inlay shapes."
+      },
+      {
+        "ask": "What exact glass thickness (mm)?",
+        "why": "10mm toughened and 10.76mm laminated need different rubber thicknesses."
+      },
+      {
+        "ask": "Flat post or 42.4mm/48.3mm round?",
+        "why": "Radius-back clamps need matching curved adapters or M8 bolts."
+      },
+      {
+        "ask": "Safety pins or security plates needed?",
+        "why": "Elevated stairs and landings require mechanical pins against glass slip."
+      }
+    ],
+    "spec_examples": [
+      "10.76mm laminated (5+0.76+5mm)",
+      "MOD 42 square / MOD 24 D-clamp",
+      "42.4mm round tube adapter"
+    ],
+    "buyer_tips": [
+      "Buy rubber inlays in bulk trade packs alongside clamps; clamps ship without rubbers.",
+      "Stock 8mm, 10mm, 10.76mm, and 12mm inlays deepest — 90% of UK stair orders.",
+      "Order A4 (316) M8 bolts and safety pins separately if supplying outdoor 316 clamps."
+    ]
+  },
+  "qra-qie": {
+    "sold_as": "Sold per single standoff, spigot, or cladding length.",
+    "enquiry_checklist": [
+      {
+        "ask": "Confirmed indoor dry environment only?",
+        "why": "Grade 304 rust-stains outdoors, near sea air, or around pools."
+      },
+      {
+        "ask": "What glass thickness and hole size?",
+        "why": "Toughened glass cannot be drilled on-site; hole specs come first."
+      },
+      {
+        "ask": "What wall standoff distance (mm)?",
+        "why": "Standoff spacer must clear skirting, plaster, or stair stringer trim."
+      },
+      {
+        "ask": "Bolting to steel or concrete stringer?",
+        "why": "Point fixings need separate M10/M12 hanger bolts or resin studs."
+      }
+    ],
+    "spec_examples": [
+      "AISI 304 (EN 1.4301) brushed satin",
+      "15mm glass, 20mm factory-drilled hole",
+      "30mm standoff gap from wall"
+    ],
+    "buyer_tips": [
+      "Double-check site location on every 304 PO; redirect outdoor jobs to 316 (qra-qoe).",
+      "Order glass-fixing gaskets and M10/M12 anchor studs if not bundled in Q-Railing pack.",
+      "Long cladding strips (2.5m) ship via long-length carrier; consolidate with base-shoe deliveries."
+    ]
+  },
+  "qra-qiz": {
+    "sold_as": "Sold singly or in trade boxes of 10–20 clamps.",
+    "enquiry_checklist": [
+      {
+        "ask": "Confirmed dry indoor residential/light stair?",
+        "why": "Zinc blisters outdoors and may fail commercial fire-escape load checks."
+      },
+      {
+        "ask": "Square or D-shape, and post profile?",
+        "why": "Back face must match flat bar or 42.4mm/48.3mm round posts."
+      },
+      {
+        "ask": "What glass thickness and rubber inlays?",
+        "why": "Zinc clamps ship bare; matching EPDM inlays must be ordered separately."
+      },
+      {
+        "ask": "Stainless-effect, matte black, or raw?",
+        "why": "Powder-coaters require uncoated raw Zamac rather than lacquered finishes."
+      }
+    ],
+    "spec_examples": [
+      "Zamac zinc alloy (indoor only)",
+      "42.4mm round radius back",
+      "8mm–10.76mm glass (with QGA inlays)",
+      "Brushed stainless-effect / Matte black"
+    ],
+    "buyer_tips": [
+      "Never substitute zinc clamps on 304/316 commercial specs without customer sign-off.",
+      "Raise linked POs for QGA rubber inlays and M8 screws whenever restocking zinc clamps.",
+      "Stock raw uncoated Zamac variants specifically for architectural metalworkers who powder-coat RAL colours."
+    ]
+  },
+  "qra-qig": {
+    "sold_as": "Sold singly or in boxes of 10–20 clamps.",
+    "enquiry_checklist": [
+      {
+        "ask": "Confirmed indoor commercial or stair job?",
+        "why": "Outdoor canopies or coastal sites require 316 marine clamps instead."
+      },
+      {
+        "ask": "Flat, 42.4mm, or 48.3mm post face?",
+        "why": "Curved clamps wobble dangerously if bolted onto flat square posts."
+      },
+      {
+        "ask": "What glass thickness and safety pins?",
+        "why": "Commercial building regs often mandate safety pins plus exact rubber inlays."
+      },
+      {
+        "ask": "Satin brushed or mirror-polished finish?",
+        "why": "Must match existing Q-Railing posts and handrail tubes on-site."
+      }
+    ],
+    "spec_examples": [
+      "AISI 304 solid stainless steel",
+      "Flat mount / 42.4mm radius",
+      "12.76mm laminated + safety pin"
+    ],
+    "buyer_tips": [
+      "Verify whether Q-Railing SKU includes rubber inlays or requires separate qra-qga packs.",
+      "Keep 304 and 316 clamps strictly separated in warehouse bins — stamped codes look identical.",
+      "Check Q-Railing UK stock on 90°/180° glass-to-glass clamps; non-standard finishes carry lead times."
+    ]
+  },
+  "qra-qrz": {
+    "sold_as": "Sold singly (brackets, elbows, caps) or multi-packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "What tube OD and wall thickness?",
+        "why": "Internal spigots only fit 42.4mm/48.3mm tube with 2.0mm wall."
+      },
+      {
+        "ask": "Confirmed indoor dry staircase only?",
+        "why": "Zinc fittings corrode and stain stainless tubes if used outdoors."
+      },
+      {
+        "ask": "Do they need Q-glue and cleaner?",
+        "why": "Push-in elbows and end caps work loose without retaining adhesive."
+      },
+      {
+        "ask": "Fixed 90° or variable pitch elbow?",
+        "why": "Stair slopes need adjustable 0–70° variable connectors, not 90° bends."
+      }
+    ],
+    "spec_examples": [
+      "42.4mm OD × 2.0mm wall",
+      "Zamac zinc alloy (indoor only)",
+      "Anaerobic Q-glue / grub screw"
+    ],
+    "buyer_tips": [
+      "Never pair zinc fittings with 3.2mm-wall industrial pipe; internal spigots will not fit.",
+      "Check supplier stock of matching stainless-effect screws and wall plugs when ordering brackets.",
+      "Monitor adhesive attach orders; low-MOQ elbows ship cheaply alongside zinc handrail brackets."
+    ]
+  },
+  "qra-qin": {
+    "sold_as": "Posts/fittings singly; tubes per 2.5m or 5.0m.",
+    "enquiry_checklist": [
+      {
+        "ask": "42.4mm domestic or 48.3mm commercial tube?",
+        "why": "48.3mm handles wider spans and public Part M DDA handrails."
+      },
+      {
+        "ask": "Top-mount or fascia side-mount posts?",
+        "why": "Post base plate differs between floor bolting and stair-side bolting."
+      },
+      {
+        "ask": "900mm stair or 1100mm landing height?",
+        "why": "UK Building Regs require 900mm on stairs, 1100mm on landings."
+      },
+      {
+        "ask": "Using slotted cap rail on glass?",
+        "why": "Slotted rails need matching U-profile glazing rubber (qra-qac) by thickness."
+      }
+    ],
+    "spec_examples": [
+      "AISI 304 satin brushed",
+      "42.4mm × 2.0mm × 5000mm",
+      "1100mm top-mount baluster"
+    ],
+    "buyer_tips": [
+      "5.0m handrail tubes incur long-length freight; batch customer orders or quote 2.5m + joiners.",
+      "Check pre-made post lead times vs loose tube + saddles when urgent jobs arrive.",
+      "Cross-check A2 stainless anchor bolts and M8 rivnuts on loose tube fabrication POs."
+    ]
+  },
+  "qra-qoe": {
+    "sold_as": "Sold per single spigot, standoff, or cladding length.",
+    "enquiry_checklist": [
+      {
+        "ask": "Coastal/outdoor site confirmed for 316?",
+        "why": "Kent sea air and UK rain demand 316 marine grade."
+      },
+      {
+        "ask": "What glass thickness and hole spec?",
+        "why": "Point fixings require pre-toughening factory holes and matching EPDM washers."
+      },
+      {
+        "ask": "Concrete slab or steel balcony beam?",
+        "why": "Outdoor 316 fittings MUST use A4 (316) anchors, never BZP."
+      },
+      {
+        "ask": "Satin brushed or mirror-polished finish?",
+        "why": "Seafront jobs often prefer mirror polish to shed salt deposits."
+      }
+    ],
+    "spec_examples": [
+      "AISI 316 (EN 1.4401) marine",
+      "1.5 kN/m load, 21.52mm laminated",
+      "20mm glass hole + EPDM bushes"
+    ],
+    "buyer_tips": [
+      "Never supply mild-steel BZP anchors with 316 spigots; always quote A4 (316) chemical studs.",
+      "Verify Q-Railing UK stock on 316 mirror-polished items; satin stocks deeper than mirror.",
+      "Keep EPDM isolation washer replacement kits on hand for missing-parts site emergencies."
+    ]
+  },
+  "qra-qoc": {
+    "sold_as": "Sold singly or in boxes of 10–20 clamps.",
+    "enquiry_checklist": [
+      {
+        "ask": "Flat, 42.4mm, or 48.3mm outdoor post?",
+        "why": "Clamp rear profile must match post shape to seat tightly."
+      },
+      {
+        "ask": "What glass thickness and inlay size?",
+        "why": "Clamps exclude rubber inlays; raised drops usually need 10.76mm+ laminated."
+      },
+      {
+        "ask": "Safety pins or base plates required?",
+        "why": "External balconies guarding drops need mechanical retention against glass slip."
+      },
+      {
+        "ask": "Do they need A4 M8 bolts?",
+        "why": "A2 or zinc bolts rust-streak against 316 outdoor stainless clamps."
+      }
+    ],
+    "spec_examples": [
+      "AISI 316 (1.4401) satin brushed",
+      "48.3mm round post radius",
+      "12.76mm EPDM inlay + pin"
+    ],
+    "buyer_tips": [
+      "Never mix 304 clamps (qra-qig) on 316 outdoor orders; check stamped grade at goods-in.",
+      "Bundle A4 stainless M8 screws and safety pins whenever quoting 316 balcony clamps.",
+      "Stock heavy-duty 316 clamps (up to 17.52mm) in smaller quantities; check MOQ breaks."
+    ]
+  },
+  "qra-qou": {
+    "sold_as": "Posts/fittings singly; 316 tubes per 2.5m or 5.0m.",
+    "enquiry_checklist": [
+      {
+        "ask": "42.4mm or 48.3mm 316 handrail tube?",
+        "why": "Commercial 1.5 kN/m outdoor balconies normally specify stiffer 48.3mm tube."
+      },
+      {
+        "ask": "1100mm external height, top or fascia?",
+        "why": "Approved Document K requires 1100mm barrier height on external balconies."
+      },
+      {
+        "ask": "Satin brushed or mirror coastal polish?",
+        "why": "Mirror 316 resists seafront salt buildup better than brushed satin."
+      },
+      {
+        "ask": "Do they need A4 anchors/Inox discs?",
+        "why": "Cutting 316 tube with mild-steel discs causes instant cut-end rust."
+      }
+    ],
+    "spec_examples": [
+      "AISI 316 (EN 1.4401) marine",
+      "1100mm external fascia-mount post",
+      "48.3mm × 2.0mm × 5000mm"
+    ],
+    "buyer_tips": [
+      "Always attach A4 (316) chemical anchor studs and Inox cutting discs to 316 POs.",
+      "Consolidate 5.0m 316 tube lengths onto single deliveries to absorb long-length freight charges.",
+      "Verify Q-Railing stock availability on 316 slotted cap rails before confirming tight site schedules."
+    ]
+  },
+  "qra-qac": {
+    "sold_as": "Sold per bottle, spray can, tube, or 2.5m/5m strip.",
+    "enquiry_checklist": [
+      {
+        "ask": "Q-glue, cap-rail rubber, rivnuts, or cleaner?",
+        "why": "Each consumable solves a specific assembly or finishing bottleneck on-site."
+      },
+      {
+        "ask": "What glass thickness for cap-rail rubbers?",
+        "why": "U-channel glazing strips fit exact 12mm, 15mm, or 17.52mm glass."
+      },
+      {
+        "ask": "Indoor A2 or outdoor A4 rivnuts?",
+        "why": "Outdoor 316 posts require A4 stainless M8 blind rivet nuts."
+      },
+      {
+        "ask": "Do they need Q-glue activator spray?",
+        "why": "Cold weather or thick gaps need activator for full bond."
+      }
+    ],
+    "spec_examples": [
+      "12-month shelf life, 20-min cure",
+      "17.52mm U-profile glazing strip",
+      "M8 A4 stainless, 0.5–3.0mm grip"
+    ],
+    "buyer_tips": [
+      "Check Q-glue expiry dates on receipt and rotate First-In-First-Out away from warm radiators.",
+      "Check aerosol hazmat shipping surcharges on Q-Cleaner and Protector spray bulk supplier orders.",
+      "Stock M8 A4 rivnuts and Q-glue generously; high-margin essentials installers forget until site day."
+    ]
+  },
+  "vf-wld": {
+    "sold_as": "Sold singly; small elbows boxed in 5s or 10s.",
+    "enquiry_checklist": [
+      {
+        "ask": "What nominal bore (NB/DN) and shape?",
+        "why": "2-inch NB pipe is 60.3mm OD; LR vs SR elbows differ."
+      },
+      {
+        "ask": "What wall schedule (SCH 40/80)?",
+        "why": "Fitting wall thickness must match the pipe schedule for clean welds."
+      },
+      {
+        "ask": "A234 WPB carbon steel or 316L?",
+        "why": "Carbon suits heating/steam; 316L suits food, chemical, or corrosive lines."
+      },
+      {
+        "ask": "Seamless or seam-welded construction?",
+        "why": "High-pressure coded pipelines often specify seamless over cheaper welded fittings."
+      },
+      {
+        "ask": "Need EN 10204 3.1 mill certs?",
+        "why": "NHS and process sites reject deliveries without heat-number test certificates."
+      }
+    ],
+    "spec_examples": [
+      "2\" NB / DN50 (60.3mm OD)",
+      "SCH 40 (STD) / SCH 80 (XS)",
+      "ASTM A234 WPB / 316L stainless",
+      "Seamless ASME B16.9"
+    ],
+    "buyer_tips": [
+      "Request EN 10204 3.1 mill certs at PO stage; chasing later stalls payment.",
+      "Verify finish (self-colour oiled vs black/red primer) — coded welders reject thick paint on bevels.",
+      "Large DN200+ bends and tees are heavy; quote palletised haulage rather than parcel rates.",
+      "Cross-check supplier equivalents between ASME B16.9 and EN 10253 Type A/B dimensions."
+    ]
+  },
+  "vf-fln": {
+    "sold_as": "Sold singly; heavy DN150+ sizes shipped on pallets.",
+    "enquiry_checklist": [
+      {
+        "ask": "PN16, ANSI 150, or BS10 Table D/E?",
+        "why": "Bolt hole counts and PCD differ completely; standards never mix."
+      },
+      {
+        "ask": "Slip-on, weld-neck, blind, or BSP screwed?",
+        "why": "Determines whether the flange welds, blanks off, or screws onto pipe."
+      },
+      {
+        "ask": "Raised Face (RF) or Flat Face?",
+        "why": "Raised Face steel flanges can crack brittle cast-iron Flat Face valves."
+      },
+      {
+        "ask": "What nominal bore and material grade?",
+        "why": "Carbon A105/P250GH or 316L must match pipe and valve body."
+      },
+      {
+        "ask": "Do they need gaskets and studbolts?",
+        "why": "Flanges cannot bolt up without matching IBC gaskets and bolt sets."
+      }
+    ],
+    "spec_examples": [
+      "EN 1092-1 PN16 / ANSI 150lb",
+      "PN16 (16 bar at 20°C)",
+      "Raised Face (RF) / Flat Face (FF)",
+      "DN50 (2\" NB)"
+    ],
+    "buyer_tips": [
+      "Never assume '2-inch flange' means PN16; confirm PCD and hole count against legacy BS10/ANSI.",
+      "Request EN 10204 3.1 MTC certs on carbon and 316L flanges for plant-room orders.",
+      "Always cross-quote IBC ring gaskets and studbolt sets (BZP or A4) alongside flange POs.",
+      "Check flange steel weight per piece on DN150+ orders before booking standard parcel couriers."
+    ]
+  },
+  "vf-hwt": {
+    "sold_as": "Sold singly or in small boxes of 5–10.",
+    "enquiry_checklist": [
+      {
+        "ask": "Class 3000 or Class 6000 pressure?",
+        "why": "High-pressure manifolds cannot use standard 150lb malleable iron fittings."
+      },
+      {
+        "ask": "UK BSP or American NPT thread?",
+        "why": "BSP (55°) and NPT (60°) jam and leak dangerously under pressure."
+      },
+      {
+        "ask": "Threaded or Socket-Weld (SW) connection?",
+        "why": "Socket-Weld recesses plain pipe ends to eliminate thread leak paths."
+      },
+      {
+        "ask": "Forged A105 carbon or F316 stainless?",
+        "why": "Material grade must match pipe spec and fluid corrosion requirements."
+      }
+    ],
+    "spec_examples": [
+      "Class 3000 (206 bar / 3000 psi)",
+      "NPT (ASME B1.20.1) / BSP",
+      "Socket-Weld (SW) / Female Threaded",
+      "Forged ASTM A105 / A182 F316"
+    ],
+    "buyer_tips": [
+      "Check BSP vs NPT thread callout twice on every supplier PO; returns are slow.",
+      "Never substitute cast malleable iron (vf-mir) for forged Class 3000 on high-pressure quotes.",
+      "Order with EN 10204 3.1 test certs; petrochemical and hydraulic buyers frequently require traceability."
+    ]
+  },
+  "vf-mir": {
+    "sold_as": "Sold singly or in trade boxes of 10–50.",
+    "enquiry_checklist": [
+      {
+        "ask": "Black iron or Galvanised (HDG) finish?",
+        "why": "Gas pipes MUST use black iron; galvanised zinc flakes off."
+      },
+      {
+        "ask": "What BSP size and gender ends?",
+        "why": "Street elbows (M/F) and F/F elbows suit different pipe layouts."
+      },
+      {
+        "ask": "Threaded fluid pipe or handrail clamp?",
+        "why": "Fluid pipes need threaded vf-mir; unthreaded handrails need Key Clamps."
+      },
+      {
+        "ask": "Need PTFE tape or jointing paste?",
+        "why": "Tapered BSPT threads require sealant to hold air or water pressure."
+      }
+    ],
+    "spec_examples": [
+      "Hot-Dip Galvanised (HDG) / Black",
+      "1\" BSPT taper male / BSPP female",
+      "25 bar water / 16 bar steam",
+      "Banded heavy rim (EN 10242)"
+    ],
+    "buyer_tips": [
+      "Order full boxes (10, 20, or 50) for supplier breaks on fast sizes.",
+      "Buy EN 10242 banded-rim fittings over lighter beaded castings for commercial pressure pipework.",
+      "Stock 1/2\" to 2\" galvanised elbows, tees, and unions deepest for compressed-air contractors."
+    ]
+  },
+  "vf-stf": {
+    "sold_as": "Sold singly or in inner packs of 5–10.",
+    "enquiry_checklist": [
+      {
+        "ask": "What BSP size and fitting shape?",
+        "why": "Confirm exact BSP size (1/8\"–4\") and F/F vs M/F ends."
+      },
+      {
+        "ask": "150lb cast or Class 3000 forged?",
+        "why": "150lb suits 16–20 bar lines; 100+ bar hydraulics need vf-hwt."
+      },
+      {
+        "ask": "Need WRAS drinking-water or food certs?",
+        "why": "Breweries and water utilities often require WRAS tape and 3.1 certs."
+      },
+      {
+        "ask": "Adding PTFE tape or anti-seize paste?",
+        "why": "Dry stainless threads seize permanently (gall) unless lubricated with PTFE."
+      }
+    ],
+    "spec_examples": [
+      "316 / 316L (1.4401 / 1.4404)",
+      "150lb (16–20 bar, EN 10241)",
+      "3/4\" BSPT male / BSPP female"
+    ],
+    "buyer_tips": [
+      "Include WRAS PTFE tape or nickel anti-seize on 316 POs to prevent galling.",
+      "Verify 316/316L markings at goods-in; never accept uncertified 304 lookalikes for food/marine stock.",
+      "Compare machined barstock nipples vs welded Sch 40 nipples when quoting brewery maintenance."
+    ]
+  },
+  "vf-va1": {
+    "sold_as": "Sold singly; brass ball valves in boxes of 5–12.",
+    "enquiry_checklist": [
+      {
+        "ask": "Ball, gate, check, or butterfly valve?",
+        "why": "Shut-off, throttling, backflow prevention, and flanged isolation use different types."
+      },
+      {
+        "ask": "Brass, 316 stainless, or cast iron?",
+        "why": "Body and PTFE/EPDM/Viton seals must resist fluid chemistry and heat."
+      },
+      {
+        "ask": "BSP threaded, PN16 flanged, or wafer?",
+        "why": "Wafer butterfly valves need extra-long flange studbolts, not standard bolts."
+      },
+      {
+        "ask": "WRAS water, EN 331 gas, or general?",
+        "why": "Blue WRAS certifies drinking water; yellow EN 331 certifies gas."
+      },
+      {
+        "ask": "Full bore or reduced bore?",
+        "why": "Reduced bore restricts pipe flow and causes pump pressure-drop complaints."
+      }
+    ],
+    "spec_examples": [
+      "316 stainless body, PTFE/Viton seals",
+      "1\" BSP female / DN80 PN16 wafer",
+      "PN40 cold water (-20°C to +150°C)",
+      "WRAS drinking water / EN 331 MOP5 gas"
+    ],
+    "buyer_tips": [
+      "Never substitute red-handle industrial valves on yellow EN 331 gas or blue WRAS orders.",
+      "Specify Full Bore clearly on supplier RFQs; cheaper quotes often hide Reduced Bore valves.",
+      "Stock 3-piece 316 stainless ball valves for factory maintenance teams needing inline seat servicing.",
+      "Check pressure-temperature derating charts before quoting brass PN40 valves for steam lines."
+    ]
+  }
+}

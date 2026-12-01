@@ -1,0 +1,324 @@
+{
+  "categories": {
+    "coa": {
+      "tagline": "Paints, glues, sealants, and markers that protect steel and seal buildings."
+    },
+    "kee": {
+      "tagline": "Modular metal pipes and clamps for quick weldless safety barriers."
+    },
+    "pow": {
+      "tagline": "Mains, battery, and air machines that power cutting, drilling, and fastening."
+    },
+    "saf": {
+      "tagline": "Certified protective gear, workwear, lifting kit, first aid, and signs."
+    }
+  },
+  "subcategories": {
+    "coa-coa": {
+      "tagline": "Heavy-duty metal paints, zinc sprays, and cleaners stopping steel rust.",
+      "analogy": "Tough liquid armour in a tin or spray can for bare outdoor steel.",
+      "key_points": [
+        { "text": "Zinc sprays protect freshly welded or cut bare steel.", "warn": false },
+        { "text": "Two-part epoxy paints cure chemically for harsh outdoor weather.", "warn": false },
+        { "text": "Flammable sprays need hazardous freight, never regular parcel post.", "warn": true }
+      ]
+    },
+    "coa-dec": {
+      "tagline": "Brushes, rollers, masking tape, and sheets for clean paint jobs.",
+      "analogy": "The everyday painting toolkit that turns raw tins into neat finishes.",
+      "key_points": [
+        { "text": "Choose synthetic brushes for water paint, blended for solvents.", "warn": false },
+        { "text": "Affordable brushes, rollers, and tape make easy paint add-ons.", "warn": false },
+        { "text": "Cheap glued rollers dissolve inside strong solvent metal paints.", "warn": true }
+      ]
+    },
+    "coa-se3": {
+      "tagline": "Cartridge glues, sealers, and foams that bond and weatherproof joints.",
+      "analogy": "Liquid rubber gaskets and heavy-duty glue squeezed straight from a gun.",
+      "key_points": [
+        { "text": "Hybrid polymer adhesives bond and seal even when wet.", "warn": false },
+        { "text": "Neutral silicones seal metal and stone without causing rust.", "warn": false },
+        { "text": "Sealants expire inside tubes; always rotate stock oldest first.", "warn": true }
+      ]
+    },
+    "coa-ma7": {
+      "tagline": "Tough pens, chalks, and sprays for oily or hot steel.",
+      "analogy": "Weatherproof industrial crayons and inverted sprays built for rough yards.",
+      "key_points": [
+        { "text": "Welders draw clear cut lines with heatproof chalk sticks.", "warn": false },
+        { "text": "Paint pens mark clearly on oily, rusty, wet metal.", "warn": false },
+        { "text": "Separate handheld spot markers from wheeled car-park line sprays.", "warn": true }
+      ]
+    },
+    "kee-kc": {
+      "tagline": "Slip-on metal pipe joints assembled with just an Allen key.",
+      "analogy": "Industrial metal Lego that builds steel barriers with zero welding.",
+      "key_points": [
+        { "text": "Grub screws bite thick steel pipe without any welding.", "warn": false },
+        { "text": "ParkerTools own range gives higher margins on general barriers.", "warn": false },
+        { "text": "Never swap uncertified clamps onto certified branded guardrail specs.", "warn": true }
+      ]
+    },
+    "kee-tub": {
+      "tagline": "Rigid steel pipes forming handrail bars and upright posts.",
+      "analogy": "Heavy steel scaffolding poles built to carry people leaning safely.",
+      "key_points": [
+        { "text": "Zinc-dipped steel resists outdoor rust; bare steel needs paint.", "warn": false },
+        { "text": "Match exact outside pipe width in millimetres to clamps.", "warn": false },
+        { "text": "Six-metre lengths need flatbed lorries, not standard parcel couriers.", "warn": true }
+      ]
+    },
+    "kee-qcl": {
+      "tagline": "Cast-iron pipe connectors bolting barriers and racks together without welding.",
+      "analogy": "Bolt-together iron knuckles that lock steel poles into sturdy frames.",
+      "key_points": [
+        { "text": "Tough cast-iron bodies handle knocks on barriers and racks.", "warn": false },
+        { "text": "Rival brands label identical pipe widths using different codes.", "warn": false },
+        { "text": "Avoid mixing two clamp brands on one visible handrail.", "warn": true }
+      ]
+    },
+    "kee-kee": {
+      "tagline": "Original load-tested pipe clamps trusted on certified commercial safety rails.",
+      "analogy": "The certified name-brand version of modular pipe fittings for inspectors.",
+      "key_points": [
+        { "text": "Independent load testing satisfies strict commercial walkway safety inspections.", "warn": false },
+        { "text": "Part numbers put shape first and pipe size second.", "warn": false },
+        { "text": "List plain-English descriptions alongside short codes for site search.", "warn": true }
+      ]
+    },
+    "kee-alk": {
+      "tagline": "Featherweight aluminium pipe clamps built for coastal and wet sites.",
+      "analogy": "Featherweight silver pipe joints weighing one-third of cast iron.",
+      "key_points": [
+        { "text": "Ideal for weight-limited roofs, water plants, and coastal sites.", "warn": false },
+        { "text": "Lighter weight cuts shipping costs and speeds roof fitting.", "warn": false },
+        { "text": "Avoid bare steel pipe inside aluminium clamps outdoors.", "warn": true }
+      ]
+    },
+    "kee-bal": {
+      "tagline": "Pre-made upright posts with drilled spheres for threading long rails.",
+      "analogy": "Ready-made steel posts with round eyelets for threading long rails.",
+      "key_points": [
+        { "text": "Long rails slide smoothly through spheres on factory walkways.", "warn": false },
+        { "text": "Stocked bare for welding or zinc-dipped for bolting.", "warn": false },
+        { "text": "Custom angled stair posts often carry factory lead times.", "warn": true }
+      ]
+    },
+    "kee-dda": {
+      "tagline": "Smooth, continuous public ramp handrails with warm, snag-free grip.",
+      "analogy": "Snag-free, warm-coated ramp rails made for sliding hands without bumps.",
+      "key_points": [
+        { "text": "Under-rail brackets let hands glide without hitting bulky clamps.", "warn": false },
+        { "text": "Coloured coatings feel warm in winter and boost visibility.", "warn": false },
+        { "text": "Standard clamps block hands and fail public ramp inspections.", "warn": true }
+      ]
+    },
+    "kee-keg": {
+      "tagline": "Weighted freestanding rooftop barriers that keep flat roofs completely waterproof.",
+      "analogy": "Heavy weighted roof fences that anchor down without drilling holes.",
+      "key_points": [
+        { "text": "Heavy counterweights stop tipping without drilling through flat roofs.", "warn": false },
+        { "text": "Every ladder hatch entry needs a self-closing safety gate.", "warn": false },
+        { "text": "Heavy ballast blocks need pallet lorries, never parcel couriers.", "warn": true }
+      ]
+    },
+    "pow-grd": {
+      "tagline": "High-speed spinning disc tools for cutting steel and smoothing welds.",
+      "analogy": "A super-fast spinning pizza cutter engineered to slice solid metal.",
+      "key_points": [
+        { "text": "Commercial sites demand 110-volt yellow plugs or cordless grinders.", "warn": false },
+        { "text": "Paddle safety switches stop spinning discs immediately if dropped.", "warn": false },
+        { "text": "Most cordless grinders ship bare without batteries or chargers.", "warn": true }
+      ]
+    },
+    "pow-drs": {
+      "tagline": "Battery, concrete hammer, and magnet-clamped drills for metal and masonry.",
+      "analogy": "Pistol drivers up to giant magnet drills clinging onto girders.",
+      "key_points": [
+        { "text": "Magnet drills lock onto steel beams for big holes.", "warn": false },
+        { "text": "Batteries are brand-locked; Makita, Milwaukee, and Bosch never mix.", "warn": false },
+        { "text": "Round bits fall straight out of slotted concrete chucks.", "warn": true }
+      ]
+    },
+    "pow-imw": {
+      "tagline": "High-torque guns hammering heavy bolts tight without twisting wrists.",
+      "analogy": "A rapid internal hammer tapping a spanner hundreds of times.",
+      "key_points": [
+        { "text": "Half-inch square drives fit most site bolts and anchors.", "warn": false },
+        { "text": "Detent pins lock sockets safely during overhead steel work.", "warn": false },
+        { "text": "Shiny hand-ratchet sockets shatter dangerously on impact guns.", "warn": true }
+      ]
+    },
+    "pow-air": {
+      "tagline": "Lightweight workshop tools powered by compressed air instead of batteries.",
+      "analogy": "Slim, cool-running hand tools powered by an air tank outside.",
+      "key_points": [
+        { "text": "Air tools run continuously without battery fade or overheating.", "warn": false },
+        { "text": "Line filters and air-tool oil stop internal motors seizing.", "warn": false },
+        { "text": "Small hobby compressors starve air grinders and stall mid-cut.", "warn": true }
+      ]
+    },
+    "pow-ri3": {
+      "tagline": "Powered guns pulling strong screw threads into thin sheet metal.",
+      "analogy": "A powered thread-maker locking metal screw threads inside hollow steel.",
+      "key_points": [
+        { "text": "Installs strong bolt threads from one side of steel.", "warn": false },
+        { "text": "Threaded pulling pins wear out; always stock spare sizes.", "warn": false },
+        { "text": "Aluminium-rated guns stall or snap when pulling stainless inserts.", "warn": true }
+      ]
+    },
+    "pow-saw": {
+      "tagline": "Chop, band, and demolition saws slicing steel and site timber.",
+      "analogy": "From heavy steel chop-blocks to handheld saws slicing tight pipes.",
+      "key_points": [
+        { "text": "Carbide cold saws cut steel cool with clean edges.", "warn": false },
+        { "text": "Cordless band saws slice steel strut almost completely spark-free.", "warn": false },
+        { "text": "Carbide blades shatter dangerously on fast abrasive chop saws.", "warn": true }
+      ]
+    },
+    "pow-bnb": {
+      "tagline": "Heavy jump-starters and chargers reviving flat van and digger batteries.",
+      "analogy": "Portable defibrillators and smart wall chargers for dead site vehicles.",
+      "key_points": [
+        { "text": "Vans use 12-volt boosters; heavy plant needs 24-volt.", "warn": false },
+        { "text": "Smart chargers safely maintain sealed modern van batteries.", "warn": false },
+        { "text": "Lead-acid booster packs die if left flat in storage.", "warn": true }
+      ]
+    },
+    "pow-hea": {
+      "tagline": "Warm-air blowers and moisture dryers for cold sheds and sites.",
+      "analogy": "Giant workshop heaters and damp-pullers built for freezing steel sheds.",
+      "key_points": [
+        { "text": "Electric and vented heaters produce safe, fume-free indoor warmth.", "warn": false },
+        { "text": "Autumn frosts trigger huge winter demand spikes; stock early.", "warn": false },
+        { "text": "Electric heaters over three kilowatts trip normal thirteen-amp plugs.", "warn": true }
+      ]
+    },
+    "pow-lit": {
+      "tagline": "Tough floodlights, tripods, and string lights built for building sites.",
+      "analogy": "Armoured site lamps built to survive rain, dust, and knocks.",
+      "key_points": [
+        { "text": "Sealed weatherproof housings protect bright floodlights through winter rain.", "warn": false },
+        { "text": "Sealed plastic strip lights replace dangerous breakable glass bulbs.", "warn": false },
+        { "text": "Yellow 110-volt site lights cannot plug into regular sockets.", "warn": true }
+      ]
+    },
+    "pow-ri2": {
+      "tagline": "Battery and air guns snapping pop rivets in one squeeze.",
+      "analogy": "An automatic metal stapler clamping steel sheets together permanently.",
+      "key_points": [
+        { "text": "Replaces two-handed levers when fixing hundreds of cladding rivets.", "warn": false },
+        { "text": "Spare gripping jaws prevent angry tool-failure warranty returns.", "warn": false },
+        { "text": "Small cordless riveters stall on heavy stainless steel rivets.", "warn": true }
+      ]
+    },
+    "saf-glo": {
+      "tagline": "Work gloves shielding hands from sharp steel, oil, and scrapes.",
+      "analogy": "Tailored hand armour from thin grippy skins to cut-proof knits.",
+      "key_points": [
+        { "text": "Higher cut ratings protect hands from razor-sharp sheet steel.", "warn": false },
+        { "text": "Foamed rubber palms grip oily steel bars much better.", "warn": false },
+        { "text": "Compare supplier prices per pair versus twelve-pair packs.", "warn": true }
+      ]
+    },
+    "saf-rfc": {
+      "tagline": "Fluorescent jackets, vests, and trousers keeping workers visible around traffic.",
+      "analogy": "Wearing a bright human traffic cone with built-in reflectors.",
+      "key_points": [
+        { "text": "Long-sleeve jackets give top visibility; sleeveless vests rate lower.", "warn": false },
+        { "text": "Reflective strips wear dull after dozens of factory washes.", "warn": false },
+        { "text": "Rail contracts ban yellow; always supply certified rail orange.", "warn": true }
+      ]
+    },
+    "saf-wsa": {
+      "tagline": "Auto-darkening helmets, leather gauntlets, and flameproof clothes shielding welders.",
+      "analogy": "Instant sunglasses and leather armour against sparks and blinding flashes.",
+      "key_points": [
+        { "text": "Electronic helmets darken instantly when a welding arc strikes.", "warn": false },
+        { "text": "Thick gauntlets block spatter; soft goatskin suits delicate welding.", "warn": false },
+        { "text": "Every helmet burns through clear outer lenses; bundle ten-packs.", "warn": true }
+      ]
+    },
+    "saf-wwr": {
+      "tagline": "Reinforced trousers, overalls, and jackets built for tough site wear.",
+      "analogy": "Everyday work clothes rebuilt with canvas armour and tool holsters.",
+      "key_points": [
+        { "text": "Slide-in knee pads protect joints; bundle them with trousers.", "warn": false },
+        { "text": "List short, regular, and tall lengths to cut returns.", "warn": false },
+        { "text": "Polyester trousers melt near sparks; welders need flameproof cotton.", "warn": true }
+      ]
+    },
+    "saf-eye": {
+      "tagline": "Shatterproof specs, goggles, and visors blocking flying grit and splashes.",
+      "analogy": "Clear impact shields stopping fast steel chips before reaching eyes.",
+      "key_points": [
+        { "text": "Anti-fog lenses stop dust masks steaming up workers' vision.", "warn": false },
+        { "text": "Sell ten-pair site dispenser boxes plus cleaning wipes together.", "warn": false },
+        { "text": "Angle grinding needs medium-impact sealed goggles, not light specs.", "warn": true }
+      ]
+    },
+    "saf-lst": {
+      "tagline": "Lorry tie-down straps, crane lifting slings, and forged steel rings.",
+      "analogy": "Industrial seatbelts for lorries and certified steel loops for cranes.",
+      "key_points": [
+        { "text": "Crane slings follow strict colours for safe lifting tonnage.", "warn": false },
+        { "text": "Lifting slings need test certificates and six-monthly safety inspections.", "warn": false },
+        { "text": "Never sell lorry tie-down straps for overhead crane lifting.", "warn": true }
+      ]
+    },
+    "saf-rep": {
+      "tagline": "Dust masks and respirators trapping stone dust and metal fumes.",
+      "analogy": "Invisible fine sieves worn over mouths to keep lungs clean.",
+      "key_points": [
+        { "text": "Top-grade fine dust masks are mandatory for cutting concrete.", "warn": false },
+        { "text": "Masks and cartridges expire; always rotate warehouse stock first.", "warn": false },
+        { "text": "Beards break tight mask seals; offer powered fan hoods.", "warn": true }
+      ]
+    },
+    "saf-hee": {
+      "tagline": "Impact-absorbing hard hats and workshop bump caps protecting heads.",
+      "analogy": "A wearable crash-test crumple zone hovering safely above your skull.",
+      "key_points": [
+        { "text": "Wheel-dial headbands tighten easily while wearing thick work gloves.", "warn": false },
+        { "text": "Hard hats expire from manufacture date, not sale date.", "warn": false },
+        { "text": "Workshop bump caps never replace real construction hard hats.", "warn": true }
+      ]
+    },
+    "saf-sfw": {
+      "tagline": "Crush-proof safety boots, trainers, and wellies with nail-stopping soles.",
+      "analogy": "Tough work boots hiding a crash cage around your toes.",
+      "key_points": [
+        { "text": "Steel and composite toe caps stop identical crushing drops.", "warn": false },
+        { "text": "Laced ankle boots prevent twisted ankles on rough sites.", "warn": false },
+        { "text": "Breathable indoor safety trainers fail wet building site rules.", "warn": true }
+      ]
+    },
+    "saf-her": {
+      "tagline": "Ear muffs and foam plugs blocking deafening tool noise.",
+      "analogy": "Noise-blocking earmuffs built for screaming angle grinders and air tools.",
+      "key_points": [
+        { "text": "Clip-on ear muffs snap straight into matching helmet slots.", "warn": false },
+        { "text": "Cheap replacement foam pads extend expensive ear muff lifespans.", "warn": false },
+        { "text": "Over-blocking quiet sites hides forklifts and warning alarms.", "warn": true }
+      ]
+    },
+    "saf-fir": {
+      "tagline": "First aid boxes, burn gels, and eyewashes for site emergencies.",
+      "analogy": "An emergency cupboard ready for cuts, burns, and eye grit.",
+      "key_points": [
+        { "text": "Choose kit size by worker headcount and site danger.", "warn": false },
+        { "text": "Refill bundles and eyewash bottles bring steady repeat orders.", "warn": false },
+        { "text": "Saline eyewashes expire; never ship kits near expiry dates.", "warn": true }
+      ]
+    },
+    "saf-sin": {
+      "tagline": "Colour-coded signs marking hazards, exits, and site safety rules.",
+      "analogy": "Clear visual road signs tailored for factories and building gates.",
+      "key_points": [
+        { "text": "Blue means must-wear, yellow warns, green shows safe exits.", "warn": false },
+        { "text": "Glowing exit signs stay visible during site power cuts.", "warn": false },
+        { "text": "Stickers fall off wire fencing; sell rigid plastic boards.", "warn": true }
+      ]
+    }
+  }
+}

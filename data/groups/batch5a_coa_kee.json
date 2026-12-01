@@ -1,0 +1,1140 @@
+[
+  {
+    "id": "coa",
+    "code": "COA",
+    "name": "Coatings and Sealants",
+    "url": "https://www.parkertools.co.uk/group/COA/Coatings-and-Sealants",
+    "icon_hint": "paint-roller",
+    "summary": "Industrial paints, rust-proofing sprays, heavy-duty glues, decorating supplies, and site marking tools used to protect steel and finish construction jobs. These products stop bare metal from rusting outdoors, seal weatherproof joints, and keep workshops and building sites clearly marked.",
+    "product_count": null,
+    "brands": [
+      "CT1",
+      "Everbuild",
+      "Plasti-kote",
+      "Rustoleum",
+      "Sigma"
+    ],
+    "subcategories": [
+      {
+        "id": "coa-coa",
+        "code": "COA",
+        "category": "coa",
+        "name": "Coatings, Thinners & Cleaners",
+        "url": "https://www.parkertools.co.uk/class/COA/COA/Coatings%2C-Thinners-%26-Cleaners",
+        "product_count": null,
+        "aliases": [
+          "metal paint",
+          "cold galv spray",
+          "zinc rich primer",
+          "thinners",
+          "degreaser"
+        ],
+        "what_it_is": "Heavy-duty paints, protective metal primers, and strong cleaning liquids that shield steel from rust and strip away oil before painting. Think of it as armour in a tin or spray can for bare steel beams, handrails, and welded joints.",
+        "used_for": "Coating newly welded or cut steelwork so it does not rust outdoors, priming bare metal, touching up scratched zinc coatings on handrails, and degreasing metal surfaces before paint goes on.",
+        "who_uses_it": "Steel fabricators, structural steel erectors, site maintenance engineers, and metalworkers.",
+        "types": [
+          {
+            "name": "Direct-to-Metal Topcoats (e.g. Rust-Oleum Combicolour)",
+            "note": "Primer and topcoat combined in one tin; can be brushed or sprayed straight onto clean bare steel or sound rust to save a coat on site."
+          },
+          {
+            "name": "Two-Pack Industrial Primers & Epoxies (e.g. Sigma / Sigmafast)",
+            "note": "Two-component coatings (base tin plus hardener/activator tin) mixed just before use for maximum chemical and weather resistance on structural steel."
+          },
+          {
+            "name": "Cold Galvanising / Zinc-Rich Sprays",
+            "note": "Aerosols packed with metallic zinc dust (typically 90%+ zinc in dry film) used to touch up weld seams and cut ends on HDG (Hot-Dip Galvanised) steelwork."
+          },
+          {
+            "name": "Thinners, Gun Cleaners & Degreasers",
+            "note": "Cellulose thinners, xylene, and solvent degreasers used to clean spray equipment, wipe cutting oil off steel, and thin specific solvent-based paints."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Pack / Tin Size (400ml, 500ml, 1L, 2.5L, 5L, 20L)",
+            "explain": "Aerosols are for small weld touch-ups; 2.5L and 5L tins suit fabricators painting railings and gates; 20L drums are for structural steel shops."
+          },
+          {
+            "spec": "Base Chemistry (1K Alkyd vs 2K Epoxy / Polyurethane)",
+            "explain": "1K (single-pack) dries by air and has long shelf life; 2K (two-pack) cures by chemical reaction using a separate hardener for much tougher industrial protection."
+          },
+          {
+            "spec": "VOC (Volatile Organic Compounds) Content & Solvent Type",
+            "explain": "Solvent-based paints release fumes (VOCs) regulated under UK environmental rules and require proper ventilation and respirator PPE (Personal Protective Equipment)."
+          },
+          {
+            "spec": "RAL Colour Code & Finish (Matt / Satin / Gloss / Bright Zinc)",
+            "explain": "RAL is the standard European 4-digit colour matching system (e.g. RAL 9005 Jet Black, RAL 7016 Anthracite Grey) so touch-ups match factory powder-coating."
+          },
+          {
+            "spec": "Surface Prep & Dry Time (Touch Dry / Recoat Window)",
+            "explain": "Specifies how long before a second coat can go on without wrinkling, and whether the coating needs bare shotblasted steel or can go over tight rust."
+          }
+        ],
+        "brands": [
+          "Rustoleum",
+          "Sigma",
+          "Plasti-kote",
+          "Rocol"
+        ],
+        "buyer_tips": [
+          "ADR / Flammable Courier Trap: Aerosols (UN 1950 Class 2) and solvent-based paints/thinners (Class 3 flammable liquids) cannot go through standard Royal Mail or consumer parcel networks — ensure dispatch uses ADR Limited Quantities (LQ) or specialist B2B hazardous freight.",
+          "2-Pack Ordering Trap: When buying 2K coatings like Sigmafast, check whether the SKU includes both Part A (base) and Part B (curing agent/hardener) or if the hardener must be ordered as a separate line item.",
+          "Thinners Compatibility: Never mix cellulose thinners into a 2K epoxy or synthetic alkyd paint unless the datasheet confirms it — the wrong thinner turns a whole 5L tin into unusable jelly."
+        ],
+        "ecomm_facets": [
+          "Product Type (Primer / Topcoat / Cold Galv / Thinner)",
+          "Brand",
+          "RAL Colour / Finish",
+          "Container Size (ml / Litres)",
+          "Application Method (Aerosol / Brush / Spray)"
+        ],
+        "pairs_with": [
+          "coa-dec",
+          "abr-wir",
+          "saf-rep",
+          "kee-tub"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Cold Galvanising",
+            "meaning": "Painting or spraying a high-zinc coating onto bare steel to mimic hot-dip galvanising and stop rust where welds or saw cuts broke the original zinc layer."
+          },
+          {
+            "term": "VOC (Volatile Organic Compounds)",
+            "meaning": "Evaporating solvent chemicals in paint that cause strong fumes and are capped by UK emissions laws."
+          },
+          {
+            "term": "ADR (Dangerous Goods by Road)",
+            "meaning": "European and UK transport safety rules governing how flammable paints, thinners, and pressurised aerosol cans must be packed, labelled, and carried."
+          },
+          {
+            "term": "RAL Colour",
+            "meaning": "A universal 4-digit colour standard used across UK construction and steel fabrication so paint from different tins matches exactly."
+          }
+        ],
+        "icon_hint": "spray-can"
+      },
+      {
+        "id": "coa-dec",
+        "code": "DEC",
+        "category": "coa",
+        "name": "Decorating",
+        "url": "https://www.parkertools.co.uk/class/COA/DEC/Decorating",
+        "product_count": null,
+        "aliases": [
+          "paint brushes",
+          "rollers",
+          "masking tape",
+          "dust sheets",
+          "decorating sundries"
+        ],
+        "what_it_is": "All the everyday tools and prep gear needed to put paint on cleanly and protect nearby surfaces — brushes, roller sleeves, paint trays, and masking tape. Think of it as the application kit that turns a tin of paint into a tidy finished job.",
+        "used_for": "Applying primers and metal paints neatly, masking off threads, bolt holes, or glass before spraying, and catching drips on site.",
+        "who_uses_it": "Painters and decorators, site maintenance teams, steel fabricators painting finished frames, and general builders.",
+        "types": [
+          {
+            "name": "Synthetic & Pure Bristle Paint Brushes",
+            "note": "Synthetic bristles suit water-based and modern paints without swelling; natural/blended bristles hold solvent-based metal paints well. Sold singly or in contractor packs."
+          },
+          {
+            "name": "Roller Frames, Sleeves & Scuttles",
+            "note": "Short-pile sleeves give smooth finishes on flat steel panels and doors; medium/long-pile sleeves load more paint on rough masonry and render."
+          },
+          {
+            "name": "Masking Tapes (General Purpose & Low-Tack / UV)",
+            "note": "Paper tape used to mask clean paint edges and cover threaded studs before spraying; standard tape bakes onto surfaces in sunlight if left over 24 hours."
+          },
+          {
+            "name": "Scrapers, Filling Knives & Dust Sheets",
+            "note": "Handheld prep tools for scraping loose flakes and polythene/cotton sheets to protect floors."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Brush Width (12mm / 25mm / 50mm / 75mm / 100mm or 1\"–4\")",
+            "explain": "Narrow brushes cut in around brackets and corners; 3\"–4\" brushes cover wide steel beams and walls quickly."
+          },
+          {
+            "spec": "Roller Width & Nap/Pile Depth (4\" Mini vs 9\" Standard; Short/Medium/Long)",
+            "explain": "4-inch mini rollers fit tight spots like steel box-section legs; pile depth determines how rough a surface the sleeve can coat."
+          },
+          {
+            "spec": "Masking Tape Width & Roll Length (e.g. 18mm / 24mm / 48mm x 50m)",
+            "explain": "Wider 48mm tape is faster for covering floor sheets and masking spray overspray; 18mm–24mm is for sharp paint edges."
+          },
+          {
+            "spec": "Solvent Resistance (Bristle & Adhesive)",
+            "explain": "Cheap roller sleeves glued with water-soluble adhesive can fall apart mid-job when dipped in strong solvent coatings or xylene thinners."
+          }
+        ],
+        "brands": [
+          "Faithfull",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Solvent-Proof Roller Trap: Fabricators rolling 2-pack epoxy or Combicolour metal paint need solvent-resistant (thermo-bonded) roller sleeves — cheap glued rollers dissolve and shed fluff into the wet paint.",
+          "Consumable Attach Margin: Brushes, mini-roller packs, and masking tape are low unit-cost, high-margin add-ons; always bundle them as cross-sells on metal paint and primer product pages.",
+          "Masking Tape Shelf Life: Masking tape adhesive dries out or turns gummy in hot warehouse bays after 12–18 months, so rotate stock FIFO (First In, First Out)."
+        ],
+        "ecomm_facets": [
+          "Item Type (Brush / Roller / Tape / Prep Tool)",
+          "Width / Size (mm or Inches)",
+          "Pack Quantity (Single / Trade Pack)",
+          "Paint Compatibility (Water-Based / Solvent-Based)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "coa-coa",
+          "coa-se3",
+          "abr-san",
+          "sit-cl1"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Pile / Nap Depth",
+            "meaning": "The length of the fuzzy fabric fibres on a paint roller sleeve — short pile for smooth metal, long pile for bumpy brickwork."
+          },
+          {
+            "term": "Cutting In",
+            "meaning": "Carefully painting neat edges and corners with an angled or narrow brush before filling the middle with a roller."
+          },
+          {
+            "term": "Low-Tack Tape",
+            "meaning": "Masking tape with gentle glue designed to peel off delicate or freshly painted surfaces without ripping off the paint underneath."
+          }
+        ],
+        "icon_hint": "paint-brush"
+      },
+      {
+        "id": "coa-se3",
+        "code": "SE3",
+        "category": "coa",
+        "name": "Sealants & Adhesives",
+        "url": "https://www.parkertools.co.uk/class/COA/SE3/Sealants-%26-Adhesives",
+        "product_count": null,
+        "aliases": [
+          "mastic",
+          "silicone",
+          "expanding foam",
+          "grab adhesive",
+          "caulk"
+        ],
+        "what_it_is": "Squeezable pastes, strong glues, and expanding gap-filling foams that stick building materials together and block out water, draughts, and dust. Think of them as liquid gaskets and heavy-duty glue squeezed from a cartridge gun.",
+        "used_for": "Sealing glass balustrades, waterproofing roof flashings and cladding joints, bonding metal trims or stone without screws, and filling wide gaps around pipes and window frames.",
+        "who_uses_it": "Builders, roofers, glaziers, M&E (Mechanical & Electrical) installers, carpenters, and balustrade fitters.",
+        "types": [
+          {
+            "name": "Hybrid Polymer Sealant & Adhesive (e.g. CT1)",
+            "note": "High-strength multi-purpose adhesive/sealant (MS Polymer) that bonds wet or dry, won't shrink, and resists mould and UV — huge trade favourite."
+          },
+          {
+            "name": "Silicone Sealants (Sanitary, Weatherseal & Neutral Cure)",
+            "note": "Flexible waterproof sealers; neutral-cure silicone must be used on metals, mirrors, and concrete because cheap acetoxy (vinegar-smelling) silicone corrodes metal and stains stone."
+          },
+          {
+            "name": "Expanding Polyurethane (PU) Foam",
+            "note": "Aerosol foam that swells to fill big voids around door frames and service penetrations; comes in 'handheld' (straw) or 'gun-grade' (screw-on foam gun) canisters."
+          },
+          {
+            "name": "Grab Adhesives & Decorator's Caulk",
+            "note": "High-grab glues for bonding skirting/panels, plus acrylic caulk for internal paintable cracks (not waterproof outdoors)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Cartridge Volume (290ml / 310ml C3 vs 380ml–400ml C4 vs 600ml Foil Sausage)",
+            "explain": "Standard UK mastic guns take 290ml/310ml tubes; heavy-duty 380ml/400ml or 600ml foil packs need an oversize or barrel gun."
+          },
+          {
+            "spec": "Chemistry (Hybrid Polymer / Neutral Silicone / Acetoxy Silicone / Acrylic / PU)",
+            "explain": "Determines if it is waterproof, paintable, flexible, or safe on zinc/steel without causing rust."
+          },
+          {
+            "spec": "Colour (Clear / White / Black / Grey / Anthracite / Oak)",
+            "explain": "Must match the cladding, stone, or window frame; clear CT1 is heavily searched for invisible balustrade and roof fixes."
+          },
+          {
+            "spec": "Gun Grade vs Handheld (Expanding Foam)",
+            "explain": "Gun-grade foam canisters require a metal applicator gun for precise flow and reuse; handheld cans have a single-use plastic straw."
+          },
+          {
+            "spec": "Shelf Life & Cure Time",
+            "explain": "Most sealants and PU foams expire 12–18 months from manufacture and cure slower in cold winter temperatures."
+          }
+        ],
+        "brands": [
+          "CT1",
+          "Everbuild"
+        ],
+        "buyer_tips": [
+          "Shelf-Life Expiry Trap: Hybrid polymers (like CT1), silicones, and PU foams cure inside the tube if stored too long or overheated — usually 12–18 months max shelf life. Never overbuy slow-moving colours (e.g. Brown/Oak) and always rotate stock FIFO.",
+          "Box Deal vs Single Tube Pricing: Trades frequently buy CT1 and Everbuild in boxes of 12 or 25; clearly separate single-tube SKUs from box-quantity SKUs in e-commerce titles so customers do not think a single tube costs £100+.",
+          "Gun Compatibility & Attach: Gun-grade PU foam requires a foam gun + PU gun cleaner; 290ml/310ml cartridges need a skeleton mastic gun — cross-sell guns and spare nozzles on every sealant page."
+        ],
+        "ecomm_facets": [
+          "Product Type (Sealant / Grab Adhesive / Expanding Foam / Caulk)",
+          "Brand",
+          "Colour",
+          "Cartridge Size / Pack Quantity (Single vs Box of 12/25)",
+          "Indoor / Outdoor & Paintable"
+        ],
+        "pairs_with": [
+          "han-b&p",
+          "sit-cl1",
+          "qra-qac",
+          "coa-dec"
+        ],
+        "glossary_terms": [
+          {
+            "term": "MS / Hybrid Polymer",
+            "meaning": "A modern synthetic adhesive-sealant (like CT1) that combines the flexibility of silicone with the strength of glue, even underwater, without solvents."
+          },
+          {
+            "term": "Neutral Cure vs Acetoxy Silicone",
+            "meaning": "Acetoxy silicone smells like vinegar when drying and can rust bare steel; neutral cure is odourless and safe for metals, mirrors, and stone."
+          },
+          {
+            "term": "C3 / C4 Cartridge",
+            "meaning": "Industry tube sizes for sealant guns: C3 is the standard ~300ml tube, while C4 is a longer ~400ml trade tube that needs a bigger gun."
+          },
+          {
+            "term": "FIFO (First In, First Out)",
+            "meaning": "Warehouse stock rule where the oldest dated batch is picked and shipped first so tubes do not go past their expiry date on the shelf."
+          }
+        ],
+        "icon_hint": "tube"
+      },
+      {
+        "id": "coa-ma7",
+        "code": "MA7",
+        "category": "coa",
+        "name": "Marking",
+        "url": "https://www.parkertools.co.uk/class/COA/MA7/Marking",
+        "product_count": null,
+        "aliases": [
+          "paint marker",
+          "french chalk",
+          "line marking spray",
+          "spot marker",
+          "engineers chalk"
+        ],
+        "what_it_is": "Industrial pens, heat-proof paint sticks, chalks, and upside-down spray paints made to write clearly on oily, rusty, wet, or red-hot surfaces. Unlike normal felt-tip pens, these marks stay visible on raw steel, concrete, and tarmac.",
+        "used_for": "Marking cut lines and weld numbers on steel beams, inspecting parts, spraying temporary survey lines on tarmac and grass, and painting crisp car-park or warehouse bay lines.",
+        "who_uses_it": "Steel fabricators, welders, groundworkers, surveyors, warehouse managers, and site engineers.",
+        "types": [
+          {
+            "name": "Liquid Valve-Action & Ball Paint Markers (e.g. Markal)",
+            "note": "Pump-tip or steel-ball-tip paint pens that write permanently on oily, rusty, or wet steel, timber, and plastic."
+          },
+          {
+            "name": "Solid Paint Sticks & Hot-Surface Markers (e.g. Markal Type B / HT)",
+            "note": "Solid paint crayons for rough cold metal or hot steel coils/welds up to 870°C without melting."
+          },
+          {
+            "name": "Engineers' French Chalk (Soapstone)",
+            "note": "Flat or square natural talc sticks used by welders and platers to mark cut lines on dark steel — easy to see through a welding visor and wipes off cleanly."
+          },
+          {
+            "name": "Line Marking & Spot Survey Sprays (e.g. Rocol Easyline)",
+            "note": "Inverted (upside-down) aerosol cans; 'spot markers' are for handheld utility/groundwork marking, while 'line markers' fit wheeled applicators for warehouse bays and car parks."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Surface Temperature Rating (Cold vs Hot Surface up to 870°C)",
+            "explain": "Standard paint pens burn off hot welded steel; fabricators working near furnaces or hot cuts need dedicated high-temperature paint sticks."
+          },
+          {
+            "spec": "Tip Type & Width (Bullet 2–3mm / Chisel / Ball Tip / Flat Chalk)",
+            "explain": "Steel ball-tip markers handle rough cast iron and rusty plate without tearing; fine bullet tips suit part numbering."
+          },
+          {
+            "spec": "Spray Valve Orientation (360° / Inverted Upright vs Wheeled Line Applicator)",
+            "explain": "Car-park line marking cans have flat-fan nozzles designed for wheeled trolleys; handheld spot-marker cans spray a round dot upside-down."
+          },
+          {
+            "spec": "Colour & Visibility (White / Yellow / Fluorescent / High-Vis)",
+            "explain": "White and yellow show up best on dark mill-scale steel; groundworkers follow UK NJUG (National Joint Utilities Group, now Street Works UK) underground utility colour codes: Yellow = Gas, Black or Red = Electricity, Blue = Water, and Grey / Green / White / Purple = Telecoms/Comms."
+          }
+        ],
+        "brands": [
+          "Markal",
+          "Rocol",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Spot Marker vs Line Marker Trap: Customers trying to paint crisp car-park bays often buy handheld spot-marking spray by mistake (it produces a fuzzy blob and won't fit a wheeled applicator) — keep 'Line Marking' and 'Spot Marking' clearly split in titles and filters.",
+          "ADR Aerosol Shipping: Line and spot marking sprays are pressurised flammable aerosols (UN 1950) and face the same courier restrictions as cold-galv sprays — bulk box quantities (boxes of 12) improve freight economics.",
+          "High-Repeat Consumable: Paint markers and French chalk sell in boxes of 12 or 144 to steel fabrication shops; offer both single pens and box multipacks."
+        ],
+        "ecomm_facets": [
+          "Marker Type (Paint Pen / Paint Stick / French Chalk / Spray Paint)",
+          "Colour",
+          "Tip / Spray Pattern",
+          "Pack Quantity (Single / Box of 12)",
+          "Surface / Temperature Suitability"
+        ],
+        "pairs_with": [
+          "han-pun",
+          "han-ta3",
+          "wel-mig",
+          "sit-ma7"
+        ],
+        "glossary_terms": [
+          {
+            "term": "French Chalk (Soapstone)",
+            "meaning": "A soft, heat-resistant chalk stick used by welders to draw cut and bend lines on dark steel because it glows clearly under a welding helmet."
+          },
+          {
+            "term": "Valve-Action Marker",
+            "meaning": "A paint pen with a spring-loaded nib you press down to pump liquid paint from the barrel to the tip."
+          },
+          {
+            "term": "Mill Scale",
+            "meaning": "The dark bluish-grey flaky crust on hot-rolled bare steel straight from the steelworks."
+          }
+        ],
+        "icon_hint": "highlighter"
+      }
+    ]
+  },
+  {
+    "id": "kee",
+    "code": "KEE",
+    "name": "Industrial Handrail",
+    "url": "https://www.parkertools.co.uk/group/KEE/Industrial-Handrail",
+    "icon_hint": "pipe",
+    "summary": "Modular steel and aluminium pipe fittings, matching tubes, and ready-made handrail posts used to bolt together safety barriers and walkways without any welding. These systems let builders and engineers put up compliant stairs, ramps, and roof guardrails using basic hand tools.",
+    "product_count": null,
+    "brands": [
+      "Kee Klamp Fittings",
+      "Key Clamp"
+    ],
+    "subcategories": [
+      {
+        "id": "kee-kc",
+        "code": "KC",
+        "category": "kee",
+        "name": "Key Clamp Fittings",
+        "url": "https://www.parkertools.co.uk/class/KEE/KC/Key-Clamp-Fittings",
+        "product_count": null,
+        "aliases": [
+          "key clamps",
+          "tube clamps",
+          "handrail fittings",
+          "interclamp",
+          "modular handrail joints"
+        ],
+        "what_it_is": "Slip-on metal connectors that let you build strong steel handrails and safety barriers using just an Allen key — like industrial Lego for steel pipes, with no welding required.",
+        "used_for": "Building warehouse safety barriers, factory walkways, loading-bay guardrails, racking frames, sports enclosures, and shop-fitting rails.",
+        "who_uses_it": "Fencing and barrier contractors, steel erectors, builders, maintenance engineers, and shopfitters.",
+        "types": [
+          {
+            "name": "90° Elbows & Two/Three-Socket Tees (e.g. Type 10, 15, 25)",
+            "note": "Join horizontal rails to vertical uprights at corners and mid-spans."
+          },
+          {
+            "name": "Base Flanges & Wall Brackets (e.g. Type 61, 62, 68)",
+            "note": "Heavy bolt-down plates that anchor upright posts to concrete floors or brickwork."
+          },
+          {
+            "name": "Swivel & Adjustable Slope Fittings (e.g. Type 29, 30, C50)",
+            "note": "Hinged knuckles that follow angled staircases and sloped ramps without bending tube."
+          },
+          {
+            "name": "Gate Hinges, Latches & End Caps",
+            "note": "Complete the barrier with self-closing access gates and plastic/metal tube-end plugs."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Tube Size Code & OD (Sizes 5–9 / 26.9, 33.7, 42.4, 48.3, 60.3mm OD)",
+            "explain": "Generic Key Clamps may use Size 1–5 or A–E codes, whereas Kee Klamp uses Sizes 5–9 — always verify the exact millimetre Outside Diameter (OD) of the pipe."
+          },
+          {
+            "spec": "Compatible Tube Standard (BS EN 10255 Medium/Heavy Steel Tube)",
+            "explain": "Designed to grip BS EN 10255 steel tube with wall thickness 3.2mm+ so the hardened grub screw bites safely without crushing thin tube."
+          },
+          {
+            "spec": "Finish (HDG — Hot-Dip Galvanised to BS EN ISO 1461)",
+            "explain": "Dipped in molten zinc for decades of outdoor rust protection; black or powder-coated finishes are also used indoors."
+          },
+          {
+            "spec": "Grub Screw Torque & Allen Key Size (typically 39 Nm)",
+            "explain": "Tightened with a standard hex/Allen key (often 6mm or 8mm) or torque wrench to hit rated slip loads."
+          }
+        ],
+        "brands": [
+          "Key Clamp"
+        ],
+        "buyer_tips": [
+          "Value Margin vs Branded Spec: ParkerTools' own 'Key Clamp' range is the value, higher-margin alternative to branded 'Kee Klamp' — offer Key Clamp for general barriers, agricultural pens, and shopfitting, but do NOT substitute uncertified clamps if the architect or spec sheet explicitly mandates TÜV-certified Kee Klamp.",
+          "Size-Numbering Trap: Kee Klamp calls 42.4mm OD 'Size 7' and 48.3mm OD 'Size 8', while some generic key clamp brands call 42.4mm 'Size C42' or 'Size 3' — ALWAYS display the exact millimetre OD (42.4mm / 48.3mm) prominently in every product title and filter.",
+          "Missing Tube & Fixings Attach: A key clamp order almost always needs matching lengths of galvanised tube (kee-tub), concrete anchor bolts (fix-anc), and Allen key bits/ratchets."
+        ],
+        "ecomm_facets": [
+          "Tube Outside Diameter (26.9mm / 33.7mm / 42.4mm / 48.3mm / 60.3mm)",
+          "Fitting Shape (Tee / Elbow / Base Flange / Swivel / Coupling)",
+          "Fitting Reference Code",
+          "Finish (Galvanised / Powder Coated)",
+          "Brand (Key Clamp vs Kee Klamp)"
+        ],
+        "pairs_with": [
+          "kee-tub",
+          "fix-anc",
+          "han-spn",
+          "coa-coa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "OD (Outside Diameter)",
+            "meaning": "The measurement across the full outside edge of a metal pipe in millimetres; key clamps slide over the outside, so OD is what determines fit."
+          },
+          {
+            "term": "HDG (Hot-Dip Galvanised)",
+            "meaning": "Steel or cast iron dipped in molten zinc (to BS EN ISO 1461) for thick, weatherproof outdoor rust protection."
+          },
+          {
+            "term": "Grub Screw (Set Screw)",
+            "meaning": "The headless threaded screw hidden in the side of a key clamp that you tighten with an Allen key so its hardened tip bites into the steel tube."
+          },
+          {
+            "term": "BS EN 10255",
+            "meaning": "The standard British/European specification for thick-walled steel handrail and water/gas pipe that matches key clamp sockets."
+          }
+        ],
+        "icon_hint": "wrench"
+      },
+      {
+        "id": "kee-tub",
+        "code": "TUB",
+        "category": "kee",
+        "name": "Seamless & Welded Tube",
+        "url": "https://www.parkertools.co.uk/class/KEE/TUB/Seamless-%26-Welded-Tube",
+        "product_count": null,
+        "aliases": [
+          "handrail tube",
+          "galv pipe",
+          "CHS",
+          "BS EN 10255 tube",
+          "ERW tube"
+        ],
+        "what_it_is": "Strong, hollow round steel pipes in set diameters and lengths that slide into handrail clamps or get welded into frames. Think of these as the rigid steel poles that form the rails and posts of any safety barrier.",
+        "used_for": "Serving as the horizontal rails and vertical posts in key-clamp handrails, safety barriers, roof guardrails, gates, and structural frames.",
+        "who_uses_it": "Steel fabricators, handrail installers, fencing contractors, and industrial maintenance teams.",
+        "types": [
+          {
+            "name": "BS EN 10255 Galvanised Steel Tube (Medium / Heavy)",
+            "note": "The standard thick-walled (3.2mm–4.0mm+) galvanised round pipe made to match Key Clamp and Kee Klamp sockets for outdoor handrails."
+          },
+          {
+            "name": "ERW (Electric Resistance Welded) Tube",
+            "note": "Cost-effective steel strip rolled and seam-welded into round tube; common for lighter structural frames, displays, and general fabrication."
+          },
+          {
+            "name": "Seamless Steel Tube (CDS / Hot-Finished)",
+            "note": "Extruded/pierced with no welded seam along its length; stronger and more uniform for high-pressure lines, precision machining, or heavy mechanical stress."
+          },
+          {
+            "name": "Self-Colour (Uncoated) vs Pre-Galvanised / HDG",
+            "note": "Self-colour bare steel is for indoor welding and painting; HDG (Hot-Dip Galvanised) is for outdoor weather resistance."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Outside Diameter (26.9mm / 33.7mm / 42.4mm / 48.3mm / 60.3mm)",
+            "explain": "42.4mm OD (Size 7 / 1¼\" NB) is the standard UK handrail grip size; 48.3mm OD (Size 8 / 1½\" NB) is standard heavy-duty industrial guardrail and scaffold size."
+          },
+          {
+            "spec": "Wall Thickness (e.g. 2.6mm / 3.2mm Medium / 4.0mm Heavy)",
+            "explain": "Thicker walls carry heavier barrier loads and resist denting when clamp grub screws are torqued down."
+          },
+          {
+            "spec": "Nominal Bore (NB) vs Outside Diameter (OD)",
+            "explain": "Plumbing sizes like '1½ inch pipe' refer to the rough inside hole (NB), NOT the outside width (48.3mm OD) — buying by inch NB without checking OD is a classic ordering error."
+          },
+          {
+            "spec": "Standard Lengths (e.g. 3.2m / 6.0m / 6.4m / 6.5m) & Cut-to-Length",
+            "explain": "Full mill lengths require flatbed/long-length haulage; 3.2m half-lengths fit standard vans and couriers more easily."
+          }
+        ],
+        "brands": [
+          "Key Clamp",
+          "Kee Klamp Fittings"
+        ],
+        "buyer_tips": [
+          "Long-Length Freight Trap: 6.0m–6.5m steel tubes cannot go with normal parcel couriers — either stock/sell 3.2m manageable lengths for e-commerce parcel dispatch or flag long lengths for ParkerSteel lorry/haulage delivery.",
+          "NB vs OD Confusion: A customer asking for '40mm pipe' usually means 1½\" Nominal Bore which actually measures 48.3mm OD (Kee Klamp Size 8); always list BOTH mm OD and imperial NB in product specs.",
+          "Cut-End Rust Protection: When customers saw galvanised tube on site, the cut end exposes bare steel — cross-sell cold-galv zinc spray (coa-coa) and metal cutting discs (abr-cu2) on every tube page."
+        ],
+        "ecomm_facets": [
+          "Outside Diameter (mm) / Nominal Bore",
+          "Wall Thickness / Grade (Medium / Heavy)",
+          "Length (m)",
+          "Finish (Hot-Dip Galvanised / Self-Colour)",
+          "Manufacturing Type (BS EN 10255 / ERW / Seamless)"
+        ],
+        "pairs_with": [
+          "kee-kc",
+          "kee-kee",
+          "abr-cu2",
+          "coa-coa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "NB (Nominal Bore)",
+            "meaning": "An old plumbing naming convention referring roughly to the inside hole size of a pipe in inches or mm, which is always smaller than its true Outside Diameter (OD)."
+          },
+          {
+            "term": "ERW (Electric Resistance Welded)",
+            "meaning": "Steel tube made by rolling flat strip into a circle and electrically welding the seam — affordable and strong for general handrails and frames."
+          },
+          {
+            "term": "Seamless Tube",
+            "meaning": "A solid steel billet pierced into a pipe with no welded seam, giving extra strength for high-pressure or heavy mechanical loads."
+          },
+          {
+            "term": "Self-Colour Steel",
+            "meaning": "Plain, uncoated bare steel with no zinc or paint layer — ready for welding, but will rust quickly if left outdoors unpainted."
+          }
+        ],
+        "icon_hint": "cylinder"
+      },
+      {
+        "id": "kee-qcl",
+        "code": "QCL",
+        "category": "kee",
+        "name": "Tube Clamps",
+        "url": "https://www.parkertools.co.uk/class/KEE/QCL/Tube-Clamps",
+        "product_count": null,
+        "aliases": [
+          "Q-Clamp",
+          "malleable iron clamps",
+          "scaffold tube clamps",
+          "pipe clamps",
+          "handrail clamps"
+        ],
+        "what_it_is": "Alternative cast-iron slip-on pipe connectors that bolt steel handrail tubes together quickly using an Allen key. Like Key Clamps, they let you build sturdy barriers and racks on site with zero welding, often using their own brand size codes.",
+        "used_for": "Constructing guardrails, industrial racking, safety gates, agricultural pens, and temporary or permanent tubular frameworks.",
+        "who_uses_it": "Fencing and barrier installers, builders, warehouse maintenance teams, and agricultural contractors.",
+        "types": [
+          {
+            "name": "Q-Clamp / Interclamp Modular Cast-Iron Fittings",
+            "note": "Galvanised malleable cast iron fittings (elbows, tees, crossovers, base plates) using letter+OD or numeric codes such as A27, B34, C42, D48, E60."
+          },
+          {
+            "name": "Split-Style & Retro-Fit Clamps",
+            "note": "Hinged or two-piece clamps that wrap around an existing upright post without having to dismantle the whole rail."
+          },
+          {
+            "name": "Accessory Clamps (Mesh Clips, Toeboard Clamps, Gate Fittings)",
+            "note": "Specialist add-on clips for bolting weld-mesh infill panels or kick-plates onto round handrail tubes."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Brand Size Coding (e.g. A27/B34/C42/D48/E60 or Size 1–5 vs Kee Klamp 5–9)",
+            "explain": "Different tube-clamp brands number their sizes differently even though they all fit the same 26.9, 33.7, 42.4, 48.3, and 60.3mm OD tubes."
+          },
+          {
+            "spec": "Material & Finish (Malleable Cast Iron, HDG to BS EN ISO 1461)",
+            "explain": "Cast iron bodies dipped in hot zinc for outdoor corrosion resistance, paired with stainless or zinc-plated grub screws."
+          },
+          {
+            "spec": "Load Certification (TÜV / BS EN 14122-3 / BS 6180 Compliance)",
+            "explain": "Check whether the specific clamp range carries third-party load test certificates if used on commercial fall-protection edges."
+          }
+        ],
+        "brands": [
+          "Key Clamp"
+        ],
+        "buyer_tips": [
+          "Cross-Brand Mixing Trap: Although Q-Clamp (e.g. C42 / D48), Key Clamp, and Kee Klamp fit the same BS EN 10255 pipe OD, their outer casting shapes, socket depths, and grub-screw positions differ slightly — avoid mixing two clamp brands on the same visible handrail run.",
+          "Category Deduplication Check (E-Comm): Having both 'Key Clamp Fittings' (KC) and 'Tube Clamps' (QCL) confuses first-time buyers unless the site clearly explains the brand/range difference or merges cross-links via tube OD filters.",
+          "Check Grub Screws Included: Verify with suppliers whether bulk cartons of tube clamps come with grub screws pre-fitted (some budget imports pack screws separately and lose them in transit)."
+        ],
+        "ecomm_facets": [
+          "Tube Outside Diameter (mm)",
+          "Fitting Shape / Function",
+          "Manufacturer Size Code",
+          "Finish (Galvanised / Self-Colour / Black)",
+          "Pack Size"
+        ],
+        "pairs_with": [
+          "kee-tub",
+          "kee-kc",
+          "fix-anc",
+          "han-spn"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Malleable Cast Iron",
+            "meaning": "Heat-treated cast iron that is much less brittle than normal cast iron, so handrail clamps can handle heavy knocks without cracking."
+          },
+          {
+            "term": "Cross-Over Fitting",
+            "meaning": "A clamp that lets two pipes pass straight past each other at 90 degrees without having to cut either pipe."
+          },
+          {
+            "term": "Toeboard / Kickplate",
+            "meaning": "A flat strip fixed along the bottom of an elevated guardrail so dropped tools or bolts cannot roll off the edge onto people below."
+          }
+        ],
+        "icon_hint": "link"
+      },
+      {
+        "id": "kee-kee",
+        "code": "KEE",
+        "category": "kee",
+        "name": "Kee Klamp Fittings",
+        "url": "https://www.parkertools.co.uk/class/KEE/KEE/Kee-Klamp-Fittings",
+        "product_count": null,
+        "aliases": [
+          "Kee Klamp",
+          "Kee Safety fittings",
+          "Size 7 Kee Klamp",
+          "Size 8 Kee Klamp",
+          "certified tube fittings"
+        ],
+        "what_it_is": "The original, premium brand of slip-on metal pipe connectors trusted across UK construction sites where safety inspectors require certified strength. Think of it as the name-brand version of key clamps, engineered and load-tested for critical public and industrial guardrails.",
+        "used_for": "Building safety-critical guardrails, public walkways, commercial stair handrails, rooftop barriers, and industrial machine guarding where tested load compliance is mandatory.",
+        "who_uses_it": "Commercial construction contractors, local councils, utilities, civil engineers, and certified safety barrier installers.",
+        "types": [
+          {
+            "name": "Structural Tees, Elbows & Crosses (Codes 10, 15, 20, 21, 25, 26)",
+            "note": "Industry-standard Kee Safety part numbers — e.g. 10-8 is a Single Socket Tee for Size 8 (48.3mm) tube."
+          },
+          {
+            "name": "Base Flanges & Railing Flanges (Codes 61, 62, 65, 67, 68)",
+            "note": "Heavy-duty round, oval, or side-fix plates for bolting posts securely into concrete slabs or steel beams."
+          },
+          {
+            "name": "Variable Angle & Slope Fittings (Codes 27, 28, 29, 30, 35)",
+            "note": "For staircase handrails and angled ramps from 0° to 60°."
+          },
+          {
+            "name": "Specialist Fittings (Internal Couplings, Swivel Sockets, Mesh Clips)",
+            "note": "Includes hidden flush-joint couplings (Type 18) and gate hinge/latch sets."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Kee Klamp Size System (Size 5 = 26.9mm, 6 = 33.7mm, 7 = 42.4mm, 8 = 48.3mm, 9 = 60.3mm OD)",
+            "explain": "Kee Klamp part numbers put the fitting code first and the size number second (e.g. '62-7' = Railing Flange for 42.4mm OD tube)."
+          },
+          {
+            "spec": "TÜV Certification & Load Rating (up to 900 kg slip load per screw)",
+            "explain": "Each genuine Kee Klamp fitting is batch-tested with Kee Koat protected grub screws tightened to 39 Nm for certified safety compliance."
+          },
+          {
+            "spec": "Galvanising Standard (BS EN ISO 1461) + Kee Koat Grub Screws",
+            "explain": "Hot-dip galvanised body plus proprietary corrosion-resistant grub screws to prevent threads seizing years later."
+          },
+          {
+            "spec": "Compliance Standards (BS EN ISO 14122-3 & BS 6180)",
+            "explain": "Meets UK Building Regulations and Machinery Safety barrier loading requirements when built to Kee Safety spacing tables."
+          }
+        ],
+        "brands": [
+          "Kee Klamp Fittings"
+        ],
+        "buyer_tips": [
+          "Never Silent-Swap to Generic Key Clamps: If a commercial tender or structural engineer specifies 'Kee Klamp' (often citing TÜV certification), swapping to unbranded Key Clamp can fail the site handover inspection and require full strip-out.",
+          "Search by Kee Part Code: Experienced buyers search exact codes like '10-8', '15-7', or '62-8' — make sure every Kee Klamp SKU exposes both the short code (e.g. 62-8) and plain-English name (Standard Railing Base Flange 48.3mm OD) in e-commerce search.",
+          "Kee Klamp vs Kee Access Compatibility: Standard Kee Klamp Size 7 (42.4mm) is NOT smooth/continuous on the top rail — if the job is a public access ramp, upsell/cross-sell Kee Access DDA fittings (kee-dda)."
+        ],
+        "ecomm_facets": [
+          "Kee Klamp Size (Size 5 / 6 / 7 / 8 / 9) & OD (mm)",
+          "Kee Fitting Type Code (e.g. 10, 15, 25, 62)",
+          "Angle / Function",
+          "Certification (TÜV Certified)",
+          "Finish"
+        ],
+        "pairs_with": [
+          "kee-tub",
+          "kee-dda",
+          "fix-anc",
+          "han-spn"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Kee Klamp Part Code (e.g. 10-8)",
+            "meaning": "Kee Safety's two-part numbering system: the first number is the shape (10 = Single Socket Tee) and the second number is the tube size (8 = 48.3mm OD)."
+          },
+          {
+            "term": "TÜV Certification",
+            "meaning": "Independent European safety testing proving each clamp holds its stated structural load without slipping."
+          },
+          {
+            "term": "BS EN ISO 14122-3",
+            "meaning": "The UK/European safety standard setting minimum heights, mid-rails, and strength rules for industrial stairs and guardrails."
+          },
+          {
+            "term": "Kee Koat",
+            "meaning": "A special four-layer rust-proof coating used on Kee Klamp grub screws so they do not rust solid inside the clamp."
+          }
+        ],
+        "icon_hint": "shield-check"
+      },
+      {
+        "id": "kee-alk",
+        "code": "ALK",
+        "category": "kee",
+        "name": "Aluminium Kee Klamp",
+        "url": "https://www.parkertools.co.uk/class/KEE/ALK/Aluminium-Kee-Klamp",
+        "product_count": null,
+        "aliases": [
+          "Kee Lite",
+          "aluminium tube clamps",
+          "lightweight handrail fittings",
+          "marine handrail clamps",
+          "alloy key clamps"
+        ],
+        "what_it_is": "Lightweight, bright-silver aluminium versions of Kee Klamp pipe connectors — around a third of the weight of standard iron clamps and naturally immune to rust. Think of them as the corrosion-proof featherweight option for wet, coastal, or weight-sensitive jobs.",
+        "used_for": "Building guardrails and frames in coastal/marine areas, water-treatment plants, cleanrooms, rooftops with strict weight limits, and portable staging or retail displays.",
+        "who_uses_it": "Marine and coastal contractors, water-utility engineers, exhibition and stage riggers, and architectural builders.",
+        "types": [
+          {
+            "name": "Kee Lite Structural Fittings (L-Series Codes, e.g. L10, L15, L62)",
+            "note": "High-grade cast aluminium-silicon-magnesium alloy fittings prefixed with 'L' (for Lightweight) instead of plain Kee Klamp numbers."
+          },
+          {
+            "name": "Internal/Flush & Architectural Fittings",
+            "note": "Cleaner metallic finish preferred for modern commercial interiors, laboratories, and leisure centres."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Tube Size Compatibility (Sizes 6, 7, 8 — 33.7 / 42.4 / 48.3mm OD)",
+            "explain": "Matches the same 33.7mm, 42.4mm, and 48.3mm OD dimensions as steel tube, but designed to pair with aluminium or stainless tube."
+          },
+          {
+            "spec": "Weight Saving (~1/3 the Weight of Galvanised Iron)",
+            "explain": "Dramatically cuts dead weight on fragile roof decks, vehicle racks, and overhead gantries, plus reduces courier shipping costs."
+          },
+          {
+            "spec": "Alloy Grade & Stainless Grub Screws (A356-T6 Aluminium)",
+            "explain": "Natural oxide film resists salt spray and wet chlorine air without peeling; supplied with stainless steel grub screws."
+          }
+        ],
+        "brands": [
+          "Kee Klamp Fittings"
+        ],
+        "buyer_tips": [
+          "Galvanic Corrosion Trap: Never pair Aluminium Kee Lite fittings with bare/copper pipes in wet outdoor locations, and avoid mixing steel tube with aluminium clamps in coastal salt spray unless isolated — recommend matching aluminium tube (or stainless) for true marine longevity.",
+          "L-Prefix Search Trap: Kee Lite SKUs start with 'L' (e.g. L10-7, L62-8) — ensure site search maps both 'Kee Lite' and 'Aluminium Kee Klamp' to the same category.",
+          "Lower Max Axial Load than Cast Iron: Aluminium Kee Lite is strong enough for standard handrails, but has lower ultimate tensile strength than cast-iron Kee Klamp; check structural load sheets before using on heavy machinery barriers."
+        ],
+        "ecomm_facets": [
+          "Tube Size (Size 6 / 7 / 8 — 33.7 / 42.4 / 48.3mm OD)",
+          "Kee Lite Code (e.g. L10, L15, L62)",
+          "Fitting Shape",
+          "Material (Cast Aluminium Alloy)",
+          "Grub Screw Material (Stainless Steel)"
+        ],
+        "pairs_with": [
+          "kee-tub",
+          "fix-was",
+          "fix-anc",
+          "qra-qou"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Kee Lite",
+            "meaning": "Kee Safety's official brand name for Aluminium Kee Klamp fittings, identified by an 'L' at the start of every part code."
+          },
+          {
+            "term": "Galvanic Corrosion",
+            "meaning": "Accelerated rusting that happens when two different metals (like bare carbon steel and aluminium) touch each other in wet or salty air."
+          },
+          {
+            "term": "Dead Load",
+            "meaning": "The permanent weight of a structure itself (such as railings sitting on a flat roof) before any people or wind push against it."
+          }
+        ],
+        "icon_hint": "feather"
+      },
+      {
+        "id": "kee-bal",
+        "code": "BAL",
+        "category": "kee",
+        "name": "Ball Standards",
+        "url": "https://www.parkertools.co.uk/class/KEE/BAL/Ball-Standards",
+        "product_count": null,
+        "aliases": [
+          "tubular ball stanchions",
+          "handrail stanchions",
+          "forged ball posts",
+          "stanchion posts",
+          "welded handrail posts"
+        ],
+        "what_it_is": "Pre-made upright metal posts with smooth round balls built into the top and middle so long steel handrail pipes can thread straight through them. Instead of clamping each joint individually, you drop these finished posts onto a platform and slide the rails through the holes.",
+        "used_for": "Creating long, straight industrial walkways, factory mezzanine edges, quarry conveyors, water-treatment catwalks, and steel staircase railings.",
+        "who_uses_it": "Structural steel erectors, fabricators, plant and quarry engineers, and heavy civil contractors.",
+        "types": [
+          {
+            "name": "Standard 2-Ball & 3-Ball Vertical Stanchions",
+            "note": "Typically 1100mm tall above baseplate with 2 balls (top rail + knee/mid rail) or 3 balls for extra height/infill; rails pass cleanly through drilled balls."
+          },
+          {
+            "name": "Solid Forged-Ball vs Pressed Hollow-Ball Standards",
+            "note": "Heavy-duty forged solid steel balls withstand harsh industrial knocks and welding; economy pressed hollow-ball posts cost less for light walkways."
+          },
+          {
+            "name": "Baseplate Options (Flat, Palm/Side-Fix, Cranked, Embedded)",
+            "note": "Flat bases bolt to top of floor/steel; palm (side-fix) and cranked bases bolt onto the outside edge of steel I-beams or stair stringers."
+          },
+          {
+            "name": "Raked / Staircase Ball Standards (e.g. 30°–45°)",
+            "note": "Pre-angled balls drilled at the stair pitch so straight rails run neatly up flights of steps."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Post Height & Rail Centres (typically 1100mm height per BS EN ISO 14122-3)",
+            "explain": "UK industrial machinery/platform rules require a 1100mm minimum guardrail height with a mid-rail gap no larger than 500mm."
+          },
+          {
+            "spec": "Ball Bore / Compatible Rail Size (e.g. 33.7mm or 42.4mm OD Tube)",
+            "explain": "The hole drilled through each ball must match the OD of the horizontal handrail tube you plan to slide through it."
+          },
+          {
+            "spec": "Baseplate Orientation (In-Line vs Cross-Drilled / Side-Mount)",
+            "explain": "Must match how the post sits on the steel beam or concrete edge — wrong baseplate hole layout means cutting and re-welding on site."
+          },
+          {
+            "spec": "Finish (Self-Colour Bare Steel vs HDG — Hot-Dip Galvanised)",
+            "explain": "Self-colour posts are bought by fabricators who weld rails in place and galvanise the whole assembly later; HDG posts are ready to bolt straight down."
+          }
+        ],
+        "brands": [
+          "Parker Tools Pro",
+          "Key Clamp"
+        ],
+        "buyer_tips": [
+          "Baseplate & Angle Lead-Time Trap: Vertical flat-base HDG ball standards are fast-moving stock items, whereas custom raked stair angles and special palm/cranked bases often carry fabrication lead times — verify stock vs made-to-order before promising next-day delivery.",
+          "Self-Colour vs Galvanised Confusion: Ensure buyers know whether the stanchion arrives bare steel (for site welding) or pre-galvanised (bolted/pinned assembly).",
+          "Rail OD Mismatch: A 48.3mm stanchion post often takes 33.7mm or 42.4mm horizontal rails through the balls (not 48.3mm!) — double check both the stem OD and the ball-hole bore before quoting."
+        ],
+        "ecomm_facets": [
+          "Post Height (mm) & Number of Balls (2-Ball / 3-Ball)",
+          "Ball Bore / Rail OD (mm)",
+          "Baseplate Style (Flat / Side-Palm / Cranked / No Base)",
+          "Angle (Vertical 90° vs Raked Stair)",
+          "Finish (Galvanised / Self-Colour)"
+        ],
+        "pairs_with": [
+          "kee-tub",
+          "fix-anc",
+          "fix-bol",
+          "coa-coa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Stanchion",
+            "meaning": "An upright structural post that supports a horizontal handrail or safety barrier."
+          },
+          {
+            "term": "Forged-Ball Standard",
+            "meaning": "A handrail post whose round joints are shaped from solid heated steel under massive pressure, making them far tougher than hollow pressed spheres."
+          },
+          {
+            "term": "Raked Stanchion",
+            "meaning": "A handrail post with angled holes through the balls so the rail can follow the slope of a staircase or ramp."
+          },
+          {
+            "term": "Side-Palm Base",
+            "meaning": "A vertical mounting plate welded to the side of the post bottom so it can bolt onto the vertical face of a steel beam instead of the top floor."
+          }
+        ],
+        "icon_hint": "columns"
+      },
+      {
+        "id": "kee-dda",
+        "code": "DDA",
+        "category": "kee",
+        "name": "Kee Access DDA Handrails",
+        "url": "https://www.parkertools.co.uk/class/KEE/DDA/Kee-Access-DDA",
+        "product_count": null,
+        "aliases": [
+          "DDA handrail",
+          "Part M handrail",
+          "disabled ramp handrail",
+          "smooth handrail fittings",
+          "warm to touch handrail"
+        ],
+        "what_it_is": "Special smooth, continuous handrail pipes and hidden-joint connectors built specifically for public access ramps and steps so anyone can slide their hand along without hitting bulky clamps. Think of it as an easy-grip, comfortable safety rail that never snags sleeves or feels freezing cold in winter.",
+        "used_for": "Building Equality Act and wheelchair-ramp handrails at schools, hospitals, shops, offices, stations, and public entrances.",
+        "who_uses_it": "Commercial builders, disability-access contractors, local authorities, school/hospital estates teams, and fencing installers.",
+        "types": [
+          {
+            "name": "Offset Saddle & Wall-Mounted Smooth Brackets (e.g. 514-7, 570-7)",
+            "note": "Hold the handrail from underneath so a user's hand can slide continuously along the entire top of the rail without letting go."
+          },
+          {
+            "name": "Internal Expansion Spigots & D-Return Ends (e.g. 518-7, 554-7)",
+            "note": "Join lengths flush on the inside and loop rail ends cleanly back into the post or wall so coat sleeves and bags never catch."
+          },
+          {
+            "name": "Nylon / Powder-Coated 'Not Cold to Touch' Sleeve & Tube",
+            "note": "42.4mm OD steel tube coated in high-visibility nylon/polyester (such as Yellow, Charcoal, or Anthracite) for warmth and visual contrast."
+          },
+          {
+            "name": "Retro-Fit Add-On Kits for Existing 48.3mm Barriers",
+            "note": "Offset brackets that clamp a smooth 42.4mm Kee Access rail onto an existing industrial 48.3mm guardrail."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Dedicated Tube Size (Size 7 — 42.4mm OD)",
+            "explain": "UK Building Regulations Part M specify an easy-to-grip handrail diameter between 40mm and 45mm, making 42.4mm OD the universal standard."
+          },
+          {
+            "spec": "Statutory Compliance (Equality Act 2010 / DDA & Building Regs Part M)",
+            "explain": "Requires continuous uninterrupted top rail, warm-to-touch finish, 50–75mm clearance from walls, and high visual contrast (LRV — Light Reflectance Value)."
+          },
+          {
+            "spec": "Finish & Colour Contrast (Galvanised vs Powder-Coated RAL Colours)",
+            "explain": "Rails must visually contrast with walls behind them so partially sighted users can spot them easily."
+          }
+        ],
+        "brands": [
+          "Kee Klamp Fittings"
+        ],
+        "buyer_tips": [
+          "Standard Key Clamps Fail Part M: Buyers sometimes try to use regular Size 7 Kee Klamp tees (10-7) on a disabled access ramp — that blocks the user's hand at every post and fails Building Control sign-off. Always steer public-ramp enquiries to Kee Access (500-series codes).",
+          "Powder-Coating Lead-Time Trap: Raw galvanised Kee Access fittings are stocked off the shelf, while custom RAL powder-coated finishes (like RAL 1021 Yellow or RAL 7016 Anthracite) often carry a 5–10 working day coating lead time.",
+          "Don't Forget Return Ends & Plugs: Every open rail end needs a D-return or closed end-cap under Part M rules so clothing cannot snag — bundle them automatically."
+        ],
+        "ecomm_facets": [
+          "Fitting Function (Inline Post / Wall Bracket / Internal Joiner / D-Return)",
+          "Kee Access Part Code (500-Series)",
+          "Tube Size (42.4mm OD / Retro-fit to 48.3mm Post)",
+          "Finish / RAL Colour (Galvanised / Powder Coated)",
+          "Compliance (Part M / Equality Act)"
+        ],
+        "pairs_with": [
+          "kee-tub",
+          "kee-kee",
+          "fix-anc",
+          "coa-coa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "DDA / Equality Act 2010",
+            "meaning": "The former Disability Discrimination Act (still widely searched as 'DDA' in UK construction), now folded into the Equality Act requiring accessible ramps and handrails."
+          },
+          {
+            "term": "Building Regulations Part M",
+            "meaning": "UK building rules governing safe, accessible entrances, ramps, and stairs — specifying 40–45mm grip size, continuous rails, and warm-to-touch surfaces."
+          },
+          {
+            "term": "D-Return",
+            "meaning": "A curved handrail end piece that turns smoothly back toward the wall or post so bags, sleeves, or guide-dog harnesses cannot hook onto a protruding pipe end."
+          },
+          {
+            "term": "LRV (Light Reflectance Value)",
+            "meaning": "A 0–100 brightness score used in UK accessibility rules to make sure a handrail stands out clearly against the wall or background behind it."
+          }
+        ],
+        "icon_hint": "accessibility"
+      },
+      {
+        "id": "kee-keg",
+        "code": "KEG",
+        "category": "kee",
+        "name": "KeeGuard Roof Edge Protection",
+        "url": "https://www.parkertools.co.uk/class/KEE/KEG/KeeGuard",
+        "product_count": null,
+        "aliases": [
+          "KeeGuard",
+          "rooftop guardrail",
+          "freestanding roof edge protection",
+          "counterweight roof barrier",
+          "flat roof handrail"
+        ],
+        "what_it_is": "A freestanding rooftop safety fence held down by heavy recycled weights instead of drilling bolts through the roof. Think of it as a weighted safety perimeter that keeps roof workers from falling while keeping the roof waterproof.",
+        "used_for": "Protecting flat commercial and industrial roofs around air-conditioning plant, solar panels, skylights, and roof walkways without puncturing the waterproof roof membrane.",
+        "who_uses_it": "Commercial roofing contractors, HVAC (Heating, Ventilation & Air Conditioning) installers, solar PV teams, and building facilities managers.",
+        "types": [
+          {
+            "name": "Standard Freestanding KeeGuard (1.5m Counterbalance Arms & PVC Weights)",
+            "note": "Uses galvanised steel uprights, 48.3mm rails, and 25kg recycled PVC counterweight blocks resting on anti-slip rubber pads."
+          },
+          {
+            "name": "KeeGuard Folding / Collapsible Guardrail",
+            "note": "Hinged uprights that fold flat when nobody is working on the roof so the barrier stays invisible from street level on listed or scenic buildings."
+          },
+          {
+            "name": "KeeGuard Topfix (Standing-Seam & Metal Profile Roofs)",
+            "note": "Clamps onto standing-seam or trapezoidal metal sheet roofs using non-penetrating seam clamps instead of heavy counterweights."
+          },
+          {
+            "name": "KeeGuard Skylight & Walkway / Toeboard Kits",
+            "note": "Self-contained guard frames around fragile rooflights plus clip-on toeboards where roofs lack a parapet wall."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Governing Standards (BS 13700 & BS EN ISO 14122-3 / EN 13374)",
+            "explain": "BS 13700 is the dedicated British Standard for permanently installed counterweighted roof guardrail systems, covering wind uplift and load testing."
+          },
+          {
+            "spec": "Counterweight Mass (Typically ~25kg PVC blocks per bay / upright)",
+            "explain": "Heavy recycled PVC weights resist overturning without damaging delicate single-ply, asphalt, or felt roof membranes."
+          },
+          {
+            "spec": "Standard Rail Height & Tube Size (1100mm minimum height; 48.3mm OD)",
+            "explain": "Built from Size 8 (48.3mm) HDG steel tube with top rail, mid-rail, and optional 150mm toeboard."
+          },
+          {
+            "spec": "Roof Surface Compatibility (Membrane / Concrete / Gravel / Metal Seam)",
+            "explain": "Determines whether protective fleece/rubber base boots or Topfix metal seam clamps are needed."
+          }
+        ],
+        "brands": [
+          "Kee Klamp Fittings"
+        ],
+        "buyer_tips": [
+          "Pallet Freight & Weight Trap: KeeGuard counterweights weigh ~25kg EACH — a single 20-metre roof run adds hundreds of kilos of ballast and MUST ship on a tail-lift pallet lorry, never standard parcel courier.",
+          "Roof Survey Required Before Quoting: Buyers cannot just order random KeeGuard fittings like standard key clamps — parapet height (under vs over 150mm determines toeboards), roof pitch (max ~10° for freestanding), and roof membrane type decide the exact kit and ballast layout.",
+          "Cross-Sell Self-Closing Safety Gates: Every rooftop ladder or hatch entry into a KeeGuard perimeter legally needs a spring-loaded self-closing gate (Kee Gate) so workers cannot leave an open gap."
+        ],
+        "ecomm_facets": [
+          "System Type (Freestanding / Folding / Topfix Metal Roof / Skylight)",
+          "Component (Counterweight / Base Foot / Upright / Return End / Gate)",
+          "Roof Surface Type",
+          "Standard Compliance (BS 13700 / BS EN 14122-3)",
+          "Finish (Galvanised)"
+        ],
+        "pairs_with": [
+          "kee-tub",
+          "kee-kee",
+          "sit-ace",
+          "saf-sin"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BS 13700",
+            "meaning": "The official British Standard covering permanently installed freestanding (counterweighted) roof edge protection systems."
+          },
+          {
+            "term": "Roof Membrane",
+            "meaning": "The waterproof rubber, felt, or plastic skin covering a flat roof — drilling bolts through it voids roof warranties and causes leaks."
+          },
+          {
+            "term": "Counterweight / Ballast",
+            "meaning": "Heavy PVC-encased blocks placed at the back of each roof post to anchor the guardrail by sheer weight instead of bolts."
+          },
+          {
+            "term": "Collective Fall Protection",
+            "meaning": "Safety gear like a permanent roof guardrail that protects everyone on the roof automatically, unlike harnesses that only protect one clipped-in worker."
+          }
+        ],
+        "icon_hint": "shield-alert"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1212 @@
+[
+  {
+    "id": "han",
+    "code": "HAN",
+    "name": "Hand Tools",
+    "url": "https://www.parkertools.co.uk/group/HAN/Hand-Tools",
+    "icon_hint": "spanner",
+    "summary": "Manual workshop, site, measuring, and storage tools used without mains or battery power — from everyday screwdrivers, sockets, and gauges to heavy steel Van Vault security chests and glass-handling suction lifters.",
+    "brands": [
+      "King Dick",
+      "C K Tools",
+      "Eclipse",
+      "Stanley",
+      "Faithfull",
+      "Mitutoyo",
+      "Starrett",
+      "Bosch",
+      "Van Vault",
+      "Q-Railing",
+      "Spear & Jackson",
+      "Stabila",
+      "Draper",
+      "Sealey",
+      "Kasp"
+    ],
+    "subcategories": [
+      {
+        "id": "han-sc1",
+        "code": "SC1",
+        "category": "han",
+        "name": "Screwdrivers",
+        "url": "https://www.parkertools.co.uk/class/HAN/SC1/Screwdrivers",
+        "icon_hint": "screw",
+        "product_count": null,
+        "aliases": [
+          "drivers",
+          "insulated drivers",
+          "pozi drivers",
+          "sparky screwdrivers"
+        ],
+        "what_it_is": "Hand-turned tools with a shaped metal tip and a grippy handle used to tighten or undo screws. Think of them as a manual key that locks into a screw head so you can twist it firmly into wood, metal, or electrical fittings.",
+        "used_for": "Driving woodscrews, tightening electrical terminal blocks, assembling machinery guards, and reaching recessed fixings where a cordless drill cannot fit.",
+        "who_uses_it": "Electricians, carpenters, maintenance engineers, panel builders, and general site trades.",
+        "types": [
+          {
+            "name": "Standard Mechanics' & Woodworkers' Drivers (PH, PZ, Slotted, TX)",
+            "note": "Hardened steel blades in Phillips (PH), Pozidriv (PZ), flat/slotted, and 6-point star (Torx / TX) tips; heavy-duty versions include a hex bolster for spanner grip or a strike-through metal cap."
+          },
+          {
+            "name": "VDE 1000V Insulated Electricians' Screwdrivers",
+            "note": "Tested to IEC 60900 (VDE = Verband der Elektrotechnik, German electrical safety standard) with thick red/yellow non-conductive sleeves rated for live work up to 1,000V AC; includes slim-shaft and PZ/S Modulo terminal drivers."
+          },
+          {
+            "name": "Precision, Stubby & Ratchet Screwdrivers",
+            "note": "Mini instrument drivers for electronics and control panels, stubby drivers for tight cabinets, and ratcheting bit-holding handles."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Tip Profile (PH vs PZ vs Slotted vs TX)",
+            "explain": "PH = Phillips (simple cross, slightly rounded); PZ = Pozidriv (cross with four extra diagonal ticks, standard on UK woodscrews); TX = Torx (6-pointed star that resists slipping)."
+          },
+          {
+            "spec": "Tip Size & Blade Length (e.g., PZ2 x 100mm)",
+            "explain": "PZ2/PH2 fit most common 4mm–5mm trade screws; longer shafts reach deep junction boxes, while stubby 25mm blades fit inside cramped enclosures."
+          },
+          {
+            "spec": "Insulation Standard (VDE / IEC 60900)",
+            "explain": "Mandatory safety certification for electricians. Every batch is tested at 10,000V to guarantee protection up to 1,000V AC."
+          }
+        ],
+        "brands": [
+          "C K Tools",
+          "Stanley",
+          "Faithfull",
+          "King Dick"
+        ],
+        "buyer_tips": [
+          "PH vs PZ is the #1 UK screwdriver return and cam-out trap: putting a Phillips (PH2) driver into a UK Pozidriv (PZ2) woodscrew chews up both the screw head and the screwdriver tip. Check which profile your customers' screws use.",
+          "Stock PZ/S (Pozidriv/Slotted combination, e.g., C K Modulo) tips for electricians — they grip UK MCB/consumer-unit terminal screws without slipping.",
+          "Watch out for 'slim shaft' VDE listings: standard insulated shafts can be too fat to enter deep recessed breaker terminals."
+        ],
+        "ecomm_facets": [
+          "Tip Type (PZ / PH / Slotted / TX / Modulo)",
+          "Tip Size (e.g., PZ1, PZ2, 5.5mm)",
+          "VDE Insulated (Yes / No)",
+          "Blade Length (mm)",
+          "Single vs Set"
+        ],
+        "pairs_with": [
+          "fix-scr",
+          "pta-scd",
+          "han-de1"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Cam-out",
+            "meaning": "When a screwdriver tip slips and jumps up out of the screw slot under load, chewing up the screw head — usually caused by using PH instead of PZ."
+          },
+          {
+            "term": "VDE 1000V (IEC 60900)",
+            "meaning": "Independent electrical safety certification proving a tool's red/yellow insulation protects the user up to 1,000 volts AC."
+          }
+        ]
+      },
+      {
+        "id": "han-sws",
+        "code": "SWS",
+        "category": "han",
+        "name": "Sockets & Accessories",
+        "url": "https://www.parkertools.co.uk/class/HAN/SWS/Sockets-%26-Accessories",
+        "icon_hint": "spanner",
+        "product_count": null,
+        "aliases": [
+          "socket sets",
+          "ratchets and sockets",
+          "drive sockets",
+          "breaker bars"
+        ],
+        "what_it_is": "Hollow metal cylinders that slip completely over a nut or bolt head, clipped onto a ratcheting handle so you can tighten or loosen fasteners quickly without lifting the tool off each turn. Extension bars and universal joints let you reach nuts tucked deep inside tight spaces.",
+        "used_for": "Bolting up structural steelwork, machinery maintenance, vehicle servicing, and flange assembly where spanners lack clearance or speed.",
+        "who_uses_it": "Steel erectors, mechanical fitters, plant mechanics, fabricators, and maintenance engineers.",
+        "types": [
+          {
+            "name": "Standard & Deep Hand Sockets (6-Point vs 12-Point)",
+            "note": "Made from shiny Chrome Vanadium (Cr-V) steel; 6-point (single-hex) grips flat nut faces for high torque on rusty bolts, while 12-point (bi-hex) engages at twice as many angles in tight spaces."
+          },
+          {
+            "name": "Ratchets, Breaker Bars & Torque Handles",
+            "note": "Reversible fine-tooth ratchets (e.g., 72-tooth for 5-degree swing) for speed, long solid breaker bars for seized nuts, and torque wrenches for calibrated tightness."
+          },
+          {
+            "name": "Extensions, Universal Joints & Drive Adaptors",
+            "note": "Wobble extensions, sliding T-bars, and step-up/step-down drive reducers (e.g., 3/8-inch to 1/2-inch)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Square Drive Size (1/4\", 3/8\", 1/2\", 3/4\", 1\")",
+            "explain": "The size of the square peg on the ratchet. 1/4\" is for small M4–M8 nuts, 3/8\" is mid-range, 1/2\" is the main trade standard (M10–M24), and 3/4\"–1\" is heavy structural/plant."
+          },
+          {
+            "spec": "Steel Grade (Cr-V Chrome vs Cr-Mo Impact)",
+            "explain": "Cr-V (Chrome Vanadium) is hard, shiny, and built for hand ratchets. Cr-Mo (Chrome Molybdenum) is tougher, matte black, and absorbs shock on powered impact wrenches."
+          },
+          {
+            "spec": "Sizing System (Metric mm vs AF Imperial / Whitworth)",
+            "explain": "UK trade uses Metric (mm across flats — e.g., 19mm for M12, 24mm for M16), while older plant and machinery may still need AF (Across Flats inches) or BSW (British Standard Whitworth)."
+          }
+        ],
+        "brands": [
+          "King Dick",
+          "C K Tools",
+          "Stanley",
+          "Faithfull",
+          "Sealey"
+        ],
+        "buyer_tips": [
+          "Critical safety trap: Shiny chrome (Cr-V) hand sockets MUST NEVER be used on powered air or cordless impact wrenches — they can shatter under hammering loads. Always direct impact users to black Cr-Mo impact sockets in Power Tool Accessories.",
+          "Match the drive size to the bolt torque: putting a 1/4\"-to-1/2\" step-up adaptor onto a big breaker bar snaps the small square drive immediately.",
+          "Remember UK structural steel bolt sizes: M12 needs a 19mm socket, M16 needs 24mm, M20 needs 30mm, and M24 needs 36mm — stock deep sockets for long studding."
+        ],
+        "ecomm_facets": [
+          "Drive Size (1/4\" / 3/8\" / 1/2\" / 3/4\")",
+          "Socket Size (mm / AF)",
+          "Profile (6-Point / 12-Point / Torx)",
+          "Length (Standard / Deep)",
+          "Single vs Set"
+        ],
+        "pairs_with": [
+          "fix-bol",
+          "pta-imw",
+          "han-spn"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Cr-V vs Cr-Mo",
+            "meaning": "Cr-V (Chrome Vanadium) is rigid shiny steel for hand tools; Cr-Mo (Chrome Molybdenum) is ductile black steel engineered for impact wrenches."
+          },
+          {
+            "term": "AF (Across Flats)",
+            "meaning": "The measurement between two parallel flat sides of a hex nut or bolt head — how socket and spanner sizes are matched."
+          }
+        ]
+      },
+      {
+        "id": "han-acc",
+        "code": "ACC",
+        "category": "han",
+        "name": "Hand Tool Accessories",
+        "url": "https://www.parkertools.co.uk/class/HAN/ACC/Accessories",
+        "icon_hint": "tool",
+        "product_count": null,
+        "aliases": [
+          "tool lanyards",
+          "replacement handles",
+          "tool holsters",
+          "spare parts"
+        ],
+        "what_it_is": "Replacement parts, add-ons, and small wearable pieces that keep everyday hand tools working or make them easier to carry. This covers everything from spare tool holsters and bit holders to chalk powder refills, replacement handles, and lanyard tethers.",
+        "used_for": "Replacing broken timber shafts, preventing dropped tools when working on scaffolding, refilling marking gear, and organising tools on a belt.",
+        "who_uses_it": "Scaffolders, steel erectors, site joiners, maintenance crews, and workshop fitters.",
+        "types": [
+          {
+            "name": "Tool Tethers & Drop-Prevention Lanyards",
+            "note": "Bungee and webbing straps with karabiners and wrist loops rated to catch falling spanners or hammers on scaffolds and cherry pickers."
+          },
+          {
+            "name": "Replacement Handles, Wedges & Spare Jaw Pads",
+            "note": "Ash, hickory, or fibreglass replacement shafts and metal wedges for hammers and axes, plus soft-jaw covers for vices."
+          },
+          {
+            "name": "Belt Holsters, Chalk Refills & Service Kits",
+            "note": "Clip-on hammer loops, tape holsters, chalk line powder bottles, and ratchet repair/pawl kits."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Drop-Arrest Weight Rating (kg)",
+            "explain": "For tool lanyards, states the maximum tool weight (typically 1kg to 5kg+) tested under standards like ANSI/ISEA 121 or BS 8437."
+          },
+          {
+            "spec": "Eye / Neck Fitment Dimensions",
+            "explain": "Replacement wooden handles are sized by the exact oval eye hole in the hammer or axe head — a poor fit makes the head fly off."
+          },
+          {
+            "spec": "Belt Width & Attachment Clip",
+            "explain": "Holsters usually fit standard 50mm (2-inch) tool belts; check for steel quick-clips vs stitched loops."
+          }
+        ],
+        "brands": [
+          "Stanley",
+          "Faithfull",
+          "C K Tools",
+          "King Dick"
+        ],
+        "buyer_tips": [
+          "UK Tier-1 construction sites increasingly mandate tethered tools at height — cross-sell tool lanyards whenever customers buy scaffold spanners, hammers, or tape measures.",
+          "When buying replacement hammer handles, check whether metal/wooden fixing wedges are supplied in the pack or sold separately.",
+          "Low-ticket accessory lines like chalk powder refills and grease gun couplers are easy basket-builders to add at checkout."
+        ],
+        "ecomm_facets": [
+          "Accessory Type (Lanyard / Handle / Holster / Refill)",
+          "Load Rating (kg)",
+          "Compatible Tool",
+          "Material",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-ha1",
+          "han-ta3",
+          "han-tbc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Tool Tethering (BS 8437)",
+            "meaning": "Securing hand tools to a worker's belt or anchor point with a tested lanyard so dropped tools cannot injure people below."
+          },
+          {
+            "term": "Handle Eye",
+            "meaning": "The tapered slot through a hammer, pick, or axe head where the replacement shaft is wedged tight."
+          }
+        ]
+      },
+      {
+        "id": "han-ca3",
+        "code": "CA3",
+        "category": "han",
+        "name": "Chains & Accessories",
+        "url": "https://www.parkertools.co.uk/class/HAN/CA3/Chains-%26-Accessories",
+        "icon_hint": "chain",
+        "product_count": null,
+        "aliases": [
+          "welded steel chain",
+          "security chain",
+          "shackles and quick links",
+          "barrier chain"
+        ],
+        "what_it_is": "Lengths of linked metal or plastic chain together with the clips, rings, and joiners needed to connect them. Depending on strength, they are used either as simple crowd barriers and gate chains or as heavy-duty tie-downs.",
+        "used_for": "Securing site gates and plant equipment, hanging signage or lighting, cordoning off walkways, and light utility pulling or restraint.",
+        "who_uses_it": "Site managers, fencing contractors, farmers, facilities teams, and hauliers.",
+        "types": [
+          {
+            "name": "Mild Steel Welded Chain (Short-Link & Long-Link)",
+            "note": "Supplied on reels or pre-cut packs in Bright Zinc Plated (BZP), Hot-Dip Galvanised (HDG), or black finishes for gates, barriers, and general utility use."
+          },
+          {
+            "name": "Plastic Barrier Chain & Hardened Security Chain",
+            "note": "High-vis red/white or yellow/black plastic links for pedestrian cordons, versus square-link case-hardened steel chain for anti-theft locking."
+          },
+          {
+            "name": "Shackles, Carbine Hooks & Quick Links (Maillons)",
+            "note": "Threaded D-shackles, bow shackles, spring carbine snap hooks, and screw-gate quick links used to join chain ends."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Link Wire Diameter (mm — e.g., 4mm, 6mm, 8mm, 10mm)",
+            "explain": "Thickness of the steel rod forming each link. Determines both strength and which padlocks or shackles will pass through the link."
+          },
+          {
+            "spec": "Finish (BZP vs HDG vs Stainless Steel)",
+            "explain": "BZP = Bright Zinc Plated (shiny, indoor/dry use only); HDG = Hot-Dip Galvanised (dull grey, dipped in molten zinc for outdoor rust resistance); 316 Stainless = coastal/wet use."
+          },
+          {
+            "spec": "Lifting vs Non-Lifting Grade",
+            "explain": "Standard DIN 5685 / hardware utility chain is NOT certified for overhead lifting. Overhead lifting requires stamped Grade 80 or Grade 100 alloy chain with a test certificate."
+          }
+        ],
+        "brands": [
+          "Faithfull",
+          "Parker Tools Pro",
+          "Kasp"
+        ],
+        "buyer_tips": [
+          "CRITICAL UK SAFETY TRAP: Never sell or recommend standard hardware/utility chain for lifting loads with a crane or hoist. UK law (LOLER = Lifting Operations and Lifting Equipment Regulations 1998) requires certified, tested Grade 80/100 lifting chain with a stamped WLL (Working Load Limit).",
+          "Check how chain is sold: full 25m/30m reels or cut-to-metre lengths — verify MOQ (Minimum Order Quantity) and reel weight for courier limits.",
+          "Customers buying security chain almost always need a matching closed-shackle padlock whose shackle pin fits inside the chain link."
+        ],
+        "ecomm_facets": [
+          "Wire Diameter (mm)",
+          "Material & Finish (Galvanised / Zinc / Stainless / Plastic)",
+          "Link Style (Short Link / Long Link / Hardened)",
+          "Length / Pack Size",
+          "Accessory Type (Shackle / Hook / Quick Link)"
+        ],
+        "pairs_with": [
+          "han-pad",
+          "han-hin",
+          "saf-lst"
+        ],
+        "glossary_terms": [
+          {
+            "term": "LOLER (Lifting Operations and Lifting Equipment Regulations)",
+            "meaning": "UK safety law requiring any chain or shackle used to lift loads overhead to be load-tested, certified, and inspected every 6–12 months."
+          },
+          {
+            "term": "WLL (Working Load Limit)",
+            "meaning": "The maximum safe force a certified lifting chain or shackle is permitted to hold in service — never found on standard non-lifting hardware chain."
+          }
+        ]
+      },
+      {
+        "id": "han-de1",
+        "code": "DE1",
+        "category": "han",
+        "name": "Detectors & Sensors",
+        "url": "https://www.parkertools.co.uk/class/HAN/DE1/Detectors-%26-Sensors",
+        "icon_hint": "measure",
+        "product_count": null,
+        "aliases": [
+          "stud finders",
+          "cable and pipe detectors",
+          "volt sticks",
+          "damp meters"
+        ],
+        "what_it_is": "Handheld electronic scanners that see behind walls, inside damp timber, or near live wires without needing to drill or cut anything open. Like a metal detector at the beach, they beep or light up to warn you before you drill into a hidden pipe or live cable.",
+        "used_for": "Locating wooden studs, steel rebar, copper water pipes, and live mains cables before drilling anchor holes, plus checking moisture levels in timber or plaster.",
+        "who_uses_it": "Electricians, plumbers, joiners, surveyors, and M&E (Mechanical and Electrical) installers.",
+        "types": [
+          {
+            "name": "Multi-Material Wall Scanners (Stud, Metal & Live Wire)",
+            "note": "Electronic locators (e.g., Bosch GMS series) that detect ferrous/non-ferrous metal, live AC cables, and timber substructures behind drywall or masonry."
+          },
+          {
+            "name": "Non-Contact Voltage Detectors (Volt Pens)",
+            "note": "Pocket-sized testers (e.g., C K Tools) that glow and beep when held near live AC wiring without touching bare copper."
+          },
+          {
+            "name": "Digital Moisture & Damp Meters",
+            "note": "Two-pin or pinless sensors (e.g., Rapitest) that measure water content percentage in timber, screed, and plaster."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Maximum Detection Depth (mm)",
+            "explain": "How deep into a wall the scanner reads — typically 38mm for timber studs, 50mm for live cables, and 80mm–120mm for steel rebar."
+          },
+          {
+            "spec": "Electrical Safety Category (CAT III / CAT IV 1000V)",
+            "explain": "Overvoltage protection rating required for voltage testers used on UK building distribution boards and incoming mains supplies."
+          },
+          {
+            "spec": "Power Source (AA / 9V / USB-C Li-ion)",
+            "explain": "Check whether batteries are included in the blister pack or need adding to the order."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "C K Tools",
+          "Faithfull",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "Purchasing compliance note: Under UK HSE GS38 rules, a non-contact volt pen alone is NOT enough to prove a circuit is dead for safe isolation — electricians also need a two-pole voltage tester and proving unit.",
+          "Warn buyers that foil-backed plasterboard, wet plaster, and metal lath block standard stud/cable scanners; pros need radar-type wall scanners for tough walls.",
+          "Check battery type on blister-packed testers (often 9V PP3 or 2x AAA excluded from shipping) and cross-sell spare cells."
+        ],
+        "ecomm_facets": [
+          "Detector Type (Wall Scanner / Voltage Tester / Moisture Meter)",
+          "Detects (Metal / Live Cable / Wood / Moisture)",
+          "Max Scan Depth (mm)",
+          "Safety Rating (CAT III / CAT IV)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-sc1",
+          "pta-drc",
+          "han-ran"
+        ],
+        "glossary_terms": [
+          {
+            "term": "CAT IV 1000V",
+            "meaning": "Highest electrical tester safety rating, protecting against sudden power surges right at the building's incoming mains supply."
+          },
+          {
+            "term": "Ferrous vs Non-Ferrous Detection",
+            "meaning": "Ability of a wall scanner to tell magnetic iron/steel (rebar) apart from non-magnetic metals like copper water pipes."
+          }
+        ]
+      },
+      {
+        "id": "han-ran",
+        "code": "RAN",
+        "category": "han",
+        "name": "Digital Range Finders",
+        "url": "https://www.parkertools.co.uk/class/HAN/RAN/Digital-Range-Finder?form=ARF",
+        "icon_hint": "measure",
+        "product_count": null,
+        "aliases": [
+          "laser measures",
+          "laser distos",
+          "laser distance meters",
+          "digital angle finders"
+        ],
+        "what_it_is": "Pocket-sized laser measuring devices that bounce a dot of light off a wall or beam and instantly calculate the exact distance on a screen. Think of it as a digital tape measure that one person can use across a wide room or high warehouse ceiling in seconds.",
+        "used_for": "Measuring room dimensions, steel beam spans, ceiling heights, area/volume estimates for quoting materials, and checking roof or handrail slopes.",
+        "who_uses_it": "Steelwork surveyors, estimators, balustrade installers, electricians, builders, and floor layers.",
+        "types": [
+          {
+            "name": "Compact Laser Distance Measures (30m–50m)",
+            "note": "Simple point-and-click indoor laser measures (e.g., Bosch GLM 40 / GLM 50) for rooms, quoting, and interior fit-outs."
+          },
+          {
+            "name": "Long-Range & Camera-Viewfinder Laser Measures (80m–150m+)",
+            "note": "Site-grade units with built-in digital zoom screens, Bluetooth app export, and green lasers for bright outdoor steelwork."
+          },
+          {
+            "name": "Digital Angle Range Finders & Inclinometers",
+            "note": "Folding digital protractors (e.g., Bosch GAM series) and pocket inclinometers that read roof pitches and stair balustrade angles to 0.1°."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Measuring Range & Accuracy (e.g., 50m / ±1.5mm)",
+            "explain": "Maximum distance the laser can read reliably and its margin of error; ±1.5mm to ±2mm is standard trade accuracy."
+          },
+          {
+            "spec": "Laser Colour & Ingress Protection (Red vs Green / IP54–IP65)",
+            "explain": "Green lasers are up to 4x easier to see in daylight; IP54/IP65 = Ingress Protection against dust and rain/water jets on muddy sites."
+          },
+          {
+            "spec": "Reference Datum (Front / Rear / End-Piece)",
+            "explain": "Whether the unit measures from its back edge, front edge, or a fold-out corner pin for tight window reveals."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Stanley",
+          "Stabila"
+        ],
+        "buyer_tips": [
+          "Outdoor sunlight trap: Standard red-beam laser measures lose visibility beyond ~15m outdoors in bright sun — push outdoor steel erectors and roofers toward models with a digital camera viewfinder or green beam plus a laser target plate.",
+          "Check whether the model includes Bluetooth data transfer (huge time-saver for estimators logging dozens of steel spans into tablets) and a 1/4\" tripod thread.",
+          "Verify battery type: older SKUs take alkaline AAA cells, while newer Bosch Pro units offer dual-power Li-ion packs."
+        ],
+        "ecomm_facets": [
+          "Max Range (m)",
+          "Accuracy (±mm)",
+          "Laser Colour (Red / Green)",
+          "IP Rating (IP54 / IP65)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-ta3",
+          "han-lev",
+          "han-sqb"
+        ],
+        "glossary_terms": [
+          {
+            "term": "IP54 / IP65 (Ingress Protection)",
+            "meaning": "Two-digit weatherproofing code: first digit = dust resistance (5–6 is dust-protected/tight), second digit = water resistance (4 = splashes, 5 = water jets)."
+          },
+          {
+            "term": "Pythagoras Function",
+            "meaning": "Built-in laser mode that calculates an unreachable height (like a tall gable) automatically from two angled measurements."
+          }
+        ]
+      },
+      {
+        "id": "han-ho1",
+        "code": "HO1",
+        "category": "han",
+        "name": "Garden Hose & Accessories",
+        "url": "https://www.parkertools.co.uk/class/HAN/HO1/Garden-Hose-%26-Accessories",
+        "icon_hint": "pipe",
+        "product_count": null,
+        "aliases": [
+          "hosepipes",
+          "hose connectors",
+          "spray guns",
+          "washdown hose"
+        ],
+        "what_it_is": "Flexible watering pipes, spray guns, reels, and snap-on connectors used to move water from an outdoor tap to where it is needed. Like building blocks for water pipes, quick-click couplings let you swap spray nozzles or join two hoses in seconds without tools.",
+        "used_for": "Washing down site tools and plant machinery, mixing mortar/plaster on site, dust suppression during concrete cutting, and grounds maintenance.",
+        "who_uses_it": "Groundworkers, landscapers, bricklayers, concrete cutters, facilities teams, and agricultural workers.",
+        "types": [
+          {
+            "name": "Braided Reinforced Hoses & Hose Reels",
+            "note": "Anti-kink 3-layer or 4-layer mesh-reinforced hoses (15m to 50m coils) plus wall-mounted or wheeled storage reels."
+          },
+          {
+            "name": "Quick-Click Connectors & Brass Tap Adaptors",
+            "note": "Snap-on hose-end couplings (standard flow vs automatic water-stop), Y-splitters, hose menders, and threaded tap connectors."
+          },
+          {
+            "name": "Spray Guns, Lances & Sprinklers",
+            "note": "Multi-pattern trigger nozzles and heavy-duty metal washdown guns for site cleaning."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Hose Bore Diameter (1/2\" 12.5mm vs 3/4\" 19mm)",
+            "explain": "Inner width of the pipe. 1/2\" (12.5mm) fits standard click-lock garden fittings; 3/4\" (19mm) delivers high water volume for site washdown."
+          },
+          {
+            "spec": "Tap Thread Size (1/2\" vs 3/4\" vs 1\" BSP)",
+            "explain": "BSP = British Standard Pipe thread. Most UK outdoor bib taps are 1/2\" BSP or 3/4\" BSP — adapters often come with a removable reducer ring."
+          },
+          {
+            "spec": "Coupling Type (Standard vs Water-Stop)",
+            "explain": "A water-stop connector has an internal valve that shuts off flow automatically when you unplug a spray gun so you don't get soaked."
+          }
+        ],
+        "brands": [
+          "Faithfull",
+          "Draper",
+          "Sealey"
+        ],
+        "buyer_tips": [
+          "Bore mismatch trap: A 3/4\" (19mm) heavy site hose will NOT fit standard 1/2\" (12.5mm) quick-click plastic fittings — always match connector bore to hose bore.",
+          "Put a 'water-stop' connector on the spray-gun end ONLY, and a plain 'pass-through' connector on the tap end (two water-stops block pressure if fitted backwards).",
+          "Brass couplings last far longer than plastic on rough concrete yards where connectors get driven over by wheelbarrows and site vans."
+        ],
+        "ecomm_facets": [
+          "Product Type (Hose / Connector / Spray Gun / Reel)",
+          "Hose Bore (12.5mm 1/2\" / 19mm 3/4\")",
+          "Length (m)",
+          "Material (PVC / Brass / Plastic)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-gat",
+          "pta-prw",
+          "sit-buc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BSP (British Standard Pipe)",
+            "meaning": "The UK standard screw-thread sizing used on outdoor taps and hose adaptors (note: a 3/4\" BSP tap thread measures ~26mm across, not 19mm)."
+          },
+          {
+            "term": "Water-Stop Coupling",
+            "meaning": "A quick-click hose end with an internal spring valve that seals the water off the instant you unclip the nozzle."
+          }
+        ]
+      },
+      {
+        "id": "han-gat",
+        "code": "GAT",
+        "category": "han",
+        "name": "Gardening Tools",
+        "url": "https://www.parkertools.co.uk/class/HAN/GAT/Gardening-Tools",
+        "icon_hint": "cut",
+        "product_count": null,
+        "aliases": [
+          "spades and shovels",
+          "loppers and secateurs",
+          "groundwork tools",
+          "landscaping tools"
+        ],
+        "what_it_is": "Manual outdoor tools with long handles or sharp cutting blades for digging soil, clearing ground, trimming hedges, and pruning branches. They cover everything from heavy spades and forks for groundworkers to secateurs and loppers for landscapers.",
+        "used_for": "Digging cable and drainage trenches, shovelling aggregate and ballast, clearing brambles, and pruning trees and hedges.",
+        "who_uses_it": "Groundworkers, civil contractors, landscapers, fencing installers, and estate maintenance teams.",
+        "types": [
+          {
+            "name": "Digging & Shovelling Tools (Spades, Forks, Shovels, Rakes)",
+            "note": "Contractor trenching spades, Newcastle drainers, square-mouth ballast shovels, tarmac rakes, and heavy digging forks."
+          },
+          {
+            "name": "Pruning & Tree-Cutting Tools (Secateurs, Loppers, Pole Pruners)",
+            "note": "Spear & Jackson bypass/anvil secateurs, telescopic branch loppers, hedge shears, and bow/log saws."
+          },
+          {
+            "name": "Insulated Groundworks Tools (BS 8020)",
+            "note": "Orange/yellow fibreglass-shafted spades, forks, and cable-laying tools tested to 10,000V for digging safely near buried power cables."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Cutting Action (Bypass vs Anvil)",
+            "explain": "Bypass blades slice past each other like scissors for clean cuts on live green stems; anvil blades crush onto a flat block for tough dead wood."
+          },
+          {
+            "spec": "Shaft Material (Hardwood Ash vs Fibreglass vs Tubular Steel)",
+            "explain": "Ash absorbs shock well; tubular steel is strong; solid fibreglass (with BS 8020 cert) is mandatory near live underground utilities."
+          },
+          {
+            "spec": "Head Construction (Solid-Forged vs Pressed Steel)",
+            "explain": "Solid-forged carbon steel heads handle prying in stony ground and clay without bending; pressed steel is lighter and cheaper."
+          }
+        ],
+        "brands": [
+          "Spear & Jackson",
+          "Faithfull",
+          "Draper"
+        ],
+        "buyer_tips": [
+          "Utilities safety rule: Civil contractors, streetworks crews, and highway teams often MUST use BS 8020 insulated spades and forks (tested to 10,000V) — never substitute standard steel-shaft spades on utility jobs.",
+          "Long-handled spades and rakes trigger oversized courier length surcharges (~1.2m–1.5m+); bundle multiple units or ship on palletised site orders where possible.",
+          "Explain Bypass vs Anvil clearly in online listings so landscapers don't crush live shrubs with an anvil pruner."
+        ],
+        "ecomm_facets": [
+          "Tool Type (Spade / Shovel / Lopper / Secateur / Rake)",
+          "Shaft Material (Ash / Fibreglass / Steel)",
+          "Blade Action (Bypass / Anvil)",
+          "BS 8020 Insulated (Yes / No)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-ho1",
+          "saf-glo",
+          "sit-buc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BS 8020",
+            "meaning": "The UK standard for insulated hand tools (like spades and picks) tested to 10,000 volts to protect workers digging near buried electric cables."
+          },
+          {
+            "term": "Bypass vs Anvil Blade",
+            "meaning": "Bypass cuts cleanly like scissors for live branches; Anvil presses one sharp blade onto a flat plate for dead, dry wood."
+          }
+        ]
+      },
+      {
+        "id": "han-gau",
+        "code": "GAU",
+        "category": "han",
+        "name": "Gauges",
+        "url": "https://www.parkertools.co.uk/class/HAN/GAU/Gauges",
+        "icon_hint": "measure",
+        "product_count": null,
+        "aliases": [
+          "feeler gauges",
+          "thread gauges",
+          "weld gauges",
+          "marking gauges"
+        ],
+        "what_it_is": "Precision checking tools that verify whether a gap, angle, thread size, or weld bead matches an exact target measurement. Instead of measuring from scratch like a ruler, most gauges act like a set of labelled metal leaves or templates that you test directly against the part.",
+        "used_for": "Setting engine valve clearances, identifying unknown bolt threads, inspecting structural weld bead sizes, and scribing parallel mortice lines on timber.",
+        "who_uses_it": "Welders, steel fabricators, QA (Quality Assurance) inspectors, machinists, mechanics, and joiners.",
+        "types": [
+          {
+            "name": "Feeler Gauges & Bore/Radius Gauges",
+            "note": "Pocket-knife-style fans of thin precision steel or brass blades (e.g., 0.05mm to 1.00mm) used to measure narrow mechanical gaps."
+          },
+          {
+            "name": "Thread Pitch & Drill Size Gauges",
+            "note": "Saw-toothed leaf combs for matching metric (60°), imperial UNF/UNC, or British Whitworth (55°) screw threads, plus hole plates for checking drill bits."
+          },
+          {
+            "name": "Weld Fillet Gauges & Carpentry Marking Gauges",
+            "note": "Stainless steel weld inspection templates (checking fillet leg length and throat thickness) plus wooden/brass marking and mortice gauges (e.g., C K Tools)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Measurement Standard (Metric mm vs Imperial thou / TPI)",
+            "explain": "Feeler gauges come in mm or thousandths of an inch ('thou'); thread gauges match Metric pitch (mm between crests) vs TPI (Threads Per Inch)."
+          },
+          {
+            "spec": "Thread Angle (60° Metric/Unified vs 55° Whitworth/BSP)",
+            "explain": "A 60° metric thread comb will NOT accurately verify a 55° British BSP/Whitworth pipe thread."
+          },
+          {
+            "spec": "Blade Material (Hardened Steel vs Brass / Stainless)",
+            "explain": "Non-magnetic brass feeler blades are needed around electronic ignition sensors; stainless resists workshop rust."
+          }
+        ],
+        "brands": [
+          "Starrett",
+          "Mitutoyo",
+          "Eclipse",
+          "C K Tools",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Structural steelwork cross-sell: Steel fabricators welding EN 1090 structural beams use fillet weld gauges daily to pass weld inspection — pair them with welding tools and MIG consumables.",
+          "Thread gauge confusion is huge: stock clearly labelled Metric (60°), Whitworth/BSW (55°), and Imperial Unified (60°) thread pitch combs so buyers don't guess.",
+          "Note if a precision gauge includes a manufacturer's calibration certificate or requires an extra UKAS certificate for aerospace/nuclear QA teams."
+        ],
+        "ecomm_facets": [
+          "Gauge Type (Feeler / Thread Pitch / Weld / Marking / Radius)",
+          "Scale (Metric / Imperial / Dual)",
+          "Material (Steel / Stainless / Brass)",
+          "Range / Leaf Count",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-cal",
+          "wel-too",
+          "fix-bol"
+        ],
+        "glossary_terms": [
+          {
+            "term": "TPI (Threads Per Inch)",
+            "meaning": "How imperial screw threads are measured — the number of thread ridges counted in one inch, instead of mm distance (pitch)."
+          },
+          {
+            "term": "Fillet Weld Leg / Throat",
+            "meaning": "Key dimensions on a corner weld checked with a weld gauge to prove the joint meets structural strength rules (EN ISO 5817)."
+          }
+        ]
+      },
+      {
+        "id": "han-hin",
+        "code": "HIN",
+        "category": "han",
+        "name": "Hinges, Bolts, Hasp & Staples",
+        "url": "https://www.parkertools.co.uk/class/HAN/HIN/Hinges%2C-Bolts%2C-Hasp-%26-Staples",
+        "icon_hint": "box",
+        "product_count": null,
+        "aliases": [
+          "gate hardware",
+          "tower bolts",
+          "padbolts",
+          "hasp and staple"
+        ],
+        "what_it_is": "Sturdy metal door hardware that lets gates, doors, and shed lids swing open, slide shut, or lock securely with a padlock. Hinges carry the swinging weight, while sliding bolts and hinged metal loops hold doors closed.",
+        "used_for": "Hanging timber and steel gates, securing site sheds, van racks, and storage cages, and latching double doors shut.",
+        "who_uses_it": "Fencing contractors, builders, site managers, joiners, and steel fabricators.",
+        "types": [
+          {
+            "name": "Tee Hinges, Hook & Band Hinges & Butt Hinges",
+            "note": "Long strap tee hinges for shed doors, heavy hook-and-band hinges for wide timber driveway/site gates, and butt hinges for flush doors."
+          },
+          {
+            "name": "Tower Bolts, Brenton Padbolts & Drop Bolts",
+            "note": "Slide-action latches — Brenton padbolts include a loop for a padlock, while long garage drop bolts anchor double gates into the ground."
+          },
+          {
+            "name": "Hasp & Staples",
+            "note": "A hinged metal strap that folds over a fixed metal loop (staple) so a padlock can lock a door or chest shut; heavy-duty versions hide the screw heads when closed."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Finish & Corrosion Resistance (BZP vs HDG vs Black Japanned vs Stainless)",
+            "explain": "BZP (Bright Zinc Plated) is indoor only; HDG (Hot-Dip Galvanised) or Black Epoxy/Powder-Coated resists outdoor rain; 304/316 Stainless suits coastal sites."
+          },
+          {
+            "spec": "Length / Strap Size (mm / inches — e.g., 300mm / 12\")",
+            "explain": "Gate hinges should span at least one-third to one-half the width of the gate to stop sagging."
+          },
+          {
+            "spec": "Staple Eye Diameter (mm)",
+            "explain": "Sets the thickest padlock shackle that can fit through the hasp or padbolt loop."
+          }
+        ],
+        "brands": [
+          "Faithfull",
+          "Kasp",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Fixings trap: Many bulk hinges, hook-and-bands, and padbolts are sold WITHOUT screws or carriage bolts — always state clearly in the listing and cross-sell matching galvanised woodscrews or cup-square carriage bolts.",
+          "Check pack format carefully: Tee hinges are commonly sold in PAIRS, whereas tower bolts, padbolts, and hasps are usually sold SINGLY.",
+          "Never sell cheap indoor BZP hardware for exterior fencing — it rusts within one UK winter; steer outdoor buyers to HDG or heavy powder-coated black."
+        ],
+        "ecomm_facets": [
+          "Hardware Type (Hinge / Tower Bolt / Padbolt / Hasp & Staple)",
+          "Finish (Galvanised / Black / Zinc Plated / Stainless)",
+          "Size / Length (mm / inch)",
+          "Pack Quantity (Single / Pair)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-pad",
+          "fix-scr",
+          "fix-bol"
+        ],
+        "glossary_terms": [
+          {
+            "term": "HDG (Hot-Dip Galvanised)",
+            "meaning": "Steel hardware dipped in molten zinc for a thick, dull-grey rustproof coating suited to outdoor UK weather."
+          },
+          {
+            "term": "Concealed-Fixing Hasp",
+            "meaning": "A security hasp whose mounting screws are completely covered by the folded metal strap when locked, stopping burglars from unscrewing it."
+          }
+        ]
+      },
+      {
+        "id": "han-mag",
+        "code": "MAG",
+        "category": "han",
+        "name": "Magnets & Magnetic Bases",
+        "url": "https://www.parkertools.co.uk/class/HAN/MAG/Magnets-%26-Magnetic-Bases",
+        "icon_hint": "clamp",
+        "product_count": null,
+        "aliases": [
+          "magnetic indicator stands",
+          "welding angle magnets",
+          "pot magnets",
+          "pickup magnets"
+        ],
+        "what_it_is": "Strong industrial magnets and switchable magnetic stands that clamp tightly onto flat steel without bolts or glue. Think of a magnetic base as an extra metal hand with an on-off switch that holds a measuring clock or welding corner firmly in place.",
+        "used_for": "Holding dial test indicators steady on lathes and milling machines, holding steel box-section at 90° during welding, and retrieving dropped bolts from deep machinery.",
+        "who_uses_it": "CNC/manual machinists, steel fabricators, welders, toolmakers, and vehicle mechanics.",
+        "types": [
+          {
+            "name": "Switchable Magnetic Bases & Articulated Indicator Stands",
+            "note": "On/off rotary magnet blocks (e.g., Eclipse, Mitutoyo, Starrett) with rigid pillars or hydraulic locking arms to hold dial gauges during alignment."
+          },
+          {
+            "name": "Magnetic Welding Clamps & Squares",
+            "note": "Arrow-shaped or switchable corner magnets (e.g., Eclipse) that hold steel plates at 45°, 90°, and 135° hands-free while tack welding."
+          },
+          {
+            "name": "Pot, Button, Bar & Telescopic Pickup Magnets",
+            "note": "Compact ferrite, alnico, or neodymium holding magnets, magnetic parts trays, and extendable pickup wands."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Magnetic Pull Force (kg or N — e.g., 60kg / 600N, 80kg / 800N)",
+            "explain": "Measured straight-pull holding strength on thick, clean, flat mild steel. Painted, rusty, or thin sheet metal cuts holding force sharply."
+          },
+          {
+            "spec": "Indicator Clamp Stem / Dovetail Fitment (6mm / 8mm / 3/8\")",
+            "explain": "The hole size on the base arm that grips the dial indicator's stem or lug — must match the gauge being mounted."
+          },
+          {
+            "spec": "Magnet Chemistry (Ferrite vs Alnico vs Neodymium)",
+            "explain": "Neodymium is super-strong for its size (but loses magnetism above ~80°C near welds); Alnico handles workshop heat up to ~500°C."
+          }
+        ],
+        "brands": [
+          "Eclipse",
+          "Mitutoyo",
+          "Starrett",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Compatibility trap on magnetic bases: Check whether the customer's Dial Test Indicator (DTI) uses an 8mm stem, 6mm stem, lug-back, or dovetail clamp before shipping a magnetic stand.",
+          "Heat & arc-blow warning: Tell welders not to leave neodymium magnets sitting right next to prolonged high-amp welds — heat demagnetises them, and magnets can deflect the welding arc ('arc blow').",
+          "Switchable magnetic bases (like Eclipse) also double as fast clean-up tools — metal swarf falls straight off when switched to OFF."
+        ],
+        "ecomm_facets": [
+          "Magnet Type (Indicator Base / Welding Clamp / Pot & Button / Pickup)",
+          "Pull Force (kg / N)",
+          "Switchable (Yes / No)",
+          "Stem Clamp Size (6mm / 8mm)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-cal",
+          "han-gau",
+          "wel-too"
+        ],
+        "glossary_terms": [
+          {
+            "term": "DTI (Dial Test Indicator)",
+            "meaning": "A precision clock-faced gauge mounted onto a magnetic base to measure tiny wobbles or run-out (0.01mm) on spinning shafts."
+          },
+          {
+            "term": "V-Groove Base",
+            "meaning": "A V-shaped cutout milled into the bottom of a magnetic stand so it locks securely onto round steel bars and pipes as well as flat tables."
+          }
+        ]
+      },
+      {
+        "id": "han-pet",
+        "code": "PET",
+        "category": "han",
+        "name": "Petrol / Oil Cans & Funnels",
+        "url": "https://www.parkertools.co.uk/class/HAN/PET/Petrol-/-Oil-Cans-%26-Funnels",
+        "icon_hint": "tool",
+        "product_count": null,
+        "aliases": [
+          "jerry cans",
+          "fuel cans",
+          "oil jugs",
+          "pouring funnels"
+        ],
+        "what_it_is": "Heavy-duty containers, spouts, and pouring cones built to store, measure, and cleanly pour fuel, engine oil, or workshop fluids into machines without spilling. Fuel cans seal tightly to stop dangerous vapour leaks, while funnels guide liquids into awkward filler necks.",
+        "used_for": "Refuelling site generators, plate compactors, chainsaws, and disc cutters; topping up hydraulic or engine oil; and transferring coolants cleanly.",
+        "who_uses_it": "Plant hire depots, groundworkers, agricultural engineers, mechanics, and workshop maintenance teams.",
+        "types": [
+          {
+            "name": "UN-Approved Petrol & Diesel Jerrycans (Plastic & Steel)",
+            "note": "5L, 10L, and 20L fuel containers with captive screw caps and anti-spill pouring spouts, colour-coded by fuel type."
+          },
+          {
+            "name": "Pump Oil Cans & Graduated Measuring Jugs",
+            "note": "Thumb-lever metal oilers with rigid or flexible spouts for lubricating machinery, plus lidded 1L–5L oil jugs."
+          },
+          {
+            "name": "Workshop Funnels (Wide-Mouth, Offset & Flexible-Spout)",
+            "note": "Chemical-resistant HDPE plastic or galvanised metal funnels, often with removable brass/nylon mesh debris filters."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "UK Legal Compliance (UN-Approved / SI 2014/1637)",
+            "explain": "Under UK Petroleum Consolidation Regulations, portable petrol cans filled at forecourts must carry UN approval marks and stay within size limits (max 10L plastic, 20L metal)."
+          },
+          {
+            "spec": "Fuel Colour Coding (Red / Green / Black / Yellow / Blue)",
+            "explain": "Industry standard prevents misfuelling: Red or Green = Petrol, Black or Yellow = Diesel, Blue = AdBlue / Water."
+          },
+          {
+            "spec": "Capacity (Litres) & Spout Included",
+            "explain": "Common sizes are 5L, 10L, and 20L; check whether the pouring spout comes included or as an extra SKU."
+          }
+        ],
+        "brands": [
+          "Sealey",
+          "Faithfull",
+          "Draper"
+        ],
+        "buyer_tips": [
+          "MAJOR UK COMPLIANCE TRAP: Cheap uncertified 'utility' plastic cans CANNOT legally be used to store or transport petrol in the UK — always verify UN / SI 2014/1637 markings on fuel containers.",
+          "Plastic petrol cans have an effective UK service/UV shelf-life (typically ~5 years before plastic embrittles) and rubber spout seals perish over time — stock replacement spouts and washers.",
+          "Cross-sell oil cans and funnels alongside 2-stroke oil, cutting fluid, and site generators/disc cutters."
+        ],
+        "ecomm_facets": [
+          "Product Type (Fuel Can / Oil Can / Measuring Jug / Funnel)",
+          "Capacity (5L / 10L / 20L)",
+          "UN Fuel Approved (Yes / No)",
+          "Material (HDPE Plastic / Steel)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "sit-oil",
+          "sit-spi",
+          "pow-saw"
+        ],
+        "glossary_terms": [
+          {
+            "term": "UN-Approved Fuel Container",
+            "meaning": "A fuel can drop-tested, pressure-tested, and embossed with a 'UN' certification code proving it meets UK legal safety rules for carrying petrol or diesel."
+          },
+          {
+            "term": "HDPE (High-Density Polyethylene)",
+            "meaning": "Thick, chemical-resistant plastic used for fuel cans, oil jugs, and workshop funnels so petrol and solvents do not dissolve or soften them."
+          }
+        ]
+      },
+      {
+        "id": "han-sp6",
+        "code": "SP6",
+        "category": "han",
+        "name": "Specialist Hand Tools",
+        "url": "https://www.parkertools.co.uk/class/HAN/SP6/Specialist-Tools",
+        "icon_hint": "tool",
+        "product_count": null,
+        "aliases": [
+          "trade specials",
+          "pipe and cable tools",
+          "circlip pliers",
+          "rivet and extract tools"
+        ],
+        "what_it_is": "Purpose-built hand tools engineered for one tricky trade job where standard pliers, spanners, or knives fall short. Examples include pipe cutters, cable strippers, circlip pliers, and broken-bolt extractors designed to save time on specific tasks.",
+        "used_for": "Cutting copper or plastic pipe cleanly without burrs, stripping armoured electrical cable, removing retaining circlips, pulling dents or broken studs, and crimping terminals.",
+        "who_uses_it": "Plumbers, electricians, HVAC installers, maintenance engineers, and specialist fabricators.",
+        "types": [
+          {
+            "name": "Plumbing & Pipework Specialists",
+            "note": "Ratchet plastic pipe shears, automatic 15mm/22mm copper pipe slices, tap-backnut spanners, and pipe benders."
+          },
+          {
+            "name": "Electrical & Cable Specialists",
+            "note": "SWA (Steel Wire Armoured) cable strippers, heavy ratchet crimpers, RJ45 data crimpers, and nylon draw tapes."
+          },
+          {
+            "name": "Mechanical & Assembly Specialists",
+            "note": "Internal/external circlip pliers, hand riveters, stud/screw extractors, and bearing pullers."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Exact Working Capacity (mm / AWG)",
+            "explain": "Specialist tools only fit a tight size window — e.g., a 15mm pipe slice will not cut 22mm pipe, and a circlip plier tip must match the clip's pinhole size."
+          },
+          {
+            "spec": "Consumable Spare Availability",
+            "explain": "Pipe cutters and cable strippers rely on tiny replacement cutting wheels/blades that wear out quickly."
+          },
+          {
+            "spec": "Internal vs External Action (for Circlips)",
+            "explain": "Internal circlip pliers squeeze together to remove clips inside a bore; external pliers open outward to expand clips off a shaft."
+          }
+        ],
+        "brands": [
+          "C K Tools",
+          "King Dick",
+          "Faithfull",
+          "Stanley",
+          "Rotabroach"
+        ],
+        "buyer_tips": [
+          "High return-risk category: Because specialist tools only work on exact pipe diameters, terminal sizes, or circlip directions, write the exact mm capacity in the product title and top bullet.",
+          "Whenever you list or buy a copper/plastic pipe cutter or SWA cable stripper, immediately stock and link its replacement cutting wheels/blades as a repeat consumable.",
+          "Watch out for internal vs external circlip confusion — convertible/reversible circlip pliers reduce SKUs and returns."
+        ],
+        "ecomm_facets": [
+          "Trade Application (Plumbing / Electrical / Mechanical)",
+          "Tool Type",
+          "Size Capacity (mm)",
+          "VDE Insulated (Yes / No)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-pli",
+          "fix-ri2",
+          "pta-ext"
+        ],
+        "glossary_terms": [
+          {
+            "term": "SWA Cable (Steel Wire Armoured)",
+            "meaning": "Heavy-duty outdoor mains cable wrapped in a ring of galvanised steel wires that needs a dedicated rotary stripper tool to prepare safely."
+          },
+          {
+            "term": "Circlip (Snap Ring)",
+            "meaning": "A spring-steel C-shaped retaining ring fitted into a groove on a shaft or bore, removable only with needle-tipped circlip pliers."
+          }
+        ]
+      },
+      {
+        "id": "han-suc",
+        "code": "SUC",
+        "category": "han",
+        "name": "Suction Pads",
+        "url": "https://www.parkertools.co.uk/class/HAN/SUC/Suction-Pads?form=SUD",
+        "icon_hint": "lift",
+        "product_count": null,
+        "aliases": [
+          "glass lifters",
+          "vacuum lifters",
+          "suction cups",
+          "glass suckers"
+        ],
+        "what_it_is": "Heavy-duty rubber vacuum cups with handles that lock onto smooth glass panes or metal sheets so installers can lift and carry them safely without dropping them. Pressing or flipping a lever squeezes the air out, creating a tight suction grip like a heavy-duty bathroom plunger.",
+        "used_for": "Lifting, carrying, and positioning toughened glass balustrade panels, shopfront glazing, large-format porcelain tiles, and smooth sheet metal.",
+        "who_uses_it": "Balustrade and balcony installers (Q-Railing fitters), glaziers, architectural metalworkers, tilers, and cladding crews.",
+        "types": [
+          {
+            "name": "Single, Double & Triple-Cup Lever Suction Lifters",
+            "note": "Aluminium or heavy-duty nylon bodies (e.g., C K 5082 Double Suction Pad, Q-Railing Q-Glass Suction Lifter) with flip levers for fast manual grip."
+          },
+          {
+            "name": "Pump-Action Vacuum Lifters",
+            "note": "Thumb-pump cups with a red warning ring on the plunger that pops out visibly if vacuum pressure starts to leak."
+          },
+          {
+            "name": "Articulated / Swivel & Seam-Setter Lifters",
+            "note": "Jointed twin-cup pads for curved glass or pulling two panels flush together during installation."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Safe Lifting Capacity (kg — Horizontal vs Vertical)",
+            "explain": "Crucial difference: a double pad might hold 80kg–100kg flat (horizontal) but only 60kg–75kg upright (vertical shear) when carrying a balustrade pane."
+          },
+          {
+            "spec": "Pad Diameter & Cup Count (e.g., 2x 115mm / 3x 120mm)",
+            "explain": "Wider and multi-cup pads spread weight across big glass panes without flexing or cracking the surface."
+          },
+          {
+            "spec": "Surface Requirement (Smooth, Clean, Non-Porous)",
+            "explain": "Manual suction cups only seal on flat, dry, non-porous surfaces (glass, polished stone, sheet steel) — never on rough stone, dusty concrete, or frosted glass."
+          }
+        ],
+        "brands": [
+          "Q-Railing",
+          "C K Tools",
+          "Faithfull",
+          "Stanley"
+        ],
+        "buyer_tips": [
+          "HIGH-ATTACH CROSS-SELL: Every customer ordering Q-Railing glass balustrade panels, Easy Glass channels, or glass clamps needs suction lifters and cut-resistant glass gloves — link `han-suc` directly from all Q-Railing (`QRA`) listings!",
+          "Rubber shelf-life trap: Rubber vacuum pads dry out, crack, or deform if stored squashed on warehouse shelves for years; store pads flat/hanging in cool dark racking and rotate stock (FIFO = First-In, First-Out).",
+          "Always list BOTH horizontal and vertical load ratings and remind users to wipe glass dust and moisture dry before locking the levers."
+        ],
+        "ecomm_facets": [
+          "Number of Cups (Single / Double / Triple)",
+          "Max Lifting Capacity (kg)",
+          "Cup Diameter (mm)",
+          "Body Material (Aluminium / Heavy Nylon)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "qra-qie",
+          "qra-qoe",
+          "saf-glo"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Vertical Shear Load vs Horizontal Load",
+            "meaning": "Horizontal load is pulling straight away from a flat sheet; vertical shear is carrying a pane upright where gravity tries to slide the pad downward (always the lower rating)."
+          },
+          {
+            "term": "Vacuum Loss Indicator",
+            "meaning": "A bright red band on pump-action suction lifters that becomes visible if air leaks in, warning the lifter to set the glass down immediately."
+          }
+        ]
+      },
+      {
+        "id": "han-tbc",
+        "code": "TBC",
+        "category": "han",
+        "name": "Tool Boxes, Bags & Chests",
+        "url": "https://www.parkertools.co.uk/class/HAN/TBC/Tool-Boxes%2C-Bags-%26-Chests",
+        "icon_hint": "box",
+        "product_count": null,
+        "aliases": [
+          "van vaults",
+          "site boxes",
+          "tool totes",
+          "modular tool cases"
+        ],
+        "what_it_is": "Tough portable storage boxes, padded fabric bags, wheeled stackers, and lockable steel site chests that keep tools organised and protected from rain or theft. They range from everyday carry totes for a single tradesperson up to heavy bolted steel safes left inside a van or on a building site.",
+        "used_for": "Carrying hand and power tools onto site, sorting fixings in compartment organisers, and locking expensive gear inside vans or on sites overnight.",
+        "who_uses_it": "Every trade — electricians, builders, plumbers, steel erectors, fabricators, and fleet/van operators.",
+        "types": [
+          {
+            "name": "Steel Site Chests & Van Security Safes (e.g., Van Vault)",
+            "note": "Heavy-gauge powder-coated steel boxes (up to 2mm–3mm steel) with anti-pick locks, internal gas struts, and floor-bolting points to stop van tool theft."
+          },
+          {
+            "name": "Fabric Tool Bags, Open Totes & Pouches",
+            "note": "Heavy-denier ballistic nylon bags, zip-up backpacks, and belt pouches (e.g., C.K Magma MA2717, Stanley FatMax) with waterproof moulded plastic bases."
+          },
+          {
+            "name": "Modular Interlocking Cases & Workshop Roller Cabinets",
+            "note": "Click-together plastic system boxes (e.g., Bosch L-BOXX, Stanley) and multi-drawer steel mechanic chests."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "External & Internal Dimensions (mm) + Empty Weight (kg)",
+            "explain": "Critical for van fitment — buyers must clear wheel arches and bulkhead shelves, and check empty steel chest weight (30kg–80kg+) against van payload."
+          },
+          {
+            "spec": "Security Rating & Lock Type (Sold Secure / Keyed Alike)",
+            "explain": "Van Vaults carry independent 'Sold Secure' Gold/Silver attack certifications; check if fleet buyers want multiple boxes 'keyed alike' (same key)."
+          },
+          {
+            "spec": "Weather Sealing & Base Protection (IP Rating / Moulded Base)",
+            "explain": "Rubber lid seals (e.g., IP54/IP65) keep rain out on flatbed trucks, while rigid polypropylene bag bases stop water soaking up from wet floors."
+          }
+        ],
+        "brands": [
+          "Van Vault",
+          "C K Tools",
+          "Stanley",
+          "Bosch",
+          "Faithfull"
+        ],
+        "buyer_tips": [
+          "Freight & delivery trap: Heavy steel Van Vaults and roller cabinets exceed standard 30kg parcel courier limits — flag pallet/tail-lift delivery lead times and kerbside drop rules clearly.",
+          "Size-return trap: Show BOTH external dimensions (does it fit between the van wheel arches?) and internal dimensions (does a 500mm spirit level or circular saw fit inside?).",
+          "Cross-sell high-security closed-shackle padlocks (`han-pad` / `sit-pad`) on boxes with padlock eyes, plus van-floor fixing bolt kits."
+        ],
+        "ecomm_facets": [
+          "Storage Type (Site Chest / Van Safe / Tool Bag / Modular Box / Organiser)",
+          "Material (Heavy Steel / Fabric / Plastic)",
+          "Width (mm)",
+          "Lockable / Security Rated",
+          "Brand"
+        ],
+        "pairs_with": [
+          "han-pad",
+          "sit-sse",
+          "han-acc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Sold Secure (Gold / Silver)",
+            "meaning": "An independent UK security approval run by the Master Locksmiths Association proving a Van Vault or padlock resisted timed attack tests."
+          },
+          {
+            "term": "Keyed Alike",
+            "meaning": "Locks cut so one single key opens multiple tool chests or padlocks across a tradesperson's van or fleet."
+          }
+        ]
+      }
+    ]
+  }
+]

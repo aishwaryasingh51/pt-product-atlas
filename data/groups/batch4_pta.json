@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "pta",
+    "code": "PTA",
+    "name": "Power Tool Accessories",
+    "url": "https://www.parkertools.co.uk/group/PTA/Power-Tool-Accessories",
+    "summary": "Power Tool Accessories are all the replaceable parts that clip onto powered machines—like drill bits, saw blades, grinding pads, batteries, and nail-gun fuel—to do the actual cutting, drilling, or fastening. Think of the power tool as the printer and these accessories as the ink cartridges: tradespeople buy them repeatedly, so getting the exact fit and material right keeps sites running and drives repeat sales.",
+    "product_count": null,
+    "brands": [
+      "Rotabroach",
+      "Holemaker-Technology",
+      "Bosch",
+      "Makita",
+      "Milwaukee",
+      "Starrett",
+      "G & J Hall",
+      "Garryson",
+      "Premier Diamond Products",
+      "Rocol"
+    ],
+    "subcategories": [
+      {
+        "id": "pta-mca",
+        "code": "MCA",
+        "category": "pta",
+        "name": "Mag Drill Cutters & Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/MCA/Mag-Drill-Cutters/Accessories",
+        "product_count": null,
+        "aliases": [
+          "broach cutters",
+          "annular cutters",
+          "rotary broaches",
+          "mag drill bits",
+          "Rotabroach cutters"
+        ],
+        "what_it_is": "Hollow metal-cutting rings (plus centre guide pins and adaptors) made for portable magnetic-base drills that clamp straight onto steel girders. Instead of grinding an entire hole into metal shavings, they slice out just the outline like a pastry cutter and pop out a solid metal plug—making big holes in thick steel far faster.",
+        "used_for": "Drilling fast, accurate large-diameter bolt holes (12mm to 100mm+) in structural steel beams, baseplates, and heavy fabrication sections on site or in the workshop.",
+        "who_uses_it": "Steel fabricators, structural steel erectors, bridge and infrastructure contractors, and heavy plant maintenance engineers.",
+        "types": [
+          {
+            "name": "HSS (High-Speed Steel) M2 Annular Cutters",
+            "note": "Standard industrial cutters (e.g., Rotabroach Raptor) for mild and structural steel; available in 25mm, 50mm, 75mm, and 110mm cutting depths."
+          },
+          {
+            "name": "TCT (Tungsten Carbide Tipped) Cutters",
+            "note": "Carbide teeth brazed onto a steel body for harder steels, stainless steel, rail tracks, and faster feed rates without snapping."
+          },
+          {
+            "name": "Impact-Rated / Modular Cutters & Pilot Pins",
+            "note": "Systems like Holemaker-Technology (HMT) VersaDrive that work in both mag drills and impact wrenches, plus spring-loaded pilot pins (ejection pins) that centre the cut and push out the metal slug."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Shank Type (19mm Weldon vs Quick-Change / Universal)",
+            "explain": "The stem that locks into the drill. Most UK mag drills take a 19mm (3/4 inch) Weldon shank with two flat sides for grub screws; larger cutters (over ~60mm) often use a 32mm Weldon shank."
+          },
+          {
+            "spec": "Diameter & Cutting Depth (mm)",
+            "explain": "Hole width (e.g., 18mm or 22mm for structural bolts) and max steel thickness it can pass through (typically 25mm short series or 50mm long series)."
+          },
+          {
+            "spec": "Cutter Material (M2 HSS vs M42 Cobalt vs TCT)",
+            "explain": "HSS = High-Speed Steel for standard steel; Cobalt (HSS-Co) adds heat resistance for stainless; TCT = Tungsten Carbide Tipped for tough alloys and stacked plates."
+          }
+        ],
+        "brands": [
+          "Rotabroach",
+          "Holemaker-Technology",
+          "G & J Hall",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "Pilot pin trap: Pilot pins are usually sold separately from cutters and MUST match both the cutter diameter group (e.g., 6.35mm vs 8mm pin diameter) AND the cutting depth (25mm vs 50mm). Always stock and cross-sell the matching pilot pin.",
+          "Shank mismatch risk: Check whether a cutter has a 19mm Weldon shank (two flats), a 32mm Weldon shank, or a tool-free quick-in shank (like Fein QuickIN)—customers return cutters that will not clamp into their mag drill arbor.",
+          "Coolant attach rate: Dry mag drilling burns cutters out in minutes. Bundle or cross-sell cutting oil/paste (like Rocol RTD) and check whether cutters are stocked singly or in 6-piece fabricator kits."
+        ],
+        "ecomm_facets": [
+          "Cutting Diameter (mm)",
+          "Cutting Depth (25mm / 50mm / 75mm)",
+          "Shank Type (19mm Weldon / 32mm Weldon / Quick-In)",
+          "Material Grade (HSS / Cobalt / TCT)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-oil",
+          "pta-cna",
+          "pta-drm"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Weldon Shank",
+            "meaning": "A cylindrical tool stem (usually 19mm diameter) with flat machined faces at 90 degrees so two grub screws in the mag drill chuck lock it against twisting."
+          },
+          {
+            "term": "Pilot Pin",
+            "meaning": "A smooth steel pin inserted down the centre of a broach cutter that locates the centre-punch mark, opens the coolant valve, and ejects the cut slug."
+          }
+        ],
+        "icon_hint": "mag-drill-cutter"
+      },
+      {
+        "id": "pta-drm",
+        "code": "DRM",
+        "category": "pta",
+        "name": "Metal Drilling",
+        "url": "https://www.parkertools.co.uk/class/PTA/DRM/Metal-Drilling",
+        "product_count": null,
+        "aliases": [
+          "HSS drill bits",
+          "cobalt drill bits",
+          "jobber drills",
+          "blacksmith drills",
+          "step drills"
+        ],
+        "what_it_is": "Individual metal drill bits—both standard spiral bits and cone-shaped stepped bits—built to bore clean holes through steel, stainless steel, aluminium, and brass without snapping or overheating. They are the everyday workshop bits tradespeople buy singly or in small top-up packs when specific sizes wear out.",
+        "used_for": "Drilling pilot holes, clearance holes for bolts and rivets, and sheet-metal knockouts in fabrication shops, site steelwork, and M&E enclosures.",
+        "who_uses_it": "Steel fabricators, sheet-metal workers, mechanical fitters, electricians, and general maintenance engineers.",
+        "types": [
+          {
+            "name": "Jobber & Stub HSS Twist Drills",
+            "note": "Standard-length (jobber) and short rigid (stub) bits in HSS (High-Speed Steel), Titanium-coated (TiN = gold coating for wear), or 5%/8% Cobalt (HSS-Co) for hard and stainless steels."
+          },
+          {
+            "name": "Blacksmith / Reduced-Shank Drills",
+            "note": "Large drill heads (e.g., 14mm to 25mm) turned down to a 1/2-inch (12.7mm) or 10mm shank so they fit a standard handheld drill chuck."
+          },
+          {
+            "name": "Step Drills & Conecut Taper Drills",
+            "note": "Stepped or cone-shaped bits (such as G & J Hall Conecut) that drill multiple hole sizes in thin sheet steel or electrical trunking without grabbing."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Grade (HSS-R vs HSS-G vs HSS-Co 5%)",
+            "explain": "HSS-R = Roll-forged (budget, flexible for mild steel); HSS-G = Ground flutes (sharper, more accurate); HSS-Co 5% = 5% Cobalt alloy essential for stainless steel."
+          },
+          {
+            "spec": "DIN Standard (DIN 338 / DIN 340 / DIN 1897)",
+            "explain": "German engineering length standards: DIN 338 = standard jobber length, DIN 340 = long series, DIN 1897 = extra-short stub drills for tight spaces."
+          },
+          {
+            "spec": "Point Angle & Split Point (118° vs 135°)",
+            "explain": "118° is general purpose; 135° split point is flatter and self-centring so the bit does not 'walk' across hard metal surfaces."
+          }
+        ],
+        "brands": [
+          "G & J Hall",
+          "Bosch",
+          "Holemaker-Technology",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "HSS vs Cobalt return trap: Selling standard HSS-R bits to fabricators drilling 304/316 stainless steel guarantees burnt tips and complaints—clearly label HSS-Co 5% (Cobalt) as 'For Stainless Steel'.",
+          "Pack quantity vs unit pricing: Small bits (1mm–6mm) are normally bought from suppliers in tubes of 10, while 10mm+ are sold singly or in 5s. Ensure ERP (inventory software) pack multiples match e-commerce 'each vs pack of 10' listings.",
+          "Sheet metal safety: Step drills and Conecut bits prevent sheet metal from snagging and spinning dangerously around the bit—great cross-sell for electrical and HVAC buyers."
+        ],
+        "ecomm_facets": [
+          "Diameter (mm)",
+          "Material Grade (HSS-R / HSS-G / HSS-Co Cobalt / Carbide)",
+          "Bit Type (Jobber / Stub / Long / Blacksmith / Step Drill)",
+          "Shank Type (Straight / Reduced 12.7mm / Hex)",
+          "Pack Size"
+        ],
+        "pairs_with": [
+          "pta-dr5",
+          "pta-oil",
+          "pta-cou"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Jobber Drill",
+            "meaning": "The everyday standard length of twist drill bit (defined by DIN 338), balancing reach and stiffness for general workshop drilling."
+          },
+          {
+            "term": "Split Point (135°)",
+            "meaning": "A drill tip ground with four cutting edges instead of two, letting the bit bite immediately on curved or hard metal without needing a centre punch."
+          }
+        ],
+        "icon_hint": "metal-drill-bit"
+      },
+      {
+        "id": "pta-hsa",
+        "code": "HSA",
+        "category": "pta",
+        "name": "Holesaws & Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/HSA/Holesaws-%26-Accessories",
+        "product_count": null,
+        "aliases": [
+          "hole cutters",
+          "bi-metal holesaws",
+          "tank cutters",
+          "holesaw arbors",
+          "core hole saws"
+        ],
+        "what_it_is": "Cup-shaped saw rings with toothed edges—plus the centre spindle and pilot bit that hold them—that turn a normal drill into a giant hole-punch for cutting wide circular openings. Think of them like a serrated cookie cutter that carves clean pass-through holes for pipes, cables, and spotlights in metal, wood, or plasterboard.",
+        "used_for": "Cutting conduit and cable gland entries in steel distribution boards, pipe pass-throughs in joists and walls, and spotlight apertures.",
+        "who_uses_it": "Electricians, plumbers, HVAC (Heating, Ventilation, and Air Conditioning) engineers, joiners, and sheet-metal fabricators.",
+        "types": [
+          {
+            "name": "Bi-Metal HSS Holesaws",
+            "note": "Flexible spring-steel body welded to M42 Cobalt HSS teeth (e.g., Starrett Fast Cut / Deep Cut); handles wood, plastic, and thin mild steel."
+          },
+          {
+            "name": "TCT (Tungsten Carbide Tipped) Sheet-Metal Holesaws",
+            "note": "Heavy-duty shallow carbide-tooth saws built specifically for stainless steel panels, thick steel plate, and fibreglass."
+          },
+          {
+            "name": "Arbors, Pilot Drills & Quick-Change Systems",
+            "note": "The drive spindle (arbor) with a central pilot drill that screws into the holesaw; Starrett, Bosch Power-Change, and Makita use different lock threads."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Diameter (mm and imperial inches)",
+            "explain": "Tradespeople search by metric conduit sizes (20mm, 25mm, 32mm) and imperial plumber sizes (e.g., 51mm = 2 inch)."
+          },
+          {
+            "spec": "Arbor Thread Size (1/2\"-20 UNF vs 5/8\"-18 UNF)",
+            "explain": "Small holesaws (14mm–30mm) use a smaller thread than large holesaws (32mm+), requiring two different arbors or a thread adaptor."
+          },
+          {
+            "spec": "Cutting Depth (mm)",
+            "explain": "Standard bi-metal saws cut ~38mm–41mm deep; deep-cut versions reach 51mm for thick timber joists."
+          }
+        ],
+        "brands": [
+          "Starrett",
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "G & J Hall"
+        ],
+        "buyer_tips": [
+          "Missing arbor trap: Individual holesaws are almost always sold WITHOUT an arbor or pilot drill. On e-commerce pages, display a prominent 'Requires A1/A2 Arbor' compatibility note or bundle option.",
+          "Proprietary quick-change lock-in: Bosch Power Change Plus arbors only fit Bosch-pattern holesaws unless an adaptor nut is fitted, whereas Starrett A1/A2 threaded arbors are the UK cross-brand standard.",
+          "Stainless steel failure: Bi-metal holesaws burn out fast on stainless steel electrical cabinets—guide stainless buyers to TCT holesaws and cutting fluid."
+        ],
+        "ecomm_facets": [
+          "Diameter (mm)",
+          "Tooth Material (Bi-Metal HSS / Carbide TCT / Diamond Grit)",
+          "Target Material (Steel / Stainless / Wood & Plastic)",
+          "Thread / Fitting System (Standard Thread / Quick-Change)",
+          "Accessory Type (Holesaw / Arbor / Pilot Drill / Kit)"
+        ],
+        "pairs_with": [
+          "pta-oil",
+          "pta-cna",
+          "pta-drm"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Bi-Metal (M42)",
+            "meaning": "A blade made from two fused metals: tough, shock-absorbing alloy steel for the body and ultra-hard M42 (8% cobalt) steel for the cutting teeth."
+          },
+          {
+            "term": "Arbor (Mandrel)",
+            "meaning": "The metal shaft and threaded boss that connects a hollow holesaw to the drill chuck and holds the central pilot drill."
+          }
+        ],
+        "icon_hint": "holesaw"
+      },
+      {
+        "id": "pta-tap",
+        "code": "TAP",
+        "category": "pta",
+        "name": "Taps & Dies",
+        "url": "https://www.parkertools.co.uk/class/PTA/TAP/Taps-%26-Dies",
+        "product_count": null,
+        "aliases": [
+          "thread cutters",
+          "tap and die sets",
+          "screw thread taps",
+          "impact taps",
+          "die nuts"
+        ],
+        "what_it_is": "Hardened steel thread-cutters that carve screw grooves into metal: taps cut the internal spiral threads inside a drilled hole so a bolt can screw in, while dies cut matching external threads onto a smooth metal rod. They work like metal cookie-presses for creating brand-new screw threads or cleaning out rusty, paint-clogged ones.",
+        "used_for": "Creating threaded bolt holes in steel brackets, cleaning paint or galvanising out of threads on structural steel, and repairing stripped studs on machinery.",
+        "who_uses_it": "Maintenance fitters, steel fabricators, machine shops, agricultural mechanics, and structural erectors.",
+        "types": [
+          {
+            "name": "Hand Taps (Taper, Second, Plug/Bottoming)",
+            "note": "Three stages of manual tap: Taper starts the thread easily, Second cuts deeper, and Plug cuts right to the bottom of a blind (closed-end) hole."
+          },
+          {
+            "name": "Machine / Spiral Flute & Impact Taps",
+            "note": "Single-pass taps for pillar drills or impact drivers (e.g., HMT VersaDrive ImpactaTaps); spiral flutes pull metal swarf upwards out of blind holes."
+          },
+          {
+            "name": "Split Button Dies & Hex Die Nuts",
+            "note": "Round split dies fit a die stock for cutting fresh external threads; hex die nuts fit a normal spanner/socket to clean rusty or painted threads on site."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Thread Standard & Pitch (Metric Coarse e.g. M10 x 1.5, Fine, BSP, UNC/UNF)",
+            "explain": "Diameter plus thread spacing. M10 x 1.5 is standard UK Metric Coarse; BSP = British Standard Pipe; UNC/UNF = American inch threads still common on plant machinery."
+          },
+          {
+            "spec": "Flute Style (Straight vs Spiral Point vs Spiral Flute)",
+            "explain": "Spiral point pushes chips forward (for through-holes); spiral flute pulls chips back out (for blind holes)."
+          },
+          {
+            "spec": "Material (Carbon Steel vs HSS vs HSS-E Cobalt)",
+            "explain": "Carbon steel is cheap and only for cleaning soft threads; HSS/HSS-E is mandatory for cutting new threads in structural steel."
+          }
+        ],
+        "brands": [
+          "G & J Hall",
+          "Holemaker-Technology",
+          "Bosch",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Tapping drill size mismatch: A tap cannot cut without the exact undersize pilot hole (e.g., M10 x 1.5 needs an 8.5mm drill bit, NOT 10mm). Always cross-sell the matching tapping drill bit.",
+          "Carbon steel vs HSS trap: Cheap carbon-steel tap sets snap inside steel workpieces. For industrial ParkerTools customers, steer buying towards HSS ground-thread taps and Rocol RTD cutting compound.",
+          "Thread pitch confusion: Metric Fine (e.g., M12 x 1.25) looks identical to Metric Coarse (M12 x 1.75) to the naked eye—make pitch an explicit e-commerce filter."
+        ],
+        "ecomm_facets": [
+          "Thread Size & Pitch (e.g., M6 x 1.0, M8 x 1.25, M10 x 1.5, M12 x 1.75)",
+          "Thread Form (Metric Coarse / Metric Fine / BSP / UNC / UNF)",
+          "Tool Type (Taper Tap / Second Tap / Plug Tap / Machine Tap / Die / Set)",
+          "Material (HSS / HSS-E Cobalt / Carbon Steel)"
+        ],
+        "pairs_with": [
+          "pta-drm",
+          "pta-oil",
+          "pta-ext"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Blind Hole vs Through-Hole",
+            "meaning": "A through-hole goes all the way through the metal; a blind hole stops inside the part and needs a plug tap or spiral-flute tap so chips do not jam at the bottom."
+          },
+          {
+            "term": "Thread Pitch",
+            "meaning": "The distance in millimetres from one thread peak to the next (e.g., 1.5mm on a standard M10 bolt), or threads per inch (TPI) on imperial sizes."
+          }
+        ],
+        "icon_hint": "tap-and-die"
+      },
+      {
+        "id": "pta-drc",
+        "code": "DRC",
+        "category": "pta",
+        "name": "Concrete & Masonry Drilling",
+        "url": "https://www.parkertools.co.uk/class/PTA/DRC/Concrete-%26-Masonry-Drilling",
+        "product_count": null,
+        "aliases": [
+          "SDS plus bits",
+          "SDS max drill bits",
+          "masonry bits",
+          "hammer drill bits",
+          "rebar cutters"
+        ],
+        "what_it_is": "Tough, hammer-proof drill bits tipped with ultra-hard stone-crushing teeth, built to smash through brick, blockwork, and concrete when driven by a hammering drill. Instead of slicing cleanly like a metal drill bit, they act like a spinning miniature jackhammer that pulverises masonry into dust.",
+        "used_for": "Drilling anchor holes for steel baseplates, balustrades, cable trays, and structural fixings into concrete slabs and masonry walls.",
+        "who_uses_it": "Steel erectors, groundworkers, M&E installers, balustrade fitters, and general builders.",
+        "types": [
+          {
+            "name": "SDS Plus Bits (4mm to ~30mm)",
+            "note": "Slotted quick-click 10mm shank for everyday cordless and corded rotary hammers; 4-cutter carbide heads survive hitting hidden steel rebar better than 2-cutter heads."
+          },
+          {
+            "name": "SDS Max Bits (12mm to 52mm+)",
+            "note": "Heavy-duty 18mm slotted shank for large breaking/drilling hammers boring deep structural anchor holes or large service penetrations."
+          },
+          {
+            "name": "Straight-Shank & Multi-Construction Bits",
+            "note": "Round or hex-shank carbide bits for standard 3-jaw chuck percussion drills, plus multi-material bits (like Bosch CYL-9) that drill tile, brick, and thin steel without hammer action."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Shank Fitting (SDS Plus vs SDS Max vs Straight/Hex)",
+            "explain": "SDS = Slotted Drive System (clicks straight into a hammer drill without a chuck key). SDS Plus and SDS Max are completely incompatible sizes."
+          },
+          {
+            "spec": "Cutter Head Geometry (2-Cutter vs 4-Cutter Full Carbide)",
+            "explain": "4-cutter (X-head) bits drill rounder holes and do not jam or snap as easily when striking concrete reinforcing bar (rebar)."
+          },
+          {
+            "spec": "Working Length vs Overall Length (mm)",
+            "explain": "A 210mm overall SDS bit only drills ~150mm deep because 60mm sits inside the chuck—crucial when matching resin anchor embedment depths."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "G & J Hall",
+          "Premier Diamond Products"
+        ],
+        "buyer_tips": [
+          "Anchor compatibility pairing: Concrete anchors (e.g., M12 throughbolts or resin studs) require an exact PGM-certified hole diameter so they hold their rated load. Pair DRC bits directly with FIX/Anchors.",
+          "Working length confusion: Customers order a '160mm bit' expecting a 160mm deep hole, but working flute length is only ~100mm. Show both Total Length and Working Length on product pages.",
+          "Rebar protection: For heavy site contractors, stock 4-cutter SDS Plus bits (like Bosch SDS Plus-7X)—they last far longer in reinforced concrete and cut warranty complaints."
+        ],
+        "ecomm_facets": [
+          "Shank Type (SDS Plus / SDS Max / Straight Shank / 1/4\" Hex)",
+          "Diameter (mm)",
+          "Working Length (mm)",
+          "Head Type (2-Cutter / 4-Cutter / Multi-Material)",
+          "PGM Certified (Yes / No)"
+        ],
+        "pairs_with": [
+          "pta-chp",
+          "pta-cna",
+          "pta-di1"
+        ],
+        "glossary_terms": [
+          {
+            "term": "SDS Plus / SDS Max",
+            "meaning": "Quick-release hammer-drill shanks with axial grooves allowing the bit to slide back and forth slightly under hammer blows; SDS Plus is 10mm shank, SDS Max is 18mm."
+          },
+          {
+            "term": "PGM Certification",
+            "meaning": "An independent German masonry-bit tolerance mark guaranteeing the drilled hole diameter is accurate enough for safety-critical structural concrete anchors."
+          }
+        ],
+        "icon_hint": "sds-drill-bit"
+      },
+      {
+        "id": "pta-oil",
+        "code": "OIL",
+        "category": "pta",
+        "name": "Oils, Greases, Compounds",
+        "url": "https://www.parkertools.co.uk/class/PTA/OIL/Oils%2C-Greases%2C-Compounds",
+        "product_count": null,
+        "aliases": [
+          "cutting fluid",
+          "Rocol RTD",
+          "tapping compound",
+          "air tool oil",
+          "drilling coolant"
+        ],
+        "what_it_is": "Specialist metal-cutting pastes, cooling liquids, sprays, and machine greases that reduce friction and heat whenever a blade or drill bit cuts through steel. Just like cooking oil stops food burning in a pan, cutting lubricants stop expensive drills and taps from overheating, jamming, or snapping.",
+        "used_for": "Cooling and lubricating annular broach cutters, twist drills, taps, and dies when cutting steel or stainless steel, plus lubricating air tools and drill chucks.",
+        "who_uses_it": "Machine shops, steel fabricators, mag-drill operators, maintenance fitters, and site engineers.",
+        "types": [
+          {
+            "name": "Cutting Compounds, Liquids & Foaming Sprays",
+            "note": "Extreme-pressure lubricants (e.g., Rocol RTD Compound, Liquid, and Spray) that cling to drill bits and taps even when drilling overhead or vertically."
+          },
+          {
+            "name": "Soluble / Neat Mag-Drill Coolants",
+            "note": "Water-miscible or neat fluids poured into magnetic drill coolant bottles to flush swarf and cool annular cutters."
+          },
+          {
+            "name": "Air Tool Oils & Chuck/Gear Greases",
+            "note": "Low-viscosity pneumatic oil for air wrenches and nailers, plus SDS chuck grease to stop hammer drill shanks seizing."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Format (Paste / Squeeze Bottle / Aerosol Spray / 5L Jerrycan)",
+            "explain": "Paste clings well for tapping/overhead work; liquid bottles feed mag drills; aerosols are convenient on site."
+          },
+          {
+            "spec": "Application Compatibility (Ferrous, Stainless, Aluminium)",
+            "explain": "Some chlorinated compounds stain or corrode aluminium or titanium—always verify non-staining specs for aerospace/food-grade stainless work."
+          },
+          {
+            "spec": "Hazardous / COSHH & Carriage Classification",
+            "explain": "Aerosol sprays and flammable solvents have UK/EU courier limits and require Safety Data Sheets (SDS/COSHH) available on request."
+          }
+        ],
+        "brands": [
+          "Rocol",
+          "Rotabroach",
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "High-margin add-on: Every mag-drill cutter, tap, and cobalt drill order should trigger a cutting-fluid cross-sell—Rocol RTD is the UK workshop benchmark.",
+          "Aerosol shipping & shelf checks: Pressurised sprays (e.g., Rocol RTD Spray) face carrier restrictions on air/offshore parcels and temperature limits in winter vans.",
+          "SDS drill grease prevents chuck rebuilds: Remind buyers to grease SDS Plus/Max bit shanks—running dry wears out expensive hammer drill toolholders."
+        ],
+        "ecomm_facets": [
+          "Product Type (Cutting Paste / Cutting Oil / Coolant / Grease / Air Tool Oil)",
+          "Container Size (ml / L / g)",
+          "Packaging Format (Tub / Squeeze Bottle / Aerosol / Drum)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-mca",
+          "pta-tap",
+          "pta-drm"
+        ],
+        "glossary_terms": [
+          {
+            "term": "RTD (Reaming, Tapping, Drilling)",
+            "meaning": "Rocol's trademark range of extreme-pressure metal-cutting lubricants designed to double tool life and improve thread finish on tough steels."
+          },
+          {
+            "term": "COSHH / SDS",
+            "meaning": "Control of Substances Hazardous to Health / Safety Data Sheet—UK legal documentation explaining safe handling, storage, and first aid for chemicals and oils."
+          }
+        ],
+        "icon_hint": "oil-can"
+      },
+      {
+        "id": "pta-cou",
+        "code": "COU",
+        "category": "pta",
+        "name": "Countersinks",
+        "url": "https://www.parkertools.co.uk/class/PTA/COU/Countersinks",
+        "product_count": null,
+        "aliases": [
+          "countersink bits",
+          "deburring countersinks",
+          "90 degree countersinks",
+          "chatterless countersinks",
+          "rosehead countersinks"
+        ],
+        "what_it_is": "Cone-shaped cutting bits that bevel the top rim of a drilled hole into a neat funnel shape, letting flat-headed screws sit completely flush with the surface instead of sticking out. They are also used for a quick spin around freshly drilled holes to shave off sharp, dangerous metal edges.",
+        "used_for": "Recessing countersunk machine screws and woodscrews in balustrades, steel plates, and timber joinery, plus chamfering and deburring drilled holes.",
+        "who_uses_it": "Metal fabricators, balustrade and handrail installers, machine shops, joiners, and shopfitters.",
+        "types": [
+          {
+            "name": "90° Three-Flute HSS / Cobalt Countersinks",
+            "note": "The standard metric countersink angle (matches DIN/ISO metric countersunk screws); 3-flute or uneven-flute designs minimise vibration ('chatter')."
+          },
+          {
+            "name": "Zero-Flute / Cross-Hole Deburring Countersinks",
+            "note": "A single angled hole drilled through a cone; leaves a glass-smooth finish on aluminium, brass, and stainless steel without chattering."
+          },
+          {
+            "name": "Woodworking Countersinks with Depth Stop / Pilot",
+            "note": "Combined drill-and-countersink bits with an adjustable collar for fast timber decking and cabinetry."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Included Angle (90° Metric vs 82° Imperial)",
+            "explain": "UK/European metric countersunk bolts (DIN 7991 / ISO 10642) require a 90° angle; US imperial screws use 82°."
+          },
+          {
+            "spec": "Head Diameter Range (e.g., 6.3mm to 31mm)",
+            "explain": "Must be larger than the screw head diameter (e.g., an M10 countersunk bolt needs at least a 20.5mm or 25mm countersink)."
+          },
+          {
+            "spec": "Material & Coating (HSS / HSS-Co Cobalt / TiAlN)",
+            "explain": "5% Cobalt or TiAlN (Titanium Aluminium Nitride) coating is vital for 304/316 stainless steel balustrades."
+          }
+        ],
+        "brands": [
+          "G & J Hall",
+          "Holemaker-Technology",
+          "Bosch",
+          "Makita"
+        ],
+        "buyer_tips": [
+          "Angle mismatch trap: Never mix up 90° (metric) and 82° (imperial)—using the wrong angle makes bolt heads sit proud or wobble on a thin rim.",
+          "Stainless steel chatter: Hand-held drills spin too fast and cause standard countersinks to chatter in stainless steel. Recommend 3-flute or cross-hole HSS-Co cobalt countersinks at low RPM with cutting paste.",
+          "Fixings cross-sell: Link countersink sizes directly to ParkerTools' M6, M8, M10, and M12 socket countersunk screws (CSS/BOL)."
+        ],
+        "ecomm_facets": [
+          "Head Diameter (mm)",
+          "Angle (90° / 82° / 60°)",
+          "Material (HSS / HSS-Co 5% Cobalt / Carbide)",
+          "Shank Type (Round / 3-Flat / 1/4\" Hex)",
+          "Flute Type (3-Flute / Cross-Hole / Multi-Flute)"
+        ],
+        "pairs_with": [
+          "pta-drm",
+          "pta-oil",
+          "pta-bur"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Chatter",
+            "meaning": "Rapid vibration of a cutting tool that leaves ugly rippled ridges inside the bevelled hole instead of a smooth cone."
+          },
+          {
+            "term": "Included Angle (90°)",
+            "meaning": "The total angle measured across the V-shaped cone tip; 90° matches UK/metric countersunk screws."
+          }
+        ],
+        "icon_hint": "countersink"
+      },
+      {
+        "id": "pta-imw",
+        "code": "IMW",
+        "category": "pta",
+        "name": "Impact Wrench",
+        "url": "https://www.parkertools.co.uk/class/PTA/IMW/Impact-Wrench",
+        "product_count": null,
+        "aliases": [
+          "impact sockets",
+          "black sockets",
+          "rattle gun sockets",
+          "impact adaptors",
+          "scaffolding sockets"
+        ],
+        "what_it_is": "Thick-walled, matte-black socket heads, extensions, and adaptors built to survive the violent hammering twists of powered nut-runners. Unlike shiny silver hand-tool sockets that can crack or shatter under rapid machine blows, these tougher sockets flex slightly to tighten or loosen giant structural bolts safely.",
+        "used_for": "Tightening and stripping M12–M30+ structural steel bolts, scaffolding fittings, wheel nuts, and heavy plant fasteners at high speed.",
+        "who_uses_it": "Steel erectors, scaffolders, HGV/plant mechanics, agricultural engineers, and concrete shuttering teams.",
+        "types": [
+          {
+            "name": "Standard & Deep 6-Point Impact Sockets",
+            "note": "Thick-walled 6-point sockets (1/2\", 3/4\", and 1\" square drive); deep sockets clear protruding threaded studding and long anchor bolts."
+          },
+          {
+            "name": "Pin-and-Ring / Retaining Accessories & Adaptors",
+            "note": "Rubber O-rings and steel locking pins that stop heavy sockets flying off at height, plus step-up/step-down drive adaptors and 1/2\"-to-hex holders."
+          },
+          {
+            "name": "Specialised Steel/Scaffold Impact Sockets",
+            "note": "Thin-wall wheel nut sockets, 21mm bi-hex scaffold sockets, and VersaDrive impact broaching adaptors."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Square Drive Size (3/8\", 1/2\", 3/4\", 1\")",
+            "explain": "Must match the square anvil on the user's impact wrench—1/2\" is most common for site work; 3/4\" and 1\" are for heavy structural steel."
+          },
+          {
+            "spec": "Steel Alloy (Cr-Mo Chrome-Molybdenum vs Cr-V Chrome-Vanadium)",
+            "explain": "True impact sockets are forged from black Cr-Mo steel, which flexes under shock. Shiny chrome Cr-V hand sockets can shatter dangerously on impact guns."
+          },
+          {
+            "spec": "6-Point vs 12-Point (Bi-Hex) & Metric/AF Sizing",
+            "explain": "6-point (single hex) grips the flat sides of nuts and bolts tightly and resists rounding under heavy impact hammering—making it the standard choice for impact sockets. 12-point (bi-hex) engages at twice as many angles for tight access or 12-point bolts, but has less flank grip on worn hex heads. AF (Across Flats, e.g., 3/4\" AF) is still needed on older plant machinery."
+          }
+        ],
+        "brands": [
+          "Milwaukee",
+          "Makita",
+          "Bosch",
+          "Holemaker-Technology"
+        ],
+        "buyer_tips": [
+          "Safety-critical distinction: Never allow shiny chrome hand sockets (from Hand Tools/SWS) to be marketed or substituted for black Cr-Mo impact sockets—chrome plating flakes and sockets can explode under impact torque.",
+          "Working at height compliance: Steel erectors and scaffolders need holes in sockets for retaining pins and O-rings (plus lanyard tethers) so sockets cannot drop off a beam.",
+          "Structural bolt sizing cheat-sheet: UK M16 structural bolts use 24mm sockets, M20 uses 30mm (or 32mm on HSFG preloaded bolts!), and M24 uses 36mm (or 41mm HSFG)—stock deep sockets in these exact sizes."
+        ],
+        "ecomm_facets": [
+          "Drive Size (3/8\" / 1/2\" / 3/4\" / 1\")",
+          "Socket Size (mm / Imperial AF)",
+          "Depth (Standard / Deep / Extra Long)",
+          "Point Type (6-Point Hex / 12-Point Bi-Hex)",
+          "Single vs Set"
+        ],
+        "pairs_with": [
+          "pta-scd",
+          "pta-mca",
+          "pta-cna"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Cr-Mo (Chrome-Molybdenum)",
+            "meaning": "A ductile, shock-absorbing alloy steel with a black phosphate finish used for impact sockets so they absorb hammering blows without shattering."
+          },
+          {
+            "term": "Pin & O-Ring Retainer",
+            "meaning": "A metal pin pushed through a hole in the socket collar and secured with a thick rubber O-ring to lock the socket onto the impact wrench anvil."
+          }
+        ],
+        "icon_hint": "impact-socket"
+      },
+      {
+        "id": "pta-ele",
+        "code": "ELE",
+        "category": "pta",
+        "name": "Electrical & Lighting",
+        "url": "https://www.parkertools.co.uk/class/PTA/ELE/Electrical-%26-Lighting",
+        "product_count": null,
+        "aliases": [
+          "site transformers",
+          "110V extension leads",
+          "festoon lights",
+          "work lights",
+          "site floodlights"
+        ],
+        "what_it_is": "Rugged site power gear and work lights—including heavy yellow voltage step-down boxes, weatherproof extension leads, and bright portable floodlights. They let tradespeople step mains electricity down to safer site voltages and light up dark workshops or building sites.",
+        "used_for": "Delivering safe reduced-voltage power and bright temporary lighting across construction sites, steel erection areas, and dark industrial workshops.",
+        "who_uses_it": "Site managers, M&E contractors, steel fabricators, builders, and facilities maintenance teams.",
+        "types": [
+          {
+            "name": "110V Site Transformers & Splitter Boxes",
+            "note": "Yellow CTE (Centre-Tapped to Earth) 3.3kVA or 5kVA portable transformers that step UK 230V mains down to 110V (55V to earth) for UK construction compliance."
+          },
+          {
+            "name": "110V / 230V Extension Leads, Reels & Plugs/Sockets",
+            "note": "IP44/IP67 splashproof Arctic-grade yellow (110V) and blue (230V) CEE-form industrial couplers and heavy cable reels."
+          },
+          {
+            "name": "Cordless & 110V LED Work Lights / Festoons",
+            "note": "Tripod floodlights, magnetic inspection lamps, and daisy-chained site festoon lighting strings."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Voltage & Colour Code (110V Yellow vs 230V Blue)",
+            "explain": "HSE guidance (HSG141 / BS 7375) and virtually all commercial UK construction site rules require 110V CTE (yellow plug) for corded portable tools (ordering 230V for site use causes instant returns); 230V blue is for workshops and domestic/commercial interiors."
+          },
+          {
+            "spec": "Power Rating (Amps / kVA / Lumens)",
+            "explain": "Transformers are rated in kVA (e.g., 3.3kVA intermittent for grinders, 5kVA for heavy saws); plugs are 16A or 32A; lights are rated in Lumens."
+          },
+          {
+            "spec": "IP Rating (e.g., IP44 vs IP65)",
+            "explain": "Ingress Protection against dust and rain: IP44 is splashproof; IP65/IP67 survives heavy rain and dust outdoors."
+          }
+        ],
+        "brands": [
+          "Milwaukee",
+          "Makita",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "110V vs 230V return risk: Never dispatch a 230V blue-plug accessory to a commercial site contractor expecting 110V yellow site power—make voltage the #1 title attribute.",
+          "Thermal overload on cable reels: Remind buyers (and highlight in copy) that coiled extension reels must be fully unwound under heavy grinder/transformer loads to prevent melting.",
+          "Battery platform lighting: Cordless LED floodlights sold 'bare' (body only) drive high attach sales for matching 18V batteries and chargers."
+        ],
+        "ecomm_facets": [
+          "Voltage (110V / 230V / 18V Cordless)",
+          "Product Type (Transformer / Extension Lead / Work Light / Plug & Socket)",
+          "Amperage / kVA Rating (16A / 32A / 3.3kVA / 5kVA)",
+          "IP Protection Rating",
+          "Cable Length (m)"
+        ],
+        "pairs_with": [
+          "pta-bch",
+          "pta-hea",
+          "pta-stn"
+        ],
+        "glossary_terms": [
+          {
+            "term": "110V CTE (Centre-Tapped to Earth)",
+            "meaning": "A UK construction safety standard where 110V is split to +55V and -55V relative to earth, drastically reducing fatal shock risk if a cable is cut."
+          },
+          {
+            "term": "IP Rating (Ingress Protection)",
+            "meaning": "A two-digit waterproof/dustproof code (e.g., IP65): the first digit rates solid dust protection (0–6) and the second rates water protection (0–9)."
+          }
+        ],
+        "icon_hint": "work-light"
+      },
+      {
+        "id": "pta-sab",
+        "code": "SAB",
+        "category": "pta",
+        "name": "Saw Blades",
+        "url": "https://www.parkertools.co.uk/class/PTA/SAB/Saw-Blades",
+        "product_count": null,
+        "aliases": [
+          "reciprocating saw blades",
+          "sabre saw blades",
+          "jigsaw blades",
+          "TCT circular saw blades",
+          "metal cutting saw blades"
+        ],
+        "what_it_is": "Replaceable toothed cutting blades for every type of powered saw—from spinning circular discs to straight push-pull demolition blades and narrow curve-cutting blades. Just as a bread knife differs from a carving knife, each blade's tooth size and spacing is tuned to slice cleanly through timber, plastic, or thick steel.",
+        "used_for": "Fast straight or curved cutting of structural steel section, steel pipe, stainless sheet, timber framing, sheet boards, and aluminium extrusions.",
+        "who_uses_it": "Steel fabricators, demolition crews, carpenters, roofers, plumbers, and M&E pipefitters.",
+        "types": [
+          {
+            "name": "Circular & Mitre Saw Blades (TCT Wood & Cold-Cut Steel)",
+            "note": "Hardened steel discs with carbide teeth: wood blades use positive hook angles and high tooth counts for finish; metal-cutting dry-cut blades cut steel coolly with minimal sparks."
+          },
+          {
+            "name": "Reciprocating (Sabre Saw) Blades",
+            "note": "Universal 1/2\" shank blades (bi-metal or carbide-tipped) for demolition, cutting cast-iron pipes, nails-in-wood, and steel box section."
+          },
+          {
+            "name": "Jigsaw & Portable Bandsaw Blades",
+            "note": "T-shank jigsaw blades for curves and cut-outs in wood/metal, plus looped metal-cutting bandsaw blades (often Starrett bi-metal) for workshop and portable bandsaws."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Blade Diameter & Bore Size (e.g., 165mm x 20mm bore, 355mm x 25.4mm)",
+            "explain": "Circular blades MUST match both the saw's max diameter and centre spindle hole (bore). Reducing rings can adapt larger bores down, never up."
+          },
+          {
+            "spec": "TPI (Teeth Per Inch) / Tooth Count",
+            "explain": "Low tooth count (e.g., 24T circular / 6 TPI recip) = fast rough cuts in thick timber; high tooth count (60T+ circular / 18–24 TPI recip) = clean cuts in thin steel and aluminium."
+          },
+          {
+            "spec": "Max RPM & Material Rating",
+            "explain": "Dry-cut metal TCT blades run much slower (~1,300–1,800 RPM) than wood circular saws (~5,000 RPM). Fitting a metal blade to a fast wood saw shatters teeth."
+          }
+        ],
+        "brands": [
+          "Starrett",
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "Premier Diamond Products"
+        ],
+        "buyer_tips": [
+          "Bore and RPM safety check: Never sell a slow-RPM steel-cutting TCT blade for a high-RPM wood mitre saw without checking max RPM ratings—this is a major warranty and safety trap.",
+          "T-Shank vs U-Shank jigsaws: Almost all modern pro jigsaws take T-shank blades (single lug), while very old machines used U-shank. Make shank type clear in titles and filters.",
+          "TPI & thickness rule: At least 3 teeth must contact thin steel sheet at once or teeth strip instantly—stock fine-tooth 18–24 TPI recip/jigsaw packs for M&E steel conduit."
+        ],
+        "ecomm_facets": [
+          "Saw Type (Circular / Mitre / Reciprocating / Jigsaw / Bandsaw)",
+          "Target Material (Wood / Mild Steel / Stainless / Aluminium / Demolition)",
+          "Diameter or Blade Length (mm)",
+          "Bore Size / Shank Fitting (20mm / 30mm / T-Shank / Universal 1/2\")",
+          "Tooth Count / TPI"
+        ],
+        "pairs_with": [
+          "pta-gop",
+          "pta-aga",
+          "pta-stn"
+        ],
+        "glossary_terms": [
+          {
+            "term": "TPI (Teeth Per Inch)",
+            "meaning": "How many teeth sit in one inch of blade edge—fewer teeth cut fast and coarse; more teeth cut slower, smoother, and survive thin metal."
+          },
+          {
+            "term": "Kerf",
+            "meaning": "The width of the slot cut by the saw blade. Cordless saws use 'thin-kerf' blades (around 1.5mm–1.8mm) to save battery life."
+          }
+        ],
+        "icon_hint": "saw-blade"
+      },
+      {
+        "id": "pta-bur",
+        "code": "BUR",
+        "category": "pta",
+        "name": "Burrs",
+        "url": "https://www.parkertools.co.uk/class/PTA/BUR/Burrs",
+        "product_count": null,
+        "aliases": [
+          "rotary burrs",
+          "carbide burrs",
+          "Garryson burrs",
+          "die grinder bits",
+          "rotary files"
+        ],
+        "what_it_is": "Tiny, ultra-hard metal carving heads covered in file-like teeth that spin at very high speeds in a handheld grinder. They work like a miniature electric metal chisel or sculptor's rasp for grinding down rough weld seams, widening bolt holes, and smoothing sharp steel corners.",
+        "used_for": "Cleaning and dressing weld seams, enlarging bolt holes on steelwork, chamfering edges, and deburring cast iron, stainless steel, and aluminium fabrications.",
+        "who_uses_it": "Coded welders, steel fabricators, foundry fettlers, toolmakers, and engine/automotive fabricators.",
+        "types": [
+          {
+            "name": "Double-Cut (Diamond / Cross-Cut) Carbide Burrs",
+            "note": "Garryson's most popular steel cut—two intersecting spirals break swarf into tiny harmless chips and prevent grabbing on mild and stainless steel."
+          },
+          {
+            "name": "Single-Cut (Standard Cut) & Aluminium-Cut Burrs",
+            "note": "Single-cut removes metal smoothly in long spirals on steel/cast iron; wide-flute Aluminium-Cut prevents soft non-ferrous metals from clogging the teeth."
+          },
+          {
+            "name": "Head Shapes (Cylindrical SA/SB, Tree SF/SG, Ball SD, Cone SM)",
+            "note": "Standardised ISO shape letters let welders reach inside corners (tree/cone), flat faces (cylinder), or concave weld fillets (ball/oval)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Shank Diameter (6mm vs 3mm vs 1/4\")",
+            "explain": "Heavy UK die grinders use a 6mm collet (note: 1/4\" = 6.35mm will NOT fit a 6mm collet!). Precision pencil grinders take 3mm shanks."
+          },
+          {
+            "spec": "Cut Style (Double-Cut vs Single-Cut vs Alu-Cut)",
+            "explain": "Double-cut is easiest to control by hand on steel; Alu-cut (coarse wide flutes) is mandatory for aluminium so the burr does not clog and overheat."
+          },
+          {
+            "spec": "Head Diameter & Overall Length (mm)",
+            "explain": "Common head widths are 6mm–16mm; long-shank (150mm) burrs reach deep inside manifolds and box sections."
+          }
+        ],
+        "brands": [
+          "Garryson",
+          "Bosch",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Metric 6mm vs Imperial 1/4\" collet trap: Garryson supplies both 6mm metric and 1/4\" (6.35mm) shanks. Sending a 1/4\" burr to a UK buyer with a 6mm die grinder collet causes an instant return—filter clearly by shank size.",
+          "Double-Cut default: When buyers don't specify cut type for mild or stainless steel, Double-Cut (DC) is the safest general recommendation because it won't kick back or leave razor-sharp long swarf.",
+          "Long-shank RPM warning: Extra-long burrs (150mm shank) bend violently if spun at full 25,000 RPM in free air—highlight max safe RPM and advise starting inside the workpiece."
+        ],
+        "ecomm_facets": [
+          "Cut Type (Double-Cut / Single-Cut / Aluminium Cut)",
+          "Head Shape (Cylinder / Ball / Tree / Flame / Cone / Oval)",
+          "Head Diameter (mm)",
+          "Shank Diameter (6mm / 3mm / 1/4\")",
+          "Shank Length (Standard / Long Reach)"
+        ],
+        "pairs_with": [
+          "pta-aia",
+          "pta-aga",
+          "pta-cou"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Die Grinder",
+            "meaning": "A high-speed straight handheld air or battery grinder (typically 18,000–25,000 RPM) with a collet chuck that holds rotary burrs and mounted stones."
+          },
+          {
+            "term": "Double-Cut Burr",
+            "meaning": "A carbide burr ground with left- and right-hand flutes crossing each other, creating small chisel-like teeth that produce fine powder chips and smooth control."
+          }
+        ],
+        "icon_hint": "rotary-burr"
+      },
+      {
+        "id": "pta-aga",
+        "code": "AGA",
+        "category": "pta",
+        "name": "Angle Grinder Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/AGA/Angle-Grinder-Accessories",
+        "product_count": null,
+        "aliases": [
+          "grinder backing pads",
+          "locking nuts",
+          "pin spanners",
+          "dust shrouds",
+          "SDS Clic nut"
+        ],
+        "what_it_is": "The supporting hardware that fits onto handheld spinning grinders—including backing pads for sandpaper discs, quick-release locking nuts, tightening spanners, safety guards, and dust-catching hoods. They let tradespeople swap discs fast without tools and trap hazardous concrete dust before it reaches the air.",
+        "used_for": "Mounting sanding fibre discs, changing worn grinding wheels quickly without jammed nuts, and capturing silica dust when chasing or grinding concrete.",
+        "who_uses_it": "Steel fabricators, welders, stonemasons, tilers, and general construction contractors.",
+        "types": [
+          {
+            "name": "Fibre Disc Backing Pads & Hook-and-Loop Pads",
+            "note": "Ribbed hard/medium rubber backing pads with M14 locknuts that support resin fibre grinding discs."
+          },
+          {
+            "name": "Quick-Release Nuts, Flanges & Pin Spanners",
+            "note": "Standard M14 flange nuts, two-pin spanners, and tool-free quick nuts (e.g., Bosch SDS-Clic) plus X-LOCK adaptors."
+          },
+          {
+            "name": "Dust Extraction Shrouds & Cutting Guards",
+            "note": "Clip-on vacuum hoods required on UK sites to keep respirable crystalline silica (RCS) dust below HSE legal limits."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Spindle Thread (M14 Standard vs X-LOCK)",
+            "explain": "Virtually all UK 115mm–230mm grinders use an M14 thread; newer Bosch X-LOCK grinders use a keyless snap-fit and cannot mount threaded pads."
+          },
+          {
+            "spec": "Disc Diameter Compatibility (115mm / 125mm / 180mm / 230mm)",
+            "explain": "Backing pads and safety guards must never exceed the grinder's rated disc size."
+          },
+          {
+            "spec": "Pad Hardness (Hard Ribbed vs Medium Smooth)",
+            "explain": "Hard ribbed pads cut aggressively with coarse P24–P36 fibre discs; softer smooth pads contour curves without gouging."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "Premier Diamond Products"
+        ],
+        "buyer_tips": [
+          "X-LOCK vs M14 trap: M14 threaded backing pads, cup brushes, and diamond blades will not fit Bosch X-LOCK grinders (and vice versa). Flag M14 vs X-LOCK prominently.",
+          "Never lose the backing flange: Backing pads almost always require the specific recessed M14 flange nut supplied with them—keep spare nuts and pin spanners stocked as easy impulse add-ons.",
+          "HSE dust compliance: UK site inspectors enforce dust extraction when grinding masonry—angle grinder dust shrouds are a strong regulatory upsell alongside diamond blades."
+        ],
+        "ecomm_facets": [
+          "Accessory Type (Backing Pad / Lock Nut / Pin Spanner / Dust Shroud / Guard)",
+          "Diameter (115mm / 125mm / 230mm)",
+          "Thread / Mount (M14 / X-LOCK)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-di1",
+          "pta-saa",
+          "pta-bur"
+        ],
+        "glossary_terms": [
+          {
+            "term": "M14 Spindle",
+            "meaning": "The universal 14mm metric screw thread sticking out of standard European and UK angle grinder gearboxes."
+          },
+          {
+            "term": "Backing Pad",
+            "meaning": "A semi-rigid plastic or rubber disc fitted behind thin abrasive fibre sanding discs so they can press firmly against weld beads without tearing."
+          }
+        ],
+        "icon_hint": "angle-grinder-pad"
+      },
+      {
+        "id": "pta-di1",
+        "code": "DI1",
+        "category": "pta",
+        "name": "Diamond Cores & Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/DI1/Diamond-Cores-%26-Accessories",
+        "product_count": null,
+        "aliases": [
+          "diamond core drills",
+          "dry diamond cores",
+          "wet core bits",
+          "core drill arbors",
+          "tile core bits"
+        ],
+        "what_it_is": "Large hollow steel tubes rimmed with industrial diamond grit—along with the shafts and extension bars that drive them—designed to bore wide, neat circular tunnels straight through brick walls and concrete floors. Think of them like a giant stone-eating hole punch for pipes, extractor fans, and boiler flues.",
+        "used_for": "Boring 38mm–152mm+ holes for boiler flues, soil and waste pipes, extractor fans, and core sampling in masonry walls and concrete floors.",
+        "who_uses_it": "Plumbers, heating engineers, electricians, HVAC installers, and diamond-drilling contractors.",
+        "types": [
+          {
+            "name": "Dry Diamond Masonry Cores (e.g., Premier Diamond P4)",
+            "note": "Slotted barrels designed for brick, breeze block, and soft concrete using a clutch-equipped rotary drill (NO hammer action)."
+          },
+          {
+            "name": "Wet Concrete Cores & Porcelain/Tile Diamond Holesaws",
+            "note": "1-1/4\" UNC wet cores for water-fed rig drills cutting reinforced concrete, plus small M14/hex wax-filled diamond bits for porcelain tiles."
+          },
+          {
+            "name": "Core Arbors, A-Taper Pilot Drills, Drift Keys & Extensions",
+            "note": "1/2\" BSP male-to-SDS Plus or Hex drive arbors, 200mm/300mm extension rods, and tapered pilot drills with drift keys to knock them out."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Diameter & Barrel Length (e.g., 107mm / 117mm / 152mm x 150mm)",
+            "explain": "Standard boiler flue and extractor sizes (e.g., 107mm/117mm/127mm/152mm); 150mm barrel length usually requires an extension bar to cross a 300mm cavity wall."
+          },
+          {
+            "spec": "Thread Standard (1/2\" BSP Female vs 1-1/4\" UNC vs M14)",
+            "explain": "UK dry cores almost universally use 1/2\" BSP female threads; heavy wet rig cores use 1-1/4\" UNC; tile core bits often use M14 for angle grinders."
+          },
+          {
+            "spec": "Segment Grade & Wet/Dry Rating",
+            "explain": "Dry cores overheat and lose diamonds if pushed hard into flint concrete; wet cores must NEVER be run dry."
+          }
+        ],
+        "brands": [
+          "Premier Diamond Products",
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Hammer-action warranty killer: Running a dry diamond core with the drill's hammer mode switched ON shatters the diamond segments in seconds—state 'ROTARY ONLY — NO HAMMER' in bold on every listing.",
+          "Arbor & extension attach: A bare core barrel cannot connect to a drill without an SDS Plus or Hex 1/2\" BSP arbor, an A-taper pilot drill, and usually a 200mm+ extension bar for cavity walls. Sell kits and cross-sell spares.",
+          "Safety clutch requirement: Core drills must only be used in drills with a mechanical safety clutch so if the core jams in brickwork, it does not break the user's wrist."
+        ],
+        "ecomm_facets": [
+          "Core Diameter (mm)",
+          "Wet or Dry Use",
+          "Thread Fitting (1/2\" BSP / 1-1/4\" UNC / M14)",
+          "Target Material (Brick & Block / Reinforced Concrete / Porcelain Tile)",
+          "Single Core vs Core Kit"
+        ],
+        "pairs_with": [
+          "pta-drc",
+          "pta-cna",
+          "pta-aga"
+        ],
+        "glossary_terms": [
+          {
+            "term": "1/2\" BSP (British Standard Pipe)",
+            "meaning": "The standard screw thread on UK dry diamond core barrels that mates onto SDS Plus or Hex core adaptors."
+          },
+          {
+            "term": "Drift Key",
+            "meaning": "A flat wedge-shaped metal bar hammered through a slot in the core adaptor to pop out the tapered pilot drill after starting the hole."
+          }
+        ],
+        "icon_hint": "diamond-core"
+      },
+      {
+        "id": "pta-dr5",
+        "code": "DR5",
+        "category": "pta",
+        "name": "Drill Sets",
+        "url": "https://www.parkertools.co.uk/class/PTA/DR5/Drill-Sets",
+        "product_count": null,
+        "aliases": [
+          "drill bit sets",
+          "HSS drill index",
+          "cobalt drill bit sets",
+          "masonry bit sets",
+          "mixed drill cases"
+        ],
+        "what_it_is": "Pre-packed carry cases and metal storage tins holding a full run of matching drill bit sizes, from tiny pinholes up to wide bolt clearances. Instead of hunting for individual loose bits, tradespeople buy these organised sets to keep every common size ready in the van or workshop.",
+        "used_for": "Equipping service vans, site toolboxes, and workshop benches with a complete run of common hole sizes ready for immediate use.",
+        "who_uses_it": "Maintenance engineers, steel fabricators, site joiners, electricians, and apprentices kitting out new vans.",
+        "types": [
+          {
+            "name": "19-Piece & 25-Piece Metal HSS / Cobalt Index Sets",
+            "note": "19-piece sets cover 1mm–10mm in 0.5mm steps; 25-piece sets cover 1mm–13mm in 0.5mm steps—the workshop standard."
+          },
+          {
+            "name": "SDS Plus Masonry & Multi-Trade Combi Sets",
+            "note": "5- to 7-piece SDS Plus cases (5mm–12mm) or 30–100+ piece mixed drill-and-screwdriver bit carry cases."
+          },
+          {
+            "name": "Wood & Auger / Flat Bit Sets",
+            "note": "Roll-ups or cases of flat wood bits, brad-point bits, or auger bits in standard plumbing/electrical diameters."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Size Range & Increments (e.g., 1–10mm x 0.5mm vs 1–13mm x 0.5mm)",
+            "explain": "1–13mm sets include 10.5mm–13mm sizes (requiring a 13mm drill chuck); 1–10mm sets fit smaller 10mm chucks."
+          },
+          {
+            "spec": "Bit Material Grade (HSS-R / HSS-G / HSS-Co Cobalt)",
+            "explain": "Determines whether the set is priced for general mild steel/wood or industrial stainless steel."
+          },
+          {
+            "spec": "Case Durability (Steel Index Box vs Plastic Carry Case)",
+            "explain": "Metal index tins survive workshop abuse; modular plastic cases (e.g., Makita Makpac / Milwaukee Packout) clip into van racking."
+          }
+        ],
+        "brands": [
+          "G & J Hall",
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "Holemaker-Technology"
+        ],
+        "buyer_tips": [
+          "Refill opportunity: Buyers wear out 4mm, 5mm, 6mm, and 8mm bits first in a 25-piece set. Link single replenishment bits (PTA/DRM) on every drill-set product page.",
+          "Mixed kit quality gap: Large 100-piece DIY-style combi cases often contain low-grade HSS-R bits that disappoint fabricators. Keep serious metalworkers directed toward 19/25-piece DIN 338 HSS-G or Cobalt sets.",
+          "Tapping sizes inside 1–13mm sets: 0.5mm steps include 5.0mm (for M6 taps), 8.5mm (for M10 taps), and 10.5mm (near M12's 10.2mm)—a useful spec callout for engineering buyers."
+        ],
+        "ecomm_facets": [
+          "Application (Metal / Masonry / Wood / Mixed Combi)",
+          "Piece Count (e.g., 19pc / 25pc / 5pc / 50pc+)",
+          "Size Range (1–10mm / 1–13mm)",
+          "Material Grade (HSS-R / HSS-G / Cobalt / Carbide)"
+        ],
+        "pairs_with": [
+          "pta-drm",
+          "pta-oil",
+          "pta-scd"
+        ],
+        "glossary_terms": [
+          {
+            "term": "19pc / 25pc Drill Index",
+            "meaning": "A metal tray with labelled hinged rows holding every 0.5mm increment from 1.0mm to 10.0mm (19 bits) or 1.0mm to 13.0mm (25 bits)."
+          },
+          {
+            "term": "Modular Case System",
+            "meaning": "Brand-specific interlocking toolboxes (like Milwaukee Packout or Makita Makpac) that lock accessory sets onto power-tool stacks."
+          }
+        ],
+        "icon_hint": "drill-bit-set"
+      },
+      {
+        "id": "pta-snt",
+        "code": "S&T",
+        "category": "pta",
+        "name": "Security Fasteners",
+        "url": "https://www.parkertools.co.uk/class/PTA/S&T/Security-Fasteners",
+        "product_count": null,
+        "aliases": [
+          "security driver bits",
+          "tamperproof bits",
+          "pin torx bits",
+          "pin hex bits",
+          "anti-tamper bits"
+        ],
+        "what_it_is": "Specialist screwdriver tips shaped with hollow centres, twin prongs, or unusual star patterns so they can drive or undo anti-vandal security screws. While normal screwdrivers simply spin uselessly or get blocked by a raised security pin, these matching bits lock into tamper-proof screw heads.",
+        "used_for": "Installing and servicing public-realm street furniture, school/prison fittings, electrical enclosures, and stainless steel balustrades where standard screwdrivers must not work.",
+        "who_uses_it": "Security/fencing contractors, M&E engineers, facilities maintenance teams, railway/public-sector fabricators, and shopfitters.",
+        "types": [
+          {
+            "name": "Pin Torx (TX-Security) & Pin Hex Bits",
+            "note": "Standard star (Torx) or Allen (Hex) bits with a central drilled hole to clear the anti-tamper security post inside the screw head."
+          },
+          {
+            "name": "Snake-Eye (Pig-Nose / Spanner), Tri-Wing & One-Way Drivers",
+            "note": "Two-prong spanner bits and three-wing specialist drivers used on lift panels, toilet cubicles, and security grilles."
+          },
+          {
+            "name": "Multi-Bit Security Sets",
+            "note": "32-piece to 100-piece 1/4\" hex security bit kits covering obscure automotive, electrical, and architectural security heads."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Drive Geometry & Size (e.g., TX20H, TX25H, 4mm Pin Hex, #8 Snake-Eye)",
+            "explain": "Even a 1-size error or missing centre pin hole makes the bit completely unusable; 'H' or 'TR' usually denotes Tamper-Resistant Torx."
+          },
+          {
+            "spec": "Bit Length & Shank (25mm Insert vs 50mm Power vs 1/4\" Hex)",
+            "explain": "25mm bits need a magnetic bit holder; 50mm+ bits fit deep recessed screw pockets directly."
+          },
+          {
+            "spec": "Torsion / Impact Rating",
+            "explain": "Hollowed-out Pin Torx tips are weaker than solid bits; S2 tool steel and impact-rated zones reduce tip snapping."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Cross-category mapping trap: Notice ParkerTools has 'Security Fasteners' in THREE groups—FIX (the actual screws/nuts), HAN (manual security screwdrivers), and PTA (power driver bits). Make sure PTA titles explicitly say 'Driver Bits' so buyers don't think they are buying screws!",
+          "Pin-Torx vs standard Torx confusion: A standard TX25 bit will NOT fit a TX25H tamperproof screw because the screw's centre pin blocks it. Highlight the hollow centre tip in photos and specs.",
+          "Attach to FIX/S&T: Every time a customer buys Hafren or architectural security screws in Fixings, they usually need the matching security bit—link them directly."
+        ],
+        "ecomm_facets": [
+          "Bit Profile (Pin Torx / Pin Hex / Snake-Eye / Tri-Wing / Clutch)",
+          "Size (e.g., T10H–T40H / 2mm–8mm)",
+          "Bit Length (25mm / 50mm / 75mm+)",
+          "Single Bit vs Set"
+        ],
+        "pairs_with": [
+          "pta-scd",
+          "pta-imw",
+          "pta-cna"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Tamper-Resistant (Pin Torx / TX-H)",
+            "meaning": "A 6-lobe star screw drive with a solid metal pin standing in the middle, requiring a hollow-tipped security bit."
+          },
+          {
+            "term": "Snake-Eye (Spanner) Drive",
+            "meaning": "A flat screw head with just two tiny round holes opposite each other, driven by a two-pronged fork bit."
+          }
+        ],
+        "icon_hint": "security-bit"
+      },
+      {
+        "id": "pta-chp",
+        "code": "CHP",
+        "category": "pta",
+        "name": "Chisels & Points",
+        "url": "https://www.parkertools.co.uk/class/PTA/CHP/Chisels-%26-Points",
+        "product_count": null,
+        "aliases": [
+          "SDS chisels",
+          "breaker points",
+          "tile chisels",
+          "bolsters",
+          "kango chisels"
+        ],
+        "what_it_is": "Heavy forged-steel chisels, spikes, and wide spades that lock into hammering power tools to smash, chip, or scrape away concrete, brick, and old floor tiles. Instead of swinging a manual hammer and bolster chisel by hand, the machine drives these blades forward thousands of times a minute.",
+        "used_for": "Chasing electrical cable channels in brick, stripping floor tiles and mortar, breaking concrete pads, and cutting tarmac.",
+        "who_uses_it": "Electricians, plumbers, demolition crews, tilers, and groundworkers.",
+        "types": [
+          {
+            "name": "Pointed Chisels (Moil / Bull Points)",
+            "note": "Focused tip for punching holes and fracturing hard concrete slabs."
+          },
+          {
+            "name": "Flat, Wide Spade & Cranked Tile Chisels",
+            "note": "20mm–75mm flat blades for general chipping and mortar removal; angled (cranked) wide blades slide under ceramic tiles without gouging the floor."
+          },
+          {
+            "name": "Channel / Gouge & Clay Spade Chisels",
+            "note": "U-shaped chasing chisels for electric conduit tracks and wide clay spades for trenching."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Shank Type (SDS Plus vs SDS Max vs 28mm/30mm Hex Breaker)",
+            "explain": "Must match the machine: SDS Plus fits small combihammers; SDS Max fits mid-size breakers; 28mm/30mm Hex fits heavy demolition jackhammers."
+          },
+          {
+            "spec": "Blade Width & Total Length (mm)",
+            "explain": "Typical lengths are 250mm (SDS Plus) and 400mm (SDS Max); widths run from pointed up to 80mm–125mm spades."
+          },
+          {
+            "spec": "Self-Sharpening Geometry",
+            "explain": "Fluted or ribbed chisel tips (e.g., Bosch RTec) wear unevenly on purpose to stay sharp and resist jamming in concrete."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Hex breaker shank confusion: Heavy demolition breakers (like Makita HM1307/HM1812 or Bosch GSH 16/27) use 28mm or 30mm Hex shanks—some have collars and some are notched. Always state exact hex mm and machine compatibility.",
+          "SDS Plus chisel abuse warning: Remind customers that SDS Plus machines MUST have 'rotation-stop' (chisel-only mode) and are built for light brick/tile work—heavy concrete breaking snaps SDS Plus chisels.",
+          "Grease upsell: Cross-sell SDS chuck grease to stop chisel shanks welding themselves inside hot hammer barrels."
+        ],
+        "ecomm_facets": [
+          "Shank Fitting (SDS Plus / SDS Max / 28mm Hex / 30mm Hex)",
+          "Chisel Profile (Point / Flat / Wide Spade / Cranked Tile / Channel)",
+          "Blade Width (mm)",
+          "Length (mm)"
+        ],
+        "pairs_with": [
+          "pta-drc",
+          "pta-oil",
+          "pta-di1"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Roto-Stop (Hammer-Only Mode)",
+            "meaning": "A drill switch setting that stops the chuck from spinning so the tool only hammers forward, required when using SDS chisels."
+          },
+          {
+            "term": "Moil Point",
+            "meaning": "A pyramid-tipped pointed breaker chisel designed to concentrate all impact energy into one spot to crack concrete."
+          }
+        ],
+        "icon_hint": "sds-chisel"
+      },
+      {
+        "id": "pta-scd",
+        "code": "SCD",
+        "category": "pta",
+        "name": "Screwdriver Bits & Holders",
+        "url": "https://www.parkertools.co.uk/class/PTA/SCD/Screwdriver-Bits-%26-Holders",
+        "product_count": null,
+        "aliases": [
+          "impact driver bits",
+          "PZ2 bits",
+          "magnetic bit holders",
+          "nut setters",
+          "Torx bits"
+        ],
+        "what_it_is": "Small replaceable metal screwdriver tips, magnetic nut-drivers, and extension holders that snap into cordless drills and power drivers. Because driving thousands of screws wears tips out quickly, tradespeople buy these small bits in multi-packs like disposable razor blades.",
+        "used_for": "Driving thousands of woodscrews, drywall screws, self-drilling tek screws into steel purlins, and decking fasteners at high speed.",
+        "who_uses_it": "Every trade: steel cladders, joiners, dryliners, electricians, roofers, and general builders.",
+        "types": [
+          {
+            "name": "25mm Insert Bits & 50mm–150mm Power Bits",
+            "note": "25mm bits sit inside a magnetic bit holder; 50mm+ torsion-zone impact bits lock directly into an impact driver's 1/4\" quick-release chuck."
+          },
+          {
+            "name": "Magnetic Nut Setters (Tek Screw Drivers)",
+            "note": "Hex-head sockets (especially 8mm and 5/16\" / 3/8\") on a 1/4\" hex shaft for driving hexagonal self-drilling tek screws into steel."
+          },
+          {
+            "name": "Magnetic, Locking & Right-Angle Bit Holders",
+            "note": "Standard magnetic sleeves, quick-lock collars that prevent bits dropping down cavities, and 90° compact attachments for tight joists."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Tip Profile & Size (PZ2, PH2, TX20–TX40, 8mm Hex)",
+            "explain": "UK trades heavily use Pozidriv (PZ2) for woodscrews, Phillips (PH2) for drywall, Torx (TX) for structural timber screws, and 8mm nut setters for steel tek screws."
+          },
+          {
+            "spec": "Impact-Rated Torsion Zone (Standard vs Impact)",
+            "explain": "Impact drivers shatter brittle standard bits. Impact bits (e.g., Milwaukee Shockwave / Bosch Impact Control / Makita Impact Premier) have a narrowed flex waist."
+          },
+          {
+            "spec": "Pack Quantity (Single / 5-Pack / 25-Pack / Tub)",
+            "explain": "PZ2 and 8mm nut setters are ultra-high-velocity consumables often bought in 25-bit trade tubs."
+          }
+        ],
+        "brands": [
+          "Milwaukee",
+          "Makita",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "PZ2 vs PH2 mismatch: Pozidriv (PZ2) has extra tick-marks between the cross arms; Phillips (PH2) does not. Using PH2 in a PZ2 screw ruins both tip and screw head—educate buyers via clear icons.",
+          "Steelwork 8mm tek screw attach: Whenever ParkerTools sells hex-head self-drilling tek screws (FIX/SCR), cross-sell 8mm magnetic impact nut setters (often with a cleanable magnet so swarf can be wiped off).",
+          "Multi-pack margin: Selling single 25mm bits loses money on picking time; set minimum order quantities or promote 5-pack / 10-pack / 25-tub pricing."
+        ],
+        "ecomm_facets": [
+          "Drive Profile (PZ / PH / Torx / Hex / Slotted / Nut Setter)",
+          "Size (e.g., PZ2 / TX25 / 8mm)",
+          "Length (25mm / 50mm / 89mm / 150mm)",
+          "Impact Rated (Yes / No)",
+          "Pack Quantity"
+        ],
+        "pairs_with": [
+          "pta-snt",
+          "pta-cna",
+          "pta-imw"
+        ],
+        "glossary_terms": [
+          {
+            "term": "PZ2 vs PH2",
+            "meaning": "Pozidriv #2 (PZ2, common in UK woodscrews) has 4 extra ribs so it resists slipping out; Phillips #2 (PH2, common in drywall/metal) is smoother and designed to cam out."
+          },
+          {
+            "term": "Torsion Zone",
+            "meaning": "A narrowed section milled into an impact bit shaft that twists slightly on impact peaks, stopping the brittle tip from snapping."
+          }
+        ],
+        "icon_hint": "screwdriver-bit"
+      },
+      {
+        "id": "pta-aia",
+        "code": "AIA",
+        "category": "pta",
+        "name": "Air Tool Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/AIA/Air-Tool-Accessories",
+        "product_count": null,
+        "aliases": [
+          "PCL couplings",
+          "air line hoses",
+          "quick release air fittings",
+          "air blow guns",
+          "FRL regulators"
+        ],
+        "what_it_is": "Hoses, snap-on brass connectors, pressure gauges, and air blow-guns that carry compressed air from a workshop air tank to air-powered tools. Think of them as the plumbing and quick-click hose fittings of a compressed-air workshop.",
+        "used_for": "Connecting air impact wrenches, die grinders, spray guns, and nailers safely across garages, fabrication bays, and tyre/plant workshops.",
+        "who_uses_it": "Fabrication shops, vehicle/HGV workshops, spray-paint booths, and factory maintenance teams.",
+        "types": [
+          {
+            "name": "Quick-Release Couplings & Tailpieces (PCL UK Standard vs Euro)",
+            "note": "Spring-loaded female sockets and male plug adaptors in 1/4\" BSP or 3/8\" BSP threads so tools snap onto the airline without losing pressure."
+          },
+          {
+            "name": "Air Hoses & Retractable Hose Reels",
+            "note": "Rubber, PVC, or coiled polyurethane hoses (typically 8mm or 10mm internal bore) for wall reels or trailing leads."
+          },
+          {
+            "name": "FRL Units (Filter, Regulator, Lubricator) & Blow Guns",
+            "note": "Wall-mounted air prep units that drain water, drop bar/PSI pressure, and mist oil into die grinders, plus safety blow guns."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Coupling Profile (UK PCL Standard vs Euro High-Flow vs Vertex)",
+            "explain": "UK workshops mostly use PCL 'Standard' (Vertex/100 series) profiles; Euro (XF) plugs are fatter and will NOT click into standard UK PCL sockets!"
+          },
+          {
+            "spec": "Thread Size (1/4\" BSP vs 3/8\" BSP vs 1/2\" BSP)",
+            "explain": "1/4\" BSP fits most die grinders and 1/2\" wrenches; 3/8\" BSP feeds high-airflow 3/4\"/1\" truck wrenches."
+          },
+          {
+            "spec": "Hose Internal Bore (6mm / 8mm / 10mm / 13mm) & Max PSI/Bar",
+            "explain": "Too narrow a hose starves high-demand air grinders and impact guns of airflow (CFM), killing torque."
+          }
+        ],
+        "brands": [
+          "Makita",
+          "Bosch",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "PCL vs Euro profile trap: The #1 air fitting return is mixing UK PCL Standard with Euro (XF) couplings—they look similar online but do not mate. Always state the exact profile name.",
+          "Airflow starvation: A 1/2\" air impact wrench needs at least an 8mm or 10mm bore hose; thin 6mm coiled hoses are only good for blow guns and brad nailers.",
+          "Oiler & water trap upsell: Moisture in compressed air rusts die grinder vanes quickly. Pair air accessories with inline oilers and air tool oil (PTA/OIL)."
+        ],
+        "ecomm_facets": [
+          "Fitting Profile (PCL Standard / Euro XF / Hosetail)",
+          "BSP Thread Size (1/4\" / 3/8\" / 1/2\")",
+          "Product Type (Coupling / Adaptor / Hose / Reel / Blow Gun / FRL)",
+          "Hose Bore & Length"
+        ],
+        "pairs_with": [
+          "pta-oil",
+          "pta-bur",
+          "pta-imw"
+        ],
+        "glossary_terms": [
+          {
+            "term": "PCL Standard Profile",
+            "meaning": "The dominant UK quick-release airline plug shape; incompatible with wider European XF high-flow couplings."
+          },
+          {
+            "term": "CFM (Cubic Feet per Minute)",
+            "meaning": "The volume of air flowing through a hose per minute—more critical for running air grinders and impact wrenches than pressure (PSI) alone."
+          }
+        ],
+        "icon_hint": "air-coupling"
+      },
+      {
+        "id": "pta-bch",
+        "code": "BCH",
+        "category": "pta",
+        "name": "Batteries & Chargers",
+        "url": "https://www.parkertools.co.uk/class/PTA/BCH/Batteries-%26-Chargers",
+        "product_count": null,
+        "aliases": [
+          "18V batteries",
+          "cordless tool batteries",
+          "Li-ion battery packs",
+          "fast chargers",
+          "Milwaukee M18 / Makita LXT"
+        ],
+        "what_it_is": "Slide-on rechargeable battery packs and plug-in wall chargers that keep cordless power tools running all day without trailing power leads. Because each tool brand uses its own unique battery shape and slot, buyers stick to one matching battery family across all their tools.",
+        "used_for": "Keeping cordless trade tools running all shift without trailing 110V cables, and expanding fleets with 'bare-unit' (body-only) tool purchases.",
+        "who_uses_it": "Every site and workshop trade—especially mobile steel erectors, M&E fitters, joiners, and roofers.",
+        "types": [
+          {
+            "name": "Standard & High-Output 18V / 12V Lithium-Ion Packs",
+            "note": "Slide-on packs (e.g., Makita 18V LXT, Milwaukee M18 RedLithium / Forge, Bosch Professional 18V ProCORE) from 2.0Ah compact to 12.0Ah high-output."
+          },
+          {
+            "name": "High-Voltage / Dual-Platform Packs (36V / 40V / Multi-Volt)",
+            "note": "Heavy-duty platforms like Makita 40V XGT or Bosch BiTurbo ProCORE built to match corded grinder and breaker power."
+          },
+          {
+            "name": "Single, Twin-Bay & Multi-Port Chargers",
+            "note": "230V UK-plug (and occasional 110V site-plug) rapid chargers and van-mounted 12V/24V chargers."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Brand Platform & Voltage (e.g., Makita LXT 18V vs XGT 40V, Milwaukee M18 vs M12)",
+            "explain": "Batteries are strictly locked to one brand and one voltage family—Makita 18V LXT will NOT fit Makita 40V XGT or Bosch 18V."
+          },
+          {
+            "spec": "Capacity in Ah (Amp-Hours, e.g., 2.0Ah / 5.0Ah / 8.0Ah)",
+            "explain": "Think of Ah like fuel-tank size: 2.0Ah is light for overhead screwdriving; 5.0Ah is the daily all-rounder; 8.0Ah+ (21700 cells) delivers extra current for grinders and circular saws."
+          },
+          {
+            "spec": "Charger Plug Voltage (230V UK 3-Pin vs 110V Yellow Site Plug)",
+            "explain": "Most chargers are 230V domestic/office plug, which can be banned on strict 110V-only sites unless 110V chargers are specified."
+          }
+        ],
+        "brands": [
+          "Makita",
+          "Milwaukee",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "Platform lock-in is absolute: Never assume same-brand batteries cross over—Bosch Green (DIY) batteries do not fit Bosch Blue (Professional), and Makita 18V LXT differs from 40V XGT.",
+          "Lithium-ion dangerous goods shipping (UN3480): Loose Li-ion batteries (not packed with a tool), especially over 100Wh (like 18V 6.0Ah+ or 36V/40V packs), face strict UK/offshore air and courier DG (Dangerous Goods) rules. Verify carrier limits before listing next-day air.",
+          "230V vs 110V charger check: Site buyers running off 110V transformers often ask for 110V yellow-plug chargers—flag plug type clearly."
+        ],
+        "ecomm_facets": [
+          "Brand & Battery Platform (Makita LXT / Makita XGT / Milwaukee M18 / Milwaukee M12 / Bosch Pro 18V)",
+          "Voltage (12V / 18V / 36V / 40V)",
+          "Capacity (Ah)",
+          "Item Type (Battery / Charger / Starter Kit)",
+          "Charger Plug Voltage (230V / 110V)"
+        ],
+        "pairs_with": [
+          "pta-ele",
+          "pta-gop",
+          "pta-nai"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Ah (Amp-Hour)",
+            "meaning": "Battery runtime capacity—a 5.0Ah battery runs roughly 2.5 times longer than a 2.0Ah battery on the same tool."
+          },
+          {
+            "term": "UN3480 (Lithium-Ion Standalone)",
+            "meaning": "The international hazardous-goods shipping classification for loose lithium-ion batteries sent without a machine inside the box."
+          }
+        ],
+        "icon_hint": "battery-charger"
+      },
+      {
+        "id": "pta-gop",
+        "code": "GOP",
+        "category": "pta",
+        "name": "Bosch GOP Multi-Tool Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/GOP/Bosch-GOP-Multi-Tool?form=R8",
+        "product_count": null,
+        "aliases": [
+          "Starlock blades",
+          "oscillating multi tool blades",
+          "multi-cutter blades",
+          "Bosch GOP accessories",
+          "plunge cut blades"
+        ],
+        "what_it_is": "Compact vibrating blades, scrapers, grout removers, and triangular sanding pads made for handheld oscillating multi-tools (starting with Bosch's popular range). Instead of spinning in circles, the tool vibrates the blade tiny fractions of a millimetre side-to-side, letting tradespeople make neat plunge cuts right up against walls and corners.",
+        "used_for": "Flush-cutting door architraves, plunging neat socket cutouts in plasterboard, trimming protruding copper/steel pipes, cutting nails, and scraping old sealant or tile grout.",
+        "who_uses_it": "Joiners, plumbers, electricians, kitchen fitters, tilers, and general maintenance contractors.",
+        "types": [
+          {
+            "name": "Starlock (Standard) Blades",
+            "note": "3D star-shaped snap-in interface shared by Bosch and Fein; fits all Starlock, Starlock Plus, Starlock Max, and most older OIS oscillating tools."
+          },
+          {
+            "name": "Starlock Plus & Starlock Max Heavy-Duty Blades",
+            "note": "Deep-plunge and reinforced blades engineered for higher-wattage machines (like Bosch GOP 40-30 or GOP 18V-34); mechanically keyed so they WILL NOT fit basic Starlock-only tools."
+          },
+          {
+            "name": "Plunge Wood, Bi-Metal, Carbide & Delta Sanding Accessories",
+            "note": "HCS (wood) plunge blades, Bi-Metal (wood + nails), Tungsten Carbide (hardened screws/stainless/grout), and triangular hook-and-loop sanding pads."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Fitment Tier (Starlock vs Starlock Plus vs Starlock Max vs OIS)",
+            "explain": "Starlock blades fit upwards onto Plus/Max tools, but Starlock Plus/Max blades do NOT fit standard Starlock or legacy OIS (flat 12-pin) multi-tools."
+          },
+          {
+            "spec": "Blade Width & Plunge Depth (e.g., 32mm x 40mm vs 65mm)",
+            "explain": "Narrow 20mm–32mm blades plunge neatly for architraves and pipes; wide 65mm or curved-tec blades make long straight cuts faster."
+          },
+          {
+            "spec": "Tooth Material (HCS / Bi-Metal / Carbide-RIFF)",
+            "explain": "HCS = wood only; Bi-Metal = wood with nails & thin non-ferrous metal; Carbide = hardened steel screws, tile grout, and masonry."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Starrett",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Starlock tier lock-out: The #1 e-commerce mistake is selling a Starlock Max blade to someone with a basic Starlock or non-Bosch OIS machine (e.g., standard DeWalt/Makita OIS). Display a simple 'Fits Starlock / Plus / Max' compatibility matrix.",
+          "Category naming clarity: ParkerTools names this class 'Bosch GOP Multi Tool' (from legacy Bosch GOP model codes), even though tradespeople search 'Starlock blades' or 'multi-tool blades'—add those aliases to site search synonyms.",
+          "Carbide upsell over Bi-Metal: When buyers cut hardened drywall/decking screws or stainless steel, Bi-Metal teeth strip instantly—steer them to Carbide-tipped multi-tool blades."
+        ],
+        "ecomm_facets": [
+          "Fitting System (Starlock / Starlock Plus / Starlock Max / OIS Universal)",
+          "Target Material (Wood / Wood & Nails / Hard Metal / Grout & Tile / Sanding)",
+          "Blade Width (mm)",
+          "Tooth Type (HCS / Bi-Metal / Carbide)",
+          "Pack Size (Single / 5pk / 10pk)"
+        ],
+        "pairs_with": [
+          "pta-sab",
+          "pta-saa",
+          "pta-bch"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Starlock",
+            "meaning": "A 3D bottle-cap-shaped quick-click blade mount co-developed by Bosch and Fein that transfers torque cleanly without slop and swaps blades in 3 seconds."
+          },
+          {
+            "term": "OIS (Oscillating Interface System)",
+            "meaning": "The older flat 12-hole ring mount used on legacy multi-tools; standard Starlock blades fit OIS machines, but Starlock Plus and Max do not."
+          }
+        ],
+        "icon_hint": "multitool-blade"
+      },
+      {
+        "id": "pta-cna",
+        "code": "C&A",
+        "category": "pta",
+        "name": "Chucks & Adaptors",
+        "url": "https://www.parkertools.co.uk/class/PTA/C&A/Chuck-%26-Adaptors",
+        "product_count": null,
+        "aliases": [
+          "drill chucks",
+          "SDS to chuck adaptors",
+          "chuck keys",
+          "Morse taper arbors",
+          "impact hex adaptors"
+        ],
+        "what_it_is": "Replacement gripping jaws (chucks), tightening keys, and metal converter shafts that let drill bits or sockets fit onto machines they would not normally match. Think of them like travel plug adaptors for power tools, bridging different spindle sizes and quick-click fittings.",
+        "used_for": "Replacing worn drill chucks, letting SDS Plus hammer drills hold straight-shank HSS/wood bits (rotary mode only), or fitting Weldon cutters onto Morse taper pillar drills.",
+        "who_uses_it": "Tool repairers, workshop machinists, steel fabricators, and site tradespeople adapting bits across machines.",
+        "types": [
+          {
+            "name": "Keyed & Keyless 3-Jaw Drill Chucks (10mm & 13mm)",
+            "note": "Heavy-duty metal chucks (typically 1/2\"-20 UNF or 3/8\"-24 UNF female thread, or Jacobs JT taper) plus replacement chuck keys."
+          },
+          {
+            "name": "SDS Plus / SDS Max Adaptors",
+            "note": "Convert an SDS Plus drill to a standard 3-jaw chuck, or adapt SDS Max down to SDS Plus bits."
+          },
+          {
+            "name": "Morse Taper (MT2 / MT3) & Square-to-Hex Impact Adaptors",
+            "note": "Conical Morse Taper shafts that lock into workshop pillar drills and heavy mag drills, plus 1/2\" square to 1/4\" hex impact driver adaptors."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Mount Thread / Taper (1/2\"-20 UNF, 3/8\"-24 UNF, B16, MT2, MT3)",
+            "explain": "Most UK 13mm corded/cordless chucks screw onto a 1/2\"-20 UNF spindle (often with a left-hand locking screw inside); pillar drills use tapers like B16 or MT2."
+          },
+          {
+            "spec": "Jaw Clamping Capacity (e.g., 1.5–13mm vs 1–10mm)",
+            "explain": "Minimum and maximum round drill shank diameter the jaws can grip."
+          },
+          {
+            "spec": "Hammer-Rated vs Rotary-Only",
+            "explain": "Putting a standard 3-jaw chuck onto an SDS Plus adaptor and leaving hammer mode ON destroys the jaws immediately."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "Rotabroach",
+          "Holemaker-Technology"
+        ],
+        "buyer_tips": [
+          "Left-hand retaining screw warning: When replacing a 1/2\"-20 UNF drill chuck, check whether a reverse-thread locking screw is included—many buyers strip their drill spindle forcing a chuck off without removing the internal screw first.",
+          "Rotary-only warning for SDS chuck adaptors: Clearly state that SDS-to-3-jaw adaptors must ONLY be used with hammer action switched OFF.",
+          "Morse Taper sizing: MT2 (~17.8mm wide) and MT3 (~23.8mm wide) look identical in photos without dimensions—always list exact MT number and compatible mag/pillar drill sizes."
+        ],
+        "ecomm_facets": [
+          "Adaptor / Chuck Type (Keyless Chuck / Keyed Chuck / Chuck Key / SDS Adaptor / Morse Taper)",
+          "Mount Fitting (1/2\"-20 UNF / SDS Plus / MT2 / MT3 / 1/4\" Hex)",
+          "Capacity (1.5–13mm / 1–10mm)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-mca",
+          "pta-drm",
+          "pta-imw"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Morse Taper (MT2 / MT3)",
+            "meaning": "A standardised self-locking conical steel shaft used in pillar drills, lathes, and big mag drills; friction alone holds it tight under drilling load."
+          },
+          {
+            "term": "1/2\"-20 UNF",
+            "meaning": "The most common fine imperial screw thread (1/2 inch wide, 20 threads per inch) used on drill spindles to hold 13mm chucks."
+          }
+        ],
+        "icon_hint": "drill-chuck"
+      },
+      {
+        "id": "pta-drl",
+        "code": "DRL",
+        "category": "pta",
+        "name": "Drill Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/DRL/Drill-Accessories?form=STK",
+        "product_count": null,
+        "aliases": [
+          "drill depth stops",
+          "right angle drill attachments",
+          "drill dust collectors",
+          "paddle mixers",
+          "auxiliary handles"
+        ],
+        "what_it_is": "Handy bolt-on add-ons that expand what a normal drill can do—such as right-angle heads for tight corners, depth stops, dust-catching cups, and giant spiral paddles for stirring buckets of plaster or glue. They turn a standard drill into a corner-reaching tool or a heavy-duty bucket mixer.",
+        "used_for": "Drilling in tight between-joist corners, controlling exact anchor hole depth, catching overhead concrete dust, and mixing epoxy grout, resin, or plaster in buckets.",
+        "who_uses_it": "Electricians, plumbers, plasterers, tilers, and general site installers.",
+        "types": [
+          {
+            "name": "Right-Angle Attachments & Flexi Shafts",
+            "note": "Compact 90° bevel-gear heads that fit into narrow ceiling joists or steel channel webs where a drill body will not fit."
+          },
+          {
+            "name": "Dust Catchers, Depth Stops & Guide Jigs",
+            "note": "Rubber dust boots/vacuum shrouds for drilling ceilings cleanly, plus clamp-on drill depth stops."
+          },
+          {
+            "name": "Mixing Paddles (SDS Plus / Hex / M14)",
+            "note": "Spiral steel whisks used in drills or dedicated paddle mixers to blend plaster, tile adhesive, or self-levelling screed."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Drive Fitting (1/4\" Hex / M14 / SDS Plus / Round Shank)",
+            "explain": "Dedicated paddle mixers take an M14 thread; standard drills take a 10mm hex/round shank; NEVER use an SDS Plus paddle with hammer mode on."
+          },
+          {
+            "spec": "Torque / Speed Rating",
+            "explain": "Right-angle hex attachments have max torque limits (e.g., 40–60 Nm)—high-torque impact wrenches will strip their internal bevel gears."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Catalog overlap check (`?form=STK`): This class acts as a catch-all bucket alongside 'Chuck & Adaptors' (C&A). Worth auditing SKUs here so chucks/adaptors aren't split confusingly across DRL and C&A.",
+          "M14 vs Hex mixing paddles: Dedicated mixer machines use M14 screw threads, while combi drills use hex/round shanks—highlight the fitting clearly to prevent site returns.",
+          "Dust control upsell: Overhead concrete anchor drilling requires dust protection for eyes and lungs—bundle SDS dust cups with DRC masonry bits."
+        ],
+        "ecomm_facets": [
+          "Accessory Type (Right-Angle Attachment / Mixing Paddle / Dust Extractor Cup / Depth Stop / Side Handle)",
+          "Fitting Type (1/4\" Hex / SDS Plus / M14 / Collar mm)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-drc",
+          "pta-scd",
+          "pta-cna"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Right-Angle Attachment",
+            "meaning": "A compact 90-degree gear adaptor that turns drill rotation sideways so screws or short drill bits can reach inside tight framing."
+          },
+          {
+            "term": "M14 Paddle Mixer Thread",
+            "meaning": "The heavy 14mm screw thread shared by dedicated two-handle electric plaster/screed mixers (different from a drill's 3-jaw chuck)."
+          }
+        ],
+        "icon_hint": "drill-attachment"
+      },
+      {
+        "id": "pta-ext",
+        "code": "EXT",
+        "category": "pta",
+        "name": "Extractors",
+        "url": "https://www.parkertools.co.uk/class/PTA/EXT/Extractors?form=EX7",
+        "product_count": null,
+        "aliases": [
+          "screw extractors",
+          "easy outs",
+          "broken bolt removers",
+          "stud extractors",
+          "Grabit extractors"
+        ],
+        "what_it_is": "Hardened reverse-spiral metal removers designed to bite into snapped-off bolts and chewed-up screw heads and wind them backwards out of a hole. They act like a left-handed corkscrew for rescuing broken fasteners without ruining the surrounding metal.",
+        "used_for": "Rescuing seized engine/plant bolts, snapped stainless steel fixings, and stripped socket-head or Phillips screws without ruining the surrounding female thread.",
+        "who_uses_it": "Maintenance engineers, plant mechanics, steel fabricators, automotive garages, and facilities technicians.",
+        "types": [
+          {
+            "name": "Spiral-Flute ('Easy-Out') Screw Extractors",
+            "note": "Tapered left-hand spiral cones inserted into a pre-drilled pilot hole; turning anti-clockwise digs the flutes tighter into the broken stud."
+          },
+          {
+            "name": "Double-Ended Speed Extractors (e.g., Grabit / CK)",
+            "note": "One end drills/burnishes a smooth cone in reverse; flip the bit in a cordless drill (in reverse!) to bite and spin out stripped wood/machine screws."
+          },
+          {
+            "name": "Straight-Flute & External Stud Extractors",
+            "note": "Spline extractors that do not expand thin hollow bolts as aggressively as spiral cones, plus roller-cam sockets that grip protruding snapped studs."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Bolt / Screw Size Range (e.g., M3–M18 or #1–#5)",
+            "explain": "Each numbered extractor corresponds to a specific broken bolt diameter and requires an exact pilot drill size."
+          },
+          {
+            "spec": "Drive Direction (Always Anti-Clockwise / Reverse)",
+            "explain": "Standard extractors only grip standard right-hand threads when spun backwards (left/anti-clockwise)."
+          }
+        ],
+        "brands": [
+          "G & J Hall",
+          "Bosch",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Left-hand drill bit pairing: Standard spiral extractors fail if they expand a rusted bolt tightly against its threads, OR if the extractor itself snaps (being glass-hard, a snapped extractor cannot be drilled out!). Always recommend left-hand cobalt drill bits and penetrating oil first.",
+          "Name ambiguity (`?form=EX7`): Tradespeople also search 'dust extractors' (vacuum cleaners). Ensure e-commerce titles read 'Screw & Bolt Extractors' so dust-extractor shoppers aren't confused.",
+          "Low-RPM rule: Drill-powered extractors like Grabit must run slowly in REVERSE with heavy downward pressure—spinning fast melts the tip."
+        ],
+        "ecomm_facets": [
+          "Extractor Type (Spiral Flute / Double-Ended Speed / Straight Spline / Stud Remover)",
+          "Bolt Size Range (mm)",
+          "Set Size (e.g., 4pc / 5pc / 6pc)",
+          "Shank Drive (Square Tap Drive / 1/4\" Hex)"
+        ],
+        "pairs_with": [
+          "pta-drm",
+          "pta-tap",
+          "pta-oil"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Easy-Out",
+            "meaning": "Trade nickname for a tapered, left-hand threaded steel extractor twisted into a drilled hole to back out a snapped bolt."
+          },
+          {
+            "term": "Left-Hand Drill Bit",
+            "meaning": "A drill bit ground to cut while spinning anti-clockwise—the vibration and reverse torque often unwinds a loose snapped bolt before an extractor is even needed."
+          }
+        ],
+        "icon_hint": "bolt-extractor"
+      },
+      {
+        "id": "pta-geb",
+        "code": "GEB",
+        "category": "pta",
+        "name": "GEB 1000 Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/GEB/GEB-1000-Accessories?form=GS5",
+        "product_count": null,
+        "aliases": [
+          "Bosch GEB 1000",
+          "70mm sanding discs",
+          "Bosch rotary brush accessories",
+          "GEB 1000 CE discs",
+          "Bosch GS5 discs"
+        ],
+        "what_it_is": "Compact 70mm sanding discs and surface-cleaning attachments made specifically to fit an older specialist Bosch rotary brush and sanding machine. Rather than fitting everyday sanders or grinders, these smaller replacement discs keep legacy workshop surface-finishing machines running.",
+        "used_for": "Heavy rust and paint stripping, wood texturing, and metal surface preparation in tight profiles using the specialist Bosch GEB 1000 CE tool.",
+        "who_uses_it": "Specialist metalwork restorers, joiners, maintenance workshops, and legacy Bosch GEB 1000 machine owners.",
+        "types": [
+          {
+            "name": "Bosch 70mm Wood & Paint Sanding Disc Sets",
+            "note": "Matched 70mm abrasive disc assortments sized specifically for the GEB 1000 accessory carrier."
+          },
+          {
+            "name": "Bosch 70mm Metal & Rust Conditioning Discs",
+            "note": "Coarse-to-fine 70mm discs and brush heads rated for the GEB 1000's speed-governed spindle (4,500–10,000 RPM)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Disc Diameter (70mm)",
+            "explain": "Smaller than standard 115mm/125mm angle-grinder or orbital-sander discs—unique to this compact machine."
+          },
+          {
+            "spec": "Machine Fitment (Bosch GEB 1000 / GEB 1000 CE Spindle)",
+            "explain": "Uses Bosch's older specialist quick-lock accessory system (speed-limited so brush/disc attachments do not fly apart)."
+          },
+          {
+            "spec": "Grit & Target Material (Wood / Metal / Paint)",
+            "explain": "Colour-coded or graded discs (e.g., P60–P240) matched to stripping vs finishing."
+          }
+        ],
+        "brands": [
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "Legacy machine purchasing trap: The Bosch GEB 1000 CE is an older, discontinued specialist rotary brush/sander (known in German as an Elektrobürste). Check supplier stock status and slow-moving/obsolete ageing before ordering large MOQs—this is strictly replacement consumable stock for existing owners.",
+          "Do not confuse with standard 125mm sander discs: Buyers searching 'GEB 1000' need exact 70mm Bosch-fitment discs—label 'For Bosch GEB 1000 / GEB 1000 CE (70mm)' clearly so standard orbital-sander buyers don't misorder.",
+          "Catalog hygiene check: review trailing 12-month unit sales in `PTA/GEB`—if volume is tiny or discontinued by Bosch UK, consider consolidating active 70mm SKUs or marking 'While Stocks Last'."
+        ],
+        "ecomm_facets": [
+          "Disc Diameter (70mm)",
+          "Target Material (Wood / Metal / Paint)",
+          "Grit Grade",
+          "Pack Size"
+        ],
+        "pairs_with": [
+          "pta-saa",
+          "pta-aga"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Bosch GEB 1000 CE",
+            "meaning": "A specialist variable-speed ('Constant Electronic') rotary power brush and 70mm surface-conditioning tool previously produced by Bosch Professional."
+          },
+          {
+            "term": "Surface Conditioning Disc",
+            "meaning": "A small abrasive or non-woven wheel engineered to strip rust, mill scale, or paint without gouging the base metal."
+          }
+        ],
+        "icon_hint": "specialty-sander-disc"
+      },
+      {
+        "id": "pta-hea",
+        "code": "HEA",
+        "category": "pta",
+        "name": "Heaters & Dehumidifiers",
+        "url": "https://www.parkertools.co.uk/class/PTA/HEA/Heaters-%26-Dehumidifiers",
+        "product_count": null,
+        "aliases": [
+          "space heaters",
+          "site heaters",
+          "building dryers",
+          "industrial dehumidifiers",
+          "workshop fan heaters"
+        ],
+        "what_it_is": "Portable industrial space heaters (electric, gas, or diesel) and heavy-duty moisture-pulling drying machines built for cold workshops and damp building sites. They warm up unheated steel bays in winter and pull water out of wet plaster or concrete so builds dry on schedule.",
+        "used_for": "Warming cold fabrication bays and site cabins, drying plaster, screed, and paintwork on winter builds, and preventing condensation rust on stored steel.",
+        "who_uses_it": "Site managers, plasterers, painters, flood-restoration teams, and steel/plant workshops.",
+        "types": [
+          {
+            "name": "Electric Fan & Infrared Site Heaters (110V / 230V / 400V)",
+            "note": "Clean, fume-free heat suitable for enclosed rooms and workshops; infrared models heat objects/people directly without blowing dust."
+          },
+          {
+            "name": "Direct & Indirect Diesel / Propane Space Heaters",
+            "note": "High-kW barrel heaters (often SIP or Clarke style) for huge ventilated barns/workshops; indirect models duct exhaust fumes safely outside."
+          },
+          {
+            "name": "Commercial Refrigerant & Desiccant Dehumidifiers",
+            "note": "Rugged wheeled dryers (litres/day extraction) that pull moisture out of damp walls or steel storage rooms."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Heat Output (kW / BTU) & Airflow (m³/hr)",
+            "explain": "Determines room size covered: a 2–3kW electric fan heater warms a single office/room; 20–50kW diesel heaters warm large industrial bays."
+          },
+          {
+            "spec": "Supply Voltage & Plug Rating (110V 16A/32A vs 230V 13A/16A vs 400V 3-Phase)",
+            "explain": "13A UK domestic plugs max out at ~3kW; anything 5kW–18kW electric requires 16A/32A industrial sockets or 3-phase power."
+          },
+          {
+            "spec": "Extraction Rate (Litres / 24hr) for Dehumidifiers",
+            "explain": "Measured at 30°C/80%RH—real cold UK winter drying yields roughly half the headline lab figure."
+          }
+        ],
+        "brands": [
+          "Milwaukee",
+          "Makita",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "Seasonal stock & pallet freight trap: Heaters and dehumidifiers spike hard from October to March and are bulky/heavy (pallet or two-man delivery). Avoid holding excess stock into spring.",
+          "Direct vs Indirect diesel safety: Direct-fired diesel/paraffin heaters pump combustion fumes into the room and MUST only be used in open or well-ventilated workshops—flag ventilation requirements clearly.",
+          "13A plug ceiling: Never let customers buy a 5kW or 9kW electric heater expecting to plug it into a standard 13A wall socket—highlight plug amp requirement in red."
+        ],
+        "ecomm_facets": [
+          "Unit Type (Electric Heater / Diesel Heater / Gas Heater / Infrared / Dehumidifier)",
+          "Power Supply (230V 13A / 110V / 400V 3-Phase / Cordless)",
+          "Heat Output (kW or BTU)",
+          "Extraction Capacity (Litres/Day)"
+        ],
+        "pairs_with": [
+          "pta-ele",
+          "pta-prw"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BTU (British Thermal Unit)",
+            "meaning": "A traditional heating power measure alongside kilowatts (kW); roughly 3,412 BTU/hr equals 1 kW of heat output."
+          },
+          {
+            "term": "Indirect-Fired Heater",
+            "meaning": "A fuel-burning space heater with a heat exchanger and flue chimney that vents exhaust fumes outside, delivering clean warm air indoors."
+          }
+        ],
+        "icon_hint": "space-heater"
+      },
+      {
+        "id": "pta-laa",
+        "code": "LAA",
+        "category": "pta",
+        "name": "Lathe Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/LAA/Lathe-Accressories",
+        "product_count": null,
+        "aliases": [
+          "lathe accessories",
+          "lathe chucks",
+          "tailstock centres",
+          "woodturning chisels",
+          "metal lathe tool bits"
+        ],
+        "what_it_is": "Spinning work-holding clamps, pointed support cones, and sharp carving tool bits that fit onto workshop lathes (machines that spin wood or metal like a potter's wheel). They hold round bars or timber blocks steady while the operator shaves them into symmetrical spindles, bowls, or precision metal parts.",
+        "used_for": "Gripping and spinning timber or metal bar stock accurately on a lathe for turning spindles, bowls, bushes, pins, and threaded shafts.",
+        "who_uses_it": "Machine shops, maintenance turners, woodturners, joiners, and technical colleges/training workshops.",
+        "types": [
+          {
+            "name": "Scroll Chucks, Tailstock Chucks & Live Centres",
+            "note": "Self-centring 3-jaw or 4-jaw chucks (e.g., SIP wood/metal lathe components) and bearing-mounted revolving live centres that support the free end of long workpieces."
+          },
+          {
+            "name": "HSS & Indexable Carbide Lathe Turning Tools",
+            "note": "Square HSS tool blanks or carbide-insert holders for roughing, parting-off, boring, and screw-cutting on metal lathes, plus long-handled gouges for wood lathes."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Spindle Thread (e.g., M33 x 3.5, 3/4\" x 16 TPI, 1\" x 8 TPI)",
+            "explain": "Wood lathe chucks screw onto the headstock nose; UK/EU lathes use several incompatible spindle threads unless an insert adaptor is fitted."
+          },
+          {
+            "spec": "Tailstock Taper (MT1 / MT2 / MT3)",
+            "explain": "Revolving centres and tailstock drill chucks fit via a Morse Taper—MT2 is most common on benchtop lathes."
+          },
+          {
+            "spec": "Wood Lathe vs Metal Lathe Compatibility",
+            "explain": "Wood lathe scroll chucks are NOT rated for high-load steel turning, and metal lathe toolholders do not fit wood toolrests."
+          }
+        ],
+        "brands": [
+          "G & J Hall",
+          "Holemaker-Technology"
+        ],
+        "buyer_tips": [
+          "E-COMMERCE CATALOG CLEANUP WIN: Notice the live ParkerTools site spells this subcategory 'Lathe Accressories' (extra 'r' in name and URL `/LAA/Lathe-Accressories`). Fix the display name to 'Lathe Accessories' (with a 301 URL redirect if changing the slug) so site search and SEO don't miss customers!",
+          "Spindle thread & Morse Taper trap: Lathe chucks and tailstock centres have zero tolerance for wrong threads or tapers—always list both Spindle Thread (e.g., M33 x 3.5) and Tailstock Morse Taper (e.g., MT2).",
+          "Slow-moving SKU control: Specialist lathe accessories have narrower demand than drill bits; manage via drop-ship or tight min/max stock unless tied to a regular machine-shop account."
+        ],
+        "ecomm_facets": [
+          "Lathe Type (Woodturning / Metalworking)",
+          "Accessory Type (Chuck / Live Centre / Tool Bit / Faceplate / Adaptor)",
+          "Spindle Thread or Morse Taper (M33 / 3/4\"-16 / MT1 / MT2 / MT3)",
+          "Chuck Diameter (mm)"
+        ],
+        "pairs_with": [
+          "pta-cna",
+          "pta-drm",
+          "pta-oil"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Live Centre",
+            "meaning": "A pointed cone mounted on ball bearings in the lathe tailstock so it spins effortlessly with the workpiece without burning from friction."
+          },
+          {
+            "term": "3-Jaw vs 4-Jaw Chuck",
+            "meaning": "3-jaw self-centring chucks clamp round bar fast; 4-jaw chucks (often independent jaws) hold square bar or off-centre shapes."
+          }
+        ],
+        "icon_hint": "lathe-chuck"
+      },
+      {
+        "id": "pta-nai",
+        "code": "NAI",
+        "category": "pta",
+        "name": "Nails, Pins & Fuel Cells",
+        "url": "https://www.parkertools.co.uk/class/PTA/NAI/Nails%2C-Pins-%26-Fuel-Cells",
+        "product_count": null,
+        "aliases": [
+          "Paslode nails",
+          "gas nailer fuel cells",
+          "first fix framing nails",
+          "second fix brads",
+          "collated nails"
+        ],
+        "what_it_is": "Strips of glued-together nails, fine finishing pins, and small pressurised gas canisters that power cordless framing and trim nail guns. Just like staples in a heavy-duty stapler, the collated strips feed automatically while a tiny metered puff of gas fires each nail in a split second.",
+        "used_for": "Rapid timber roof framing, joist fixing, battening, fencing (1st fix), plus skirting boards, architraves, and beadings (2nd fix).",
+        "who_uses_it": "Carpenters, roofers, timber-frame erectors, fencers, shopfitters, and dryliners.",
+        "types": [
+          {
+            "name": "1st Fix Framing Nails (34° Paper-Collated vs 21° Plastic)",
+            "note": "Chunky 50mm–90mm clipped-head or round-head nails (smooth or ring-shank) often sold in 'Nail + Fuel Cell' trade packs."
+          },
+          {
+            "name": "2nd Fix Brad Nails & Pins (16G / 18G / 15G)",
+            "note": "Slender 16-gauge angled/straight finishing nails and 18-gauge fine pins for trim without splitting timber."
+          },
+          {
+            "name": "Gas Nailer Fuel Cells (Orange/Red 1st Fix vs Yellow/Green 2nd Fix)",
+            "note": "Metered hydrocarbon gas cartridges (e.g., Paslode IM350/IM360Xi/IM65) that inject fuel into the nailer's combustion chamber."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Collation Angle & Gauge (e.g., 34° D-Head / 20° Angled 16G / Straight 18G)",
+            "explain": "An angled 20° 16G brad strip will jam in a straight 0° 16G nailer, and 34° paper-collated nails won't fit 21° plastic-strip guns."
+          },
+          {
+            "spec": "Corrosion Finish (Bright / Electro-Galv / Galv-Plus / Stainless)",
+            "explain": "Bright steel = dry indoor framing only; Hot-Dip Galvanised / Stainless = outdoor fencing, oak, and cedar cladding (prevents rust streaks)."
+          },
+          {
+            "spec": "Fuel Cell Expiry Date & Gun Generation (e.g., IM350 vs IM360Xi)",
+            "explain": "Paslode fuel cells have a printed Best Before date (~24 months)—old cells lose propellant pressure and misfire. IM360Xi takes a different valve nozzle than older IM350+!"
+          }
+        ],
+        "brands": [
+          "Milwaukee",
+          "Makita",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "EXPIRY DATE & FIFO WAREHOUSE RULE: Gas fuel cells expire! Never over-buy fuel-cell packs, enforce strict FIFO (First-In, First-Out) stock rotation, and check expiry dates on supplier deliveries.",
+          "HAZARDOUS / FLAMMABLE SHIPPING TRAP: Nailer gas fuel cells are pressurised flammable aerosols (UN1950 Class 2.1). Standard next-day parcels/airmail/offshore islands often reject them or surcharge ADR Limited Quantity freight.",
+          "Paslode IM350+ vs IM360Xi & Dewalt/Hikoki cross-compatibility: Check exact gun compatibility before listing generic fuel cells—wrong stem adapters leak gas or fail to fire."
+        ],
+        "ecomm_facets": [
+          "Fix Type (1st Fix Framing / 2nd Fix Brad / Pin / Fuel Cell / Nail & Fuel Pack)",
+          "Collation Angle & Gauge (34° / 21° / 16G / 18G / 15G)",
+          "Length (mm)",
+          "Finish (Bright / Galvanised / Stainless Steel A2/A4)",
+          "Shank Type (Smooth / Ring / Screw)"
+        ],
+        "pairs_with": [
+          "pta-bch",
+          "pta-sab",
+          "pta-aia"
+        ],
+        "glossary_terms": [
+          {
+            "term": "1st Fix vs 2nd Fix Nails",
+            "meaning": "1st fix = heavy structural nails (50–90mm) for hidden framing/roofing; 2nd fix = thin brads/pins (16–64mm) for visible trim and skirting."
+          },
+          {
+            "term": "Ring Shank",
+            "meaning": "A nail shaft pressed with ribbed rings that grip timber fibres like barbs, doubling pull-out resistance for fencing and roof battens."
+          }
+        ],
+        "icon_hint": "nail-gun-fuel"
+      },
+      {
+        "id": "pta-pl6",
+        "code": "PL6",
+        "category": "pta",
+        "name": "Planer Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/PL6/Planer-Accessories?form=PBL",
+        "product_count": null,
+        "aliases": [
+          "planer blades",
+          "82mm TCT planer blades",
+          "reversible planer knives",
+          "electric planer rebates",
+          "dust bags"
+        ],
+        "what_it_is": "Razor-sharp replacement cutter strips, edge guides, and shaving-collection bags for handheld electric wood planers. Just like blades on a spinning lawnmower drum, these thin double-edged strips shave thin curls off wooden doors and beams so they fit smoothly.",
+        "used_for": "Shaving swollen wooden doors to fit frames, chamfering timber beams, and cutting stepped rebate joints cleanly on site.",
+        "who_uses_it": "Carpenters, joiners, door hangers, shopfitters, and roofers.",
+        "types": [
+          {
+            "name": "82mm Reversible TCT (Tungsten Carbide) Planer Blades",
+            "note": "The near-universal UK standard for handheld cordless and corded planers (Bosch, Makita, DeWalt, Milwaukee); each strip has two sharp edges—flip when dull."
+          },
+          {
+            "name": "Wide / Specialist HSS & Conversion Planer Knives (e.g., 110mm / 170mm)",
+            "note": "Extra-wide or resharpenable HSS blades for heavy carpentry beam planers and thicknessers (note: HSS is needed for softwoods where a mirror finish matters)."
+          },
+          {
+            "name": "Rebate Fences, Depth Guides & Dust Extraction Kits",
+            "note": "Bolt-on metal edge guides and chip-collection bags or vacuum elbows."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Blade Length & Width (82mm x 5.5mm Mini-Strip vs Resharpenable)",
+            "explain": "Standard UK portable planers take 82mm x 5.5mm x 1.1mm reversible mini-blades; older planers take wider 29mm resharpenable plates unless fitted with a conversion kit."
+          },
+          {
+            "spec": "Blade Material (TCT Carbide vs HSS)",
+            "explain": "TCT lasts up to 10x longer in MDF, chipboard, and accidental grit/paint; HSS cuts softer pine slightly cleaner and resists chipping on knots."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Pair-pack rule: Handheld electric planers use TWO blades on the spinning drum—never sell single odd blades without flagging 'Sold singly — order 2 for a drum change' (multi-packs of 2 or 10 are far safer).",
+          "Bosch Woodrazor vs generic 82mm: Check whether blades have mounting slots or smooth mini-strip edges; Bosch Woodrazor systems use a specific single-blade or double-edge clamp plate on newer models.",
+          "Chip-chute clearance: Cross-sell dust bags/vacuum adaptors—planers throw huge volumes of wood shavings fast."
+        ],
+        "ecomm_facets": [
+          "Blade Length (82mm / 110mm / 170mm)",
+          "Blade Style (Reversible Mini-Strip / Slotted Resharpenable)",
+          "Material (TCT Carbide / HSS)",
+          "Pack Quantity (2pk / 10pk)"
+        ],
+        "pairs_with": [
+          "pta-sab",
+          "pta-roa",
+          "pta-saa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Reversible TCT Blade",
+            "meaning": "A thin disposable tungsten-carbide strip sharpened along both long edges—when one edge dulls or hits a nail, unbolt, flip 180°, and refit."
+          },
+          {
+            "term": "Rebate (Rabbet)",
+            "meaning": "An L-shaped step cut along the edge of a timber board, guided by a planer's parallel fence and depth stop."
+          }
+        ],
+        "icon_hint": "planer-blade"
+      },
+      {
+        "id": "pta-prw",
+        "code": "PRW",
+        "category": "pta",
+        "name": "Pressure Washers",
+        "url": "https://www.parkertools.co.uk/class/PTA/PRW/Pressure-Washers",
+        "product_count": null,
+        "aliases": [
+          "jet washer accessories",
+          "pressure washer lances",
+          "high pressure hoses",
+          "rotary patio cleaners",
+          "snow foam lances"
+        ],
+        "what_it_is": "High-pressure spray lances, dirt-blasting spinning nozzles, reinforced hoses, and drain-cleaning attachments for powered jet washers. They focus mains or tank water into a fierce jet to blast caked mud, grease, and concrete slurry off plant machinery and yard floors.",
+        "used_for": "Blasting mud and concrete slurry off plant machinery, excavators, steel yard floors, site vans, and cladding.",
+        "who_uses_it": "Plant hire depots, groundworkers, steel stockyards, agricultural workshops, and facilities maintenance crews.",
+        "types": [
+          {
+            "name": "Turbo Nozzles, Fan Lances & Rotary Surface Cleaners",
+            "note": "Rotating pinpoint jets (turbo nozzles) boost impact force on caked mud and moss; hooded rotary scrubbers clean yards without spraying slurry everywhere."
+          },
+          {
+            "name": "Extension Hoses, Quick Couplings & Drain Jetters",
+            "note": "Steel-braided high-pressure replacement hoses and flexible rear-jetting hoses for clearing blocked site drains."
+          },
+          {
+            "name": "Inlet Filters, Suction Hoses & Foam Bottles",
+            "note": "Self-priming suction kits that pull water from IBC tanks/bowsers on sites with no mains tap, plus inline sediment filters."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Bayonet / Screw Connector Type (Kärcher / Bosch / Nilfisk / M22 x 1.5)",
+            "explain": "Consumer/trade pressure washer brands use completely different proprietary plastic bayonets; industrial washers typically use brass M22 x 1.5 screw fittings or 3/8\" quick-release."
+          },
+          {
+            "spec": "Max Pressure (Bar / PSI) & Max Water Temp (°C)",
+            "explain": "Using a 130-bar plastic domestic lance on a 200-bar hot-water diesel industrial washer will burst hoses or melt seals."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Proprietary coupling nightmare: Pressure washer hoses and lances are NOT universal—a Bosch Aquatak lance will not fit a Makita or Kärcher gun without an adaptor. List exact machine model compatibility.",
+          "Hot vs cold water ratings: Industrial plant washers often run heated water (up to 80–140°C); cold-water PVC hoses soften and burst on hot machines.",
+          "Frost damage & inlet filters: Remind buyers to fit inlet water filters (grit destroys brass/aluminium pump valves) and store lances/pumps frost-free in winter."
+        ],
+        "ecomm_facets": [
+          "Accessory Type (Lance / Nozzle / High-Pressure Hose / Drain Jetter / Filter / Surface Cleaner)",
+          "Brand / Gun Fitment (Bosch / Makita / M22 Industrial)",
+          "Max Pressure Rating (Bar)",
+          "Hose Length (m)"
+        ],
+        "pairs_with": [
+          "pta-ele",
+          "pta-hea"
+        ],
+        "glossary_terms": [
+          {
+            "term": "M22 x 1.5 Fitting",
+            "meaning": "The common heavy-duty brass screw thread (22mm wide) used to join hoses and trigger guns on commercial pressure washers."
+          },
+          {
+            "term": "Turbo (Dirt-Blaster) Nozzle",
+            "meaning": "A pressure-washer tip containing a spinning ceramic ball that whips a zero-degree jet in a tight circle for maximum cleaning impact."
+          }
+        ],
+        "icon_hint": "pressure-washer"
+      },
+      {
+        "id": "pta-roa",
+        "code": "ROA",
+        "category": "pta",
+        "name": "Router Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/ROA/Router-Accessories",
+        "product_count": null,
+        "aliases": [
+          "router bits",
+          "TCT router cutters",
+          "worktop jigs",
+          "router collets",
+          "guide bushes"
+        ],
+        "what_it_is": "High-speed spinning carving cutters, guide rings, and template jigs used with electric wood routers to hollow out grooves, hinge pockets, and decorative edges. They work like precision miniature milling cutters for shaping timber joinery and cutting clean kitchen worktop joints.",
+        "used_for": "Cutting hinge recesses, kitchen worktop butt-and-scribe joints, decorative timber profiles, dado grooves, and flush-trimming laminates or aluminium composite cladding.",
+        "who_uses_it": "Kitchen fitters, joiners, cabinetmakers, shopfitters, and architectural timber contractors.",
+        "types": [
+          {
+            "name": "1/4\" & 1/2\" Shank TCT Router Cutters",
+            "note": "Straight two-flute bits for slots/worktops, bearing-guided flush-trim bits, and shaped profile cutters (Trend, Freud, Bosch)."
+          },
+          {
+            "name": "Replaceable-Tip (Insert) Worktop & Face Cutters",
+            "note": "Precision cutter bodies holding indexable solid-carbide blades—cheaper per metre when cutting abrasive chipboard worktops."
+          },
+          {
+            "name": "Collets, Reduction Sleeves, Guide Bushes & Jigs",
+            "note": "8mm/12mm/1/4\"/1/2\" collets, 30mm template guide bushes for jigs, and phenolic kitchen-worktop/stair routing jigs."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Shank Diameter (1/4\", 8mm, or 1/2\")",
+            "explain": "Palm/trim routers only take 1/4\" (6.35mm) or 8mm shanks; heavy plunge routers take 1/2\" (12.7mm) shanks. Beware: 6mm European shanks slip dangerously in 1/4\" (6.35mm) collets!"
+          },
+          {
+            "spec": "Cut Diameter, Cut Length & Overall Reach (mm)",
+            "explain": "Worktop jigs require a 12.7mm (1/2\") cut diameter x 50mm cut-length bit paired with a 30mm guide bush."
+          },
+          {
+            "spec": "Bearing Guided vs Unbearing",
+            "explain": "Top- or bottom-mounted ball bearings follow templates or board edges for exact flush trimming."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "1/4\" vs 6mm safety trap: Metric 6mm and imperial 1/4\" (6.35mm) look identical, but tightening a 6mm bit in a 1/4\" collet can let the cutter fly out at 25,000 RPM. Keep shank sizes unmistakably labelled.",
+          "Worktop cutter attach: Whenever a kitchen fitter orders a 12.7mm x 50mm straight bit, cross-sell a 30mm guide bush and spare worktop bolts.",
+          "Never use cheap HSS router bits in MDF/laminate: Abrasive glues burn HSS in seconds—stock TCT (Tungsten Carbide Tipped) as standard."
+        ],
+        "ecomm_facets": [
+          "Shank Size (1/4\" / 1/2\" / 8mm)",
+          "Cutter Profile (Straight / Flush Trim / Round Over / Chamfer / Rebate / Groove)",
+          "Cut Diameter (mm)",
+          "Cut Length (mm)",
+          "Single Cutter vs Bit Set"
+        ],
+        "pairs_with": [
+          "pta-pl6",
+          "pta-sab",
+          "pta-saa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Collet",
+            "meaning": "The split precision steel sleeve inside a router spindle nut that squeezes tightly around the cutter shank; worn collets cause dangerous vibration."
+          },
+          {
+            "term": "Guide Bush",
+            "meaning": "A flanged metal ring bolted to the router baseplate that rides smoothly against a wooden or plastic template jig while the cutter spins inside."
+          }
+        ],
+        "icon_hint": "router-bit"
+      },
+      {
+        "id": "pta-saa",
+        "code": "SAA",
+        "category": "pta",
+        "name": "Sander Accessories",
+        "url": "https://www.parkertools.co.uk/class/PTA/SAA/Sander-Accessories",
+        "product_count": null,
+        "aliases": [
+          "orbital sanding discs",
+          "125mm sanding pads",
+          "150mm sanding discs",
+          "sanding belts",
+          "backing pads"
+        ],
+        "what_it_is": "Stick-on sandpaper discs, endless sanding belts, triangular pads, and replacement rubber backing plates for powered sanders. They are the fast-wearing abrasive skins—from rough stripping grits to ultra-smooth finishing grits—that smooth wood, filler, and painted metal.",
+        "used_for": "Stripping old coatings, smoothing timber joinery and filler, keying paintwork, and blending metal finishes before priming or powder coating.",
+        "who_uses_it": "Decorators, joiners, cabinetmakers, metal fabricators, and bodyshop/restoration teams.",
+        "types": [
+          {
+            "name": "Random-Orbit Hook-and-Loop Discs (125mm & 150mm)",
+            "note": "Perforated paper, film, or mesh (net) discs; mesh abrasives (e.g., Bosch M480 / Mirka style) let dust pass through anywhere without lining up holes."
+          },
+          {
+            "name": "Cloth Sanding Belts (Portable & Linisher Belts)",
+            "note": "Continuous closed abrasive loops (e.g., 75x533mm or 100x610mm for belt sanders, plus narrow 10/13mm powerfile belts for weld dressing)."
+          },
+          {
+            "name": "Replacement Backing Pads & Interface Pads",
+            "note": "Soft/medium/hard Velcro backing plates (whose hooks wear down over time) plus foam interface pads for curved surfaces."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Hole Pattern & Diameter (e.g., 125mm 8-Hole vs 150mm Multi-Hole)",
+            "explain": "Standard paper discs MUST match the dust-hole pattern of the sander's pad (Makita 8-hole differs from Festool/Bosch patterns unless using universal net/mesh discs)."
+          },
+          {
+            "spec": "Grit Size (P40 Coarse to P400+ Ultra-Fine)",
+            "explain": "Lower number = coarser grit for rapid stripping (P40–P80); mid grits smooth timber/filler (P120–P180); high grits finish between paint coats (P240–P400)."
+          },
+          {
+            "spec": "Abrasive Grain (Aluminium Oxide vs Ceramic vs Silicon Carbide)",
+            "explain": "AlOx is economical for wood; Ceramic self-sharpens on tough steel/hardwood; Silicon Carbide cuts lacquer and stone."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Hole-pattern return killer: Traditional 6-hole, 8-hole, and 15-hole discs cause constant wrong-fit returns. Stocking multi-hole or open-mesh net sanding discs solves compatibility across Makita, Bosch, and Milwaukee pads.",
+          "Backing pad wear: Sanding discs stop sticking when users overheat and melt the plastic hooks on their sander's backing pad—sell replacement backing pads and soft foam pad savers right next to disc packs.",
+          "Pack-size economics: Trades buy sanding discs in 25-pack or 50-pack boxes per grit—avoid breaking boxes into loose singles."
+        ],
+        "ecomm_facets": [
+          "Sander Type (Random Orbit / Belt / Sheet / Delta Detail / Powerfile)",
+          "Dimensions (125mm / 150mm / 75x533mm / 13x457mm)",
+          "Grit (P40 / P60 / P80 / P120 / P180 / P240 / Assorted)",
+          "Hole Pattern (8-Hole / Multi-Hole / Mesh Net / Unperforated)",
+          "Pack Size"
+        ],
+        "pairs_with": [
+          "pta-geb",
+          "pta-gop",
+          "pta-aga"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Mesh / Net Abrasive",
+            "meaning": "An open woven screen coated with grit instead of solid paper, allowing 100% dust extraction on any sander without lining up pad holes."
+          },
+          {
+            "term": "Hook-and-Loop (Velcro)",
+            "meaning": "Fleece-backed sanding discs that press onto tiny plastic hooks on a sander's backing pad for quick grit swaps."
+          }
+        ],
+        "icon_hint": "sanding-disc"
+      },
+      {
+        "id": "pta-stn",
+        "code": "STN",
+        "category": "pta",
+        "name": "Stands",
+        "url": "https://www.parkertools.co.uk/class/PTA/STN/Stands",
+        "product_count": null,
+        "aliases": [
+          "mitre saw stands",
+          "roller stands",
+          "sawhorses",
+          "drill press stands",
+          "grinder pedestals"
+        ],
+        "what_it_is": "Folding saw workbenches, height-adjustable roller supports, heavy steel trestles, and bolted floor pedestals that hold power tools or long lengths of steel and timber safely at waist height. Think of them as sturdy extra hands that keep long beams level while one person cuts them.",
+        "used_for": "Supporting long lengths of timber skirting or steel box section safely at waist height during cutting, welding, or grinding on site and in workshops.",
+        "who_uses_it": "Carpenters, shopfitters, steel fabricators, metal workshops, and site contractors.",
+        "types": [
+          {
+            "name": "Folding Mitre Saw Stands (with Extending Arms)",
+            "note": "Wheeled aluminium or steel frames (e.g., Bosch GTA / Makita DEAWST / Milwaukee MSL) with quick-release mounting brackets and 2.5m–3m+ support arms."
+          },
+          {
+            "name": "Adjustable Material Roller Stands & Heavy Trestles",
+            "note": "Height-adjustable steel tripods with a free-spinning ball or cylinder roller to feed long steel bars into bandsaws and chop saws."
+          },
+          {
+            "name": "Workshop Grinder Pedestals & Drill Stands",
+            "note": "Bolt-down cast or fabricated floor columns that free up bench space."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Max Load Capacity (kg)",
+            "explain": "Standard aluminium mitre stands hold ~150–250kg; steel fabricator roller stands must handle heavy steel section without buckling."
+          },
+          {
+            "spec": "Height Adjustment Range (mm) & Extension Span (m)",
+            "explain": "Roller stands must match the exact bed height of the user's bandsaw or chop saw."
+          },
+          {
+            "spec": "Universal vs Brand-Specific Saw Brackets",
+            "explain": "Universal rail brackets fit most mitre saws, but unusual footprints may need an auxiliary plywood sub-plate."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Courier length & weight charges: Long folding mitre stands (over 1.2m boxed) and heavy cast grinder pedestals trigger oversized parcel surcharges—build carriage into sell price or minimum order thresholds.",
+          "Saw-plus-stand bundle: Cross-sell mitre stands on every mitre saw and metal chop-saw listing—higher basket value and fewer site-safety complaints.",
+          "Bracket spares: Contractors lose or bend quick-release tool mounts when swapping saws—keep spare mounting brackets listed."
+        ],
+        "ecomm_facets": [
+          "Stand Type (Mitre Saw Stand / Roller Stand / Sawhorse / Pedestal)",
+          "Max Load Capacity (kg)",
+          "Max Extension Width (m)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-sab",
+          "pta-ele"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Infeed / Outfeed Roller Stand",
+            "meaning": "A height-adjustable tripod topped with a steel roller that supports long steel lengths or timber boards so they do not tip off a saw table."
+          },
+          {
+            "term": "Quick-Release Mounting Brackets",
+            "meaning": "Two removable steel rails bolted under a mitre saw so the heavy saw clips onto and off a stand in seconds."
+          }
+        ],
+        "icon_hint": "saw-stand"
+      },
+      {
+        "id": "pta-drw",
+        "code": "DRW",
+        "category": "pta",
+        "name": "Wood Drilling",
+        "url": "https://www.parkertools.co.uk/class/PTA/DRW/Wood-Drilling",
+        "product_count": null,
+        "aliases": [
+          "flat wood bits",
+          "spade bits",
+          "auger bits",
+          "Forstner bits",
+          "brad point bits"
+        ],
+        "what_it_is": "Drill bits shaped specifically for timber—including flat paddle bits, deep spiral augers, and flat-bottomed hinge cutters—with sharp outer spurs that slice wood fibres cleanly instead of tearing them. They let electricians, plumbers, and joiners bore neat holes through joists, oak beams, and cabinet doors.",
+        "used_for": "Boring deep cable and pipe holes through roof joists and timber framing, neat dowel joints, and flat-bottomed cabinet hinge pockets.",
+        "who_uses_it": "Carpenters, joiners, electricians (first-fix wiring), plumbers, and kitchen/shop fitters.",
+        "types": [
+          {
+            "name": "Flat / Spade Bits (e.g., Bosch SelfCut Speed)",
+            "note": "Fast, affordable paddle-shaped 1/4\" hex bits (6mm–38mm) with threaded self-feed tips for rapid wiring and pipe holes in softwood joists."
+          },
+          {
+            "name": "Auger & Self-Feed Bits (150mm to 600mm long)",
+            "note": "Deep spiral flutes and threaded screw tips that pull themselves cleanly through thick oak beams and railway sleepers."
+          },
+          {
+            "name": "Brad-Point & Forstner Bits",
+            "note": "Brad-point bits prevent wandering on visible joinery; Forstner bits bore clean flat-bottomed 26mm/35mm pockets for concealed kitchen cabinet hinges."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Bit Diameter & Length (mm)",
+            "explain": "16mm, 20mm, 22mm, 25mm, and 32mm are top sellers for plumbing pipes and electrical conduit; long augers (235mm–450mm) cross double joists."
+          },
+          {
+            "spec": "Shank Type (1/4\" Hex Quick-Change vs Hex/Round)",
+            "explain": "1/4\" hex flat bits snap into impact drivers and combi drills; heavy augers over 20mm typically need a 10mm/13mm 3-jaw chuck (impact drivers can snap auger shanks)."
+          },
+          {
+            "spec": "Nail-Safe / Bi-Metal Construction",
+            "explain": "Standard high-carbon augers chip instantly if they strike a hidden joist nail; nail-resistant tri-flute/bi-metal styles survive first-fix site work."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "G & J Hall",
+          "Starrett"
+        ],
+        "buyer_tips": [
+          "1/4\" Hex in Impact Drivers warning: Large 25mm+ self-feed auger bits generate huge wrist-twisting torque and must NEVER be forced with an impact driver's 1/4\" hex collar if not impact-rated.",
+          "35mm Forstner hinge attach: 35mm is the universal European concealed cabinet hinge size—pair 35mm Forstner bits with kitchen/cabinet hardware.",
+          "Extension shanks: Electricians love 150mm/300mm 1/4\" hex extensions to push standard flat bits through deep ceiling voids—great add-on."
+        ],
+        "ecomm_facets": [
+          "Bit Type (Flat Spade / Auger / Brad-Point / Forstner / Self-Feed)",
+          "Diameter (mm)",
+          "Overall Length (mm)",
+          "Shank Fitting (1/4\" Hex / Round / Hex 10mm+)",
+          "Single Bit vs Set"
+        ],
+        "pairs_with": [
+          "pta-dr5",
+          "pta-hsa",
+          "pta-cna"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Brad-Point (Lip & Spur)",
+            "meaning": "A wood drill tip with a sharp centre spike and two outer slicing spurs that score the hole circle cleanly before removing the wood."
+          },
+          {
+            "term": "Forstner Bit",
+            "meaning": "A rim-guided circular wood bit that drills smooth, flat-bottomed holes (used for concealed hinges) even on overlapping edges."
+          }
+        ],
+        "icon_hint": "wood-auger-bit"
+      }
+    ]
+  }
+]

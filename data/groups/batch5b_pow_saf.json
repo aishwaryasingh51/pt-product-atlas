@@ -1,0 +1,1980 @@
+[
+  {
+    "id": "pow",
+    "code": "POW",
+    "name": "Power Tools",
+    "url": "https://www.parkertools.co.uk/group/POW/Power-Tools",
+    "icon_hint": "power-tools",
+    "summary": "Mains-powered, battery-powered, and compressed-air machines that cut, drill, grind, fasten, heat, and light up steelworks and building sites. Think of them as the heavy-lifting engines of a workshop, replacing slow hand effort with fast, repeatable mechanical force.",
+    "product_count": null,
+    "brands": [
+      "Bosch",
+      "Makita",
+      "Milwaukee",
+      "Rotabroach",
+      "SIP",
+      "Defender"
+    ],
+    "subcategories": [
+      {
+        "id": "pow-grd",
+        "code": "GRD",
+        "category": "pow",
+        "name": "Grinders",
+        "url": "https://www.parkertools.co.uk/class/POW/GRD/Grinders?form=AGR",
+        "product_count": null,
+        "aliases": [
+          "angle grinder",
+          "whizzer",
+          "9 inch grinder",
+          "4.5 inch grinder",
+          "die grinder"
+        ],
+        "what_it_is": "A handheld spinning tool that drives abrasive discs at thousands of turns per minute to slice through metal, smooth rough welds, or grind down stone. Think of it like a high-speed spinning pizza cutter built for solid steel.",
+        "used_for": "Cutting steel bars, trimming bolts, cleaning up weld seams before painting, and slicing paving slabs or masonry on site.",
+        "who_uses_it": "Steel fabricators, welders, groundworkers, roofers, and general builders",
+        "types": [
+          {
+            "name": "115mm / 125mm Small Angle Grinders",
+            "note": "Compact one-handed or two-handed grinders (4.5-inch and 5-inch) for cutting sheet metal, dressing welds, and tight spaces."
+          },
+          {
+            "name": "230mm Large Angle Grinders",
+            "note": "Heavy 9-inch two-handed machines for deep cuts through thick steel plate, kerb stones, and concrete blocks."
+          },
+          {
+            "name": "Die Grinders (Straight & Angled)",
+            "note": "Pencil-shaped high-RPM tools that spin small carbide burrs or mounted stones inside pipes and awkward weld corners."
+          },
+          {
+            "name": "Bench Grinders",
+            "note": "Bolt-down workshop machines with two spinning wheels used to sharpen drill bits and deburr small steel offcuts."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Disc Diameter (115mm, 125mm, 230mm)",
+            "explain": "Sets the maximum cut depth and guard size — a 115mm grinder cannot fit a 125mm disc without illegally removing the safety guard."
+          },
+          {
+            "spec": "Power Source (18V Cordless vs 110V CTE vs 230V)",
+            "explain": "HSE guidance (HSG141 / BS 7375) and virtually all commercial UK construction site rules require 110V CTE (Centre-Tapped to Earth, yellow plug) for corded portable tools or cordless alternatives (so ordering 230V for commercial site use causes instant returns); 230V blue/3-pin is for workshops and domestic sites."
+          },
+          {
+            "spec": "Switch Type (Paddle / Deadman vs Slide)",
+            "explain": "A paddle (deadman) switch stops the wheel the instant a worker drops the tool — many UK Tier-1 contractors ban lock-on slide switches on site."
+          },
+          {
+            "spec": "Spindle Thread (M14)",
+            "explain": "Standard UK/EU grinder spindle thread is M14, ensuring discs, cup brushes, and backing pads screw straight on."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Body Only vs Kit trap: Most Bosch, Makita, and Milwaukee cordless grinders are sold 'Body Only' (naked tool in a box with zero batteries or charger) — always flag battery compatibility clearly on the product title and cross-sell a starter kit.",
+          "Check UK site voltage: Always stock 110V yellow-plug versions alongside 230V for corded grinders, because UK construction sites reject 230V tools at the gate.",
+          "Every grinder sale is an instant consumable repeat order — attach-sell 115mm/125mm ultra-thin slitting discs, flap discs, and EN 166 Grade B goggles or face shields."
+        ],
+        "ecomm_facets": [
+          "Disc Diameter (mm)",
+          "Power Source (18V / 110V / 230V)",
+          "Battery Platform (LXT / M18 / Bosch 18V)",
+          "Switch Type (Paddle / Slide)",
+          "Body Only vs Kit"
+        ],
+        "pairs_with": [
+          "abr-cu2",
+          "abr-gri",
+          "pta-aga",
+          "saf-eye"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Body Only / Naked Tool",
+            "meaning": "A cordless power tool sold without batteries, charger, or carry case, aimed at tradespeople who already own that brand's battery platform."
+          },
+          {
+            "term": "110V CTE (Centre-Tapped to Earth)",
+            "meaning": "UK site-safe electricity stepped down via a transformer so the maximum shock to earth is 55V, always fitted with yellow BS EN 60309 plugs."
+          },
+          {
+            "term": "Paddle / Deadman Switch",
+            "meaning": "A safety trigger that springs off automatically when released so a dropped grinder stops spinning immediately."
+          },
+          {
+            "term": "Kickback Brake / Rapid Stop",
+            "meaning": "Electronic clutch and brake that stops the spinning disc in under 2 seconds if the disc pinches inside a steel cut."
+          }
+        ],
+        "icon_hint": "grinder"
+      },
+      {
+        "id": "pow-drs",
+        "code": "DRS",
+        "category": "pow",
+        "name": "Drills",
+        "url": "https://www.parkertools.co.uk/class/POW/DRS/Drills",
+        "product_count": null,
+        "aliases": [
+          "combi drill",
+          "SDS drill",
+          "mag drill",
+          "rotabroach",
+          "cordless drill driver"
+        ],
+        "what_it_is": "Powered machines that spin or hammer-spin cutting bits to bore clean holes through steel, concrete, brick, or timber. Ranges from everyday handheld battery drills up to heavy magnet-anchored steel-beam drills that lock onto girders like a giant fridge magnet.",
+        "used_for": "Drilling bolt holes in structural steel beams, boring anchor holes into concrete floors, and driving screws during site assembly.",
+        "who_uses_it": "Steel erectors, metal fabricators, M&E installers, groundworkers, and carpenters",
+        "types": [
+          {
+            "name": "Magnetic Base Drills (Mag Drills)",
+            "note": "Rotabroach-style portable drills with an electromagnet base that clamps flat onto steel girders to cut large holes with annular broach cutters."
+          },
+          {
+            "name": "SDS+ & SDS-Max Rotary Hammer Drills",
+            "note": "Heavy-piston hammer drills designed specifically to smash through concrete and masonry fast without burning out."
+          },
+          {
+            "name": "Combi Drills & Drill Drivers",
+            "note": "Everyday cordless pistol-grip drills; combi drills add light masonry hammer mode whereas drill drivers are strictly for steel, wood, and screws."
+          },
+          {
+            "name": "Right-Angle & Diamond Core Drills",
+            "note": "Specialist drills for tight spaces between joists or cutting large plumbing/ducting holes through brick and concrete walls."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Chuck / Shank System (3-Jaw vs SDS+ vs SDS-Max vs Weldon 19mm)",
+            "explain": "Standard drills use a 13mm 3-jaw chuck; heavy concrete drills need slotted SDS+ or SDS-Max bits; mag drills clamp 19mm Weldon-shank annular cutters."
+          },
+          {
+            "spec": "Magnetic Adhesion & Cut Capacity (Mag Drills)",
+            "explain": "Measured in Newtons or kg of hold (e.g. 10,000N+) plus max cutter diameter (e.g. 32mm–100mm) and stroke depth."
+          },
+          {
+            "spec": "Battery Platform Lock-In (18V LXT / M18 / Bosch 18V)",
+            "explain": "Batteries are strictly brand-locked — a Makita LXT battery will never physically slide onto a Milwaukee M18 or Bosch Professional tool."
+          },
+          {
+            "spec": "Torque (Nm) & Brushless Motor",
+            "explain": "Brushless motors run cooler and last longer per battery charge; higher Newton-metre (Nm) torque drives bigger steel hole cutters without stalling."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "Rotabroach"
+        ],
+        "buyer_tips": [
+          "Mag drills are a flagship ParkerTools steel-trade category: never ship a Rotabroach mag drill without reminding the buyer about safety chains (in case power cuts out overhead), Weldon-shank broach cutters, and cutting oil.",
+          "Avoid the 'SDS vs standard bit' return: standard round-shank masonry bits will fall straight out of an SDS+ chuck unless the customer adds an SDS chuck adaptor.",
+          "Watch out for 'Body Only' vs '2x 5.0Ah Kit' SKU mix-ups — they often share near-identical model numbers except a suffix letter (e.g., Z on Makita, 0 on Milwaukee)."
+        ],
+        "ecomm_facets": [
+          "Drill Type (Combi / SDS+ / Mag Drill)",
+          "Power Source (18V / 110V / 230V)",
+          "Chuck / Fitting Type (13mm / SDS+ / 19mm Weldon)",
+          "Max Drilling Capacity in Steel (mm)",
+          "Body Only vs Kit"
+        ],
+        "pairs_with": [
+          "pta-mca",
+          "pta-drm",
+          "pta-drc",
+          "pta-bch"
+        ],
+        "glossary_terms": [
+          {
+            "term": "SDS+ / SDS-Max",
+            "meaning": "Slotted Drive System — push-in grooved drill shanks that slide back and forth inside a hammer drill chuck without slipping under heavy concrete hammering."
+          },
+          {
+            "term": "Weldon Shank (19mm)",
+            "meaning": "A cylindrical cutter shank with two flat sides locked by grub screws inside a magnetic drill arbor so annular cutters cannot spin loose."
+          },
+          {
+            "term": "Brushless Motor",
+            "meaning": "An electronically controlled motor with no wearing carbon brushes, delivering around 25–30% more runtime and longer tool life."
+          },
+          {
+            "term": "Battery Platform Lock-In",
+            "meaning": "Each brand's slide-on battery rails and electronics (e.g. Makita LXT, Milwaukee M18, Bosch Professional 18V) only work with that brand's tools and chargers."
+          }
+        ],
+        "icon_hint": "drill"
+      },
+      {
+        "id": "pow-imw",
+        "code": "IMW",
+        "category": "pow",
+        "name": "Impact Wrenches",
+        "url": "https://www.parkertools.co.uk/class/POW/IMW/Impact-Wrench?form=IMP",
+        "product_count": null,
+        "aliases": [
+          "rattle gun",
+          "nut runner",
+          "impact gun",
+          "impact driver",
+          "torque gun"
+        ],
+        "what_it_is": "A high-power bolting gun that delivers rapid rotational hammer blows to tighten or snap loose stubborn nuts and heavy bolts without twisting the operator's wrist. Picture a tiny internal hammer tapping a spanner hundreds of times a second.",
+        "used_for": "Spinning structural bolts tight on steel frames, removing rusted plant/vehicle wheel nuts, and driving heavy concrete screw anchors.",
+        "who_uses_it": "Steel erectors, plant mechanics, HGV/fleet fitters, scaffolding crews, and M&E engineers",
+        "types": [
+          {
+            "name": "1/2-Inch Square Drive Impact Wrenches",
+            "note": "The everyday workhorse for M10–M20 steelwork bolts, scaffolding fittings, and concrete anchor screws."
+          },
+          {
+            "name": "3/4-Inch & 1-Inch High-Torque Impact Wrenches",
+            "note": "Heavy-duty guns producing 1,200–2,400+ Nm for large M24–M36 structural steel connections and earthmoving machinery."
+          },
+          {
+            "name": "1/4-Inch Hex Impact Drivers",
+            "note": "Compact guns that take hex-shank screwdriver bits for roofing self-drilling TEK screws and timber framing."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Drive Size (1/4\" Hex, 3/8\", 1/2\", 3/4\", 1\")",
+            "explain": "Must match the socket square drive; 1/2\" is standard site size, while 1/4\" hex is for screwdriver/nut-setter bits."
+          },
+          {
+            "spec": "Fastening vs Nut-Busting Torque (Nm)",
+            "explain": "Fastening torque tightens new bolts; nut-busting (breakaway) torque is the higher peak force used to crack off seized rusted nuts."
+          },
+          {
+            "spec": "Anvil Retention (Friction Ring / Hog Ring vs Detent Pin)",
+            "explain": "Hog rings let mechanics swap sockets fast by hand; detent pins lock sockets tightly for overhead steel erection so sockets cannot drop."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Never let a customer run shiny chrome hand-ratchet sockets on an impact wrench — they can shatter dangerously; always cross-sell black hardened Cr-Mo impact sockets (PTA/IMW).",
+          "Check anvil retention for steel erectors working at height: detent-pin or thru-hole anvils with retaining pins/O-rings are often specified to stop sockets falling off beams.",
+          "Warn buyers that standard impact wrenches are NOT calibrated torque tools — structural HSFG (High-Strength Friction Grip) bolts still require a calibrated torque wrench or shear wrench."
+        ],
+        "ecomm_facets": [
+          "Drive Size (1/4\" Hex / 1/2\" / 3/4\")",
+          "Max Breakaway Torque (Nm)",
+          "Power Source (18V Cordless / 110V / Air)",
+          "Anvil Type (Hog Ring / Detent Pin)",
+          "Body Only vs Kit"
+        ],
+        "pairs_with": [
+          "pta-imw",
+          "pta-scd",
+          "pta-bch",
+          "fix-bol"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Nut-Busting / Breakaway Torque",
+            "meaning": "The maximum reverse rotational force (in Newton-metres) a gun can apply to loosen a rusted or over-tightened bolt."
+          },
+          {
+            "term": "Hog Ring (Friction Ring)",
+            "meaning": "A small spring ring around the square drive tip that grips sockets tightly enough to hold them, while allowing quick hand changes."
+          },
+          {
+            "term": "Impact Driver vs Impact Wrench",
+            "meaning": "An impact driver has a 1/4\" hex collet for driving screws; an impact wrench has a square drive anvil for sockets and bolts."
+          }
+        ],
+        "icon_hint": "wrench"
+      },
+      {
+        "id": "pow-air",
+        "code": "AIR",
+        "category": "pow",
+        "name": "Air Tools",
+        "url": "https://www.parkertools.co.uk/class/POW/AIR/Air-Tools",
+        "product_count": null,
+        "aliases": [
+          "pneumatic tools",
+          "air compressor tools",
+          "air impact gun",
+          "air chisel",
+          "air grinder"
+        ],
+        "what_it_is": "Lightweight workshop tools and air compressors that run on pressurised air pushed through a hose instead of electricity or batteries. Because the heavy motor sits back on the floor inside the compressor tank, the tool in your hand stays cool, slim, and practically indestructible.",
+        "used_for": "Continuous high-speed grinding, bolting, needle scaling rust off steel beams, spray painting, and tyre/workshop servicing in fixed fabrication bays.",
+        "who_uses_it": "Steel fabrication workshops, agricultural engineers, commercial garages, and bodyshops",
+        "types": [
+          {
+            "name": "Air Compressors (Direct-Drive & Belt-Drive)",
+            "note": "The power station that squeezes air into a steel receiver tank; belt-drive units run quieter and cooler for continuous workshop use."
+          },
+          {
+            "name": "Pneumatic Grinders, Sanders & Needle Scalers",
+            "note": "Continuous-duty air tools for fettling welds, stripping heavy rust/mill scale, and prepping steel for paint."
+          },
+          {
+            "name": "Pneumatic Impact Wrenches & Ratchets",
+            "note": "Compact, high-torque air guns used all day on vehicle bays and assembly benches without battery fade."
+          },
+          {
+            "name": "Spray Guns, Blow Guns & Tyre Inflators",
+            "note": "Workshop finishing, swarf cleaning (using regulated safety nozzles), and fleet tyre maintenance tools."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Air Consumption (CFM / L/min) & Pressure (Bar / PSI)",
+            "explain": "Tools normally need ~6.2 bar (90 PSI) and a steady flow measured in CFM (Cubic Feet per Minute) — the compressor's Free Air Delivery (FAD) must beat the tool's CFM demand."
+          },
+          {
+            "spec": "FAD vs Piston Displacement",
+            "explain": "Piston displacement is theoretical input; Free Air Delivery (FAD) is the real air coming out the hose — always size compressors on FAD, typically ~65–75% of displacement."
+          },
+          {
+            "spec": "Airline Coupling Type (PCL Standard / Euro / BSP Thread)",
+            "explain": "UK workshops mostly use PCL Vertex/XF couplings and 1/4\" BSP air inlets; mismatched Euro vs UK PCL fittings will not click together."
+          }
+        ],
+        "brands": [
+          "SIP",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Biggest purchasing trap in Air Tools: a customer buys a 12 CFM air die grinder or sander to run on a tiny 6 CFM DIY compressor — the tank empties in 15 seconds and the tool stalls. Always check FAD CFM > tool CFM.",
+          "Check compressor electrics: 3HP (2.2 kW) 230V compressors often draw high start-up amps and can trip standard 13A domestic plug sockets — advise 16A blue commando supply where required.",
+          "Attach-sell an inline FRL (Filter-Regulator-Lubricator) and air tool oil — dry, wet, or un-oiled compressed air destroys pneumatic vane motors within weeks."
+        ],
+        "ecomm_facets": [
+          "Tool Type (Compressor / Wrench / Grinder / Scaler)",
+          "Air Consumption (CFM)",
+          "Operating Pressure (Bar / PSI)",
+          "Tank Size (Litres) / Motor HP",
+          "Air Inlet Thread (BSP)"
+        ],
+        "pairs_with": [
+          "pta-aia",
+          "pta-oil",
+          "saf-eye",
+          "saf-her"
+        ],
+        "glossary_terms": [
+          {
+            "term": "CFM (Cubic Feet per Minute) & FAD",
+            "meaning": "Measures air flow volume; Free Air Delivery (FAD) is the genuine usable air output at working pressure after compressor losses."
+          },
+          {
+            "term": "FRL Unit (Filter-Regulator-Lubricator)",
+            "meaning": "A three-stage unit mounted on the air line that traps water, sets pressure to 90 PSI, and injects misted oil to keep air tools alive."
+          },
+          {
+            "term": "PCL Coupling",
+            "meaning": "The classic UK quick-release brass/steel air hose snap connector; incompatible with wider Euro-profile couplings."
+          }
+        ],
+        "icon_hint": "air-compressor"
+      },
+      {
+        "id": "pow-ri3",
+        "code": "RI3",
+        "category": "pow",
+        "name": "Blind Rivet Nut Tools",
+        "url": "https://www.parkertools.co.uk/class/POW/RI3/Blind-Rivet-Nuts",
+        "product_count": null,
+        "aliases": [
+          "rivnut gun",
+          "nutsert tool",
+          "cordless rivnut gun",
+          "air rivnut setter",
+          "threaded insert tool"
+        ],
+        "what_it_is": "Powered setting guns that pull and squash collapsible threaded metal inserts inside thin sheet steel or hollow box section where you cannot reach behind to hold a normal nut. Think of it as an instant, heavy-duty powered zip-up thread maker for thin metal.",
+        "used_for": "Installing strong screw threads (M4 to M12) into steel box-section frames, van racking, cladding panels, and electrical enclosures from one side only.",
+        "who_uses_it": "Sheet metal fabricators, vehicle bodybuilders, balustrade installers, and M&E contractors",
+        "types": [
+          {
+            "name": "Cordless Battery Rivet Nut Guns",
+            "note": "Brushless 18V tools (e.g. Milwaukee M18 / Makita) that pull M4–M10/M12 inserts rapidly on site with zero air hoses."
+          },
+          {
+            "name": "Air-Hydraulic Rivet Nut Tools",
+            "note": "Workshop production guns using compressed air + internal hydraulic oil pressure to set stainless steel M8–M12 rivnuts effortlessly."
+          },
+          {
+            "name": "Spare Mandrels & Nosepieces",
+            "note": "Threaded pull-studs (M4, M5, M6, M8, M10, M12) that wear out over thousands of pulls and must be stocked as spares."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Thread Capacity Range (M3–M12) & Material Rating",
+            "explain": "A gun rated up to M10 aluminium may stall or snap mandrels on M10 stainless steel (A2/A4), which needs far higher pulling force."
+          },
+          {
+            "spec": "Pulling Force (kN)",
+            "explain": "Typical powered guns pull 15–22 kN; stainless steel M10/M12 rivnuts demand the upper end of pulling force."
+          },
+          {
+            "spec": "Stroke Length & Spin-On / Spin-Off",
+            "explain": "Automatic spin-on and spin-off motors thread the insert onto the mandrel and unscrew cleanly after setting, tripling production speed."
+          }
+        ],
+        "brands": [
+          "Milwaukee",
+          "Makita",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "Confusion alert: ParkerTools shares the class name 'Blind Rivet Nuts' across both POW/RI3 and FIX/RI3 — make sure POW listings clearly target the powered setting guns and spare mandrels, linking back to FIX/RI3 for the actual rivnut fasteners.",
+          "Always verify stainless steel capacity: buyers regularly burn out or strip an aluminium-rated gun trying to pull A2 stainless steel M10 rivnuts.",
+          "High-attach consumables: every gun buyer needs matching M5/M6/M8/M10 blind rivet nuts (FIX/RI3) and spare mandrels."
+        ],
+        "ecomm_facets": [
+          "Power Source (18V Cordless / Air-Hydraulic)",
+          "Max Thread Size (M6 / M8 / M10 / M12)",
+          "Stainless Steel Rated (Yes / No)",
+          "Pulling Force (kN)",
+          "Included Mandrel Sizes"
+        ],
+        "pairs_with": [
+          "fix-ri3",
+          "pta-drm",
+          "pta-bch"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Rivnut / Blind Rivet Nut (Nutsert)",
+            "meaning": "A hollow, internally threaded metal sleeve that bulges on the hidden side when pulled, leaving a permanent steel bolt thread."
+          },
+          {
+            "term": "Mandrel",
+            "meaning": "The hardened threaded steel pin inside the gun nose that screws into the rivnut and pulls it tight — the main wear item on the tool."
+          },
+          {
+            "term": "Pulling Force (kN)",
+            "meaning": "Kilonewtons of linear tug the tool exerts to collapse the rivnut body cleanly without stripping its threads."
+          }
+        ],
+        "icon_hint": "rivet-gun"
+      },
+      {
+        "id": "pow-saw",
+        "code": "SAW",
+        "category": "pow",
+        "name": "Saws",
+        "url": "https://www.parkertools.co.uk/class/POW/SAW/Saws?form=MCS",
+        "product_count": null,
+        "aliases": [
+          "chop saw",
+          "metal cut-off saw",
+          "reciprocating saw",
+          "sabre saw",
+          "circular saw"
+        ],
+        "what_it_is": "Powered cutting machines that slice steel beams, pipework, sheet metal, or timber quickly and squarely using spinning toothed discs, moving bands, or back-and-forth blades. Think of everything from a heavy bench chop-saw for steel bars to a handheld demolition saw for cutting out old pipes.",
+        "used_for": "Mitre-cutting steel box section and angle iron in fabrication shops, trimming roof purlins, cutting pipework in situ, and framing site timber.",
+        "who_uses_it": "Steel fabricators, mechanical & electrical contractors, demolition crews, roofers, and carpenters",
+        "types": [
+          {
+            "name": "Metal Cut-Off & Cold Chop Saws",
+            "note": "Bench-mounted 355mm saws (abrasive wheel or cold-cut TCT carbide blade) that slice steel tube, channel, and angle iron cleanly at 90° or 45°."
+          },
+          {
+            "name": "Reciprocating / Sabre Saws",
+            "note": "Handheld push-pull demolition saws ideal for cutting steel pipework, bolts, and pallet nails in tight corners."
+          },
+          {
+            "name": "Portable Metal-Cutting Circular & Band Saws",
+            "note": "Spark-free or low-spark handheld saws used on hot-work-restricted sites to slice Unistrut, threaded rod, and steel tray."
+          },
+          {
+            "name": "Jigsaws, Mitre Saws & Wood Circular Saws",
+            "note": "Precision curve-cutting, crosscutting, and ripping saws for timber framing, hoarding, and sheet materials."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Blade Diameter & Bore Size (e.g. 355mm x 25.4mm)",
+            "explain": "Chop saws usually take 355mm blades with a 25.4mm (1\") bore; circular saws vary between 136mm, 165mm, 184mm, and 190mm."
+          },
+          {
+            "spec": "Abrasive Cut-Off vs TCT Cold-Cut Metal Saw",
+            "explain": "Abrasive wheels throw sparks and heat; TCT carbide-tipped chop saws run slower (~1,300 RPM), cut cool with zero burrs, and must NEVER run high-RPM abrasive discs (and vice versa!)."
+          },
+          {
+            "spec": "Power Source (18V Cordless vs 110V vs 230V)",
+            "explain": "Workshop chop saws are often 230V (or 110V on site); site reciprocating and band saws are overwhelmingly 18V cordless."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "Critical safety & return trap: 355mm abrasive chop saws spin around 3,800 RPM, whereas TCT carbide metal chop saws spin around 1,300 RPM — putting a TCT blade on a high-speed abrasive saw shatters carbide teeth dangerously. Flag RPM limits clearly.",
+          "Hot-works permit saver: portable cordless band saws (like Milwaukee M18 Fuel) cut steel strut and pipe virtually spark-free, making them an easy upsell to M&E contractors working in live buildings.",
+          "Always attach-sell spare blades (`PTA/SAB`) or 355mm cut-off discs (`ABR/CU2`) — a saw without spare blades walks a repeat order out the door."
+        ],
+        "ecomm_facets": [
+          "Saw Type (Chop / Reciprocating / Band / Circular / Jigsaw)",
+          "Target Material (Steel / Wood / Multi-Material)",
+          "Blade Diameter (mm)",
+          "Power Source (18V / 110V / 230V)",
+          "Body Only vs Kit"
+        ],
+        "pairs_with": [
+          "pta-sab",
+          "abr-cu2",
+          "pta-bch",
+          "saf-eye"
+        ],
+        "glossary_terms": [
+          {
+            "term": "TCT (Tungsten Carbide Tipped) Cold-Cut Saw",
+            "meaning": "A low-RPM metal saw whose hardened teeth shear steel cleanly with minimal sparks and cool-to-touch edges."
+          },
+          {
+            "term": "Hot-Works Permit",
+            "meaning": "Strict UK site permission required before using spark-producing tools like grinders or abrasive saws near flammable materials."
+          },
+          {
+            "term": "Kerf",
+            "meaning": "The width of the slot cut out by a saw blade; thinner kerf blades drain cordless batteries far more slowly."
+          }
+        ],
+        "icon_hint": "saw"
+      },
+      {
+        "id": "pow-bnb",
+        "code": "B&B",
+        "category": "pow",
+        "name": "Battery Chargers & Boosters",
+        "url": "https://www.parkertools.co.uk/class/POW/B&B/Battery-Chargers-%26-Boosters?form=BCH",
+        "product_count": null,
+        "aliases": [
+          "jump starter",
+          "booster pack",
+          "vehicle battery charger",
+          "12V 24V starter charger",
+          "rescue pac"
+        ],
+        "what_it_is": "Heavy-duty workshop chargers and portable jump-start power packs built to revive flat 12-volt or 24-volt batteries in vans, diggers, forklifts, and site generators. Think of them as giant industrial defibrillators and smart wall chargers for fleet and plant machinery.",
+        "used_for": "Jump-starting dead diesel vans, tractors, scissor lifts, and site dumpers on cold mornings, plus trickle-charging workshop vehicle batteries overnight.",
+        "who_uses_it": "Plant hire depots, fleet mechanics, agricultural yards, site managers, and commercial workshops",
+        "types": [
+          {
+            "name": "Portable Jump-Start Booster Packs",
+            "note": "Self-contained AGM lead-acid or compact lithium packs (e.g. SIP Rescue Pac) carried out into the yard to start dead 12V/24V engines."
+          },
+          {
+            "name": "Wheeled Workshop Starter-Chargers",
+            "note": "Trolley-mounted mains chargers with high-amp engine-start boost modes for garage bays and plant workshops."
+          },
+          {
+            "name": "Smart Multi-Stage Battery Chargers",
+            "note": "Microprocessor chargers that automatically maintain Lead-Acid, AGM, Gel, or Lithium vehicle batteries without overcharging."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Output Voltage (12V vs Dual 12V/24V)",
+            "explain": "Vans and cars use 12V; lorries, heavy plant, and telehandlers usually run 24V — buying a 12V-only booster will not start a 24V digger."
+          },
+          {
+            "spec": "Cranking / Peak Amps (CA / PA)",
+            "explain": "Shows starting punch for cold diesel engines — big diesel plant needs 1,500–3,000+ peak amps, whereas small petrol cars need far less."
+          },
+          {
+            "spec": "Battery Chemistry Support (Lead-Acid / AGM / Lithium)",
+            "explain": "Modern stop-start vans use AGM or EFB batteries that get damaged by old dumb transformer chargers; smart chargers adjust voltage safely."
+          }
+        ],
+        "brands": [
+          "SIP",
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Separate from Power Tool Chargers (`PTA/BCH`): `POW/B&B` focuses on automotive/plant 12V/24V chargers and jump-start boosters (like SIP), whereas cordless drill battery packs live in `PTA/BCH` — cross-link both clearly in search.",
+          "Shelf-life & battery care trap: lead-acid booster packs sitting uncharged in a warehouse slowly sulphate and die permanently — purchasing should order fast-moving quantities and warehouse staff must top-up charge stored AGM boosters every 3 months.",
+          "Check 230V input plug amps on big wheeled workshop starter-chargers: heavy boost modes often require a 16A/32A industrial supply, not a standard 13A wall socket."
+        ],
+        "ecomm_facets": [
+          "Unit Type (Portable Booster / Smart Charger / Wheeled Starter)",
+          "Voltage Output (12V / 24V / Dual)",
+          "Peak Starting Amps",
+          "Battery Compatibility (Lead-Acid / AGM / Lithium)",
+          "Mains Input (230V 13A / 16A)"
+        ],
+        "pairs_with": [
+          "pta-bch",
+          "pow-air",
+          "pow-lit",
+          "saf-glo"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Cranking Amps (CA) vs Peak Amps",
+            "meaning": "Cranking Amps measure sustained power for 30 seconds to turn an engine over; Peak Amps are a brief 1-second burst headline figure."
+          },
+          {
+            "term": "AGM (Absorbent Glass Mat)",
+            "meaning": "A sealed, spill-proof lead-acid battery common in modern vans and booster packs that requires controlled smart-charger voltage."
+          },
+          {
+            "term": "Sulphation",
+            "meaning": "Permanent crystal build-up inside lead-acid batteries when left flat in storage too long, killing their ability to hold charge."
+          }
+        ],
+        "icon_hint": "battery-charging"
+      },
+      {
+        "id": "pow-hea",
+        "code": "HEA",
+        "category": "pow",
+        "name": "Heaters & Dehumidifiers",
+        "url": "https://www.parkertools.co.uk/class/POW/HEA/Heaters-%26-Dehumidifiers",
+        "product_count": null,
+        "aliases": [
+          "space heater",
+          "diesel heater",
+          "building dryer",
+          "fan heater",
+          "infrared heater"
+        ],
+        "what_it_is": "Industrial warm-air blowers, radiant heat lamps, and moisture-pulling drying machines built for freezing workshops and damp construction sites. Think of them as industrial-strength versions of your home radiator and bathroom extractor, scaled up to warm cavernous steel sheds or dry out wet plaster.",
+        "used_for": "Heating uninsulated fabrication workshops in winter, curing paint and epoxy coatings, and drying out flood-damaged rooms or fresh concrete screeds.",
+        "who_uses_it": "Steel fabrication shops, plasterers, decorators, plant hire fleets, and warehouse managers",
+        "types": [
+          {
+            "name": "Electric Fan & Infrared Heaters (230V / 110V / 400V)",
+            "note": "Clean, fume-free heat for enclosed workshops, cabins, and garages; infrared heaters warm people and steel directly without heating all the air."
+          },
+          {
+            "name": "Propane Gas & Paraffin/Diesel Space Heaters",
+            "note": "High-output portable blowers (e.g. SIP Fireball) for large, well-ventilated open bays and agricultural sheds."
+          },
+          {
+            "name": "Industrial Building Dehumidifiers",
+            "note": "Heavy steel-cased wheeled dryers that pull 20–50+ litres of water per day out of damp rooms into a tank or drain hose."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Heat Output (kW & BTU/hr)",
+            "explain": "Measures warming power — a 2–3 kW 13A plug-in heater warms a small cabin, whereas a large steel workshop needs 15–50 kW (100,000+ BTU)."
+          },
+          {
+            "spec": "Direct-Fired vs Indirect / Electric (Fumes & Oxygen)",
+            "explain": "Direct-fired diesel/gas heaters blow exhaust fumes into the room and MUST only be used in heavily ventilated spaces; electric or flued indirect heaters are fume-free."
+          },
+          {
+            "spec": "Dehumidifier Extraction Rate (Litres/Day) & Continuous Drain",
+            "explain": "Rated at 30°C/80% humidity; UK winter sites run colder (~10–15°C), so buy higher capacity or desiccant models and attach a continuous drain hose."
+          }
+        ],
+        "brands": [
+          "SIP",
+          "Defender"
+        ],
+        "buyer_tips": [
+          "Crucial electrical trap: a 3 kW electric heater is the absolute limit for a standard UK 13A 230V plug — anything 5 kW, 9 kW, or 15 kW requires a 16A/32A single-phase or 400V 3-phase red commando socket.",
+          "Seasonal stock spike: UK trade demand explodes on the first November frost and during winter flooding — keep SIP space heaters and dehumidifiers stocked early in autumn before suppliers sell out.",
+          "Safety warning for buyers: never recommend direct-fired propane/diesel heaters for sealed plastering rooms (they create toxic carbon monoxide AND pump water vapour back into the air, ruining drying!)."
+        ],
+        "ecomm_facets": [
+          "Fuel / Power (Electric 110V / 230V / 400V / Gas / Diesel)",
+          "Heat Output (kW / BTU)",
+          "Extraction Capacity (Litres/Day)",
+          "Ventilation Needed (Fume-Free vs Ventilated)",
+          "Portability (Wheeled / Carry)"
+        ],
+        "pairs_with": [
+          "pow-lit",
+          "coa-coa",
+          "sit-ssa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BTU (British Thermal Unit)",
+            "meaning": "Traditional heating measure alongside kilowatts; roughly 3,412 BTU/hr equals 1 kW of heat output."
+          },
+          {
+            "term": "Direct-Fired vs Indirect Heater",
+            "meaning": "Direct-fired heaters discharge combustion gases into the room (open spaces only); indirect heaters vent exhaust outside via a flue for clean warm air."
+          },
+          {
+            "term": "3-Phase (400V)",
+            "meaning": "Heavy industrial workshop mains power (red 5-pin plug) required for large 9 kW–15 kW+ electric fan heaters."
+          }
+        ],
+        "icon_hint": "heater"
+      },
+      {
+        "id": "pow-lit",
+        "code": "LIT",
+        "category": "pow",
+        "name": "Site Lighting",
+        "url": "https://www.parkertools.co.uk/class/POW/LIT/Lighting",
+        "product_count": null,
+        "aliases": [
+          "site floodlight",
+          "festoon lights",
+          "work light",
+          "110V task light",
+          "tripod light"
+        ],
+        "what_it_is": "Tough, impact-resistant portable lamps, floodlights, and string lights made to brighten dark building sites, scaffolding walkways, and under-bonnet repair bays. Unlike household lamps, they survive rain, concrete dust, and being knocked off scaffolding.",
+        "used_for": "Floodlighting outdoor steel erection in winter mornings, stringing temporary walkway lighting inside new builds, and illuminating dark plant rooms.",
+        "who_uses_it": "Electricians, steel erectors, site managers, plasterers, and mobile mechanics",
+        "types": [
+          {
+            "name": "110V Site Floodlights & Tripod Lights",
+            "note": "Yellow-plugged Defender-style LED task lights and twin-head tripods built for regulated UK construction sites."
+          },
+          {
+            "name": "Cordless Power-Tool & Rechargeable Work Lights",
+            "note": "Compact lights running off Makita/Milwaukee/Bosch 18V batteries or USB-rechargeable magnetic inspection lamps."
+          },
+          {
+            "name": "Festoon Lighting Strings & Linkable Lights",
+            "note": "20m–50m weatherproof bulb chains strung along scaffolding, stairwells, and site tunnels."
+          },
+          {
+            "name": "110V Transformers, Splitters & Extension Leads",
+            "note": "Essential yellow site distribution boxes and heavy-duty cables powering temporary site lighting."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Light Output (Lumens) & Colour Temp (Kelvin)",
+            "explain": "Lumens measure brightness (1,000 lm for close work, 5,000–20,000+ lm for floodlights); ~4000K–6500K crisp white shows weld seams and paint defects clearly."
+          },
+          {
+            "spec": "Ingress Protection (IP44 vs IP65) & Impact (IK Rating)",
+            "explain": "IP44 handles light splashes; IP65 is dust-tight and hoseproof for outdoor UK winter weather; IK08–IK10 resists hard knocks."
+          },
+          {
+            "spec": "Voltage (110V CTE vs 230V vs 18V Battery)",
+            "explain": "HSE guidance (HSG141 / BS 7375) and virtually all commercial UK construction site rules require 110V CTE (yellow plug) for temporary trailing site lighting and portable tools unless fixed high out of reach or battery-powered."
+          }
+        ],
+        "brands": [
+          "Defender",
+          "Milwaukee",
+          "Makita",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "110V plug mismatch trap: a 110V Defender floodlight arrives with a round yellow 16A BS EN 60309 plug and CANNOT plug into a wall socket — always cross-sell a 110V site transformer and 110V extension splitter.",
+          "Festoon lighting safety: UK sites increasingly reject old glass-bulb 110V festoons in favour of sealed LED festoon strings because broken glass and hot halogen tubes are fire/cut hazards.",
+          "Great winter e-commerce bundle: pair cordless 18V tower lights with 5.0Ah batteries (`PTA/BCH`) or pair Defender 110V lights with site transformers (`PTA/ELE`)."
+        ],
+        "ecomm_facets": [
+          "Power Source (110V / 230V / 18V Battery / USB)",
+          "Light Output (Lumens)",
+          "Mounting Style (Floor Stand / Tripod / Festoon / Magnetic)",
+          "IP Weather Rating (IP44 / IP65)",
+          "Includes Transformer / Cable Length"
+        ],
+        "pairs_with": [
+          "pta-ele",
+          "pta-bch",
+          "han-tnl",
+          "pow-hea"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Lumens (lm)",
+            "meaning": "The true measure of total light brightness emitted by an LED lamp (replacing old wattage comparisons)."
+          },
+          {
+            "term": "IP65 Rating",
+            "meaning": "Ingress Protection rating meaning completely sealed against dust (6) and protected against rain and water jets (5)."
+          },
+          {
+            "term": "Festoon Lighting",
+            "meaning": "A long rugged cable fitted with spaced LED lamps every 2–3 metres to light corridors, stairs, and tunnels."
+          }
+        ],
+        "icon_hint": "lightbulb"
+      },
+      {
+        "id": "pow-ri2",
+        "code": "RI2",
+        "category": "pow",
+        "name": "Powered Riveters & Guns",
+        "url": "https://www.parkertools.co.uk/class/POW/RI2/Rivets-%26-Hand-Riveters?form=RIV",
+        "product_count": null,
+        "aliases": [
+          "pop rivet gun",
+          "cordless rivet gun",
+          "air riveter",
+          "blind rivet tool",
+          "pneumatic riveter"
+        ],
+        "what_it_is": "Battery-powered and air-powered guns that snap blind pop rivets tight in one quick trigger squeeze instead of aching two-handed lever effort. Think of it as an automatic metal stapler that clamps two steel sheets together permanently in half a second.",
+        "used_for": "Fastening metal cladding, ductwork, trailers, signs, and sheet-steel assemblies where operators pull hundreds of rivets per shift.",
+        "who_uses_it": "HVAC ductwork installers, cladding fixers, trailer/bodybuilders, and sheet-metal fabricators",
+        "types": [
+          {
+            "name": "Cordless 18V / 12V Blind Rivet Guns",
+            "note": "Portable battery tools (e.g. Milwaukee M12/M18, Makita, Bosch) ideal for roof cladding, ladders, and site ductwork."
+          },
+          {
+            "name": "Air-Hydraulic Pop Riveters",
+            "note": "High-speed workshop guns hooked to an air line with vacuum mandrel collectors for assembly benches."
+          },
+          {
+            "name": "Nosepieces, Jaws & Spent Mandrel Catchers",
+            "note": "Replacement gripping jaws and nose tips sized for 2.4mm, 3.2mm, 4.0mm, 4.8mm, and 6.4mm rivets."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Rivet Diameter Range (2.4mm – 6.4mm)",
+            "explain": "Standard 12V guns pull up to 4.8mm (3/16\") rivets; structural 6.4mm (1/4\") stainless or Monobolt rivets need heavy 18V or air-hydraulic guns."
+          },
+          {
+            "spec": "Pulling Force (kN)",
+            "explain": "Around 9–10 kN handles everyday aluminium rivets; 18–20 kN+ is required for heavy stainless steel and structural rivets."
+          },
+          {
+            "spec": "Rivet Material Compatibility (Aluminium / Steel / Stainless)",
+            "explain": "Stainless steel rivets take much higher pulling force than aluminium and chew through cheap jaws quickly."
+          }
+        ],
+        "brands": [
+          "Milwaukee",
+          "Makita",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "Clarify POW/RI2 vs FIX/RI2: ParkerTools uses 'Rivets & Hand Riveters' as the shared label, so POW/RI2 must highlight the cordless/air rivet guns while linking directly to `FIX/RI2` for bulk boxes of blind pop rivets.",
+          "Check max rivet size & material: an M12 compact gun excels on 3.2mm/4.8mm aluminium ductwork rivets, but cladding/trailer builders firing 6.4mm stainless rivets need an M18/20 kN tool.",
+          "Stock replacement jaw sets: gripping jaws wear out on stainless steel rivets — a £15 spare jaw pack prevents angry tool-failure warranty returns."
+        ],
+        "ecomm_facets": [
+          "Power Source (12V / 18V Cordless / Air-Hydraulic)",
+          "Max Rivet Diameter (4.8mm / 6.4mm)",
+          "Pulling Force (kN)",
+          "Body Only vs Kit",
+          "Compatible Nosepiece Sizes"
+        ],
+        "pairs_with": [
+          "fix-ri2",
+          "pta-drm",
+          "pta-bch"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Blind (Pop) Rivet",
+            "meaning": "A two-piece pin-and-sleeve fastener installed from one side; the gun pulls the pin to flare the hidden sleeve, then snaps the stem off cleanly."
+          },
+          {
+            "term": "Structural Rivet (e.g. Monobolt / 6.4mm)",
+            "meaning": "Extra-thick, mechanically locked heavy rivet requiring high-force 18V or air-hydraulic setting guns."
+          },
+          {
+            "term": "Mandrel Catcher",
+            "meaning": "A plastic cup on the rear of a rivet gun that collects snapped-off sharp metal stems instead of dropping them on the workshop floor."
+          }
+        ],
+        "icon_hint": "rivet-gun"
+      }
+    ]
+  },
+  {
+    "id": "saf",
+    "code": "SAF",
+    "name": "Safety",
+    "url": "https://www.parkertools.co.uk/group/SAF/Safety",
+    "icon_hint": "safety",
+    "summary": "Head-to-toe protective clothing, gear, lifting straps, first aid supplies, and warning signs that keep metalworkers and builders unharmed on the job. In the trade, employers are legally required to supply certified safety kit matched to each site hazard.",
+    "product_count": null,
+    "brands": [
+      "Portwest Clothing",
+      "Scruffs",
+      "JSP",
+      "Base Footwear",
+      "Specialized Welding Products"
+    ],
+    "subcategories": [
+      {
+        "id": "saf-glo",
+        "code": "GLO",
+        "category": "saf",
+        "name": "Protective Gloves",
+        "url": "https://www.parkertools.co.uk/class/SAF/GLO/Protective-Gloves",
+        "product_count": null,
+        "aliases": [
+          "work gloves",
+          "cut resistant gloves",
+          "rigger gloves",
+          "nitrile gloves",
+          "mechanics gloves"
+        ],
+        "what_it_is": "Specially reinforced handwear designed to stop razor-sharp sheet steel, hot sparks, rough bricks, or harsh chemicals from injuring a worker's hands. Think of them as lightweight armour tailored to each specific danger, from thin grippy skins for tiny screws to thick cut-proof knits for handling sheared steel.",
+        "used_for": "Handling freshly cut steel plates and glass panels, moving timber and scaffolding, handling oily bearings, and working with chemicals or solvents.",
+        "who_uses_it": "Steel fabricators, glaziers, steel erectors, mechanics, and general construction labourers",
+        "types": [
+          {
+            "name": "Cut-Resistant Coated Gloves (Levels A–F)",
+            "note": "Knitted HPPE/steel-fibre liners dipped in polyurethane (PU), nitrile, or latex for gripping sharp metal without losing finger feel."
+          },
+          {
+            "name": "Leather Rigger & Drivers' Gloves",
+            "note": "Tough cowhide or split-leather gloves for rough scaffolding, timber, rigging chains, and heavy yard work."
+          },
+          {
+            "name": "Chemical & Disposable Nitrile Gloves",
+            "note": "Powder-free heavy nitrile or gauntlet gloves protecting skin from cutting oils, resins, thinners, and grease."
+          },
+          {
+            "name": "Thermal & Impact-Back Gloves",
+            "note": "Fleece-lined winter grip gloves or rubber-knuckle impact gloves for freezing yards and oil/gas/heavy steel erection."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN 388:2016+A1:2018 Cut Level (A to F)",
+            "explain": "Measures straight-blade cut force in Newtons: Level A/B (2–5N) is light packing, Level C (10N) is general construction, Level D–F (15–30N+) is mandatory for sharp sheet steel and glass handling."
+          },
+          {
+            "spec": "Palm Coating (PU vs Nitrile Foam vs Sandy Nitrile vs Latex)",
+            "explain": "PU is breathable for dry assembly; sandy/foam nitrile grips oily steel bars; crinkle latex grips rough dry concrete and bricks."
+          },
+          {
+            "spec": "EN 388 4-Digit + Letter Code (e.g. 4X43D)",
+            "explain": "Scores Abrasion (1–4), old Coupe Cut (1–5 or X), Tear (1–4), Puncture (1–4), and TDM Cut letter (A–F), plus optional P for knuckle impact."
+          }
+        ],
+        "brands": [
+          "Portwest Clothing",
+          "Scruffs",
+          "JSP"
+        ],
+        "buyer_tips": [
+          "Most UK Tier-1 construction and steel sites now enforce a minimum Cut Level C, or Level D/E/F for sheet metal and glass — never supply Cut Level A/1 PU gloves on a cut-risk contract.",
+          "Pack-size & pricing trap: gloves are frequently quoted per pair on websites but bought in bulk cartons of 12 pairs or 120 pairs — clearly display 'Price per Pair' vs 'Pack of 12' to prevent margin wipeouts.",
+          "Never confuse mechanical gloves with welding gauntlets (`SAF/WSA`) or chemical gloves (`EN ISO 374`): PU-coated nylon gloves melt onto hands if used near welding spatter."
+        ],
+        "ecomm_facets": [
+          "EN 388 Cut Level (A / B / C / D / E / F)",
+          "Palm Coating (PU / Nitrile / Latex / Leather)",
+          "Glove Size (7/S to 11/XXL)",
+          "Pack Quantity (Single Pair / 12-Pack)",
+          "Thermal / Waterproof / Impact"
+        ],
+        "pairs_with": [
+          "saf-eye",
+          "saf-wsa",
+          "sit-ski",
+          "abr-cu2"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN 388:2016+A1:2018",
+            "meaning": "The UK/European glove safety standard testing abrasion, blade cut (A–F), tear, puncture, and optional impact protection."
+          },
+          {
+            "term": "TDM Cut Level (A–F)",
+            "meaning": "Modern straight-blade test under ISO 13997 measuring exact Newtons needed to cut through glove fabric; F (30N+) is highest."
+          },
+          {
+            "term": "PU (Polyurethane) Coating",
+            "meaning": "A thin, flexible palm dip offering high fingertip feel for dry assembly, though it slips on oily steel."
+          }
+        ],
+        "icon_hint": "gloves"
+      },
+      {
+        "id": "saf-rfc",
+        "code": "RFC",
+        "category": "saf",
+        "name": "High Visibility Clothing",
+        "url": "https://www.parkertools.co.uk/class/SAF/RFC/High-Visibility",
+        "product_count": null,
+        "aliases": [
+          "hi-vis",
+          "hi-vis vest",
+          "rail orange jacket",
+          "reflective waistcoat",
+          "hivis trousers"
+        ],
+        "what_it_is": "Fluorescent yellow or orange work garments fitted with bright reflective silver bands so forklift, crane, and lorry drivers can spot workers instantly in daylight, rain, or headlights. Think of it as wearing a human traffic cone with built-in bicycle reflectors.",
+        "used_for": "Working around moving forklifts in steel stockyards, roadside civil engineering, construction sites, and railway track maintenance.",
+        "who_uses_it": "Steel stockyard loaders, civil engineers, roadworkers, rail contractors, and site visitors",
+        "types": [
+          {
+            "name": "Waistcoats & Executive Vests",
+            "note": "Lightweight pull-on vests (often Class 2) with phone/ID pockets for site visitors, drivers, and warehouse pickers."
+          },
+          {
+            "name": "Waterproof Bomber, Traffic & Parka Jackets",
+            "note": "Long-sleeved EN ISO 20471 Class 3 outer coats keeping workers dry and fully visible in dark UK winters."
+          },
+          {
+            "name": "Polo Shirts, Hoodies & Sweatshirts",
+            "note": "Breathable daywear tops (usually Class 2 or Class 3 long-sleeve) for indoor yards and summer site work."
+          },
+          {
+            "name": "Hi-Vis Overtrousers & Bib-and-Brace",
+            "note": "Reflective-banded legwear often required alongside a vest to reach full Class 3 visibility or protect legs on roadworks."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN ISO 20471 Performance Class (Class 1, 2, or 3)",
+            "explain": "Measures total square metres of fluorescent fabric and reflective tape: Class 1 is lowest (standalone trousers), Class 2 is vests/polos, Class 3 is highest (long-sleeve jackets or vest + trousers)."
+          },
+          {
+            "spec": "Colour Standard: Yellow vs RIS-3279-TOM Rail Orange",
+            "explain": "UK railway infrastructure (Network Rail) strictly bans yellow hi-vis and requires RIS-3279-TOM (the RSSB rail industry standard, formerly GO/RT 3279) fluorescent orange so workers never blend into signals or foliage."
+          },
+          {
+            "spec": "Waterproof Rating (EN 343)",
+            "explain": "Look for EN 343 Class 3:1 or 3:3/4:4 on winter jackets so rain stays out while sweat can still escape."
+          }
+        ],
+        "brands": [
+          "Portwest Clothing",
+          "Scruffs"
+        ],
+        "buyer_tips": [
+          "Rail contract deal-breaker: if a customer mentions Network Rail, trackside, or RIS-3279-TOM, NEVER substitute yellow hi-vis — it must be certified RIS-3279-TOM orange on both top and trousers.",
+          "Wash-cycle expiry trap: reflective tape dulls after repeated industrial washes; EN ISO 20471 garments carry a max wash-cycle limit on the care label (typically 25–50 washes), after which compliance expires.",
+          "Check garment class combos: a sleeveless Class 2 vest only reaches Class 3 on a motorway/high-speed site when paired with compliant hi-vis trousers."
+        ],
+        "ecomm_facets": [
+          "Colour (Yellow / Rail Orange RIS-3279-TOM)",
+          "EN ISO 20471 Class (Class 1 / Class 2 / Class 3)",
+          "Garment Type (Vest / Jacket / Polo / Trousers)",
+          "Size (XS to 5XL)",
+          "Waterproof (EN 343 Yes / No)"
+        ],
+        "pairs_with": [
+          "saf-wwr",
+          "saf-hee",
+          "saf-sfw",
+          "saf-glo"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN ISO 20471",
+            "meaning": "International high-visibility clothing standard grading garments into Class 1 (lowest), Class 2, or Class 3 (highest) by reflective tape and fluorescent area."
+          },
+          {
+            "term": "RIS-3279-TOM (formerly GO/RT 3279)",
+            "meaning": "UK Rail Industry Standard mandating fluorescent orange hi-vis garments with specific 360-degree reflective band layouts for all trackside workers."
+          },
+          {
+            "term": "EN 343",
+            "meaning": "European standard rating waterproofness (first number) and breathability (second number) of rainproof workwear."
+          }
+        ],
+        "icon_hint": "vest"
+      },
+      {
+        "id": "saf-wsa",
+        "code": "WSA",
+        "category": "saf",
+        "name": "Welding Safety & PPE",
+        "url": "https://www.parkertools.co.uk/class/SAF/WSA/Welding",
+        "product_count": null,
+        "aliases": [
+          "welding helmet",
+          "auto darkening mask",
+          "welding gauntlets",
+          "leather welding apron",
+          "welders PPE"
+        ],
+        "what_it_is": "Heat-proof leather clothing, flame-resistant shrouds, and instant-darkening face helmets that shield welders from blinding ultraviolet flashes and showered sparks of molten metal. Think of an auto-darkening helmet like super-fast sunglasses that stay clear until a spark lights up, then turn pitch-black in a fraction of a millisecond.",
+        "used_for": "Shielding eyes, skin, and lungs from intense arc light, spatter, and toxic metal fumes during welding, plasma cutting, and oxy-fuel torch work.",
+        "who_uses_it": "Fabrication welders, site steel erectors, boilermakers, and maintenance engineers",
+        "types": [
+          {
+            "name": "Auto-Darkening Welding Helmets (ADF)",
+            "note": "Electronic helmets that stay clear (Shade 3–4) for setup, then darken to Shade 9–13 in <0.1ms the instant an arc strikes, with grind-mode switches."
+          },
+          {
+            "name": "Leather Welding Gauntlets & TIG Gloves",
+            "note": "Heavy Kevlar-stitched cowhide gauntlets for hot MIG/Stick welding, plus thin supple goatskin/deerskin gloves for delicate TIG finger control."
+          },
+          {
+            "name": "Flame-Retardant Jackets, Aprons, Sleeves & Spats",
+            "note": "Split-leather aprons and FR cotton (Proban/Bizweld) jackets that shed molten slag without catching fire."
+          },
+          {
+            "name": "Replacement Cover Lenses & Headgear",
+            "note": "Clear polycarbonate outer and inner lens plates that protect the expensive electronic filter cartridge from spatter."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN 379 Optical Class (e.g. 1/1/1/1)",
+            "explain": "Rates optical distortion, light scatter, shade evenness, and angle consistency from 1 (best) to 3 — 1/1/1/1 gives crystal-clear vision with zero eye-strain headaches."
+          },
+          {
+            "spec": "Shade Range (DIN 9–13 & 4–8)",
+            "explain": "Gas cutting/brazing uses Shades 4–8; standard MIG/MMA/TIG welding needs variable Shades 9–13 (higher amps = darker shade)."
+          },
+          {
+            "spec": "Weld Process Glove Match (MIG/MMA vs TIG)",
+            "explain": "Thick padded gauntlets protect against high-heat MIG/Stick spatter; thin unlined goatskin gloves (EN 12477 Type B) give precision for TIG filler rods."
+          }
+        ],
+        "brands": [
+          "Specialized Welding Products",
+          "Portwest Clothing",
+          "JSP"
+        ],
+        "buyer_tips": [
+          "Massive repeat-order item: every auto-darkening helmet owner burns through clear outer polycarbonate cover lenses constantly — always verify exact lens dimensions/model code (e.g. SWP helmet model) and bundle a 10-pack of outer lenses.",
+          "Low-amp TIG trap: cheap 2-sensor helmets fail to darken or flicker on low-amp TIG welds — professionals need 4-sensor EN 379 1/1/1/1 helmets rated down to 2–5 amps.",
+          "UK HSE welding fume rule: welding mild steel indoors requires local extraction or powered air-fed welding helmets (PAPR); check if buyers need fume-ready respirators (`SAF/REP`)."
+        ],
+        "ecomm_facets": [
+          "Product Type (Auto Helmet / Gauntlets / FR Clothing / Cover Lenses)",
+          "EN 379 Optical Rating (1/1/1/1)",
+          "Weld Process (MIG / TIG / Stick / Grinding)",
+          "Shade Range (4–8 / 9–13)",
+          "True-Colour Lens (Yes / No)"
+        ],
+        "pairs_with": [
+          "wel-mig",
+          "wel-tig",
+          "wel-arc",
+          "saf-rep"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN 379 (1/1/1/1)",
+            "meaning": "The European standard for auto-darkening welding filters; four 1s indicate the highest possible clarity, zero blur, and even shade across angles."
+          },
+          {
+            "term": "ADF (Auto-Darkening Filter)",
+            "meaning": "Solar/battery LCD cartridge inside a welding helmet that switches from clear to dark in fractions of a millisecond when sensors detect an arc."
+          },
+          {
+            "term": "EN 12477 (Type A vs Type B)",
+            "meaning": "Welding glove standard: Type A offers higher heat/spatter protection for MIG/Stick; Type B offers softer dexterity for TIG welding."
+          },
+          {
+            "term": "Arc Eye",
+            "meaning": "Painful sunburn of the eyeball cornea caused by unfiltered welding ultraviolet flash — prevented by EN 379 / EN 169 helmets."
+          }
+        ],
+        "icon_hint": "welding-mask"
+      },
+      {
+        "id": "saf-wwr",
+        "code": "WWR",
+        "category": "saf",
+        "name": "Workwear",
+        "url": "https://www.parkertools.co.uk/class/SAF/WWR/Workwear",
+        "product_count": null,
+        "aliases": [
+          "cargo trousers",
+          "boiler suit",
+          "coveralls",
+          "work jacket",
+          "flame retardant overalls"
+        ],
+        "what_it_is": "Heavy-duty trousers, boiler suits, waterproofs, and rugged jackets engineered with reinforced knees, triple-stitched seams, and holster pockets that survive rough metalwork and building sites. Think of everyday jeans and coats rebuilt with canvas armour and tool storage.",
+        "used_for": "Daily site and workshop wear protecting skin from scrapes, kneeling on concrete, wind, rain, sparks, and weld spatter.",
+        "who_uses_it": "Welders, mechanics, plumbers, carpenters, builders, and warehouse teams",
+        "types": [
+          {
+            "name": "Holster-Pocket & Stretch Trade Trousers",
+            "note": "Cordura-reinforced trousers (e.g. Scruffs, Portwest) with top- or bottom-loading knee-pad pockets and hanging tool pouches."
+          },
+          {
+            "name": "Coveralls & Boiler Suits (Standard & FR)",
+            "note": "One-piece cotton or poly-cotton workshop overalls, plus flame-retardant (EN ISO 11612 / 11611) suits for welders and electrical engineers."
+          },
+          {
+            "name": "Thermal, Softshell & Waterproof Jackets",
+            "note": "Layered outdoor coats, fleeces, and foul-weather suits for freezing UK sites."
+          },
+          {
+            "name": "Knee Pads & Thermal Base Layers",
+            "note": "EN 14404 foam/gel insert knee pads that slide into trouser knee pockets, plus winter thermal tops and socks."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Fabric Weight (GSM) & Ripstop/Canvas Blend",
+            "explain": "Measured in grams per square metre — ~245–300 GSM poly-cotton resists tearing; modern 4-way stretch panels prevent crotch splits when climbing."
+          },
+          {
+            "spec": "Trouser Leg Length (Short 29\" / Regular 31\" / Tall 33\")",
+            "explain": "Crucial for knee-pad placement: if the leg length is wrong, the knee pad sits on the shin instead of the kneecap."
+          },
+          {
+            "spec": "Flame-Retardant Standards (EN ISO 11611 / 11612)",
+            "explain": "Standard polyester/poly-cotton trousers can melt into skin around hot welding sparks; fabrication shops need 100% cotton or certified FR overalls."
+          }
+        ],
+        "brands": [
+          "Portwest Clothing",
+          "Scruffs"
+        ],
+        "buyer_tips": [
+          "High e-commerce return reducer: always show waist AND leg length (Short/Reg/Tall) plus a clear brand sizing chart — Portwest and Scruffs fit differently.",
+          "Never recommend regular polyester-rich workwear to welders or electricians near arc-flash risks — always filter to EN ISO 11611 / 11612 Flame Resistant or heavy cotton coveralls.",
+          "Easy basket builder: every pair of holster trousers should cross-sell slide-in EN 14404 knee pads and a heavy leather belt."
+        ],
+        "ecomm_facets": [
+          "Garment Type (Trousers / Coverall / Jacket / Knee Pads)",
+          "Waist / Chest Size",
+          "Leg Length (Short / Regular / Tall)",
+          "Flame Retardant / Arc Flash Rated",
+          "Waterproof / Breathable"
+        ],
+        "pairs_with": [
+          "saf-rfc",
+          "saf-sfw",
+          "saf-glo",
+          "saf-wsa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "GSM (Grams per Square Metre)",
+            "meaning": "Fabric thickness/weight — higher GSM (260–320 GSM) means tougher, longer-lasting canvas or cotton."
+          },
+          {
+            "term": "EN ISO 11611 / EN ISO 11612",
+            "meaning": "European protective clothing standards certifying flame-retardant resistance against heat, flames, and molten weld spatter."
+          },
+          {
+            "term": "Cordura",
+            "meaning": "Ultra-tough abrasion-resistant nylon fabric stitched onto knees, hems, and holster pockets to stop tools wearing holes through trousers."
+          }
+        ],
+        "icon_hint": "workwear"
+      },
+      {
+        "id": "saf-eye",
+        "code": "EYE",
+        "category": "saf",
+        "name": "Protective Eyewear",
+        "url": "https://www.parkertools.co.uk/class/SAF/EYE/Protection-Eyewear",
+        "product_count": null,
+        "aliases": [
+          "safety glasses",
+          "safety goggles",
+          "face shield",
+          "grind visor",
+          "overspecs"
+        ],
+        "what_it_is": "Shatterproof glasses, sealed wrap-around goggles, and full-face shields that stop flying metal filings, grit, concrete chips, and liquid splashes from hitting your eyes. Unlike normal sunglasses, they are tested to stop high-speed steel pellets without cracking.",
+        "used_for": "Angle grinding, drilling overhead steel, chipping welds, mixing chemicals, and mandatory general site entry.",
+        "who_uses_it": "Every site operative, fabricator, grinder operator, machinist, and site visitor",
+        "types": [
+          {
+            "name": "Safety Spectacles (Clear, Smoke & Amber)",
+            "note": "Lightweight wrap-around glasses for general site entry and drilling; smoke tint stops outdoor glare and amber boosts contrast indoors."
+          },
+          {
+            "name": "Sealed & Vented Safety Goggles",
+            "note": "Elastic-strap goggles forming a tight rubber seal around the eyes against dust, chemical splash, and high-energy grinding grit."
+          },
+          {
+            "name": "Full-Face Shields & Browguards",
+            "note": "Clear polycarbonate visors (standalone or helmet-mounted) shielding the whole face during heavy grinding, wire-brushing, and cutting."
+          },
+          {
+            "name": "Prescription Overspecs",
+            "note": "Wide-frame safety glasses designed to sit comfortably over everyday prescription spectacles."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN 166 Impact Rating (F, B, A)",
+            "explain": "F = Low energy (45 m/s, safety glasses); B = Medium energy (120 m/s, goggles & visors — often mandatory for angle grinding!); A = High energy (190 m/s, heavy face shields)."
+          },
+          {
+            "spec": "Optical Class (Class 1) & Extreme Temp (T)",
+            "explain": "Class 1 means zero distortion for all-day wear; 'T' (e.g. FT, BT) means impact protection still holds in freezing (-5°C) or hot (+55°C) conditions."
+          },
+          {
+            "spec": "Lens Coatings: K (Anti-Scratch) & N (Anti-Fog)",
+            "explain": "Uncoated lenses fog up immediately when worn with a dust mask — workers happily pay extra for genuine 'KN' marked anti-fog/anti-scratch lenses."
+          }
+        ],
+        "brands": [
+          "JSP",
+          "Portwest Clothing",
+          "Scruffs"
+        ],
+        "buyer_tips": [
+          "Critical UK site safety rule: standard safety glasses (Impact F) are often banned for angle grinding — UK contractors frequently mandate medium-impact EN 166 Grade B goggles or a Grade B/A face shield for grinder work.",
+          "Always promote 'N' (Anti-Fog) rated eyewear alongside disposable dust masks (`SAF/REP`) — warm exhaled breath mists cheap specs instantly, causing workers to take them off.",
+          "Buyers purchasing for a whole site team love dispenser boxes of 10–20 pairs of clear specs plus lens-cleaning wipes."
+        ],
+        "ecomm_facets": [
+          "Eyewear Style (Spectacles / Goggles / Face Shield / Overspec)",
+          "EN 166 Impact Grade (F / B / A)",
+          "Lens Tint (Clear / Smoke / Amber)",
+          "Coatings (Anti-Fog N / Anti-Scratch K)",
+          "Pack Size (Single / Box of 10)"
+        ],
+        "pairs_with": [
+          "pow-grd",
+          "saf-rep",
+          "saf-hee",
+          "abr-cu2"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN 166 (1 FT KN)",
+            "meaning": "The core European eye-protection standard: 1 = all-day optical clarity, FT = low-energy impact at extreme temps, K = anti-scratch, N = anti-fog."
+          },
+          {
+            "term": "Grade B Medium-Energy Impact",
+            "meaning": "Tested against a 6mm steel ball at 120 m/s (270 mph) — available only on goggles and face shields, not standard spectacles."
+          },
+          {
+            "term": "EN ISO 16321",
+            "meaning": "The newer international eyewear standard gradually replacing EN 166 across newer PPE launches."
+          }
+        ],
+        "icon_hint": "safety-glasses"
+      },
+      {
+        "id": "saf-lst",
+        "code": "LST",
+        "category": "saf",
+        "name": "Loading Straps & Lifting Eyes",
+        "url": "https://www.parkertools.co.uk/class/SAF/LST/Loading-Straps-%26-Lifting-Eyes",
+        "product_count": null,
+        "aliases": [
+          "ratchet straps",
+          "webbing slings",
+          "lashing straps",
+          "eye bolts",
+          "strops"
+        ],
+        "what_it_is": "Heavy-duty woven polyester straps, winch ratchets, and forged steel ring-bolts used either to tie loads securely onto lorries or to hoist heavy steel beams safely from cranes. Think of them as ultra-strong seatbelts and steel anchor loops rated to hold tonnes of weight without snapping.",
+        "used_for": "Strapping steel bundles onto flatbed delivery trucks, slinging beams under crane hooks, and screwing lifting eyes into heavy machinery or motors.",
+        "who_uses_it": "Steel erectors, crane banksmen/slingers, HGV/flatbed drivers, plant fitters, and warehouse riggers",
+        "types": [
+          {
+            "name": "Ratchet Lashing Straps (Tie-Downs)",
+            "note": "EN 12195-2 webbing straps with claw hooks and crank ratchets strictly for tying cargo down on vans and lorries — NEVER for lifting."
+          },
+          {
+            "name": "Flat Webbing & Round Lifting Slings (Strops)",
+            "note": "EN 1492-1/2 colour-coded polyester slings engineered specifically for overhead crane lifting."
+          },
+          {
+            "name": "Forged Lifting Eye Bolts & Eye Nuts (DIN 580 / DIN 582)",
+            "note": "Threaded forged-steel rings screwed onto steel plates, generators, or machinery casings to attach crane shackles."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Lifting (WLL / SWL) vs Lashing (LC / daN) — NEVER MIX UP!",
+            "explain": "Lifting slings carry a Working Load Limit (WLL) in tonnes (7:1 safety factor); lorry ratchet straps carry Lashing Capacity (LC in daN) and must NEVER be used to lift loads overhead."
+          },
+          {
+            "spec": "EN 1492 Webbing Sling Colour Coding",
+            "explain": "Instant visual WLL check: Purple = 1T, Green = 2T, Yellow = 3T, Grey = 4T, Red = 5T, Brown = 6T, Blue = 8T, Orange = 10T+."
+          },
+          {
+            "spec": "LOLER 6-Month Thorough Examination & Test Certificate",
+            "explain": "Under UK LOLER law, lifting slings and eye bolts are 'lifting accessories' needing a traceable test certificate from new and formal inspection every 6 months."
+          }
+        ],
+        "brands": [
+          "Parker Tools Pro",
+          "Portwest Clothing"
+        ],
+        "buyer_tips": [
+          "Life-or-death purchasing rule: NEVER sell a ratchet lashing strap (EN 12195-2) to a customer asking for something to lift a beam or engine — lifting requires certified EN 1492 slings or chains with a LOLER test certificate.",
+          "Check lifting eye thread & seating: DIN 580 eye bolts and DIN 582 eye nuts come in M8–M30+ metric threads and only reach full WLL when screwed flat down onto the steel shoulder and pulled inline (side-pulling slashes capacity by up to 75%).",
+          "Always attach-sell protective wear sleeves for webbing slings — sharp steel beam edges slice through naked polyester straps under load in seconds."
+        ],
+        "ecomm_facets": [
+          "Application (Crane Lifting EN 1492 vs Load Tie-Down EN 12195-2)",
+          "Working Load Limit / Lashing Capacity (Tonnes / daN)",
+          "Length / Width or Thread Size (M8–M24)",
+          "Sling Colour Code (Purple 1T / Green 2T / Yellow 3T)",
+          "Certification Supplied (LOLER Declaration)"
+        ],
+        "pairs_with": [
+          "sit-ca3",
+          "fix-bol",
+          "saf-glo",
+          "saf-hee"
+        ],
+        "glossary_terms": [
+          {
+            "term": "LOLER (Lifting Operations and Lifting Equipment Regulations 1998)",
+            "meaning": "UK law requiring all lifting accessories (slings, shackles, eye bolts) to be certified and thoroughly examined by a competent person every 6 months."
+          },
+          {
+            "term": "WLL (Working Load Limit) / SWL",
+            "meaning": "The maximum safe mass a lifting sling or eye bolt is certified to lift in a straight vertical pull (with a built-in safety margin, usually 7:1 for webbing)."
+          },
+          {
+            "term": "DIN 580 / DIN 582",
+            "meaning": "Standard industrial specs for forged steel male lifting eye bolts (DIN 580) and female lifting eye nuts (DIN 582)."
+          },
+          {
+            "term": "Lashing Capacity (LC in daN)",
+            "meaning": "Tie-down strength for vehicle ratchet straps (1,000 daN ≈ 1 tonne of restraining force), strictly forbidden for overhead lifting."
+          }
+        ],
+        "icon_hint": "strap"
+      },
+      {
+        "id": "saf-rep",
+        "code": "REP",
+        "category": "saf",
+        "name": "Respiratory Protection",
+        "url": "https://www.parkertools.co.uk/class/SAF/REP/Respiratory-Protection",
+        "product_count": null,
+        "aliases": [
+          "dust masks",
+          "FFP3 mask",
+          "half mask respirator",
+          "fume mask",
+          "P3 filters"
+        ],
+        "what_it_is": "Filtered face masks and breathing units that trap microscopic stone dust, wood shavings, paint vapours, and metal welding fumes before they enter your lungs. Think of them as invisible sieves worn over your nose and mouth, ranging from simple paper cup masks up to tight-sealing rubber cartridge masks.",
+        "used_for": "Cutting concrete or masonry, sanding paint and hardwood, grinding galvanised steel, welding, and spraying coatings.",
+        "who_uses_it": "Groundworkers, welders, steel fabricators, stone masons, decorators, and demolition crews",
+        "types": [
+          {
+            "name": "Disposable Cup & Fold-Flat Masks (FFP1, FFP2, FFP3)",
+            "note": "Single-shift EN 149 masks; fold-flat masks fit easily in pockets and seal better across different face shapes."
+          },
+          {
+            "name": "Reusable Half-Mask Respirators (Twin-Filter)",
+            "note": "Washable silicone/rubber masks (e.g. JSP Force 8) taking replaceable P3 dust cartridges or ABEK gas/vapour filters."
+          },
+          {
+            "name": "Full-Face Masks & Powered Air Units (PAPR)",
+            "note": "Battery fan belt-packs blowing filtered air into a loose hood — the only compliant option for bearded workers who cannot get a tight seal."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN 149 Protection Class: FFP1 vs FFP2 vs FFP3",
+            "explain": "FFP1 (80% filter, APF 4) is nuisance dust only; FFP2 (94%, APF 10) covers general sanding/plaster; FFP3 (99%, APF 20) is mandatory in the UK for silica concrete dust, hardwood, and welding fumes."
+          },
+          {
+            "spec": "Valved vs Unvalved",
+            "explain": "Exhalation valves vent hot moisture fast for comfortable heavy work (and stop safety glasses fogging), though unvalved is needed in sterile environments."
+          },
+          {
+            "spec": "Face-Fit Testing & Clean-Shaven Rule (HSE)",
+            "explain": "Under UK COSHH law, tight-fitting FFP3 and half masks MUST be face-fit tested to the individual's exact model/size, and facial stubble breaks the seal completely."
+          },
+          {
+            "spec": "Gas/Vapour Cartridge Codes (A / B / E / K + P3)",
+            "explain": "P3 filters dust/fumes only; 'A' (brown) filters solvent paint/resin vapours; ABEK1P3 handles mixed workshop fumes plus dust."
+          }
+        ],
+        "brands": [
+          "JSP",
+          "Portwest Clothing"
+        ],
+        "buyer_tips": [
+          "UK HSE enforcement hot-button: cutting concrete, brick, or mortar creates deadly crystalline silica dust, which legally requires FFP3 (APF 20) — never let a buyer substitute FFP1 or FFP2 for concrete cutting.",
+          "Shelf-life & filter-match alert: disposable masks and gas cartridges have printed expiry dates (usually 3–5 years) and filter cartridges are strictly brand-locked (JSP PressToCheck filters only fit JSP Force masks!).",
+          "The 'beard trap': if a site crew has beards, tight-fitting FFP3 masks fail UK face-fit testing automatically — upsell loose-fitting Powered Air (PAPR) hoods."
+        ],
+        "ecomm_facets": [
+          "Filter Rating (FFP1 / FFP2 / FFP3 / Gas+Vapour)",
+          "Mask Style (Disposable Cup / Fold-Flat / Reusable Half-Mask)",
+          "Valved vs Unvalved",
+          "Pack Size (Single / Box of 5 / Box of 20)",
+          "Replacement Filter Series"
+        ],
+        "pairs_with": [
+          "saf-eye",
+          "abr-dia",
+          "coa-coa",
+          "saf-wsa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN 149 (FFP1 / FFP2 / FFP3)",
+            "meaning": "European standard for disposable particle masks; FFP3 blocks ≥99% of fine particles and delivers an Assigned Protection Factor (APF) of 20."
+          },
+          {
+            "term": "Face-Fit Testing",
+            "meaning": "A mandatory UK workplace test checking that a specific mask brand and size forms an airtight seal on a clean-shaven worker's face."
+          },
+          {
+            "term": "Silica Dust (RCS)",
+            "meaning": "Invisible, cancer-causing dust released when cutting or drilling concrete, stone, and mortar — requires FFP3 protection plus water suppression or dust extraction."
+          },
+          {
+            "term": "PAPR (Powered Air Purifying Respirator)",
+            "meaning": "A belt-mounted battery fan that pushes clean filtered air into a loose visor hood, removing breathing resistance and eliminating the clean-shaven requirement."
+          }
+        ],
+        "icon_hint": "mask"
+      },
+      {
+        "id": "saf-hee",
+        "code": "HEE",
+        "category": "saf",
+        "name": "Head Protection",
+        "url": "https://www.parkertools.co.uk/class/SAF/HEE/Head-Protection",
+        "product_count": null,
+        "aliases": [
+          "hard hat",
+          "safety helmet",
+          "bump cap",
+          "climbing style helmet",
+          "JSP Evo"
+        ],
+        "what_it_is": "Tough plastic shells lined with a cushioned web harness that sit on a worker's head to absorb the shock of dropped tools, swinging beams, or low doorways. Think of a hard hat as a crash-test crumple zone resting safely above your skull.",
+        "used_for": "All construction sites, steel erection zones, crane lifts, scaffolding work, and cramped factory maintenance.",
+        "who_uses_it": "Steel erectors, construction workers, crane crews, electricians, and warehouse engineers",
+        "types": [
+          {
+            "name": "Standard Construction Hard Hats (EN 397)",
+            "note": "Everyday peaked industrial helmets (e.g. JSP EVO series) protecting against vertical falling objects."
+          },
+          {
+            "name": "Chin-Strap / Mountaineer-Style Helmets (EN 397 / EN 12492)",
+            "note": "Peakless helmets with 4-point chin straps increasingly mandated on UK Tier-1 sites and steel erection so hats cannot fall off while working at height."
+          },
+          {
+            "name": "Bump Caps (EN 812)",
+            "note": "Baseball-cap style shells for indoor workshops and mechanics — stop head bumps against beams, NOT falling objects."
+          },
+          {
+            "name": "Sweatbands, Chin Straps & Helmet Liners",
+            "note": "Hygiene replacement sweatbands, thermal skull liners, and clip-on ear/visor adaptors."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN 397 vs EN 812 (Never Mix Them Up!)",
+            "explain": "EN 397 is a true impact-absorbing hard hat for construction; EN 812 is only a light workshop bump cap and is strictly banned on building sites."
+          },
+          {
+            "spec": "Harness Adjustment (Slip Ratchet vs Wheel Ratchet)",
+            "explain": "Wheel-ratchet cradles twist tight in seconds even wearing gloves and hold much steadier in wind than cheap push-pin slip harnesses."
+          },
+          {
+            "spec": "Vented vs Unvented (Electrical 440V / 1000V Rating)",
+            "explain": "Vented helmets keep workers cool; electricians near live switchgear need UNVENTED helmets tested to EN 397 440V or EN 50365 1000V."
+          },
+          {
+            "spec": "Manufacturing Date Clock & Shelf-Life Expiry",
+            "explain": "Sunlight UV makes plastic brittle — manufacturers mould a month/year clock stamp inside the brim and cap service life at 3–5 years from manufacture (often 2–3 years of outdoor use)."
+          }
+        ],
+        "brands": [
+          "JSP",
+          "Portwest Clothing"
+        ],
+        "buyer_tips": [
+          "Purchasing & warehouse expiry trap: hard hats start ticking down their 3–5 year EN 397 lifespan from the moulded manufacture date, NOT the sale date — never over-order slow-moving colours that sit on shelves for 2 years.",
+          "Check UK site colour rules: many major UK contractors enforce strict helmet colour codes (Black = Supervisor, White = Site Manager/Slinger, Blue = Inexperienced/Visitor, Orange = Slinger/Signaller) and reject non-compliant colours at induction.",
+          "Accessories must match slots: JSP EVO helmets take JSP clip-in ear defenders (`SAF/HER`) and visors (`SAF/EYE`) — generic clip-ons often rattle loose."
+        ],
+        "ecomm_facets": [
+          "Standard (EN 397 Hard Hat / EN 12492 / EN 812 Bump Cap)",
+          "Colour (White / Yellow / Blue / Orange / Black)",
+          "Harness Type (Wheel Ratchet / Slip Ratchet)",
+          "Vented vs Unvented (Electrical)",
+          "Chin Strap Included (Yes / No)"
+        ],
+        "pairs_with": [
+          "saf-her",
+          "saf-eye",
+          "saf-rfc",
+          "saf-glo"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN 397",
+            "meaning": "The core European standard for industrial hard hats covering falling-object shock absorption, sharp penetration, and flame resistance."
+          },
+          {
+            "term": "EN 812 (Bump Cap)",
+            "meaning": "A lightweight plastic-lined cap protecting only against bumping your head on static pipes or machinery — illegal as a hard-hat substitute."
+          },
+          {
+            "term": "UV Degradation & Date Stamp",
+            "meaning": "Sunlight ultraviolet damage that turns helmet plastic brittle; checked via the circular clock-face manufacture stamp moulded under the brim."
+          },
+          {
+            "term": "EN 50365",
+            "meaning": "Electrically insulating unvented helmet standard protecting workers on low-voltage installations up to 1000V AC."
+          }
+        ],
+        "icon_hint": "hard-hat"
+      },
+      {
+        "id": "saf-sfw",
+        "code": "SFW",
+        "category": "saf",
+        "name": "Protective Footwear",
+        "url": "https://www.parkertools.co.uk/class/SAF/SFW/Protective-Footwear",
+        "product_count": null,
+        "aliases": [
+          "safety boots",
+          "steel toe caps",
+          "dealer boots",
+          "rigger boots",
+          "safety trainers"
+        ],
+        "what_it_is": "Reinforced work boots, trainers, and wellingtons fitted with crush-proof toe caps and puncture-stopping soles so dropped steel girders or upturned nails cannot injure your feet. Think of them as rugged everyday footwear with a hidden steel or composite crash cage built inside.",
+        "used_for": "Daily protection across steel fabrication workshops, wet muddy construction sites, warehouses, and outdoor yards.",
+        "who_uses_it": "Every trade on site — steel erectors, fabricators, groundworkers, drivers, electricians, and warehouse staff",
+        "types": [
+          {
+            "name": "Lace-Up Ankle Safety Boots",
+            "note": "The universal UK construction standard because laced ankle support prevents twisted ankles on uneven rubble and ladders."
+          },
+          {
+            "name": "Chelsea / Dealer & Rigger Pull-On Boots",
+            "note": "Slip-on workshop and yard boots; fast to kick on/off, though many major UK building sites ban loose rigger boots over ankle-sprain risks."
+          },
+          {
+            "name": "Safety Trainers & Hiker Styles",
+            "note": "Lightweight breathable footwear (e.g. Base Footwear, Scruffs) popular with warehouse pickers, delivery drivers, and indoor fitters."
+          },
+          {
+            "name": "Safety Wellingtons & Metatarsal Boots",
+            "note": "Full-waterproof S5/S7 wellies for deep mud/concrete pours, plus met-guard boots shielding the top arch of the foot from heavy steel drops."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "EN ISO 20345:2022 Ratings (S1P / S3 / S3S / S7S)",
+            "explain": "All certify a 200-joule toe cap + puncture-resistant midsole: S1P is breathable indoor (dry only); S3/S3S adds water-resistant uppers + cleated soles for outdoor mud; S7/S7S is 100% waterproof. Under the 2022 update, 'P' = steel midsole, 'S' (e.g. S3S) = non-metal midsole tested against a fine 3mm nail, 'L' = non-metal 4.5mm nail."
+          },
+          {
+            "spec": "Steel vs Composite (Metal-Free) Toe & Midsole",
+            "explain": "Both stop the exact same 200J drop impact; composite is lighter, warmer in winter, and clears airport/security metal detectors."
+          },
+          {
+            "spec": "Slip Rating (SR) & Fuel/Oil (FO) & Ladder Grip (LG)",
+            "explain": "Under EN ISO 20345:2022, basic slip testing is built in, 'SR' marks extra grip on oily/soapy tiles, 'FO' marks oil resistance (now optional!), and 'LG' certifies ladder-rung heel grip."
+          }
+        ],
+        "brands": [
+          "Base Footwear",
+          "Scruffs",
+          "Portwest Clothing"
+        ],
+        "buyer_tips": [
+          "UK site entry trap: NEVER supply S1 or S1P breathable trainers for outdoor building sites — UK contractors require S3 (or S3S/S3L/S7S) with water-resistant uppers and anti-penetration midsoles, and many ban rigger/slip-on boots in favour of laced ankle support.",
+          "Watch the EN ISO 20345:2022 transition: older 2011 stock is labelled 'S3 SRC', while newer 2022 stock uses 'S3S SR FO' — educate sales/customers so nobody thinks S3S is a downgrade (it is actually a stricter non-metal fine-nail test!).",
+          "High-margin add-ons: heavy cushioned work socks, replacement ergonomic insoles, and lace packs."
+        ],
+        "ecomm_facets": [
+          "Safety Rating (S1P / S1PS / S3 / S3S / S5 / S7S)",
+          "UK Boot Size (UK 3 to UK 14)",
+          "Boot Style (Lace-Up Boot / Dealer / Rigger / Trainer / Welly)",
+          "Metal-Free / Composite (Yes / No)",
+          "Waterproof / Heat-Resistant Sole (HRO)"
+        ],
+        "pairs_with": [
+          "saf-wwr",
+          "saf-rfc",
+          "saf-glo"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EN ISO 20345:2022",
+            "meaning": "Current UK/European safety footwear standard requiring a 200-joule impact-resistant toe cap and updating midsole codes to P (steel), S (non-metal 3mm nail), and L (non-metal 4.5mm nail)."
+          },
+          {
+            "term": "S3 vs S3S vs S7S",
+            "meaning": "S3/S3S have water-resistant uppers and nail-proof midsoles for outdoor work (S3 = steel plate, S3S = composite 3mm pin); S7S upgrades to a fully waterproof membrane."
+          },
+          {
+            "term": "200-Joule Toe Cap",
+            "meaning": "Tested to survive a 20kg weight dropped from 1 metre onto the toes without crushing."
+          },
+          {
+            "term": "HRO (Heat Resistant Outsole)",
+            "meaning": "Sole compound rated to withstand brief contact up to 300°C without melting on hot weld slag or asphalt."
+          }
+        ],
+        "icon_hint": "boots"
+      },
+      {
+        "id": "saf-her",
+        "code": "HER",
+        "category": "saf",
+        "name": "Hearing Protection",
+        "url": "https://www.parkertools.co.uk/class/SAF/HER/Hearing-Protection",
+        "product_count": null,
+        "aliases": [
+          "ear defenders",
+          "earplugs",
+          "ear muffs",
+          "helmet ear defenders",
+          "noise protection"
+        ],
+        "what_it_is": "Cushioned over-ear muffs and soft foam or silicone earplugs that block damaging racket from grinders, hammer drills, and air tools before it causes permanent ringing or hearing loss. Think of them as noise-blocking earmuffs built specifically for deafening metalshops and building sites.",
+        "used_for": "Operating angle grinders, heavy SDS breakers, chop saws, pneumatic needle scalers, and working inside loud steel fabrication bays.",
+        "who_uses_it": "Fabricators, plant operators, groundworkers, M&E installers, and machine shop engineers",
+        "types": [
+          {
+            "name": "Headband Ear Defenders (EN 352-1)",
+            "note": "Classic over-ear padded muffs for workshops, saw benches, and solo jobs where no hard hat is required."
+          },
+          {
+            "name": "Helmet-Mounted Ear Defenders (EN 352-3)",
+            "note": "Clip-in arms that snap straight into the side slots of EN 397 hard hats (e.g. JSP Sonis) so workers wear both together effortlessly."
+          },
+          {
+            "name": "Disposable Foam & Banded Earplugs (EN 352-2)",
+            "note": "Pocketable roll-down foam plugs (corded or uncorded) and reusable banded plugs ideal when wearing full-brim visors or welding helmets."
+          },
+          {
+            "name": "Refill Dispenser Pods & Hygiene Kits",
+            "note": "Wall-mounted 250/500-pair earplug dispensers for factory entrances plus replacement foam cushions for ear muffs."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "SNR (Single Number Rating in dB)",
+            "explain": "Shows overall noise reduction: e.g. 105 dB grinder minus 30 dB SNR ≈ 75 dB at the ear. Beware over-protection (SNR 36+ can block warning horns on quieter sites!)."
+          },
+          {
+            "spec": "EN 352 Dash Code (-1 / -2 / -3)",
+            "explain": "EN 352-1 = headband muffs; EN 352-2 = earplugs; EN 352-3 = helmet-mounted defenders (must be tested as a pair with specific helmet brands!)."
+          },
+          {
+            "spec": "H / M / L Attenuation Breakdown",
+            "explain": "Separately measures High-frequency screech (grinders/saws), Medium, and Low-frequency rumble (compressors/generators)."
+          }
+        ],
+        "brands": [
+          "JSP",
+          "Portwest Clothing"
+        ],
+        "buyer_tips": [
+          "UK Control of Noise at Work Regulations 2005: employers MUST provide hearing protection on request at 80 dB(A) and make wearing it strictly compulsory at 85 dB(A)+ — angle grinders easily hit 100–108 dB(A)!",
+          "Helmet compatibility trap: EN 352-3 helmet-mounted ear defenders have brand-specific slot clips — JSP EVO clips do not lock cleanly into every rival helmet shell without checking compatibility.",
+          "Stock hygiene cushion kits: ear defender foam pads harden and crack after 6 months of sweat — selling £5 hygiene kits extends £25 muff life cleanly."
+        ],
+        "ecomm_facets": [
+          "Type (Headband Muffs / Helmet-Mounted / Disposable Plugs / Banded)",
+          "Noise Reduction SNR (dB)",
+          "Pack Size (Single / Dispenser Box 200–500 Pairs)",
+          "Corded / Detectable (Yes / No)",
+          "Compatible Helmet Brand"
+        ],
+        "pairs_with": [
+          "saf-hee",
+          "pow-grd",
+          "pow-air",
+          "pow-saw"
+        ],
+        "glossary_terms": [
+          {
+            "term": "SNR (Single Number Rating)",
+            "meaning": "The single decibel (dB) figure showing average noise reduction under EN 352 — e.g. SNR 32 dB knocks roughly 32 dB off external noise when fitted properly."
+          },
+          {
+            "term": "EN 352 (-1 / -2 / -3)",
+            "meaning": "European hearing protection standard split by style: -1 for headband ear muffs, -2 for earplugs, and -3 for helmet-mounted defenders."
+          },
+          {
+            "term": "Over-Protection",
+            "meaning": "Wearing defenders with way too high an SNR on a moderately noisy site, blocking out forklift reversing alarms and spoken warnings."
+          }
+        ],
+        "icon_hint": "ear-protection"
+      },
+      {
+        "id": "saf-fir",
+        "code": "FIR",
+        "category": "saf",
+        "name": "First Aid",
+        "url": "https://www.parkertools.co.uk/class/SAF/FIR/First-Aid",
+        "product_count": null,
+        "aliases": [
+          "first aid kit",
+          "eyewash station",
+          "burn dressing",
+          "workplace first aid box",
+          "plasters"
+        ],
+        "what_it_is": "Green-crossed emergency boxes, sterile bandages, burn gels, and eye-rinsing bottles kept on walls and in vans to treat cuts, burns, and grit in the eye immediately after an accident. Think of it as a compact workplace emergency cupboard ready for the first vital minutes before help arrives.",
+        "used_for": "Treating sheet-metal cuts, flushing grinding sparks or dust from eyes, cooling hot-metal burns, and meeting UK legal workplace first-aid rules.",
+        "who_uses_it": "Every workshop, factory, construction site cabin, office, and company van fleet",
+        "types": [
+          {
+            "name": "Workplace First Aid Kits (Small / Medium / Large)",
+            "note": "BS 8599-1:2019 green boxes stocked with sterile dressings, burn gel dressings, foil blankets, nitrile gloves, and waterproof plasters."
+          },
+          {
+            "name": "Travel & Van First Aid Kits",
+            "note": "Compact green zip pouches compliant with BS 8599-1 for mobile engineers, site vans, and lone workers."
+          },
+          {
+            "name": "Eyewash Stations & Sterile Pods",
+            "note": "Wall-mounted twin 500ml saline bottles plus 20ml pocket pods for flushing concrete dust, swarf, or paint splashes instantly."
+          },
+          {
+            "name": "Burns Kits, Blue Catering Plasters & Refill Packs",
+            "note": "Dedicated hydrogel burn dressings for welding shops, metal-detectable blue plasters, and expiry-replacement refill bundles."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "BS 8599-1:2019 Kit Size vs Workplace Risk",
+            "explain": "BS 8599-1:2019 sets kit sizes by hazard level and headcount: High-hazard workplaces (steelworks, construction, warehousing, engineering) need 1 Small kit for fewer than 5 staff, 1 Medium for 5–25 staff, and 1 Large per 25 staff when over 25. Low-hazard sites (offices, shops) need 1 Small for fewer than 25 staff, 1 Medium for 25–100, and 1 Large per 100 when over 100."
+          },
+          {
+            "spec": "Sterile Expiry Dates (Eyewash & Dressings)",
+            "explain": "Sterile saline eyewashes, plasters, and dressings carry strict printed expiry dates (typically 3–5 years) — expired saline fails HSE safety audits."
+          },
+          {
+            "spec": "Burns & Trauma Provisions",
+            "explain": "BS 8599-1:2019 mandates burn dressings and foil blankets in every kit; heavy steel/machinery shops should also add Critical Injury haemostatic/tourniquet packs."
+          }
+        ],
+        "brands": [
+          "Portwest Clothing",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Huge purchasing trap: never sell old non-compliant 'HSE 10/20/50 person' kits to business buyers — UK workplaces expect the modern BS 8599-1:2019 standard (which adds burn dressings, shears, and foil blankets).",
+          "Warehouse shelf-life discipline: eyewash bottles and sterile dressings expire! Rotate stock FIFO (First-In, First-Out) so customers never receive kits with only 6 months left on the saline.",
+          "Easy recurring sales: sell wall brackets and BS 8599-1 Refill Packs (everything inside without paying for a new plastic box) plus eyewash top-up bottles near abrasive/grinding orders."
+        ],
+        "ecomm_facets": [
+          "Product Type (Workplace Kit / Travel Kit / Eyewash / Burns / Refill)",
+          "BS 8599-1 Size (Small / Medium / Large / Travel)",
+          "Staff Headcount (Higher Risk vs Low Risk)",
+          "Wall Bracket Included (Yes / No)"
+        ],
+        "pairs_with": [
+          "saf-sin",
+          "saf-eye",
+          "saf-wsa",
+          "sit-ssa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BS 8599-1:2019",
+            "meaning": "The official British Standard defining what every UK workplace and travel first aid kit must contain, sized by employee count and hazard level."
+          },
+          {
+            "term": "Saline Eyewash (0.9% Sodium Chloride)",
+            "meaning": "Sterile salt-water solution matching human tears to rinse dust, rust, or chemicals from eyes safely without stinging."
+          },
+          {
+            "term": "FIFO (First-In, First-Out)",
+            "meaning": "Warehouse stock rule ensuring the oldest-dated sterile kits and eyewashes ship first so nothing expires on the rack."
+          }
+        ],
+        "icon_hint": "first-aid"
+      },
+      {
+        "id": "saf-sin",
+        "code": "SIN",
+        "category": "saf",
+        "name": "Safety Signs",
+        "url": "https://www.parkertools.co.uk/class/SAF/SIN/Signs",
+        "product_count": null,
+        "aliases": [
+          "site signs",
+          "warning signs",
+          "mandatory PPE signs",
+          "fire exit signs",
+          "chapter 8 signs"
+        ],
+        "what_it_is": "Colour-coded plastic boards and tough stickers fixed to site gates, workshop walls, and machines to warn workers of dangers, point to exits, or enforce protective gear rules at a glance. Think of them as road signs for inside factories and building sites.",
+        "used_for": "Marking mandatory hard-hat zones, high-voltage hazards, fire extinguishers, emergency exits, first-aid points, and temporary roadworks.",
+        "who_uses_it": "Site managers, health & safety officers, factory facilities teams, and civil/road contractors",
+        "types": [
+          {
+            "name": "Mandatory Signs (Blue Circle)",
+            "note": "Instruct required actions — e.g. 'Hard Hats Must Be Worn', 'Eye Protection Required', 'Wear Ear Defenders'."
+          },
+          {
+            "name": "Warning & Prohibition Signs (Yellow Triangle / Red Slash)",
+            "note": "Yellow triangles warn of hazards ('Danger 400V', 'Forklift Trucks'); red slashed circles ban actions ('No Smoking', 'No Unauthorised Entry')."
+          },
+          {
+            "name": "Fire Equipment & Safe Condition Signs (Red Square / Green)",
+            "note": "Red signs mark fire extinguishers and call points; green signs (often photoluminescent glow-in-the-dark) show Fire Exits, Assembly Points, and First Aid."
+          },
+          {
+            "name": "Multi-Message Site Entrance & Chapter 8 Road Signs",
+            "note": "Large site-gate compliance boards plus reflective red/yellow roadworks signs and vehicle chevrons for highway works."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "BS EN ISO 7010 Pictogram Standard",
+            "explain": "Legally recognised UK/international symbol shapes and colours so every worker understands signs regardless of language."
+          },
+          {
+            "spec": "Material: Rigid PVC (1mm–2mm) vs Self-Adhesive Vinyl vs Aluminium/Correx",
+            "explain": "Self-adhesive vinyl sticks to smooth flat doors/machines; rigid PVC screws onto walls/gates; fluted Correx is lightweight for temporary outdoor site fencing; composite aluminium survives years outdoors."
+          },
+          {
+            "spec": "Viewing Distance & Photoluminescent (Glow) Grade",
+            "explain": "Sign size (e.g. 200x300mm vs 400x600mm) depends on how far away a worker reads it; escape route signs inside windowless plants often require photoluminescent glow."
+          }
+        ],
+        "brands": [
+          "Parker Tools Pro",
+          "Portwest Clothing"
+        ],
+        "buyer_tips": [
+          "Material return trap: customers ordering 'Self-Adhesive Vinyl' intending to cable-tie it onto chain-link Heras fencing will return it — outdoor site fencing needs Rigid PVC, aluminium, or pre-drilled Correx boards plus cable ties.",
+          "Avoid outdated legacy text-only signs: UK H&S inspections check for modern BS EN ISO 7010 pictograms (matching symbols), not old 1990s non-standard clipart.",
+          "Great site-setup bundle: pair Site Gate Multi-Signs with cable ties (`SIT/ROP`), First Aid Kits (`SAF/FIR`), and visitor Hi-Vis vests (`SAF/RFC`)."
+        ],
+        "ecomm_facets": [
+          "Sign Category (Mandatory / Warning / Prohibition / Fire / Exit & First Aid)",
+          "Material (Rigid PVC / Self-Adhesive Vinyl / Aluminium / Correx)",
+          "Dimensions (mm)",
+          "Photoluminescent Glow (Yes / No)",
+          "Orientation (Portrait / Landscape)"
+        ],
+        "pairs_with": [
+          "saf-fir",
+          "sit-ssa",
+          "sit-rop",
+          "saf-hee"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BS EN ISO 7010",
+            "meaning": "The unified UK/European safety sign standard defining exact shapes and colours: Blue circle = Must do, Red slash = Must not, Yellow triangle = Hazard, Green = Safe/Exit, Red square = Fire kit."
+          },
+          {
+            "term": "Chapter 8 Signage",
+            "meaning": "Reflective temporary roadworks signs and fluorescent red/yellow vehicle rear chevrons governed by the UK Traffic Signs Manual."
+          },
+          {
+            "term": "Photoluminescent",
+            "meaning": "Glow-in-the-dark sign coating that absorbs ambient light and stays visible during power cuts or smoke."
+          }
+        ],
+        "icon_hint": "sign"
+      }
+    ]
+  }
+]

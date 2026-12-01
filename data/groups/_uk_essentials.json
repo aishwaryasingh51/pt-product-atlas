@@ -1,0 +1,414 @@
+[
+  {
+    "id": "uk-site-power",
+    "title": "UK 110V Site Power vs 230V Mains vs Cordless",
+    "short_title": "Site power: 110V",
+    "emoji": "⚡",
+    "golden_rule": "Commercial sites expect yellow 110V tools; regular 230V plugs get returned.",
+    "summary": "HSE guidance (HSG141 / BS 7375) and virtually all commercial UK construction site rules require 110V CTE (yellow plug) or cordless tools rather than standard 230V plug-in hand tools, forcing buyers to stock separate 110V yellow-plug versions alongside 230V workshop tools and fast-growing cordless gear. Raising POs or quoting the wrong voltage causes instant returns and site rejections.",
+    "items": [
+      {
+        "label": "110V CTE (Centre-Tapped to Earth)",
+        "short": "Yellow 110V reduces shock risk; standard on commercial sites.",
+        "trap_short": "Sending 230V corded tools to sites causes instant returns.",
+        "detail": "The HSE (Health and Safety Executive, the UK workplace safety regulator) strongly recommends Reduced Low Voltage 110V CTE for handheld site tools. A yellow site transformer steps 230V UK mains down to 110V and taps the midpoint to earth (0V), splitting it into +55V and -55V lines. If a worker cuts a cable, the maximum shock to earth is only 55V instead of a potentially fatal 230V.",
+        "trap": "Buying only 230V corded tools because they look identical in a supplier catalogue—most commercial UK contractors ban 230V handheld tools on site. Always check voltage before raising a PO (Purchase Order) and quote matching transformers and extension leads alongside."
+      },
+      {
+        "label": "IEC 60309 / BS 4343 Plug Colours ('Commando' Plugs)",
+        "short": "Round plugs: yellow is 110V, blue 230V, red 400V.",
+        "trap_short": "A 32A yellow plug never fits a 16A socket.",
+        "detail": "Industrial round waterproof plugs (formerly BS 4343, now IEC 60309—commonly called 'Commando' or 'CEEform' plugs by trades) are colour-coded and physically keyed so wrong voltages cannot connect: Yellow = 110V (16A for hand tools, 32A for heavy saws/heaters), Blue = 230V single-phase (16A/32A site cabins & workshop gear), Red = 400V three-phase (heavy plant, compressors, industrial machinery).",
+        "trap": "Assuming every 110V plug is the same—a 32A yellow plug will NOT fit a 16A yellow transformer socket. Always verify both voltage (110V/230V) and plug amp rating (16A/32A) on supplier quotes and customer orders."
+      },
+      {
+        "label": "230V UK 3-Pin (BS 1363) & Fabrication Bays",
+        "short": "Indoor workshops use regular 230V plugs with trip switches.",
+        "trap_short": "Always confirm 110V or 230V on corded tool POs.",
+        "detail": "Indoor steel fabrication workshops, factories, and domestic trades often use standard 230V UK 3-pin plugs (max 13A = ~3,000W) or 16A blue industrial plugs because they have dry conditions and RCD (Residual Current Device, a fast trip-switch) protection.",
+        "trap": "Raising a PO or quoting a corded grinder without confirming '110V' or '230V' first. Tradespeople who cut off a 230V plug to wire on a yellow 110V plug blow the motor or void the warranty and demand a refund."
+      },
+      {
+        "label": "Site Transformer Sizing (VA / kVA)",
+        "short": "Big grinders need 3.3kVA transformers for heavy start surge.",
+        "trap_short": "Small 1.5kVA transformers trip immediately on large 230mm grinders.",
+        "detail": "Step-down transformers are rated in VA or kVA (Volt-Amps, roughly equal to Watts). Because electric motors pull a huge start-up surge, a 3.3kVA intermittent transformer (approx. 1.65kVA continuous) safely runs one heavy 110V angle grinder or SDS hammer drill, while 5kVA–10kVA metal site boxes feed multiple tools at once.",
+        "trap": "Quoting or supplying a lightweight 1.5kVA portable transformer with a big 2,200W 230mm grinder—the start-up current trips the transformer's thermal overload switch immediately."
+      },
+      {
+        "label": "The Cordless Site Takeover",
+        "short": "Many sites prefer cordless to cut trailing trip cables.",
+        "trap_short": "Check sales history before stocking slow 110V corded drills.",
+        "detail": "Tier-1 UK construction sites increasingly mandate cordless 18V/36V/40V tools to eliminate trailing trip-hazard cables, heavy transformers, and PAT (Portable Appliance Testing, annual mains-plug safety checks). However, 110V corded remains essential for all-day heavy grinding, magnetic drills, and concrete breakers.",
+        "trap": "Over-ordering slow-moving 110V corded drills or jigsaws that the trade now buys 95% cordless—check 12-month sales velocity before matching corded vs cordless stock levels."
+      }
+    ]
+  },
+  {
+    "id": "sku-suffixes-body-only",
+    "title": "Body Only vs Kit & Brand SKU Suffix Decoder",
+    "short_title": "Body only vs kit",
+    "emoji": "🏷️",
+    "golden_rule": "Codes ending in Z, N, or -0 include no battery or charger.",
+    "summary": "Every power tool brand hides whether a product includes batteries, a charger, and a case inside cryptic end-of-code letters. Decoding these suffixes stops you buying the wrong stock on POs and prevents wrong-spec customer returns from buyers expecting a full kit.",
+    "items": [
+      {
+        "label": "Body Only / Bare Unit / Naked — The #1 Order Return",
+        "short": "Tool only in a box or case; zero batteries.",
+        "trap_short": "Confirm 'BODY ONLY' on quotes or get angry returns.",
+        "detail": "A 'Body Only', 'Bare Unit', or 'Naked' SKU includes only the tool itself (sometimes in a cardboard carton, sometimes in a plastic carry case) with ZERO batteries and ZERO charger. Tradespeople buy these cheaply to add to batteries they already own.",
+        "trap": "Ordering or quoting a Bare Unit without clearly stating 'BODY ONLY — NO BATTERY OR CHARGER INCLUDED' on supplier quote checks and trade counter order confirmations. Expect furious complaints and return freight losses—always verify and quote compatible batteries and chargers alongside."
+      },
+      {
+        "label": "Makita UK Suffixes (Z, ZJ, RTJ, RFJ, RGJ)",
+        "short": "Z/ZJ means tool only; RTJ includes two 5.0Ah batteries.",
+        "trap_short": "Never compare bare Z prices against full RTJ kits.",
+        "detail": "Makita uses clear trailing letters: 'Z' = Body Only in a cardboard box; 'ZJ' = Body Only inside a stackable Makpac plastic case; 'RTJ' = Full Kit (tool + rapid charger + Makpac case + TWO 5.0Ah batteries); 'RFJ' = 2x 3.0Ah kit; 'RGJ' = 2x 6.0Ah kit; 'AJ' = 2x 2.0Ah kit.",
+        "trap": "Comparing a competitor's 'RFJ' (3.0Ah) or 'Z' (bare) price against your 'RTJ' (5.0Ah) kit—Makita margins look broken if you don't match exact suffix letters."
+      },
+      {
+        "label": "DeWalt UK Suffixes (N, P2, T2, D2, E1/E2)",
+        "short": "N means bare unit; P2 includes two 5.0Ah batteries.",
+        "trap_short": "US 20V MAX imports get zero DeWalt UK warranty.",
+        "detail": "DeWalt uses 'N' for 'Naked' bare units (no battery/charger; note North America uses '-B' so watch grey imports!). Kit codes combine battery code + count: 'P2' = 2x 5.0Ah XR batteries + charger + TSTAK case; 'T2' = 2x 6.0Ah FlexVolt batteries; 'D2' = 2x 2.0Ah; 'E1'/'E2' = PowerStack pouch-cell batteries.",
+        "trap": "Accidentally raising a PO for a US '-B' / '20V MAX' grey-import SKU—DeWalt UK will refuse warranty claims on non-UK/EU serial numbers."
+      },
+      {
+        "label": "Milwaukee UK Suffixes (-0, -0X, -502X, -402C)",
+        "short": "-0/-0X means zero batteries; -502X includes two 5.0Ah batteries.",
+        "trap_short": "A rugged -0X case photo still holds zero batteries.",
+        "detail": "Milwaukee spells out battery size, count, and case in the suffix: '-0' = Zero batteries/charger in cardboard box; '-0X' = Zero batteries/charger in a heavy-duty HD Box; '-502X' = 5.0Ah ('50') x 2 batteries ('2') + charger in HD Box ('X'); '-402C' = 4.0Ah x 2 in contractor case/bag ('C').",
+        "trap": "Misreading '-0X' on a supplier quote as a full kit just because the catalogue photo shows a rugged red Milwaukee HD Box—the '0' always means zero batteries and zero charger."
+      },
+      {
+        "label": "Bosch Pro ('Solo'), HiKOKI (W4Z/W2Z) & Metabo",
+        "short": "Bosch Solo and HiKOKI W4Z/W2Z both mean tool only.",
+        "trap_short": "Case photos without 'Solo' or 'W4Z' mislead trade buyers.",
+        "detail": "Bosch Professional (Blue tools, 10-digit '0601...' part numbers) calls bare tools 'Solo' (sold in cardboard or L-BOXX cases). HiKOKI (formerly Hitachi) uses 'W4Z' (bare unit in cardboard) and 'W2Z' (bare in HSC stackable case) vs 'WRZ' (2-battery kit). Metabo uses 8-digit '60...' codes (often ending '.840'/'.850' for bare/metaBOX) and states 'without battery pack, without charger'.",
+        "trap": "Accepting truncated supplier CSV descriptions that omit 'Solo' or 'W4Z' onto POs or quotes—buyers assume any SKU supplied with a carry case includes a battery."
+      }
+    ]
+  },
+  {
+    "id": "battery-ecosystems",
+    "title": "Cordless Battery Platforms, Ah Ratings & Brushless",
+    "short_title": "Battery families",
+    "emoji": "🔋",
+    "golden_rule": "Batteries never swap between brands, and often not even across ranges.",
+    "summary": "Once a tradesperson invests in one battery brand, they rarely switch because batteries aren't cross-compatible across platforms—or even across voltage lines within the same brand. Understanding Volts, Ah, and ecosystems stops wrong-battery PO mistakes and ensures accurate trade quoting.",
+    "items": [
+      {
+        "label": "Volts (Power) vs Ah / Amp-Hours (Fuel Tank Size)",
+        "short": "Volts set tool power; Ah is battery runtime size.",
+        "trap_short": "Tiny 2.0Ah packs quickly stall heavy grinders and saws.",
+        "detail": "Voltage (12V, 18V, 40V, 54V) sets the tool's raw electrical push, while Ah (Amp-hour: 2.0Ah, 4.0Ah, 5.0Ah, 8.0Ah, 12.0Ah) is the size of the fuel tank. A 5.0Ah battery lasts roughly 2.5x longer than a 2.0Ah pack and usually contains twin rows of cells that deliver more peak current without overheating.",
+        "trap": "Ordering or quoting cheap 2.0Ah batteries with hungry tools like angle grinders, circular saws, or SDS drills—they drain in minutes and thermally trip. Keep 5.0Ah+ batteries as your default stocked trade standard."
+      },
+      {
+        "label": "Makita: CXT 12V vs LXT 18V (36V Twin) vs XGT 40V",
+        "short": "Makita CXT 12V, LXT 18V, XGT 40V never swap.",
+        "trap_short": "Never quote 18V LXT batteries for 40V XGT tools.",
+        "detail": "Makita runs three completely separate platforms that do NOT fit each other: 'CXT' (12V Max, compact light-duty), 'LXT' (18V, 300+ tools—including heavy 'Twin-18V' tools that take two 18V packs for 36V power), and 'XGT' (40V Max / 80V Twin, heavy industrial petrol-replacement range).",
+        "trap": "Quoting or ordering a standard 18V LXT battery to pair with an XGT 40V bare tool—they are physically incompatible and will bounce back as an immediate return."
+      },
+      {
+        "label": "DeWalt: XR 18V vs FlexVolt 54V Dual-Voltage",
+        "short": "FlexVolt runs 54V tools or backwards on 18V XR.",
+        "trap_short": "Standard 18V XR packs never power heavy 54V tools.",
+        "detail": "DeWalt 'XR 18V' is the core UK trade range (the exact same 5-cell Li-ion battery pack sold as '20V MAX' in US marketing: UK/EU follows IEC nominal-voltage practice of 18V under load rather than the US unloaded 20V initial peak). 'FlexVolt' (54V / 18V) batteries automatically switch internal wiring: they run at 18V with huge runtime on standard XR tools, or switch to 54V on heavy FlexVolt saws and breakers.",
+        "trap": "Telling customers FlexVolt batteries only work on 54V tools (they are backwards-compatible with 18V XR, though heavy on small drills), or failing to warn that 54V tools will NOT accept standard 18V XR packs."
+      },
+      {
+        "label": "Milwaukee: M12 (12V) vs M18 (18V) & High Output",
+        "short": "Milwaukee M12 and M18 batteries never fit each other.",
+        "trap_short": "M12 and M18 never swap; watch High Output MOQs.",
+        "detail": "Milwaukee splits cleanly into 'M12' (12V compact tools beloved by M&E—Mechanical & Electrical—installers) and 'M18' (18V heavy site range). Standard RedLithium packs work fine for drills, while 'High Output (HO)' and 'FORGE' packs use larger cells for heavy grinders and mag drills.",
+        "trap": "Confusing M12 and M18 tools—batteries never swap between them (though most Milwaukee M12-18 chargers have slots for both). Watch MOQ (Minimum Order Quantity) on specialist High Output packs."
+      },
+      {
+        "label": "Bosch Blue (AMPShare) vs Bosch Green & Brushless",
+        "short": "Trade Bosch Blue (AMPShare) never fits DIY Bosch Green.",
+        "trap_short": "Never order Green DIY Bosch gear for trade customers.",
+        "detail": "Bosch 'Blue' (Professional 18V, ProCORE18V) is part of 'AMPShare'—an open 18V alliance shared with Fein, Rothenberger, and others (just as Metabo leads the rival 'CAS' Cordless Alliance System). Bosch 'Green' (Home & Garden / Power For All) is DIY-only and physically incompatible with Blue! 'Brushless' motors swap wear-out carbon brushes for electronic control, giving ~25–30% more runtime and zero brush servicing.",
+        "trap": "Ordering Green Bosch DIY batteries or tools for trade accounts, or failing to confirm 'Brushless' and battery platform (LXT/M18/XR/AMPShare) on supplier quotes and trade counter orders."
+      }
+    ]
+  },
+  {
+    "id": "structural-bolting-ce",
+    "title": "CE/UKCA Structural Bolting: EN 15048 vs EN 14399",
+    "short_title": "Structural bolts",
+    "emoji": "🔩",
+    "golden_rule": "Never mix loose bolts and nuts on structural sets; keep factory-matched.",
+    "summary": "Certified structural bolting is ParkerTools' flagship USP alongside ParkerSteel. Unlike ordinary hardware-shop bolts, structural assemblies carry strict legal compliance under the Construction Products Regulation (CPR)—mixing batches or lacking paperwork gets steelwork rejected on site.",
+    "items": [
+      {
+        "label": "EN 15048 ('SB') — Non-Preloaded Structural Bolts",
+        "short": "Standard matched bolt-and-nut steelwork sets, tightened normally.",
+        "trap_short": "Never supply uncertified DIN bolts for structural steel frames.",
+        "detail": "EN 15048 covers non-preloaded structural bolting assemblies (stamped 'SB' for Structural Bolting), supplied as a matched bolt + nut (+ washer if required) for standard steel-frame connections tightened with a normal spanner or rattle gun. Usually Property Class 8.8 (800 MPa tensile strength, 640 MPa yield).",
+        "trap": "Supplying standard uncertified DIN 931/933 high-tensile bolts to a fabricator building under EN 1090 (the UK/EU structural steel fabrication standard)—site clerks will reject the entire steel frame."
+      },
+      {
+        "label": "EN 14399 ('HV' / 'HR') — HSFG Preloaded Assemblies",
+        "short": "High-tension structural bolts tightened precisely for heavy bridges.",
+        "trap_short": "Never swap EN 15048 bolts for EN 14399 specs.",
+        "detail": "EN 14399 covers High-Strength Friction Grip (HSFG) assemblies tightened to precise, extreme tension so plate friction carries the load (bridges, cranes, heavy moment frames). Includes 'HV' (Part 4, short thread, typically Grade 10.9 = 1000 MPa tensile), 'HR' (Part 3, longer thread, 8.8 or 10.9), and 'HRC' (Tension Control spline-shear bolts), tested for K-class (K1/K2) friction lubrication.",
+        "trap": "Substitutes are illegal: NEVER swap EN 15048 SB bolts when an engineer specifies EN 14399 HV or HR—the nut height, thread length, lubrication, and preload behaviour are totally different."
+      },
+      {
+        "label": "Single-Manufacturer Lot Traceability ('Never Split!')",
+        "short": "Bolts and nuts ship together in sealed batch boxes.",
+        "trap_short": "Never dump sealed structural boxes into loose pick-bins.",
+        "detail": "Both EN 15048 and EN 14399 test the bolt and nut TOGETHER as a single 'assembly lot' from one manufacturer, delivered in sealed, batch-labelled boxes bearing the SB or HV/HR mark and lot number.",
+        "trap": "NEVER open sealed boxes to dump bolts and nuts into loose pick-bins, and NEVER pair Supplier A's nuts with Supplier B's bolts! Breaking lot integrity invalidates certification and makes the stock unsaleable for structural use."
+      },
+      {
+        "label": "Declaration of Performance (DoP) & EN 10204 3.1 Certs",
+        "short": "Legal birth certificate linking batch stamps to lab tests.",
+        "trap_short": "Skip suppliers lacking downloadable DoP and 3.1 test certs.",
+        "detail": "A DoP is the legal 'birth certificate' proving Factory Production Control (System 2+) audited by an independent Notified/Approved Body. Many steelwork contractors also demand an EN 10204 3.1 test certificate linking the heat/batch stamp on the bolt head to actual lab tensile test results.",
+        "trap": "Buying cheap structural bolts from wholesalers who cannot provide downloadable DoPs and 3.1 certs on request—if the paperwork is missing, big fabricators will cancel the order."
+      },
+      {
+        "label": "CE vs UKCA Marking in Great Britain (2026 Rules)",
+        "short": "Britain accepts CE or UKCA; Northern Ireland requires CE.",
+        "trap_short": "CE stays valid in Britain; NI still requires CE.",
+        "detail": "Under the UK Construction Products (Amendment) Regulations 2025 (in force 8 January 2026), Great Britain (England, Scotland, Wales) recognises CE marking INDEFINITELY alongside UKCA marking, giving suppliers a free choice of either mark. Northern Ireland still strictly requires CE (or CE + UK(NI)).",
+        "trap": "Turning down valid CE-marked European bolt stock for mainland UK buyers based on scrapped 2025 UKCA cutoff rumours—OR accidentally shipping UKCA-only stock to Northern Ireland."
+      }
+    ]
+  },
+  {
+    "id": "finishes-and-stainless",
+    "title": "Fastener Finishes & Stainless Steel (The HDG Nut Trap!)",
+    "short_title": "Bolt finishes",
+    "emoji": "🛡️",
+    "golden_rule": "Galvanised bolts need oversized galvanised nuts; coastal jobs need A4 stainless.",
+    "summary": "Choosing the wrong coating causes bolts to seize before they even go up, rust through in months on the Kent coast, or fail structural checks. One thread mismatch—putting a normal nut on a Hot-Dip Galvanised bolt—causes constant buyer and customer headaches.",
+    "items": [
+      {
+        "label": "HDG (Hot-Dip Galvanised) & The Overtapped-Nut Trap",
+        "short": "Thick molten-zinc outdoor coating; bolts require oversized HDG nuts.",
+        "trap_short": "Normal nuts jam HDG bolts; never mix the threads.",
+        "detail": "HDG dips steel into molten zinc, leaving a thick, dull-grey sacrificial layer (45–85+ microns) that protects outdoors for 20–50+ years. Because that zinc coat makes male bolt threads fatter, HDG nuts MUST be 'overtapped' (cut slightly oversized) to ISO 965-5 (tolerance class 6AZ or 6AX, often marked 'Z' or 'U').",
+        "trap": "THE CLASSIC BUYER TRAP: (1) Ordering standard/BZP nuts to go with HDG bolts—they will jam solid halfway down the thread; OR (2) putting an overtapped HDG nut onto a plain/BZP bolt—the fit is dangerously sloppy and can strip under load."
+      },
+      {
+        "label": "Self-Colour (Plain) vs BZP (Bright Zinc Plated)",
+        "short": "Self-colour is bare indoor steel; BZP suits dry interiors.",
+        "trap_short": "Thin BZP rusts within months if used outdoors.",
+        "detail": "Self-Colour is bare, lightly oiled black steel with zero rust protection (used indoors inside machinery or when welded/painted immediately). BZP is a thin, shiny silver electroplated zinc coat (5–15 microns thick) suited for dry indoor steelwork like warehouse racking and internal mezzanines.",
+        "trap": "Quoting BZP fasteners for outdoor roofs, gates, or coastal jobs—BZP develops red rust within months once exposed to UK rain and salt air."
+      },
+      {
+        "label": "A2 (304) vs A4 (316) Stainless Steel — Kent Coast Rule!",
+        "short": "A2 is inland stainless; A4 survives Kent coastal salt.",
+        "trap_short": "Cheaper A2 stainless stains orange near the Kent coast.",
+        "detail": "Both are non-magnetic rust-resistant stainless steels, but A2 (Grade 304) lacks molybdenum and suffers ugly brown 'tea-staining' and pitting near salt air or chlorine. A4 (Grade 316, 'Marine Grade') adds 2–3% molybdenum to survive coastal spray, marine docks, and swimming pools—vital around Canterbury and the Kent coast.",
+        "trap": "Quoting cheaper A2-70 stainless on external balustrades or coastal jobs in Margate, Dover, or Whitstable—customers call back furious when their 'stainless' bolts turn orange."
+      },
+      {
+        "label": "Zinc Flake (Geomet / Delta-Tone)",
+        "short": "Thin high-rust finish fitting normal nuts without brittle snapping.",
+        "trap_short": "Cheap BZP on Grade 12.9 screws risks sudden snapping.",
+        "detail": "A modern dip-spin zinc/aluminium flake finish. It stays thin like BZP (so standard nuts fit fine without over-tapping) yet delivers 600–1,000+ hours salt-spray rust resistance—rivalling HDG—without the 'hydrogen embrittlement' (brittle snapping risk) caused by acid electroplating on ultra-hard Grade 10.9/12.9 steel.",
+        "trap": "Buying cheap electroplated BZP on Grade 12.9 socket cap screws without verifying de-embrittlement baking, risking sudden delayed bolt fracture."
+      },
+      {
+        "label": "Stainless Galling ('Cold Welding') & Galvanic Corrosion",
+        "short": "Fast spinning locks stainless threads; avoid touching mild steel.",
+        "trap_short": "Quote anti-seize paste with stainless; never mix with HDG.",
+        "detail": "Spinning a stainless nut onto a stainless bolt at high speed creates friction heat that destroys the protective oxide film and welds the threads together mid-tightening ('galling'). Also, bolting stainless directly against mild or galvanised steel in wet weather causes galvanic (bi-metallic) corrosion that eats the mild steel away.",
+        "trap": "Shipping big A2/A4 orders without quoting anti-seize paste (nickel/moly) or advising slow tightening, OR letting customers mix stainless nuts onto HDG bolts."
+      }
+    ]
+  },
+  {
+    "id": "abrasives-en12413-inox",
+    "title": "Abrasive Disc Rules: EN 12413, Shelf-Life & Inox",
+    "short_title": "Grinding & cutting",
+    "emoji": "💿",
+    "golden_rule": "Rotate 3-year expiry discs oldest first, and always sell Inox for stainless.",
+    "summary": "Abrasive cutting and grinding discs are ParkerTools' highest-velocity repeat consumables—and one of the strictest safety items in the warehouse. Expired resin discs can shatter at 12,000 RPM, and the wrong disc ruins expensive stainless steel.",
+    "items": [
+      {
+        "label": "EN 12413 & The 3-Year Resin Expiry Rule (FIFO!)",
+        "short": "Resin discs expire in 3 years; check ring date.",
+        "trap_short": "Over-buying slow sizes leaves expired discs you must bin.",
+        "detail": "EN 12413 is the mandatory European safety standard for bonded abrasive wheels. Organic resin-bonded discs (marked 'BF') absorb damp air over time, weakening the bond. Under EN 12413 rules, discs have a strict 3-year shelf life stamped onto the central metal ring (e.g., 'V04/2029' means do not use after April 2029).",
+        "trap": "Over-buying 3+ years of slow-moving disc sizes for a bulk discount, or failing to enforce FIFO (First-In, First-Out) warehouse picking—expired discs must be binned, not sold."
+      },
+      {
+        "label": "Inox (Fe/S/Cl ≤ 0.1%) Mandatory for Stainless Steel",
+        "short": "Inox discs stay iron-free so stainless cuts never rust.",
+        "trap_short": "Standard steel discs ruin stainless welds with rust spots.",
+        "detail": "'Inox' is the trade word for stainless steel. Ordinary mild-steel discs contain trace iron (Fe), sulphur (S), and chlorine (Cl) that contaminate stainless steel cuts and cause rust streaks and weld cracking later. Inox-rated discs guarantee Fe, S, and Cl below 0.1%.",
+        "trap": "Quoting or supplying a non-Inox disc to a stainless steel fabricator—always verify 'Stainless / Inox' rating on supplier quotes and customer orders. (Note: workshops also must never reuse a disc on stainless after cutting mild steel!)."
+      },
+      {
+        "label": "Diameters, Thickness & The 22.23mm Bore Trap",
+        "short": "Grinders use 115/125/230mm with 22.23mm hole; petrol saws differ.",
+        "trap_short": "Petrol 300mm saw bores vary: check 20mm vs 25.4mm.",
+        "detail": "UK angle grinder diameters are 115mm (4.5\") and 125mm (5\") for one-handed grinders, and 230mm (9\") for heavy two-handed grinders—all sharing a universal 22.23mm (7/8\") centre hole (bore). Large 300mm/350mm discs for petrol cut-off saws ('Stihl saws') use a 20mm or 25.4mm (1\") bore instead.",
+        "trap": "Selling 300mm discs with a 25.4mm bore to a Stihl TS410 (20mm shaft) user without checking or bundling a brass reducer ring, or confusing ultra-thin 1.0mm 'slitting discs' with 6.0mm grinding wheels."
+      },
+      {
+        "label": "Cutting vs Grinding vs Flap Discs",
+        "short": "Cutting slices straight; grinding strips welds; flaps smooth metal.",
+        "trap_short": "Cheap aluminium oxide flaps glaze fast on hard stainless.",
+        "detail": "Cutting discs (0.8mm–3.2mm thick; Type 41 flat or Type 42 depressed-centre) slice straight down ONLY—never press them sideways! Grinding discs (6.0mm thick, Type 27) strip heavy weld beads at a 30–45° angle. Flap discs (overlapping sandpaper flaps in P40–P120 grit) grind and smooth metal in one pass.",
+        "trap": "Buying cheap Aluminium Oxide flap discs for stainless fabricators who need Zirconia or Ceramic grain—Aluminium Oxide glazes over and burns out instantly on hard stainless."
+      },
+      {
+        "label": "Max RPM & 80 m/s Rim Speed Limit",
+        "short": "Disc max RPM must equal or beat grinder speed.",
+        "trap_short": "Fitting a 230mm disc on a 115mm grinder shatters.",
+        "detail": "EN 12413 handheld discs are tested to a maximum outer rim speed of 80 m/s, so larger discs must spin slower: 115mm = 13,300 RPM; 125mm = 12,200 RPM; 230mm = 6,600 RPM; 300mm = 5,100 RPM. The disc's max RPM must ALWAYS be equal to or higher than the grinder's speed.",
+        "trap": "Never buy or quote a disc without checking its max RPM and diameter—mounting a 230mm disc (or a worn-down 230mm disc) onto a fast 115mm grinder causes immediate centrifugal shattering."
+      }
+    ]
+  },
+  {
+    "id": "shanks-drives-threads",
+    "title": "Shanks, Socket Drives & Pipe Threads Decoder",
+    "short_title": "Bit & socket fittings",
+    "emoji": "🔧",
+    "golden_rule": "Always match the bit shank, socket drive, and thread type to the machine.",
+    "summary": "A drill bit, cutter, socket, or plumbing fitting is useless if the back end ('shank' or 'drive') or thread pitch doesn't match the customer's machine. Mastering these compatibility decoders prevents the most common technical phone queries.",
+    "items": [
+      {
+        "label": "19mm Weldon Shank (Mag Drills / Annular Cutters)",
+        "short": "Most mag-drill cutters use a twin-flat 19mm Weldon shank.",
+        "trap_short": "Always quote the matching pilot pin and cutting paste.",
+        "detail": "Steel fabricators drill structural beams using Magnetic Drilling Machines ('Mag Drills') fitted with hollow annular cutters (core/broach cutters—flagship ParkerTools brands Rotabroach and HMT Holemaker Technology). Standard UK cutters up to ~60mm diameter use a 19mm (3/4\") Weldon shank (round shaft with two flat locking faces for grub screws); huge cutters (65mm+) step up to 32mm Weldon.",
+        "trap": "Forgetting to include the mandatory 'pilot pin' (centre ejection pin—sized by cutter depth, e.g., 25mm/50mm!) and cutting oil/paste on every annular cutter PO or customer quote."
+      },
+      {
+        "label": "SDS-Plus vs SDS-Max vs Straight vs 1/4\" Hex",
+        "short": "SDS-Plus, SDS-Max, straight, and 1/4\" hex never cross-fit chucks.",
+        "trap_short": "Impact drivers snap normal bits; SDS-Plus never fits SDS-Max.",
+        "detail": "SDS-Plus (10mm slotted shank, 4 grooves) fits light-to-medium concrete hammer drills; SDS-Max (18mm slotted shank, 5 grooves) fits heavy demolition breakers and large masonry cores; Straight/Reduced shanks fit standard 3-jaw drill chucks; 1/4\" Hex quick-change shanks snap into impact drivers.",
+        "trap": "Mixing up SDS-Plus and SDS-Max (they never fit each other), or selling regular non-impact HSS drill bits to customers using 1/4\" Hex impact drivers—impact hammering snaps brittle twist bits."
+      },
+      {
+        "label": "Square Socket Drives (1/4\", 3/8\", 1/2\", 3/4\", 1\")",
+        "short": "Drives scale from 1/4\" light to 1/2\" trade workhorse.",
+        "trap_short": "Impact guns shatter shiny hand sockets; sell black impact.",
+        "detail": "Ratchets and impact wrenches attach to sockets via a square anvil: 1/4\" (small M4–M8 fixings), 3/8\" (general M&E / tight spaces M6–M14), 1/2\" (the UK trade workhorse for impact guns & M10–M24 bolts), 3/4\" (heavy structural steel M20–M36), and 1\" (bridge/heavy civils).",
+        "trap": "Selling shiny Chrome Vanadium (Cr-V) hand sockets for cordless or air impact wrenches! High-torque impact guns shatter brittle Cr-V sockets—always sell black Chrome Molybdenum (Cr-Mo) impact sockets."
+      },
+      {
+        "label": "Metric Coarse vs Metric Fine Threads",
+        "short": "M-sizes come in standard Coarse or tighter Fine pitch.",
+        "trap_short": "Never force a standard coarse nut onto fine threads.",
+        "detail": "Every ISO metric bolt ('M' + outer mm diameter) has a standard Coarse pitch (distance between thread peaks: e.g., M8 x 1.25, M10 x 1.5, M12 x 1.75, M16 x 2.0). Metric Fine packs threads closer together (e.g., M10 x 1.25, M12 x 1.25 or 1.5) for automotive, hydraulics, and vibration-heavy machinery.",
+        "trap": "Assuming 'M12' only means one thread—sending standard M12 coarse nuts (1.75mm pitch) for an M12 fine stud ruins both threads."
+      },
+      {
+        "label": "BSP Pipe Threads (Nominal Bore ≠ Actual OD!)",
+        "short": "BSP inch names reflect bore, never measured outside millimetres.",
+        "trap_short": "21mm outside equals 1/2\" BSP; never force US NPT.",
+        "detail": "UK plumbing, air, and hydraulic fittings use BSP (British Standard Pipe): BSPP ('G' parallel threads, sealed with a Dowty bonded washer/O-ring) vs BSPT ('R'/'Rp' tapered threads, sealed with PTFE tape/sealant). Huge gotcha: BSP inch names reflect historic pipe INSIDE bore, not measured outside diameter (OD)! 1/4\" BSP = 13.2mm OD; 1/2\" BSP = 21.0mm OD; 3/4\" BSP = 26.4mm OD; 1\" BSP = 33.2mm OD.",
+        "trap": "Measuring a 21mm male thread with a ruler and ordering '3/4\" or 20mm' instead of 1/2\" BSP—or confusing UK BSP (55° thread angle) with US NPT (60° angle), which leak when forced together."
+      }
+    ]
+  },
+  {
+    "id": "handrail-balustrade-specs",
+    "title": "Kee Klamp Tube Sizes & Q-Railing Balustrade Basics",
+    "short_title": "Handrail tube sizes",
+    "emoji": "🚧",
+    "golden_rule": "Size Kee Klamp by exact tube outside millimetres; match balustrade glass thickness.",
+    "summary": "Modular handrail fittings (Kee Klamp) and architectural glass balustrades (Q-Railing) are high-value ParkerTools ranges used by metalworkers and builders. Both depend on exact millimetre sizing and UK safety load regulations where one wrong component stalls the build.",
+    "items": [
+      {
+        "label": "Kee Klamp Sizes 5 to 9 (BS EN 10255 Exact Tube ODs)",
+        "short": "Kee sizes match outside millimetres: Size 8 is 48.3mm.",
+        "trap_short": "Never size by inside hole; 48.3mm needs Size 8.",
+        "detail": "Kee Klamp cast-iron fittings clamp onto steel tube made to BS EN 10255 (formerly BS 1387) using grub screws—no welding needed. Size numbers match exact tube Outer Diameters (OD): Size 5 = 26.9mm OD (20mm nominal bore); Size 6 = 33.7mm OD (25mm NB, light rails); Size 7 = 42.4mm OD (32mm NB, standard handrails); Size 8 = 48.3mm OD (40mm NB—standard UK heavy guardrail & scaffold tube!); Size 9 = 60.3mm OD (50mm NB, heavy barriers).",
+        "trap": "Matching a customer's tape-measure reading of the INSIDE hole instead of the Outside Diameter (OD)—buying Size 7 (42.4mm) fittings for standard 48.3mm (Size 8) tube is the #1 Kee Klamp ordering mistake."
+      },
+      {
+        "label": "Kee Klamp Shape Codes & Missing Hardware",
+        "short": "Number codes pick joint shape, steel or Kee Lite.",
+        "trap_short": "Quote Allen keys, plastic end-plugs, and floor anchor bolts.",
+        "detail": "Every Kee Klamp joint uses a universal numeric code (e.g., Type 10 = 90° Tee, Type 15 = 90° Elbow, Type 25 = Three-Socket Tee, Type 61/62 = Base Flange). Also sold in lightweight anodised aluminium as 'Kee Lite'.",
+        "trap": "Shipping a Kee Klamp kit without asking about hex (Allen) keys for the grub screws, plastic tube end-plugs, or concrete anchor bolts (sleeve/resin anchors) to bolt base flanges down."
+      },
+      {
+        "label": "Q-Railing Glass Channels: Base Fix vs Side (Fascia) Fix",
+        "short": "Base Fix sits on floor; Side Fix grips edge.",
+        "trap_short": "Narrow balconies need Side Fix with heavy shear anchors.",
+        "detail": "Q-Railing frameless systems (Easy Glass Smart/Pro/Slim and POSIglaze aluminium channels) mount two ways: Base Fix bolts flat onto the top of a floor slab or balcony; Side Fix (Fascia Fix) bolts vertically onto the outer slab edge to preserve floor space, paired with stainless cladding strips to hide anchor heads.",
+        "trap": "Specifying Base Fix channels on a narrow cantilevered slab that needs Side Fix—or under-specifying high-shear chemical resin/heavy anchor bolts for Side Fix profiles."
+      },
+      {
+        "label": "BS 6180 Line Loads (0.74 vs 1.5 kN/m) & Glass Thickness",
+        "short": "Commercial barriers need 1.5 kN/m; check exact glass millimetres.",
+        "trap_short": "Match gasket kits to glass thickness; check top rails.",
+        "detail": "BS 6180 is the UK safety barrier code specifying horizontal push loads: 0.74 kN/m for domestic homes/private balconies; 1.5 kN/m for commercial shops, offices, bars, and public stairs. Q-Railing channels typically hold 12mm–15mm monolithic toughened glass (framed/infill) up to 17.52mm–21.52mm toughened laminated glass (0.74 kN/m frameless) and 21.52mm–25.52mm+ laminated (1.5 kN/m commercial).",
+        "trap": "Supplying 12mm rubber wedge/gasket kits when the glazier ordered 21.52mm laminated glass, OR omitting a top slotted cap rail on monolithic toughened glass (UK Building Regs generally require a load-sharing handrail if glass isn't laminated)."
+      },
+      {
+        "label": "Grade 304 vs Grade 316 Stainless Trim & Clamps",
+        "short": "Use 304 trim indoors only; 316 marine grade outdoors.",
+        "trap_short": "Indoor 304 handrails rust quickly on outdoor UK balconies.",
+        "detail": "While Q-Railing base channels are strong anodised aluminium, visible glass clamps, posts, fascia cladding, and slotted cap rails are stainless steel: Grade 304 for dry indoor staircases; Grade 316 ('Marine Grade') for all outdoor balconies, pools, and coastal projects.",
+        "trap": "Quoting cheaper Grade 304 cap rails or clamps for external UK balconies—one winter of rain and coastal salt leaves irreversible rust spotting."
+      }
+    ]
+  },
+  {
+    "id": "ppe-en-standards",
+    "title": "UK PPE & Safety Standards Quick Decoder",
+    "short_title": "Safety gear ratings",
+    "emoji": "🦺",
+    "golden_rule": "Check site PPE grades first, and rotate expiry-dated hats and masks.",
+    "summary": "Every UK construction site and workshop enforces strict EN/ISO Personal Protective Equipment (PPE) codes, and several items carry hard shelf-life expiry dates. Stocking the right safety grades and rotating stock properly protects both margins and site compliance.",
+    "items": [
+      {
+        "label": "EN ISO 20345 Safety Footwear (SB, S1P, S3, S3L)",
+        "short": "S1P is indoor dry; sites demand waterproof S3/S3L boots.",
+        "trap_short": "Outdoor labourers get turned away in breathable S1P trainers.",
+        "detail": "All EN ISO 20345 boots feature a 200-Joule impact toe cap. 'SB' = basic toe cap only; 'S1P' = anti-static + shock-absorbing heel + pierce-resistant midsole (dry indoor workshops); 'S3' = S1P + water-resistant upper + cleated sole (minimum standard on most UK building sites!). Under the 2022 standard update (EN ISO 20345:2022), 'S3L' indicates a non-metallic/textile pierce-resistant midsole tested with a large 4.5mm nail ('S3S' = small 3.0mm nail).",
+        "trap": "Quoting or supplying breathable S1P safety trainers to outdoor site labourers (wet feet and site gate refusals), or failing to confirm S3 / S3L ratings on footwear POs and trade counter orders."
+      },
+      {
+        "label": "EN 388 Mechanical Gloves (Cut Levels A to F)",
+        "short": "Cut runs A to F; steel and glass need D–F.",
+        "trap_short": "Never sell cheap Cut A/B gloves to steel fabricators.",
+        "detail": "Glove palms show a 4-number + letter code (e.g., 4X43D): Abrasion (1–4), old Coup Cut ('X' if blunted by steel/glass fibres), Tear (1–4), Puncture (1–4), followed by the key ISO 13997 Cut Level A to F: 'A' = basic (~2N, light warehouse), 'C' = medium site handling, 'D/E/F' = 15N–30N+ high cut protection for sheet metal, steel sections, and Q-Railing glass.",
+        "trap": "Supplying cheap Cut Level A or B PU-coated gloves to steel fabricators or glaziers—always push Cut Level D, E, or F for sharp metal/glass accounts."
+      },
+      {
+        "label": "EN 166 Eye Protection & EN 175/379 Welding",
+        "short": "Specs rate F; grinding needs B-rated goggles or faceshields.",
+        "trap_short": "Never recommend F-rated safety glasses for heavy angle grinding.",
+        "detail": "EN 166 is the core UK safety eyewear standard: look for Optical Class '1' (all-day clarity) and impact rating 'F' (low-energy 45 m/s flying chips—safety specs) or 'B' (medium-energy 120 m/s—sealed goggles/faceshields required for angle grinding!). Anti-fog ('N') and anti-scratch ('K') coatings drive repeat trade sales. Welding helmets add EN 175 & EN 379 (auto-darkening Shade 9–13).",
+        "trap": "Selling 'F'-rated safety glasses as heavy grinding protection—grinding sparks and disc fragments require 'B'-rated goggles or a full faceshield over glasses."
+      },
+      {
+        "label": "EN 397 Hard Hats & Strict UV Expiry",
+        "short": "Plastic hard hats expire 3–5 years from mould date.",
+        "trap_short": "Slow-moving hat colours can expire on warehouse shelves unsold.",
+        "detail": "EN 397 covers standard industrial safety helmets (impact, penetration, flame resistance). Sunlight (UV) and heat gradually make the plastic shell brittle, so manufacturers set a strict 3 to 5 year lifespan from the manufacture date (moulded as a clock-dial under the peak), even if unused! Internal harnesses typically expire every 12–24 months. Rope/working-at-height helmets use EN 12492 (with chin strap).",
+        "trap": "Over-buying slow-moving helmet colours (black, green, orange) that sit in the warehouse for 3+ years and age out before they sell."
+      },
+      {
+        "label": "EN 149 Disposable Respirators (FFP1, FFP2, FFP3 + Expiry)",
+        "short": "FFP3 filters concrete, silica, and welding dust; masks expire.",
+        "trap_short": "Silica needs FFP3, not FFP1/2; rotate stock oldest first.",
+        "detail": "FFP1 filters ~80% (nuisance dust); FFP2 filters ~94% (general sanding/wood); FFP3 filters 99%+ and is required under UK HSE guidance for concrete/silica dust, MDF, stainless grinding dust, and welding fume particulates. Every box has a strict 3–5 year expiry date (elastic straps and filter charge decay), and UK sites require clean-shaven Face Fit Testing.",
+        "trap": "Quoting FFP1/FFP2 masks for concrete cutting or welding jobs, or failing FIFO stock rotation on FFP3 boxes."
+      },
+      {
+        "label": "EN ISO 20471 Hi-Vis (Class 1/2/3) & RIS-3279-TOM Rail Orange",
+        "short": "Hi-Vis runs Class 1–3; UK rail requires RIS-3279-TOM orange.",
+        "trap_short": "Rail bans yellow hi-vis; watch custom logo lead times.",
+        "detail": "EN ISO 20471 measures fluorescent fabric + reflective tape area: Class 1 (lowest—trousers alone), Class 2 (standard site vests/waistcoats), Class 3 (highest—long-sleeved jackets, or Class 2 vest + Class 1 trousers for highway traffic). RIS-3279-TOM (replacing GO/RT 3279) is mandatory high-visibility ORANGE for UK rail/trackside work—yellow is banned on rail sites! Garments also carry a max wash-cycle limit (e.g., 25 or 50 washes).",
+        "trap": "Shipping yellow Class 2 vests to civils/rail contractors who strictly need RIS-3279-TOM orange—and forgetting custom logo embroidery lead times on bulk workwear POs."
+      }
+    ]
+  }
+]

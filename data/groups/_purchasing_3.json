@@ -1,0 +1,939 @@
+{
+  "han-ta3": {
+    "sold_as": "Single tapes, rigid rules, or trade multi-packs of 3 to 6.",
+    "enquiry_checklist": [
+      {
+        "ask": "Tape length: 5m, 8m, or 30m+ reel?",
+        "why": "Site erectors need 8m+ blades or long surveyor reels."
+      },
+      {
+        "ask": "Metric-only or dual metric and imperial scale?",
+        "why": "UK steel fabrication drawings require metric-only blades."
+      },
+      {
+        "ask": "Class I precision or standard Class II?",
+        "why": "Engineering QA audits often specify tighter Class I tolerances."
+      },
+      {
+        "ask": "Standard hook or magnetic beam-grabbing end?",
+        "why": "Magnetic hooks help steelworkers measure one-handed on girders."
+      }
+    ],
+    "spec_examples": [
+      "EC Class I / II",
+      "Metric-only / Dual",
+      "Nylon-coated, magnetic hook"
+    ],
+    "buyer_tips": [
+      "Compare Faithfull and Stanley multi-pack deals for high-turnover trade counter stock.",
+      "Check supplier minimum order quantities on branded precision steel rules like Starrett.",
+      "Note EC Class I is not UKAS calibration; confirm if certificates are needed."
+    ]
+  },
+  "han-spn": {
+    "sold_as": "Single loose spanners or rolled/boxed trade sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Metric mm sizes or imperial AF sizes?",
+        "why": "Older plant machinery uses AF inches, not metric bolts."
+      },
+      {
+        "ask": "Standard combination, ratcheting, or steel-erector podger?",
+        "why": "Podgers include tapered spikes to align structural girder holes."
+      },
+      {
+        "ask": "Single spanner or full multi-piece set?",
+        "why": "Replacement loose sizes save money over full sets."
+      },
+      {
+        "ask": "Is a tool-tethering hole required for height?",
+        "why": "Tier-1 UK sites mandate tethered spanners on scaffolding."
+      }
+    ],
+    "spec_examples": [
+      "19mm / 24mm / 3/4\" AF",
+      "6-point / 12-point ring",
+      "Chrome Vanadium / Forged black"
+    ],
+    "buyer_tips": [
+      "Hold deep loose stock of 19mm, 24mm, 30mm, and 36mm for M12-M24 bolts.",
+      "Compare King Dick, Supertool, and Faithfull equivalents when quoting podger spanners.",
+      "Verify tethered-hole SKUs before ordering podgers for working-at-height contracts."
+    ]
+  },
+  "han-pun": {
+    "sold_as": "Single carded punches or boxed multi-size wallet sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Centre punch, parallel pin punch, or drift?",
+        "why": "Tapered drifts wedge and jam inside parallel roll pins."
+      },
+      {
+        "ask": "Exact pin or tip diameter in mm?",
+        "why": "Pin punches must be slightly narrower than the pin."
+      },
+      {
+        "ask": "Standard bench length or long-series drift?",
+        "why": "Recessed machinery housings need 200mm+ long-series drifts."
+      }
+    ],
+    "spec_examples": [
+      "3mm / 5mm / 8mm tip",
+      "Hardened steel / Tungsten carbide",
+      "150mm standard / 200mm+ drift"
+    ],
+    "buyer_tips": [
+      "Never substitute tapered nail punches for parallel pin punches on machinery orders.",
+      "Compare Eclipse, Starrett, and Faithfull pricing on multi-piece pin punch wallet sets.",
+      "Stock replacement carbide tips alongside scribers for fabrication shop buyers."
+    ]
+  },
+  "han-fil": {
+    "sold_as": "Single loose files, sleeved packs, or mixed sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Profile shape: flat, round, half-round, or square?",
+        "why": "Profile must match flat edges, bores, or keyways."
+      },
+      {
+        "ask": "Cut grade: Bastard, Second, or Smooth?",
+        "why": "Bastard removes metal fast; Smooth leaves clean finishes."
+      },
+      {
+        "ask": "File length in mm or inches?",
+        "why": "File length excludes the pointed handle tang."
+      },
+      {
+        "ask": "Handled ready-to-use or bare unhandled tang?",
+        "why": "Bare tangs need matching handles for safe use."
+      }
+    ],
+    "spec_examples": [
+      "Bastard / Second / Smooth",
+      "Double-cut / Single-cut",
+      "200mm (8\") / 250mm (10\")"
+    ],
+    "buyer_tips": [
+      "Check supplier specs for handled versus bare-tang unhandled industrial engineer's files.",
+      "Order matching file handles and file cards when restocking Eclipse or Faithfull.",
+      "Confirm box quantities on workshop files to hit supplier carriage-paid thresholds."
+    ]
+  },
+  "han-sqb": {
+    "sold_as": "Single squares, bevels, or boxed engineer sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Engineer's try square, combination, or roofing square?",
+        "why": "Steel fabricators need heavy cast combination or engineer's squares."
+      },
+      {
+        "ask": "Blade length and plain or graduated markings?",
+        "why": "Some inspection squares have plain ungraduated 90-degree blades."
+      },
+      {
+        "ask": "Workshop Grade B or inspection Grade A?",
+        "why": "QA inspection rooms require tighter BS 939 Grade A."
+      }
+    ],
+    "spec_examples": [
+      "150mm / 300mm / 600mm",
+      "BS 939 Grade B / A",
+      "Hardened satin-chrome stainless"
+    ],
+    "buyer_tips": [
+      "Verify Starrett and Eclipse lead times and MOQs on precision BS 939 squares.",
+      "Specify rigid tube packaging for large 600mm framing squares to prevent transit bends.",
+      "Confirm if UKAS calibration is requested, which adds extra supplier lab days."
+    ]
+  },
+  "han-snc": {
+    "sold_as": "Single saws, snips, knives, or trade packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Cutting metal bar, sheet steel, or timber?",
+        "why": "Material dictates hacksaw, aviation snips, or hardpoint wood saw."
+      },
+      {
+        "ask": "Snips cut direction: straight, left, or right?",
+        "why": "Yellow cuts straight, red curves left, green curves right."
+      },
+      {
+        "ask": "Auto-retracting safety knife or fixed utility knife?",
+        "why": "Warehouses often mandate auto-retracting spring knives for safety."
+      },
+      {
+        "ask": "Are spare blades included in the pack?",
+        "why": "Hacksaw frames usually ship with only one blade."
+      }
+    ],
+    "spec_examples": [
+      "300mm (12\") high-tension",
+      "1.2mm mild / 0.7mm stainless",
+      "Auto-retracting spring safety"
+    ],
+    "buyer_tips": [
+      "Offensive Weapons Act 2019: book 18+ age-verified carrier service for knives and saws.",
+      "Ensure warehouse dispatches apply 18+ Bladed Article labels on knife and saw cartons.",
+      "Compare Stanley, Starrett, and Faithfull hacksaw frame deals with spare bi-metal blades."
+    ]
+  },
+  "han-bnp": {
+    "sold_as": "Single trowels, cutters, or boxed test kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Copper or plastic pipe size in mm?",
+        "why": "UK pipe slices are dedicated to 15mm, 22mm, or 28mm."
+      },
+      {
+        "ask": "London or Philadelphia brick trowel pattern?",
+        "why": "Bricklayers have strong preferences for heel shape and length."
+      },
+      {
+        "ask": "Manometer range: 30 mbar or 60 mbar?",
+        "why": "Gas Safe testing requires matching pressure scale limits."
+      },
+      {
+        "ask": "Do they need spare cutter wheels?",
+        "why": "Pipe slice wheels wear fast and sell in multiples."
+      }
+    ],
+    "spec_examples": [
+      "15mm / 22mm / 28mm copper",
+      "11\" London pattern trowel",
+      "0–30 mbar / 0–60 mbar"
+    ],
+    "buyer_tips": [
+      "Stock Rothenberger spare cutter wheels alongside pipe slices to meet repeat trade demand.",
+      "Check courier weight surcharges on cast-iron manhole lifting keys and heavy bolsters.",
+      "Compare Faithfull and Silverline value lines against Rothenberger for plumbing counter stock."
+    ]
+  },
+  "han-bld": {
+    "sold_as": "Blister packs of 5–10 or 100-blade trade dispensers.",
+    "enquiry_checklist": [
+      {
+        "ask": "Hacksaw blade, trapezoid knife, or snap-off blade?",
+        "why": "Blades must match the exact frame or knife holder."
+      },
+      {
+        "ask": "Hacksaw TPI: 18, 24, or 32 teeth?",
+        "why": "Thin tubing strips coarse 18 TPI blades immediately."
+      },
+      {
+        "ask": "Snap-off width: 9mm, 18mm, or 25mm?",
+        "why": "Blade width must match the knife body slot."
+      },
+      {
+        "ask": "Pack of 10 or 100-blade dispenser?",
+        "why": "100-blade dispensers lower cost per blade for warehouses."
+      }
+    ],
+    "spec_examples": [
+      "18 / 24 / 32 TPI bi-metal",
+      "10-pack / 100-blade dispenser",
+      "9mm / 18mm / 25mm"
+    ],
+    "buyer_tips": [
+      "Offensive Weapons Act 2019: loose replacement blades strictly require 18+ age-verified courier handover.",
+      "Buy 100-blade Starrett and Stanley dispensers in bulk to beat 10-pack unit costs.",
+      "Keep deeper stock of 24 TPI bi-metal hacksaw blades as the all-round bestseller."
+    ]
+  },
+  "han-vcc": {
+    "sold_as": "Single clamps, modular clamp parts, or boxed vices.",
+    "enquiry_checklist": [
+      {
+        "ask": "Welding rack clamp, G-clamp, or bench vice?",
+        "why": "Welding spatter jams standard F-clamp threads and melts plastic."
+      },
+      {
+        "ask": "Required jaw opening and throat depth?",
+        "why": "Throat depth limits how far inward the clamp reaches."
+      },
+      {
+        "ask": "Complete Carver clamp or spare jaws/bar only?",
+        "why": "Carver bars and jaws often carry separate SKU codes."
+      },
+      {
+        "ask": "Vice jaw width: 100mm, 125mm, or 150mm?",
+        "why": "Jaw width dictates heavy-duty clamping capacity on benches."
+      }
+    ],
+    "spec_examples": [
+      "300mm opening, 100mm throat",
+      "600kg–2,000kg clamping force",
+      "125mm (5\") / 150mm (6\") jaws"
+    ],
+    "buyer_tips": [
+      "Check Carver rack clamp PO lines carefully: bars and jaw assemblies order separately.",
+      "Factor pallet or heavy-parcel freight charges on Record bench vices weighing 15–35kg+.",
+      "Compare Eclipse and Faithfull G-clamps against Carver when quoting non-welding fabrication work."
+    ]
+  },
+  "han-ha1": {
+    "sold_as": "Single hammers or mallets; supplier cartons of 4–6.",
+    "enquiry_checklist": [
+      {
+        "ask": "Claw, ball-pein, club lump, or dead-blow?",
+        "why": "Hardened claw faces chip dangerously if striking cold chisels."
+      },
+      {
+        "ask": "Head weight in ounces, pounds, or kg?",
+        "why": "Framing needs 20–24oz; demolition clubs run 2.5–14lb."
+      },
+      {
+        "ask": "Forged steel, fibreglass, or hickory handle?",
+        "why": "One-piece forged Estwing steel resists snapping under heavy prying."
+      },
+      {
+        "ask": "Smooth, milled waffle, or soft nylon face?",
+        "why": "Machined steel and stainless need non-marring soft faces."
+      }
+    ],
+    "spec_examples": [
+      "16oz / 20oz claw, 2.5lb club",
+      "One-piece forged steel / Hickory",
+      "Smooth / Milled / Soft nylon"
+    ],
+    "buyer_tips": [
+      "Keep Estwing 16oz and 20oz forged claw hammers in deep core warehouse stock.",
+      "Bundle heavy 7lb–14lb sledgehammers on pallet deliveries to avoid long-parcel courier surcharges.",
+      "Compare Faithfull and Stanley hickory/fibreglass lines for price-sensitive site bulk orders."
+    ]
+  },
+  "han-snt": {
+    "sold_as": "Single driver bits, L-keys, or boxed security sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Exact security head: Pin Torx or 2-Hole?",
+        "why": "Anti-vandal screws fail unless the bit pattern matches exactly."
+      },
+      {
+        "ask": "Bit size code, e.g. TX20H or #8?",
+        "why": "Size mismatch snaps delicate security pins or prongs."
+      },
+      {
+        "ask": "1/4-inch hex insert bit or L-key wrench?",
+        "why": "Insert bits need a holder; L-keys work standalone."
+      }
+    ],
+    "spec_examples": [
+      "TX20H Pin Torx / #8 2-Hole",
+      "1/4\" hex insert / L-key",
+      "Two-way removable / Extractor"
+    ],
+    "buyer_tips": [
+      "Verify whether enquiry is for Hand Tools driver bits or Fixings security screws.",
+      "Order matching Hafren Security driver bits whenever replenishing Hafren anti-vandal fastener stock.",
+      "Check supplier MOQ on 1/4-inch security bits; many sell in packs of 5+."
+    ]
+  },
+  "han-tnl": {
+    "sold_as": "Single boxed lights or trade blister packs of batteries.",
+    "enquiry_checklist": [
+      {
+        "ask": "Hand torch, hard-hat headlamp, or area floodlight?",
+        "why": "Site helmets need silicone straps or clips on headlamps."
+      },
+      {
+        "ask": "Rechargeable Li-ion or disposable alkaline cells?",
+        "why": "Battery type affects air-freight limits and spare cell orders."
+      },
+      {
+        "ask": "Required lumen output and IP waterproof rating?",
+        "why": "Outdoor trenches need IP65+ dust and water protection."
+      },
+      {
+        "ask": "Is ATEX hazardous-zone certification legally required?",
+        "why": "Standard LED torches risk explosions in gas zones."
+      }
+    ],
+    "spec_examples": [
+      "500 lumens, 6h runtime",
+      "IP65 waterproof, IK07 impact",
+      "USB-C Li-ion / ATEX Zone 0"
+    ],
+    "buyer_tips": [
+      "Enforce strict FIFO stock rotation on alkaline and lithium batteries for shelf-life expiry.",
+      "Verify courier dangerous-goods rules before shipping loose Li-ion battery packs or bulk cells.",
+      "Never substitute standard torches for ATEX-certified enquiries; verify Zone 0/1 paperwork."
+    ]
+  },
+  "han-pad": {
+    "sold_as": "Single padlocks, twin-packs, or custom keyed-alike batches.",
+    "enquiry_checklist": [
+      {
+        "ask": "Keyed to Differ or Keyed Alike batch?",
+        "why": "KA lets one key open every lock on site."
+      },
+      {
+        "ask": "Shackle diameter and clearance in mm?",
+        "why": "Thick 12mm shackles will not fit 8mm chain links."
+      },
+      {
+        "ask": "Required CEN grade or Sold Secure rating?",
+        "why": "UK insurers often mandate Sold Secure Gold or CEN 4+."
+      },
+      {
+        "ask": "Indoor yard or coastal weatherproof outdoor lock?",
+        "why": "Coastal sites need marine stainless or shrouded cylinders."
+      }
+    ],
+    "spec_examples": [
+      "CEN Grade 4 / Sold Secure Gold",
+      "KA (Keyed Alike) / KD",
+      "10mm shackle, 25mm clearance"
+    ],
+    "buyer_tips": [
+      "Always confirm KD vs KA keying on multi-lock orders before raising supplier POs.",
+      "Verify Kasp supplier lead times and MOQs on custom Master Keyed (MK) suites.",
+      "Cross-check shackle thickness against chain link or hasp eye sizes to prevent returns."
+    ]
+  },
+  "han-cal": {
+    "sold_as": "Single cased instruments or boxed micrometer sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Digital, dial, or mechanical vernier caliper?",
+        "why": "Digital reads 0.01mm fast; vernier needs no batteries."
+      },
+      {
+        "ask": "Measuring range, e.g. 0–150mm or 25–50mm?",
+        "why": "Micrometers only measure narrow 25mm size windows."
+      },
+      {
+        "ask": "Is IP67 coolant-proof sealing needed for CNC?",
+        "why": "Machining coolant ruins unsealed digital caliper electronics."
+      },
+      {
+        "ask": "Manufacturer slip or UKAS calibration certificate?",
+        "why": "UKAS lab calibration adds cost and 3–7 days lead."
+      }
+    ],
+    "spec_examples": [
+      "0–150mm / 0.01mm resolution",
+      "IP67 coolant-proof",
+      "UKAS ISO 17025 / Factory slip"
+    ],
+    "buyer_tips": [
+      "Warn buyers of 3–7 day lab lead times and extra fees for UKAS calibration.",
+      "Buy genuine SR44 silver-oxide batteries alongside Mitutoyo calipers; LR44 alkaline cells leak.",
+      "Compare Mitutoyo and Starrett pricing and lead times before ordering specialist internal micrometers."
+    ]
+  },
+  "han-lev": {
+    "sold_as": "Single spirit levels or 2–3 piece twin-packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Required length from 250mm boat to 2000mm?",
+        "why": "Pocket boat levels fit pouches; 1800mm+ plumbs steel columns."
+      },
+      {
+        "ask": "Standard box frame or rare-earth magnetic base?",
+        "why": "Magnetic V-groove bases stick hands-free onto steelwork and pipes."
+      },
+      {
+        "ask": "Analogue bubble vial or digital slope readout?",
+        "why": "Digital levels read exact percentage falls for drainage work."
+      }
+    ],
+    "spec_examples": [
+      "600mm / 1200mm / 1800mm",
+      "±0.5 mm/m normal position",
+      "Rare-earth magnet, V-groove"
+    ],
+    "buyer_tips": [
+      "Check carrier length surcharges and rigid tube packing on 1800mm and 2000mm levels.",
+      "Stock Stabila multi-packs (600mm + 1200mm + 1800mm) for better margin than singles.",
+      "Verify magnetic versus non-magnetic Stabila SKU codes before confirming steel fabricator POs."
+    ]
+  },
+  "han-pli": {
+    "sold_as": "Single carded pliers or 3–4 piece VDE sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Combination, long-nose, side cutters, or pump pliers?",
+        "why": "Jaw shape dictates gripping, tight-access reaching, or flush snipping."
+      },
+      {
+        "ask": "Is certified VDE 1000V insulation required?",
+        "why": "Standard dipped grips are unsafe for live electrical work."
+      },
+      {
+        "ask": "Cutting copper cable or hard piano wire?",
+        "why": "Hard steel wire notches soft copper cable cutter jaws."
+      },
+      {
+        "ask": "Internal or external circlip plier action?",
+        "why": "Internal jaws squeeze shut; external jaws push outward."
+      }
+    ],
+    "spec_examples": [
+      "VDE 1000V / BS EN 60900",
+      "2.0mm hard steel wire",
+      "160mm / 200mm / 250mm"
+    ],
+    "buyer_tips": [
+      "Never substitute standard soft-grip pliers on electrical POs specifying BS EN 60900 VDE.",
+      "Compare C K Tools RedLine VDE sets against Stanley and Faithfull trade packs.",
+      "Order convertible circlip pliers where possible to cut SKU count and wrong-type returns."
+    ]
+  },
+  "han-sc1": {
+    "sold_as": "Single drivers or 5–8 piece boxed sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Tip: Pozidriv (PZ), Phillips (PH), or Torx?",
+        "why": "Using PH2 in UK PZ2 woodscrews chews screw heads."
+      },
+      {
+        "ask": "Tip size and shaft length in mm?",
+        "why": "Deep boxes need long shafts; cramped enclosures need stubbies."
+      },
+      {
+        "ask": "Standard workshop or VDE 1000V insulated shaft?",
+        "why": "Live electrical work requires IEC 60900 VDE certification."
+      },
+      {
+        "ask": "Standard fat insulation or slim-shaft VDE?",
+        "why": "Recessed MCB terminals reject thick standard insulated shafts."
+      }
+    ],
+    "spec_examples": [
+      "PZ2 / PH2 / TX20 / Modulo",
+      "PZ2 x 100mm / Stubby 25mm",
+      "VDE 1000V / IEC 60900"
+    ],
+    "buyer_tips": [
+      "Keep C K Dextro VDE slim-shaft and PZ/S Modulo sets in deep stock.",
+      "Compare C K Tools, Stanley, and Faithfull multipack cartons for PZ2 fast-movers.",
+      "Verify PH versus PZ tip codes on bulk factory POs before supplier confirmation."
+    ]
+  },
+  "han-sws": {
+    "sold_as": "Single loose sockets, rails, or full case sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Drive: 1/4, 3/8, 1/2, or 3/4 inch?",
+        "why": "Drive size must match existing ratchets and bolt torque."
+      },
+      {
+        "ask": "Hand ratchet Cr-V or powered impact Cr-Mo?",
+        "why": "Shiny chrome Cr-V sockets shatter on powered impact wrenches."
+      },
+      {
+        "ask": "Standard depth or deep-wall socket profile?",
+        "why": "Long studding and protruding bolts require deep-wall sockets."
+      },
+      {
+        "ask": "Metric mm, AF imperial, or Whitworth sizing?",
+        "why": "UK structural bolts use metric; vintage plant uses AF/BSW."
+      }
+    ],
+    "spec_examples": [
+      "1/2\" / 3/8\" / 3/4\" drive",
+      "Cr-V Chrome / Cr-Mo Impact",
+      "19mm, 24mm, 30mm / AF"
+    ],
+    "buyer_tips": [
+      "Never fulfil powered impact enquiries from Cr-V hand sockets; source black Cr-Mo.",
+      "Stock loose King Dick deep 19mm, 24mm, 30mm, and 36mm structural sockets.",
+      "Check supplier ratchet repair pawl kit availability before onboarding budget socket brands."
+    ]
+  },
+  "han-acc": {
+    "sold_as": "Single holsters, lanyards, or bulk refill packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Required drop-arrest weight rating in kg?",
+        "why": "BS 8437 lanyards must exceed the tethered tool's weight."
+      },
+      {
+        "ask": "Hammer head eye size for replacement handles?",
+        "why": "Mismatched wooden shaft eyes loosen and fly off."
+      },
+      {
+        "ask": "Are fixing wedges supplied with the handle?",
+        "why": "Some ash handles ship bare without metal wedges."
+      }
+    ],
+    "spec_examples": [
+      "2kg / 5kg BS 8437 rating",
+      "36mm x 22mm hammer eye",
+      "50mm (2\") belt quick-clip"
+    ],
+    "buyer_tips": [
+      "Verify fixing wedges are included when ordering replacement Faithfull ash hammer shafts.",
+      "Bundle BS 8437 tool lanyards with podgers and levels on Tier-1 site tenders.",
+      "Check supplier inner-pack MOQs on low-value chalk refills and grease gun couplers."
+    ]
+  },
+  "han-ca3": {
+    "sold_as": "Full 25m–30m reels, cut lengths, or hardware packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Utility/gate restraint or LOLER overhead lifting?",
+        "why": "Hardware chain is illegal for lifting; LOLER needs Grade 80+."
+      },
+      {
+        "ask": "Link wire diameter in mm?",
+        "why": "Wire thickness dictates strength and padlock shackle clearance."
+      },
+      {
+        "ask": "Finish: indoor BZP, outdoor HDG, or stainless?",
+        "why": "BZP rusts outdoors; HDG and 316 stainless survive weather."
+      },
+      {
+        "ask": "Full reel or cut-to-length metres?",
+        "why": "Reels carry heavy courier surcharges and specific MOQs."
+      }
+    ],
+    "spec_examples": [
+      "6mm / 8mm / 10mm wire",
+      "BZP / HDG / 316 Stainless",
+      "DIN 5685 non-lifting / Grade 80"
+    ],
+    "buyer_tips": [
+      "Never buy or quote hardware DIN 5685 chain against LOLER overhead lifting requests.",
+      "Confirm pallet versus parcel courier rates on heavy 25m galvanised steel chain reels.",
+      "Check supplier MOQ and cutting charges before quoting custom cut-to-metre chain orders."
+    ]
+  },
+  "han-de1": {
+    "sold_as": "Single blistered testers or cased scanner kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Wall scanner, volt pen, or moisture meter?",
+        "why": "Different sensors locate rebar/pipes, live AC, or damp."
+      },
+      {
+        "ask": "Required scan depth and wall type?",
+        "why": "Foil-backed plasterboard needs radar scanners, not basic detectors."
+      },
+      {
+        "ask": "Is CAT III or CAT IV required?",
+        "why": "Mains distribution work needs CAT IV 1000V surge protection."
+      },
+      {
+        "ask": "Non-contact volt pen or GS38 two-pole tester?",
+        "why": "HSE GS38 safe isolation requires a two-pole tester."
+      }
+    ],
+    "spec_examples": [
+      "38mm stud / 120mm steel rebar",
+      "CAT IV 1000V / GS38",
+      "9V PP3 / 2x AAA / Li-ion"
+    ],
+    "buyer_tips": [
+      "Check if Bosch or C K blister packs exclude 9V/AA batteries before dispatch.",
+      "Recommend two-pole testers and proving units when electricians enquire about GS38 isolation.",
+      "Rotate boxed moisture meters and check warranty dates on slower-moving Bosch radar units."
+    ]
+  },
+  "han-ran": {
+    "sold_as": "Single boxed laser measures or target-plate kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Maximum measuring range needed in metres?",
+        "why": "Long warehouse steel spans need 80m–150m units."
+      },
+      {
+        "ask": "Indoor fit-out or bright outdoor sunlight?",
+        "why": "Outdoor sun washes out red dots; green/camera units work."
+      },
+      {
+        "ask": "IP54 splashproof or IP65 muddy site rating?",
+        "why": "Heavy site steelwork needs dust-tight IP65 protection."
+      },
+      {
+        "ask": "Is Bluetooth export or tripod thread needed?",
+        "why": "Estimators export measurements straight to site tablets."
+      }
+    ],
+    "spec_examples": [
+      "50m / 120m range, ±1.5mm",
+      "Green beam / Camera, IP65",
+      "Front / Rear / Corner pin"
+    ],
+    "buyer_tips": [
+      "Stock green-beam Bosch GLM and Stabila models for outdoor steel erector orders.",
+      "Verify whether Bosch units ship with AAA cells or rechargeable Li-ion battery packs.",
+      "Keep laser target plates and tripods in stock as add-on margin boosters."
+    ]
+  },
+  "han-ho1": {
+    "sold_as": "Single coils, boxed reels, or carded brass fittings.",
+    "enquiry_checklist": [
+      {
+        "ask": "Hose bore: 12.5mm (1/2\") or 19mm (3/4\")?",
+        "why": "Standard 1/2-inch fittings will not fit 3/4-inch site hose."
+      },
+      {
+        "ask": "Outdoor tap thread size in BSP?",
+        "why": "UK bib taps are usually 1/2\" or 3/4\" BSP."
+      },
+      {
+        "ask": "Standard pass-through or water-stop gun connector?",
+        "why": "Two water-stop couplings on one hose block water flow."
+      },
+      {
+        "ask": "Plastic fittings or heavy-duty brass couplings?",
+        "why": "Plastic snaps when run over on concrete site yards."
+      }
+    ],
+    "spec_examples": [
+      "12.5mm (1/2\") / 19mm (3/4\")",
+      "1/2\" / 3/4\" BSP tap",
+      "Pass-through / Water-stop"
+    ],
+    "buyer_tips": [
+      "Buy 3/4-inch brass couplings alongside 19mm site hose; standard 1/2-inch fittings fail.",
+      "Compare Faithfull, Draper, and Sealey coil lengths (15m–50m) for site washdown quotes.",
+      "Check supplier outer-carton MOQs on carded tap adaptors and spray guns."
+    ]
+  },
+  "han-gat": {
+    "sold_as": "Single long-handled tools or carded secateurs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Digging/trenching tool or pruning/cutting tool?",
+        "why": "Groundworkers use forged spades; landscapers need bypass/anvil cutters."
+      },
+      {
+        "ask": "Live green stems or tough dead wood?",
+        "why": "Bypass cuts live stems cleanly; anvil crushes dead wood."
+      },
+      {
+        "ask": "Is BS 8020 10,000V insulation required?",
+        "why": "Utility streetworks teams legally require BS 8020 insulated shafts."
+      },
+      {
+        "ask": "Solid-forged heavy head or lighter pressed steel?",
+        "why": "Rocky ground bends cheap pressed-steel shovel blades quickly."
+      }
+    ],
+    "spec_examples": [
+      "Bypass / Anvil blade",
+      "BS 8020 fibreglass / Ash",
+      "Solid-forged carbon steel"
+    ],
+    "buyer_tips": [
+      "Never substitute standard steel spades on utility POs requiring BS 8020 10,000V insulation.",
+      "Bundle 1.2m–1.5m+ spades and tarmac rakes on pallets to dodge courier length surcharges.",
+      "Compare Spear & Jackson forged lines against Faithfull for council groundworks tenders."
+    ]
+  },
+  "han-gau": {
+    "sold_as": "Single folding gauges, templates, or cased sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Feeler, thread pitch, weld fillet, or marking?",
+        "why": "Each gauge checks a specific gap, thread, or weld."
+      },
+      {
+        "ask": "Metric mm, imperial thou, or dual scale?",
+        "why": "Imperial machinery requires thou feelers and TPI thread combs."
+      },
+      {
+        "ask": "Thread angle: 60-degree Metric/UN or 55-degree BSP?",
+        "why": "60-degree metric combs misread 55-degree BSP/Whitworth pipe threads."
+      },
+      {
+        "ask": "Steel, stainless, or non-magnetic brass blades?",
+        "why": "Ignition sensors need non-magnetic brass feeler blades."
+      }
+    ],
+    "spec_examples": [
+      "0.05–1.00mm / 0.4–6.0mm pitch",
+      "60° Metric / 55° Whitworth",
+      "Stainless / Non-magnetic brass"
+    ],
+    "buyer_tips": [
+      "Check Mitutoyo and Starrett lead times if buyers request UKAS calibration certificates.",
+      "Keep clearly separated Metric 60° and Whitworth/BSP 55° thread gauges in stock.",
+      "Stock stainless fillet weld gauges for EN 1090 structural steel fabrication accounts."
+    ]
+  },
+  "han-hin": {
+    "sold_as": "Singles (bolts/hasps), pairs (hinges), or trade boxes.",
+    "enquiry_checklist": [
+      {
+        "ask": "Indoor BZP, outdoor HDG, black, or stainless?",
+        "why": "Indoor BZP hardware rusts within one wet UK winter."
+      },
+      {
+        "ask": "Hinge strap length versus gate width?",
+        "why": "Hinges should span one-third to half the gate width."
+      },
+      {
+        "ask": "Padlock shackle size for the staple eye?",
+        "why": "Heavy padlock shackles will not clear undersized staple loops."
+      },
+      {
+        "ask": "Are matching screws or carriage bolts needed?",
+        "why": "Bulk hinges and padbolts usually ship without fixings."
+      }
+    ],
+    "spec_examples": [
+      "HDG / Black powder-coated / 316",
+      "300mm (12\") / 450mm (18\")",
+      "10mm / 12mm staple eye"
+    ],
+    "buyer_tips": [
+      "Check supplier unit pricing carefully: hinges sell in pairs, bolts and hasps singly.",
+      "Avoid ordering BZP hinges for fencing buyers; stock Hot-Dip Galvanised or black epoxy.",
+      "Verify whether coach bolts or woodscrews ship in pack before quoting gate hardware."
+    ]
+  },
+  "han-mag": {
+    "sold_as": "Single boxed bases, pairs, or multi-pack magnets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Indicator stand, welding clamp, or pickup magnet?",
+        "why": "Welding heat destroys standard neodymium indicator or pot magnets."
+      },
+      {
+        "ask": "Required holding pull force in kg/Newtons?",
+        "why": "Painted or rusty steel cuts rated pull strength sharply."
+      },
+      {
+        "ask": "Indicator stem size: 6mm, 8mm, or dovetail?",
+        "why": "Base clamp bore must match the customer's dial gauge."
+      },
+      {
+        "ask": "Is a switchable on-off base required?",
+        "why": "Switchable Eclipse bases release heavy steel and swarf cleanly."
+      }
+    ],
+    "spec_examples": [
+      "60kg (600N) / 80kg (800N)",
+      "8mm stem / Dovetail clamp",
+      "Neodymium / High-temp Alnico"
+    ],
+    "buyer_tips": [
+      "Compare Eclipse, Mitutoyo, and Starrett magnetic stand prices and stem clamp fitments.",
+      "Do not ship high-strength magnets by air courier without checking magnetic shielding rules.",
+      "Check supplier lead times on replacement articulated hydraulic arms for dial indicator stands."
+    ]
+  },
+  "han-pet": {
+    "sold_as": "Single cans, funnels, or nested trade packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Petrol, diesel, AdBlue, or hydraulic/engine oil?",
+        "why": "Colour coding prevents misfuelling: red/green petrol, black/yellow diesel."
+      },
+      {
+        "ask": "Capacity needed: 5L, 10L, or 20L?",
+        "why": "UK law caps plastic petrol cans at 10 litres."
+      },
+      {
+        "ask": "Is UN / SI 2014/1637 approval required?",
+        "why": "Uncertified plastic cans are illegal for UK forecourt petrol."
+      },
+      {
+        "ask": "Is a pouring spout included or separate?",
+        "why": "Some metal jerrycans ship without a nozzle spout."
+      }
+    ],
+    "spec_examples": [
+      "UN-Approved / SI 2014/1637",
+      "Red/Green petrol, Yellow diesel",
+      "5L / 10L with spout"
+    ],
+    "buyer_tips": [
+      "Never source uncertified plastic fuel cans; verify embossed UN markings on all petrol stock.",
+      "Rotate plastic petrol can stock FIFO as UV and age embrittle HDPE containers.",
+      "Order spare pouring spouts and rubber seal washers alongside Sealey steel jerrycans."
+    ]
+  },
+  "han-sp6": {
+    "sold_as": "Single specialist tools or boxed trade kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Pipe, cable, or circlip size in mm?",
+        "why": "Specialist cutters only fit narrow size windows like 15mm."
+      },
+      {
+        "ask": "Internal bore or external shaft circlip?",
+        "why": "Internal and external circlip pliers move in opposite directions."
+      },
+      {
+        "ask": "Do they need spare blades or wheels?",
+        "why": "SWA strippers and pipe cutters wear blades rapidly."
+      }
+    ],
+    "spec_examples": [
+      "15mm / 22mm pipe, SWA",
+      "Spare cutter wheel / blade",
+      "Internal / External / Reversible"
+    ],
+    "buyer_tips": [
+      "Stock spare cutter wheels whenever onboarding new C K or Rotabroach specialist cutters.",
+      "Prefer reversible/convertible circlip pliers to cut duplicate SKUs and orientation returns.",
+      "Check supplier minimum order quantities on niche King Dick extractors and pullers."
+    ]
+  },
+  "han-suc": {
+    "sold_as": "Single manual lifters or cased pump kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Single, double, or triple-cup suction lifter?",
+        "why": "Large toughened balustrade panes need multi-cup load spreading."
+      },
+      {
+        "ask": "Maximum glass weight lifted upright (vertical)?",
+        "why": "Vertical shear capacity is always lower than horizontal."
+      },
+      {
+        "ask": "Flip-lever pad or pump-action vacuum gauge?",
+        "why": "Pump lifters show a red warning ring on leak."
+      },
+      {
+        "ask": "Smooth glass/steel or textured surface?",
+        "why": "Standard cups will not seal on rough or frosted surfaces."
+      }
+    ],
+    "spec_examples": [
+      "80kg flat / 60kg vertical",
+      "Double 115mm / Triple 120mm",
+      "Smooth non-porous glass/steel"
+    ],
+    "buyer_tips": [
+      "Rotate suction cup stock strictly FIFO; stored rubber hardens and loses vacuum seal.",
+      "Store rubber pads flat or hanging, never squashed under heavy cartons in racking.",
+      "Compare Q-Railing and C K Tools double-cup lifter pricing for balustrade accounts."
+    ]
+  },
+  "han-tbc": {
+    "sold_as": "Single bags, modular boxes, or palletised steel chests.",
+    "enquiry_checklist": [
+      {
+        "ask": "Van safe, chest, bag, or modular box?",
+        "why": "Van safes need heavy 2–3mm steel and floor bolts."
+      },
+      {
+        "ask": "External van gap and longest tool inside?",
+        "why": "Boxes must clear wheel arches and hold 500mm+ levels."
+      },
+      {
+        "ask": "Sold Secure rating or keyed-alike fleet locks?",
+        "why": "Insurers demand Sold Secure; fleets want one shared key."
+      },
+      {
+        "ask": "Is tail-lift pallet kerbside delivery acceptable?",
+        "why": "Steel Van Vaults weigh 30–80kg+ beyond parcel courier limits."
+      }
+    ],
+    "spec_examples": [
+      "925x510x475mm, 48kg empty",
+      "Sold Secure Gold / KA",
+      "IP54 lid seal / Moulded base"
+    ],
+    "buyer_tips": [
+      "Confirm tail-lift pallet freight costs and kerbside access on 30kg+ Van Vault chests.",
+      "Verify Van Vault keyed-alike fleet batch lead times directly with the manufacturer.",
+      "Compare C K Magma, Stanley FatMax, and Bosch L-BOXX margins for van-fleet enquiries."
+    ]
+  }
+}

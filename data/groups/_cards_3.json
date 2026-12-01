@@ -1,0 +1,288 @@
+{
+  "categories": {
+    "han": {
+      "tagline": "Everyday muscle-powered tools for measuring, cutting, gripping, hammering, and locking."
+    }
+  },
+  "subcategories": {
+    "han-ta3": {
+      "tagline": "Pocket tapes, long site reels, and rigid steel rulers.",
+      "analogy": "A roll-up metal ruler with a sliding end hook that stays accurate pushing or pulling.",
+      "key_points": [
+        { "text": "UK steel drawings use metric millimetres, not feet and inches.", "warn": false },
+        { "text": "Magnetic end hooks let one worker measure steel beams.", "warn": false },
+        { "text": "Never mix higher and lower accuracy tapes on one job.", "warn": true }
+      ]
+    },
+    "han-spn": {
+      "tagline": "Fixed and adjustable metal jaws for tightening nuts and bolts.",
+      "analogy": "Tailored metal grips shaped to hug one nut size without rounding its corners.",
+      "key_points": [
+        { "text": "Pointed steel erector spanners line up heavy girder bolt holes.", "warn": false },
+        { "text": "Metric millimetres fit modern bolts; inches fit older machinery.", "warn": false },
+        { "text": "Slightly loose metric jaws on inch nuts round bolt heads.", "warn": true }
+      ]
+    },
+    "han-pun": {
+      "tagline": "Hardened steel rods for dimpling, aligning holes, and scratching metal.",
+      "analogy": "A metal dart that dents smooth steel so drill bits cannot skate sideways.",
+      "key_points": [
+        { "text": "Automatic centre punches click with one hand, needing no hammer.", "warn": false },
+        { "text": "Carbide-tipped scribers scratch crisp cut lines onto oily steel.", "warn": false },
+        { "text": "Tapered nail punches jam inside hollow pins; sell parallel ones.", "warn": true }
+      ]
+    },
+    "han-fil": {
+      "tagline": "Ridged steel blades for smoothing sharp cut metal edges safely.",
+      "analogy": "A heavy-duty reusable metal nail file for shaving rough steel burrs.",
+      "key_points": [
+        { "text": "Coarse grades strip metal fast; smooth grades leave neat edges.", "warn": false },
+        { "text": "Wire cleaning brushes keep steel filings from clogging file teeth.", "warn": false },
+        { "text": "Many industrial files ship bare; always cross-sell matching handles.", "warn": true }
+      ]
+    },
+    "han-sqb": {
+      "tagline": "Metal angle guides for marking dead-straight corners and roof slopes.",
+      "analogy": "A tough metal corner ruler ensuring frames join at true right angles.",
+      "key_points": [
+        { "text": "Combination squares check ninety and forty-five degrees plus hole depths.", "warn": false },
+        { "text": "Sliding bevels copy awkward existing angles onto new cut pieces.", "warn": false },
+        { "text": "Cheap squares knock out of true after one site drop.", "warn": true }
+      ]
+    },
+    "han-snc": {
+      "tagline": "Hand saws, metal snips, and utility knives needing zero power.",
+      "analogy": "Specialist scissors and tensioned saws built to slice metal, pipe, and packaging.",
+      "key_points": [
+        { "text": "Snip handle colours show whether blades cut left, right, straight.", "warn": false },
+        { "text": "Auto-retracting safety knives pull blades back immediately to cut injuries.", "warn": false },
+        { "text": "Knives and saws require strict eighteen-plus checkout and courier checks.", "warn": true }
+      ]
+    },
+    "han-bnp": {
+      "tagline": "Trowels, rotary pipe cutters, and gas pressure test tools.",
+      "analogy": "Cake-icing spatulas for mortar alongside spinning rings that slice copper pipe cleanly.",
+      "key_points": [
+        { "text": "Compact rotary cutters slice copper pipe neatly in tight corners.", "warn": false },
+        { "text": "Liquid tube gauges test domestic gas pipework for tiny leaks.", "warn": false },
+        { "text": "Always stock spare cutter wheels; plumbers wear them out fast.", "warn": true }
+      ]
+    },
+    "han-bld": {
+      "tagline": "Snap-in replacement blades for utility knives, scrapers, and hand hacksaws.",
+      "analogy": "Fresh razor edges you swap in seconds instead of replacing whole tools.",
+      "key_points": [
+        { "text": "Flexible dual-steel hacksaw blades bend without shattering into sharp shards.", "warn": false },
+        { "text": "Finer teeth cut thin pipe; coarser teeth chew solid bar.", "warn": false },
+        { "text": "Loose knife blades are strictly eighteen-plus age-restricted items by law.", "warn": true }
+      ]
+    },
+    "han-vcc": {
+      "tagline": "Portable clamps and heavy bench vices that lock work still.",
+      "analogy": "Mechanical extra hands that squeeze metal rock-solid while you cut or weld.",
+      "key_points": [
+        { "text": "Shielded welding rack clamps keep molten sparks off screw threads.", "warn": false },
+        { "text": "Heavy cast-iron bench vices often trigger extra courier weight fees.", "warn": false },
+        { "text": "Some welding clamps sell bars and jaws separately; check carefully.", "warn": true }
+      ]
+    },
+    "han-ha1": {
+      "tagline": "Weighted striking heads for nails, chisels, steelwork, and delicate parts.",
+      "analogy": "Matched striking weights that drive fasteners hard without wrecking the surface.",
+      "key_points": [
+        { "text": "Shot-filled soft hammers deliver dead blows with almost zero bounce.", "warn": false },
+        { "text": "One-piece forged steel handles virtually never snap during tough demolition.", "warn": false },
+        { "text": "Never hit steel chisels with claw hammers; faces can chip.", "warn": true }
+      ]
+    },
+    "han-snt": {
+      "tagline": "Special driver bits made exclusively for tamper-resistant anti-theft screws.",
+      "analogy": "Unique shaped keys that unlock anti-vandal screws ordinary drivers cannot turn.",
+      "key_points": [
+        { "text": "Hollow-tipped star and hex bits fit over central security pins.", "warn": false },
+        { "text": "Match security screws directly with their exact driver bit size.", "warn": false },
+        { "text": "Confirm whether the buyer wants the screw or the driver.", "warn": true }
+      ]
+    },
+    "han-tnl": {
+      "tagline": "Rugged site work lights, helmet headlamps, and trade battery packs.",
+      "analogy": "Drop-proof portable floodlights built to survive muddy trenches, rain, and oil.",
+      "key_points": [
+        { "text": "Brightness in lumens and drop ratings matter more than size.", "warn": false },
+        { "text": "Rotate disposable battery stock oldest-first so cells never expire.", "warn": false },
+        { "text": "Standard torches risk explosions in gas zones; verify safety certification.", "warn": true }
+      ]
+    },
+    "han-pad": {
+      "tagline": "Keyed, combination, and container padlocks guarding gates, vans, and isolation.",
+      "analogy": "Portable steel bolts you snap through chains and container doors against thieves.",
+      "key_points": [
+        { "text": "Shrouded bodies hide the U-bar so bolt croppers cannot bite.", "warn": false },
+        { "text": "Coastal sites need stainless or weather-sealed locks to prevent seizing.", "warn": false },
+        { "text": "Confirm unique keys versus one shared key before shipping batches.", "warn": true }
+      ]
+    },
+    "han-cal": {
+      "tagline": "Precision workshop gauges measuring metal parts to hundredths of millimetres.",
+      "analogy": "Pincers and fine-screw clamps for jobs where tape measures are too clumsy.",
+      "key_points": [
+        { "text": "Coolant-proof sealed digital calipers survive wet machining workshop splashes.", "warn": false },
+        { "text": "Silver-oxide coin batteries will not leak and ruin expensive calipers.", "warn": false },
+        { "text": "Lab calibration certificates add cost and several days extra lead-time.", "warn": true }
+      ]
+    },
+    "han-lev": {
+      "tagline": "Bubble spirit levels and magnetic pocket levels for straight alignment.",
+      "analogy": "A straight metal bar with floating air bubbles showing true flat or upright.",
+      "key_points": [
+        { "text": "Magnetic boat levels stick hands-free onto steel beams and pipes.", "warn": false },
+        { "text": "Locked acrylic vials hold accuracy even after rough site knocks.", "warn": false },
+        { "text": "Six-foot levels bend in transit without rigid protective packaging tubes.", "warn": true }
+      ]
+    },
+    "han-pli": {
+      "tagline": "Pivoting steel jaws that grip, twist, pull, and snip wire.",
+      "analogy": "Heavy-duty metal scissors and pincers that multiply your hand squeeze strength.",
+      "key_points": [
+        { "text": "Locking grip pliers clamp stubborn bolts tight completely hands-free.", "warn": false },
+        { "text": "Soft copper wire cutters notch instantly if used on steel.", "warn": false },
+        { "text": "Dipped plastic grips are not tested for live electrical work.", "warn": true }
+      ]
+    },
+    "han-sc1": {
+      "tagline": "Hand-turned drivers for wood, machinery, and live electrical panel work.",
+      "analogy": "Precision metal keys that lock snugly into screw heads without slipping.",
+      "key_points": [
+        { "text": "Certified insulated handles protect electricians working on live thousand-volt circuits.", "warn": false },
+        { "text": "Slim-shaft insulated blades reach deep inside recessed electrical breaker terminals.", "warn": false },
+        { "text": "Using Phillips tips in Pozidriv woodscrews chews screw heads fast.", "warn": true }
+      ]
+    },
+    "han-sws": {
+      "tagline": "Ratchet-driven metal cups, extensions, and bars for fast bolt tightening.",
+      "analogy": "Slip-on metal cups that spin nuts fast without lifting off every turn.",
+      "key_points": [
+        { "text": "Half-inch square drives cover most structural steelwork bolts on site.", "warn": false },
+        { "text": "Deep sockets reach nuts threaded far down long steel studs.", "warn": false },
+        { "text": "Shiny chrome hand sockets shatter dangerously on powered impact wrenches.", "warn": true }
+      ]
+    },
+    "han-acc": {
+      "tagline": "Tool tethers, replacement wooden handles, belt holsters, and chalk refills.",
+      "analogy": "Spare straps, shafts, and holsters keeping everyday hand tools safe and ready.",
+      "key_points": [
+        { "text": "Rated drop-arrest lanyards catch falling spanners when working on scaffolding.", "warn": false },
+        { "text": "Low-cost chalk refills and holsters make easy checkout basket add-ons.", "warn": false },
+        { "text": "Replacement handles must match the hammer head hole size exactly.", "warn": true }
+      ]
+    },
+    "han-ca3": {
+      "tagline": "Utility steel chains, plastic barrier links, shackles, and snap hooks.",
+      "analogy": "Linked metal or plastic restraints for locking gates and cordoning walkways.",
+      "key_points": [
+        { "text": "Thick dipped zinc coatings survive outdoor British rain without rusting.", "warn": false },
+        { "text": "Pair security chains with padlocks whose bar fits the link.", "warn": false },
+        { "text": "Never sell standard hardware chain for overhead crane lifting jobs.", "warn": true }
+      ]
+    },
+    "han-de1": {
+      "tagline": "Electronic wall scanners, non-contact voltage pens, and damp meters.",
+      "analogy": "Pocket X-ray ears beeping before your drill hits live wires or pipes.",
+      "key_points": [
+        { "text": "Wall scanners distinguish magnetic steel rebar from non-magnetic copper pipes.", "warn": false },
+        { "text": "Check whether blister-packed testers need extra batteries added at checkout.", "warn": false },
+        { "text": "Non-contact voltage pens alone never prove electrical circuits safely dead.", "warn": true }
+      ]
+    },
+    "han-ran": {
+      "tagline": "Pocket laser measures and digital angle finders for fast quoting.",
+      "analogy": "A digital tape measure bouncing light off distant walls in seconds.",
+      "key_points": [
+        { "text": "Green laser dots show much clearer than red in daylight.", "warn": false },
+        { "text": "Bluetooth models send measured steel spans straight into quoting tablets.", "warn": false },
+        { "text": "Bright sunlight blinds red lasers outdoors without a camera viewfinder.", "warn": true }
+      ]
+    },
+    "han-ho1": {
+      "tagline": "Reinforced site hoses, brass tap connectors, reels, and washdown guns.",
+      "analogy": "Snap-together water pipes and triggers for site washdown and dust control.",
+      "key_points": [
+        { "text": "Brass hose couplings survive rough concrete yards without cracking easily.", "warn": false },
+        { "text": "Put auto-shutoff valves on the spray gun end, not taps.", "warn": false },
+        { "text": "Wide three-quarter-inch hoses will not fit standard half-inch plastic connectors.", "warn": true }
+      ]
+    },
+    "han-gat": {
+      "tagline": "Contractor spades, shovels, rakes, secateurs, and insulated utility digging tools.",
+      "analogy": "Tough manual diggers and pruners from trenching spades to branch clippers.",
+      "key_points": [
+        { "text": "Scissor-like bypass blades trim live stems; anvil blades crush deadwood.", "warn": false },
+        { "text": "Long-handled spades and rakes often trigger oversized courier length surcharges.", "warn": false },
+        { "text": "Digging near buried power cables requires certified insulated fibreglass tools.", "warn": true }
+      ]
+    },
+    "han-gau": {
+      "tagline": "Checking leaves and templates for gaps, screw threads, and welds.",
+      "analogy": "Labelled metal templates you press against parts to confirm exact tolerances.",
+      "key_points": [
+        { "text": "Corner weld gauges let fabricators check structural joint sizes daily.", "warn": false },
+        { "text": "Non-magnetic brass feeler blades work safely around sensitive ignition sensors.", "warn": false },
+        { "text": "Metric sixty-degree thread combs misread older fifty-five-degree British pipe threads.", "warn": true }
+      ]
+    },
+    "han-hin": {
+      "tagline": "Gate hinges, sliding latches, padbolts, and lockable hasp-and-staple hardware.",
+      "analogy": "Heavy ironwork letting site gates swing smooth and lock shut securely.",
+      "key_points": [
+        { "text": "Outdoor gates need molten-zinc or black powder-coated weatherproof finishes.", "warn": false },
+        { "text": "Concealed-fixing hasps cover mounting screws when locked against tampering.", "warn": false },
+        { "text": "Many hinges ship without screws; check pairs versus single packs.", "warn": true }
+      ]
+    },
+    "han-mag": {
+      "tagline": "Switchable machine bases, welding angle magnets, and telescopic pickup wands.",
+      "analogy": "On-off magnetic hands holding dial clocks or steel corners dead still.",
+      "key_points": [
+        { "text": "Switchable bases drop metal shavings cleanly once switched off.", "warn": false },
+        { "text": "Arrow welding magnets hold steel box-section at exact forty-five-degree angles.", "warn": false },
+        { "text": "Match stem fitment and keep rare-earth magnets away from heat.", "warn": true }
+      ]
+    },
+    "han-pet": {
+      "tagline": "Certified fuel jerrycans, thumb-pump oilers, measuring jugs, and mesh funnels.",
+      "analogy": "Vapour-tight fuel cans and guided pouring cones preventing messy site spills.",
+      "key_points": [
+        { "text": "Colour-coded cans prevent misfuelling: red or green petrol, black diesel.", "warn": false },
+        { "text": "Cross-sell replacement spouts and rubber seals that perish over time.", "warn": false },
+        { "text": "Cheap uncertified plastic cans are illegal for storing petrol outdoors.", "warn": true }
+      ]
+    },
+    "han-sp6": {
+      "tagline": "Task-built cutters, armoured cable strippers, circlip pliers, and stud extractors.",
+      "analogy": "One-job problem solvers built for tasks ordinary pliers simply cannot manage.",
+      "key_points": [
+        { "text": "Rotary cable strippers slice tough steel armour safely and cleanly.", "warn": false },
+        { "text": "Always stock tiny spare cutting wheels alongside rotary pipe cutters.", "warn": false },
+        { "text": "Internal and external circlip pliers squeeze opposite ways; state capacity.", "warn": true }
+      ]
+    },
+    "han-suc": {
+      "tagline": "Rubber vacuum handles for safely lifting smooth glass and metal sheets.",
+      "analogy": "Heavy-duty bathroom plungers with flip levers that lock onto slick panels.",
+      "key_points": [
+        { "text": "High-attach add-on for every glass balustrade and sheet metal order.", "warn": false },
+        { "text": "Pump-style lifters flash a red warning band if suction leaks.", "warn": false },
+        { "text": "Rotate stock before rubber perishes; check upright carrying weight limits.", "warn": true }
+      ]
+    },
+    "han-tbc": {
+      "tagline": "Padded tool totes, modular stackers, and heavy steel van safes.",
+      "analogy": "From everyday fabric carryalls to bolted steel safes guarding van tools.",
+      "key_points": [
+        { "text": "Waterproof moulded bag bases stop puddles soaking tools on site.", "warn": false },
+        { "text": "Heavy steel site chests over thirty kilos require pallet delivery.", "warn": false },
+        { "text": "Show inside and outside dimensions so chests fit van arches.", "warn": true }
+      ]
+    }
+  }
+}

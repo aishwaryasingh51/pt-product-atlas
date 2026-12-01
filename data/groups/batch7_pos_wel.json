@@ -1,0 +1,1191 @@
+[
+  {
+    "id": "pos",
+    "code": "POS",
+    "name": "Power Tools Corded",
+    "url": "https://www.parkertools.co.uk/group/POS/Power-Tools-Corded",
+    "summary": "Plug-in power tools built for heavy-duty metalworking, drilling, grinding, and cutting all day long without waiting for batteries to charge. Note: ParkerTools displays Corded Power Tools as one flat brand-filtered product list rather than separate subcategories, so we have grouped them here by tool type for easy purchasing and e-commerce reference.",
+    "product_count": null,
+    "brands": [
+      "Bosch",
+      "Makita",
+      "Milwaukee",
+      "Rotabroach",
+      "Holemaker-Technology",
+      "Defender",
+      "SIP"
+    ],
+    "subcategories": [
+      {
+        "id": "pos-mag",
+        "code": "MAG",
+        "category": "pos",
+        "name": "Magnetic Base Drills (Mag Drills)",
+        "url": "https://www.parkertools.co.uk/group/POS/Power-Tools-Corded",
+        "product_count": null,
+        "aliases": [
+          "Mag drill",
+          "Broach cutter drill",
+          "Magnetic core drill",
+          "Rotabroach drill",
+          "Portable steel drill press"
+        ],
+        "what_it_is": "A portable drilling machine with a powerful electromagnet in its base that clamps straight onto heavy steel beams so you can drill large, accurate holes on the spot. Instead of a normal twist drill bit, it uses a hollow ring-shaped cutter that carves out a neat circle and pops out a solid metal slug.",
+        "used_for": "Drilling structural bolt holes (such as M16, M20, and M24 clearance holes) in RSJs (Rolled Steel Joists — heavy I-shaped structural beams), baseplates, bridge girders, and heavy fabrication frames both in the workshop and high up on steel erection sites.",
+        "who_uses_it": "Structural steel fabricators, steel erectors, bridge and mezzanine installers, and heavy engineering maintenance teams.",
+        "types": [
+          {
+            "name": "Compact / Low-Profile Mag Drills",
+            "note": "Short-bodied machines designed to fit inside the narrow web of an H-beam or tight steelwork spaces where a full-height drill will not clear."
+          },
+          {
+            "name": "Standard 32mm–50mm Capacity Mag Drills",
+            "note": "Everyday fabrication workhorses (such as Rotabroach Commando/Element models) taking a 19mm Weldon shank (a 19mm round shaft with two flat locking sides)."
+          },
+          {
+            "name": "Heavy-Duty Geared Mag Drills (50mm–100mm+)",
+            "note": "Multi-speed machines with Morse Taper spindles (a tapered socket for heavy industrial tooling) for giant holes, countersinking, and tapping."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Max Cutter Diameter & Depth (mm)",
+            "explain": "The widest and deepest hole the drill can cut in one pass—typically 32mm to 50mm diameter by 50mm depth for standard fab shop machines."
+          },
+          {
+            "spec": "Voltage (110V vs 230V)",
+            "explain": "HSE guidance (HSG141 / BS 7375) and virtually all commercial UK construction site rules require 110V CTE (yellow plug) for corded portable tools (ordering 230V for site use causes instant returns); 230V (often called 240V) blue/UK-3-pin models are for indoor workshops with standard mains."
+          },
+          {
+            "spec": "Shank / Chuck Fitting (19mm Weldon vs Morse Taper)",
+            "explain": "Smaller drills clamp directly onto a 19mm Weldon shank cutter; larger drills use an MT2 or MT3 (Morse Taper size 2 or 3) arbor (holder shaft) to accept bigger cutters or twist chucks."
+          },
+          {
+            "spec": "Magnet Adhesion Force (N or kg)",
+            "explain": "Holding strength measured on thick steel (usually 10,000N+); thin steel under 10mm reduces magnetic grip dramatically and requires a clamping plate or safety strap."
+          }
+        ],
+        "brands": [
+          "Rotabroach",
+          "Holemaker-Technology",
+          "Milwaukee",
+          "Bosch"
+        ],
+        "buyer_tips": [
+          "110V vs 230V split trap: Never stock only 230V (often called 240V) mag drills—steel erectors on commercial UK sites follow site rules requiring 110V CTE (yellow plug) and will return 230V units immediately.",
+          "Consumable compatibility trap: Standard annular cutters use a 19mm (3/4 inch) Weldon shank with two flats, but larger machines over 50mm often use a 32mm Weldon or Morse Taper arbor—always cross-check cutter shank size against machine capacity.",
+          "Mandatory safety and coolant attachments: Every mag drill must be used with a safety chain/strap (in case power fails on a vertical beam) and cutting fluid/coolant—dry cutting burns out expensive HSS (High-Speed Steel) or TCT (Tungsten Carbide Tipped) cutters in minutes.",
+          "E-Commerce win: Display 'Cut-Ready Kit' bundles or clear 'Compatible Pilot Pin' links on every cutter listing, because a cutter cannot eject the metal slug or centre accurately without the matching pilot pin length (25mm, 50mm, or 75mm)."
+        ],
+        "ecomm_facets": [
+          "Voltage (110V / 230V)",
+          "Max Hole Diameter (mm)",
+          "Max Cutting Depth (mm)",
+          "Shank Type (19mm Weldon / MT2 / MT3)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-mca",
+          "pta-oil",
+          "pos-110",
+          "saf-eye"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Annular Cutter (Broach Cutter)",
+            "meaning": "A hollow ring-shaped steel cutter that only machines the perimeter of a hole, leaving a solid cylindrical metal slug in the middle—much faster and requiring less force than a solid twist drill."
+          },
+          {
+            "term": "Weldon Shank",
+            "meaning": "A cylindrical cutter shaft (most commonly 19mm diameter) with two precision-ground flat sides that grub screws lock onto so the cutter cannot slip under heavy torque."
+          },
+          {
+            "term": "Pilot Pin",
+            "meaning": "A spring-loaded steel pin inserted down the centre of a broach cutter that locates your centre-punch mark, lets cutting fluid flow through, and pushes the waste slug out when the hole finishes."
+          }
+        ],
+        "icon_hint": "drill-press"
+      },
+      {
+        "id": "pos-grd",
+        "code": "GRD",
+        "category": "pos",
+        "name": "Corded Angle & Die Grinders",
+        "url": "https://www.parkertools.co.uk/group/POS/Power-Tools-Corded",
+        "product_count": null,
+        "aliases": [
+          "Angle grinder",
+          "4.5 inch grinder",
+          "5 inch grinder",
+          "9 inch grinder",
+          "Die grinder",
+          "Wizzy grinder"
+        ],
+        "what_it_is": "Handheld high-speed spinning tools used to shape, smooth, and slice through metal. Angle grinders spin a flat disc sideways for cutting beams and grinding welds flat, while die grinders spin tiny barrel-shaped cutters straight ahead for smoothing tight corners and inside pipes.",
+        "used_for": "Cutting steel bar, angle iron, and plate; bevelling joints before welding; grinding welds flat; removing rust and mill scale with wire wheels; and smoothing internal bores or weld roots with tungsten carbide burrs.",
+        "who_uses_it": "Metal fabricators, welders, steel erectors, M&E (Mechanical & Electrical) pipefitters, and groundworkers.",
+        "types": [
+          {
+            "name": "115mm (4.5-inch) & 125mm (5-inch) Angle Grinders",
+            "note": "One-handed/two-handed everyday grinders (such as Makita GA4530R and Bosch GWS series); 125mm gives slightly deeper cuts and faster disc life."
+          },
+          {
+            "name": "230mm (9-inch) Heavy-Duty Angle Grinders",
+            "note": "Large two-handed machines (such as Makita GA9020) for cutting thick structural steel sections, concrete kerbs, and heavy weld removal."
+          },
+          {
+            "name": "Straight & Extended Die Grinders",
+            "note": "High-RPM (often 25,000+ revolutions per minute) collet-chuck tools taking 6mm-shank tungsten carbide burrs or mounted abrasive stones."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Disc Diameter (115mm / 125mm / 230mm)",
+            "explain": "Must match the abrasive disc size and guard—never fit a 125mm disc onto a 115mm grinder or run a grinder without its guard."
+          },
+          {
+            "spec": "Voltage (110V vs 230V)",
+            "explain": "HSE guidance (HSG141 / BS 7375) and virtually all commercial UK construction site rules require 110V CTE (yellow plug) for corded portable tools (ordering 230V for site use causes instant returns); note that high-wattage 230mm 110V grinders (2,000W+) can trip small 3kVA transformers if started without soft-start."
+          },
+          {
+            "spec": "Switch Type (Paddle / Dead-Man vs Slide Switch)",
+            "explain": "A paddle (dead-man) switch automatically cuts power the instant you let go—many Tier-1 UK construction sites ban lock-on slide switches for safety."
+          },
+          {
+            "spec": "Anti-Restart & Soft Start",
+            "explain": "Anti-restart stops the grinder spinning up unexpectedly if site power drops and returns while switched on; soft start prevents the machine kicking in your hands."
+          }
+        ],
+        "brands": [
+          "Makita",
+          "Bosch",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "Dead-man paddle switch rule: Major UK contractors often mandate paddle-switch (non-locking) grinders and anti-restart protection on site—stock paddle-switch 110V variants alongside standard slide-switch workshop models.",
+          "Die grinder collet trap: Check whether the die grinder comes with a 6mm metric collet (standard in UK/EU) or 1/4-inch (6.35mm) imperial collet—fitting a 6mm carbide burr into a 1/4-inch collet causes dangerous slipping and vibration.",
+          "Disc-size migration: Many fab shops are moving from 115mm to 125mm grinders because 125mm discs cost barely more per disc but last up to 30% longer; clearly highlight 115mm vs 125mm in product titles.",
+          "High-attach consumables: Almost nobody buys an angle grinder alone—pair every listing with 1mm ultra-thin slitting discs, flap discs, grinding discs, and wire cup brushes (M14 thread)."
+        ],
+        "ecomm_facets": [
+          "Disc Size / Collet Size (115mm / 125mm / 230mm / 6mm)",
+          "Voltage (110V / 230V)",
+          "Switch Type (Paddle / Slide)",
+          "Power Input (Watts)",
+          "Safety Features (Anti-Restart / Brake)"
+        ],
+        "pairs_with": [
+          "abr-cu2",
+          "abr-gri",
+          "abr-wir",
+          "pta-bur"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Dead-Man (Paddle) Switch",
+            "meaning": "A spring-loaded lever under the handle that must be held down continuously to run the grinder, shutting the motor off instantly if dropped."
+          },
+          {
+            "term": "M14 Spindle Thread",
+            "meaning": "The standard 14mm metric screw thread on UK/European angle grinders that holds backing flanges, wire cup brushes, and diamond core/flap wheels."
+          },
+          {
+            "term": "HAV (Hand-Arm Vibration)",
+            "meaning": "Measured vibration level (in m/s²) emitted by a power tool; UK HSE rules limit worker daily exposure to prevent Vibration White Finger, so low-HAV models command higher trade demand."
+          }
+        ],
+        "icon_hint": "disc-grinder"
+      },
+      {
+        "id": "pos-sds",
+        "code": "SDS",
+        "category": "pos",
+        "name": "Corded Drills & SDS Rotary Hammers",
+        "url": "https://www.parkertools.co.uk/group/POS/Power-Tools-Corded",
+        "product_count": null,
+        "aliases": [
+          "SDS drill",
+          "Hammer drill",
+          "Rotary hammer",
+          "Breaker",
+          "Kangoo",
+          "Combi drill corded"
+        ],
+        "what_it_is": "Heavy-duty plug-in drills built for two very different jobs: standard chuck drills spin smoothly for accurate holes in metal and wood, while rotary hammers add a built-in piston punch to hammer rapidly into concrete and brick. Think of a rotary hammer as a regular drill crossed with a miniature jackhammer.",
+        "used_for": "Drilling anchor holes into concrete slabs and masonry walls for baseplates, handrails, and resin anchors; light chiselling and chasing; and high-torque rotary drilling in steel frames and timber.",
+        "who_uses_it": "Steel erectors fixing baseplates, balustrade and handrail installers, M&E contractors, and general builders.",
+        "types": [
+          {
+            "name": "SDS-Plus Rotary Hammers (2kg–4kg class)",
+            "note": "Takes 10mm slotted-shank SDS-Plus bits; ideal for 5mm–26mm anchor holes in concrete plus light rotation-stop chiselling."
+          },
+          {
+            "name": "SDS-Max Rotary Hammers & Breakers (5kg–11kg class)",
+            "note": "Heavy-duty 18mm slotted-shank machines delivering high impact energy (Joules) for 20mm–45mm+ structural anchor holes, dry core drilling, and concrete demolition."
+          },
+          {
+            "name": "Corded Rotary / Percussion Chuck Drills",
+            "note": "3-jaw chuck drills (often 13mm capacity) for precision HSS metal drilling, tapping, or light masonry work where a compact corded tool is preferred."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Chuck System (SDS-Plus vs SDS-Max vs 13mm 3-Jaw)",
+            "explain": "SDS-Plus and SDS-Max bits are NOT interchangeable—SDS-Max is much thicker for heavy structural holes and demolition."
+          },
+          {
+            "spec": "Impact Energy (Joules, J)",
+            "explain": "Measures hammering punch per blow: 2J–3J suits standard 6mm–16mm anchors; 8J–19J+ is needed for large SDS-Max structural anchors and breaking."
+          },
+          {
+            "spec": "Voltage (110V vs 230V)",
+            "explain": "HSE guidance (HSG141 / BS 7375) and virtually all commercial UK construction site rules require 110V CTE (yellow plug) for corded portable tools; verify plug type (16A 110V vs 13A UK 230V)."
+          },
+          {
+            "spec": "Modes (Rotary / Hammer-Drill / Chisel-Only)",
+            "explain": "3-mode SDS drills include rotation-stop (roto-stop) for chiselling; 2-mode drills only drill and hammer-drill."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee"
+        ],
+        "buyer_tips": [
+          "SDS-Plus vs SDS-Max mismatch: New buyers frequently order SDS-Max drill bits for a standard 2kg SDS-Plus drill (or vice versa)—make the shank type the #1 filter and title callout.",
+          "Clutch / Kickback control matters: When drilling into concrete with rebar inside, bits jam violently; Bosch KickBack Control or mechanical safety clutches protect wrists and boost commercial spec compliance.",
+          "Diamond core warning: Standard SDS rotary hammers must only run dry diamond cores with rotation-only (hammer action OFF), otherwise hammer blows shatter the diamond segments—warn buyers clearly.",
+          "Cross-sell resin anchors: Anyone buying a 110V SDS drill for steel erection also needs SDS masonry bits, blow-out pumps, wire hole brushes, and chemical resin capsules/studs."
+        ],
+        "ecomm_facets": [
+          "Chuck Type (SDS-Plus / SDS-Max / 13mm Chuck)",
+          "Voltage (110V / 230V)",
+          "Impact Energy (Joules)",
+          "Modes (2-Mode / 3-Mode)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-drc",
+          "pta-chp",
+          "fix-res",
+          "pos-110"
+        ],
+        "glossary_terms": [
+          {
+            "term": "SDS (Slotted Drive System)",
+            "meaning": "A quick-release chuck with grooves milled into the drill bit shank so the bit can slide back and forth freely under piston hammer blows while still spinning."
+          },
+          {
+            "term": "Roto-Stop (Rotation Stop)",
+            "meaning": "A switch setting that turns off spinning so an SDS drill acts purely as a miniature jackhammer/chiseller."
+          },
+          {
+            "term": "Impact Energy (Joules)",
+            "meaning": "The force of a single hammer strike inside the drill—a far better measure of concrete-drilling speed than motor Wattage alone."
+          }
+        ],
+        "icon_hint": "hammer-drill"
+      },
+      {
+        "id": "pos-saw",
+        "code": "SAW",
+        "category": "pos",
+        "name": "Corded Chop Saws, Mitre & Reciprocating Saws",
+        "url": "https://www.parkertools.co.uk/group/POS/Power-Tools-Corded",
+        "product_count": null,
+        "aliases": [
+          "Metal chop saw",
+          "Cut-off saw",
+          "Dry cut saw",
+          "Recip saw",
+          "Sabre saw",
+          "Mitre saw"
+        ],
+        "what_it_is": "Plug-in saws built for slicing through metal bar, pipe, and steel framing without running down batteries. Benchtop chop saws clamp steel in a vice for dead-straight or angled cuts, while handheld reciprocating saws reach into tight spaces like a powered hacksaw.",
+        "used_for": "Cutting mild steel box section, angle iron, Unistrut channel, scaffold tube, threaded rod, and stainless/aluminium extrusions cleanly in the workshop or on site.",
+        "who_uses_it": "Metal fabricators, balustrade and handrail installers, steel erectors, M&E installers, and demolition crews.",
+        "types": [
+          {
+            "name": "TCT Dry-Cut Metal Chop Saws (355mm)",
+            "note": "Lower-RPM geared saws (such as Rotabroach Element 14 or Evolution) using carbide-tipped steel blades for fast, cool, almost spark-free cuts with minimal burrs."
+          },
+          {
+            "name": "Abrasive Metal Cut-Off Chop Saws (355mm)",
+            "note": "High-RPM machines spinning thin abrasive fibre discs (355mm x 25.4mm bore) for cutting hardened steel and rebar with lower upfront machine cost."
+          },
+          {
+            "name": "Corded Reciprocating (Sabre) & Metal Circular Saws",
+            "note": "Handheld saws for cutting pipework, flush-cutting bolts, dismantling steelwork, or ripping sheet/plate (e.g., Evolution 180/230 metal saws, Makita/Bosch recip saws)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Blade Type & RPM (TCT Dry-Cut vs Abrasive)",
+            "explain": "CRITICAL: TCT metal blades run around 1,300–1,500 RPM; abrasive cut-off saws spin at 3,800+ RPM—putting a TCT blade on a fast abrasive saw destroys the teeth dangerously."
+          },
+          {
+            "spec": "Blade Diameter & Bore (mm)",
+            "explain": "355mm (14-inch) chop saw blades typically use a 25.4mm (1-inch) centre bore; circular metal saws commonly use 180mm–230mm blades."
+          },
+          {
+            "spec": "Mitre Capacity (Degrees & Vice Clamp)",
+            "explain": "Quick-release vices that swivel 0°–45° save huge fabrication time when cutting frame corners."
+          },
+          {
+            "spec": "Voltage (110V vs 230V)",
+            "explain": "Check plug and transformer rating—a 2,200W chop saw at 110V pulls ~20A under load, so it needs a 32A 110V plug and a 5kVA site transformer."
+          }
+        ],
+        "brands": [
+          "Rotabroach",
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "RPM lethal mismatch trap: NEVER cross-sell a 355mm TCT metal blade to someone buying a 3,800 RPM abrasive cut-off saw—TCT dry-cut saws run at roughly one-third the speed. Highlight 'For Low-RPM Dry-Cut Saws Only' in listings.",
+          "110V power draw trap: Big 355mm 110V chop saws often draw too many amps for a standard 16A yellow plug or small 3kVA transformer—verify whether the unit comes fitted with a 32A plug and warn buyers to use a 5kVA transformer.",
+          "Blade material selection: Mild steel TCT blades chip rapidly if used on stainless steel—stock dedicated stainless-grade TCT blades and bi-metal/carbide recip blades separately.",
+          "E-Commerce upsell: Pair every metal chop saw with spare 355mm blades, hearing/eye PPE, and roller stands for supporting 6m steel lengths."
+        ],
+        "ecomm_facets": [
+          "Saw Type (Dry-Cut TCT Chop / Abrasive Chop / Reciprocating / Circular)",
+          "Blade Diameter (mm)",
+          "Voltage (110V / 230V)",
+          "Max Cutting Capacity (mm)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-sab",
+          "abr-cu2",
+          "pos-110",
+          "saf-her"
+        ],
+        "glossary_terms": [
+          {
+            "term": "TCT (Tungsten Carbide Tipped)",
+            "meaning": "Saw teeth tipped with ultra-hard tungsten carbide brazed onto a steel body, allowing clean, cool, low-spark cutting of steel at lower RPM."
+          },
+          {
+            "term": "Abrasive Cut-Off Wheel",
+            "meaning": "A large (355mm) thin fibreglass-reinforced grinding disc that wears down as it cuts steel through friction, creating heavy sparks and heat."
+          },
+          {
+            "term": "Bore Size",
+            "meaning": "The diameter of the centre mounting hole in a saw blade (25.4mm / 1 inch is standard on 355mm metal chop saws)."
+          }
+        ],
+        "icon_hint": "chop-saw"
+      },
+      {
+        "id": "pos-snd",
+        "code": "SND",
+        "category": "pos",
+        "name": "Corded Sanders, Polishers & Heat/Mixing Tools",
+        "url": "https://www.parkertools.co.uk/group/POS/Power-Tools-Corded",
+        "product_count": null,
+        "aliases": [
+          "Satiniser",
+          "Tube polisher",
+          "Orbital sander",
+          "Paddle mixer",
+          "Heat gun",
+          "Hot air gun"
+        ],
+        "what_it_is": "Plug-in finishing and prep tools for smoothing metal, blending visible welds, mixing thick site compounds, and applying controlled heat. This group covers low-speed polishers and drum sanders that give stainless steel handrails a clean brushed grain, alongside heavy-duty paddle stirrers and hot-air guns.",
+        "used_for": "Blending welds and restoring brushed stainless steel finishes on handrails and architectural metalwork, prepping steel prior to priming/painting, mixing floor screeds and two-pack epoxy coatings, and heat-shrinking or stripping paint.",
+        "who_uses_it": "Architectural metalwork & balustrade fabricators, industrial painters, stainless steel welders, and site flooring/grouting contractors.",
+        "types": [
+          {
+            "name": "Variable-Speed Polishers & Satinising Machines",
+            "note": "Low-RPM high-torque tools (approx. 600–3,000 RPM) for polishing or putting a linear brushed 'satin' grain onto stainless steel without burning or discolouring it."
+          },
+          {
+            "name": "Random Orbital, Belt & File Sanders",
+            "note": "Corded sanders for flat plate prep, timber/composite finishing, and narrow-belt finger sanders for cleaning tight fillet welds."
+          },
+          {
+            "name": "Corded Paddle Mixers & Industrial Heat Guns",
+            "note": "High-torque M14-thread stirrers for resin grouts/adhesives and dual-temperature hot air guns (up to 600°C+) for heat-shrink, thawing, or paint stripping."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Variable Speed Range (RPM)",
+            "explain": "Crucial for metal finishing: stainless steel work-hardens and turns blue if spun too fast, so polishers/satinisers need true low-speed control (down to ~600–1,000 RPM)."
+          },
+          {
+            "spec": "Pad / Drum / Belt Size (mm)",
+            "explain": "125mm/150mm hook-and-loop discs for orbitals, 100x100mm drums (19mm keyed shaft) for satinisers, and 180mm M14 pads for rotary polishers."
+          },
+          {
+            "spec": "Dust Extraction Port (mm)",
+            "explain": "Enables connection to an M-Class or H-Class site vacuum (often mandatory for paint stripping or composite sanding)."
+          },
+          {
+            "spec": "Voltage (110V vs 230V)",
+            "explain": "HSE guidance (HSG141 / BS 7375) and virtually all commercial UK construction site rules require 110V CTE (yellow plug) for portable site mixers and sanders; stainless polishing in fab shops is mostly 230V."
+          }
+        ],
+        "brands": [
+          "Bosch",
+          "Makita",
+          "Milwaukee",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "Do not sell an angle grinder as a metal polisher: Standard 11,000 RPM angle grinders burn polishing mops and ruin stainless steel grain—always route finishing customers to low-RPM variable-speed polishers or dedicated satinisers.",
+          "Paddle mixer torque trap: Standard drills burn out rapidly if used to mix thick epoxy resin, anchor grout, or mortar—stock proper high-torque, low-RPM M14 paddle mixers.",
+          "Cross-sell stainless consumables: Satinisers and polishers drive repeat sales of non-woven fleece drums, surface-conditioning belts, polishing compounds, and iron-free abrasives (crucial so mild steel dust doesn't contaminate stainless and cause rust spots).",
+          "Dust rules awareness: On site, pairing sanders with M-Class extraction (HSE minimum for wood/masonry dust) is a major selling point for commercial buyers."
+        ],
+        "ecomm_facets": [
+          "Tool Type (Satiniser / Polisher / Orbital Sander / Paddle Mixer / Heat Gun)",
+          "Variable Speed (Yes / No)",
+          "Voltage (110V / 230V)",
+          "Pad / Accessory Size (mm)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "abr-san",
+          "pta-saa",
+          "qra-qac",
+          "saf-rep"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Satinising Machine",
+            "meaning": "A handheld tool spinning a wide cylindrical abrasive drum to create a straight, uniform brushed finish (like a #4 stainless steel grain) across welded seams."
+          },
+          {
+            "term": "Hook-and-Loop (Velcro) Backing",
+            "meaning": "A fast-change backing pad system used on orbital sanders and polishers so sanding discs stick firmly without glue."
+          },
+          {
+            "term": "Cross-Contamination (Stainless Steel)",
+            "meaning": "Using abrasives or wire brushes that previously touched mild steel on stainless steel, embedding tiny iron particles that later rust."
+          }
+        ],
+        "icon_hint": "polisher"
+      },
+      {
+        "id": "pos-110",
+        "code": "110",
+        "category": "pos",
+        "name": "110V Site Transformers, Leads & Splitters",
+        "url": "https://www.parkertools.co.uk/group/POS/Power-Tools-Corded",
+        "product_count": null,
+        "aliases": [
+          "Yellow transformer",
+          "110V tranny",
+          "Site transformer",
+          "CTE transformer",
+          "110V extension lead",
+          "Defender splitter box"
+        ],
+        "what_it_is": "Tough yellow site power boxes, thick extension cables, and multi-way splitter hubs that step standard mains electricity down to a much safer lower voltage for building sites. They work like a protective buffer between wall sockets and site tools so an accidentally cut cable is far less likely to cause a fatal electric shock.",
+        "used_for": "Powering all 110V corded site tools (mag drills, angle grinders, SDS hammers, chop saws) and site floodlights safely to meet UK construction site electrical safety rules.",
+        "who_uses_it": "Every UK trade working on commercial construction sites—steel erectors, M&E contractors, groundworkers, builders, and site maintenance teams.",
+        "types": [
+          {
+            "name": "3kVA / 3.3kVA Portable Site Transformers",
+            "note": "The standard one-person carry unit (usually 13A UK 230V input plug, 2x 16A yellow 110V output sockets) for everyday drills and grinders."
+          },
+          {
+            "name": "5kVA & 10kVA Heavy-Duty Site Transformers",
+            "note": "Higher-capacity units featuring 32A yellow output sockets to run big chop saws, 110V heaters, large breakers, or multiple tools simultaneously."
+          },
+          {
+            "name": "110V Extension Leads & 4-Way Splitter Boxes ('Spyders')",
+            "note": "Arctic-grade yellow 1.5mm² or 2.5mm² cable reels/leads and multi-socket splitter boxes fitted with yellow IEC 60309 (formerly BS 4343) 16A or 32A plugs."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Intermittent vs Continuous kVA Rating",
+            "explain": "A '3.3kVA' transformer typically handles 3.3kVA only intermittently (e.g., 5 mins on / 15 mins off) and roughly 1.65kVA continuously—critical if powering continuous loads like lights or heaters."
+          },
+          {
+            "spec": "Plug & Socket Amp Rating (16A vs 32A)",
+            "explain": "16A yellow plugs (3-pin, smaller) fit standard hand tools; 32A yellow plugs (3-pin, larger) are needed for high-draw chop saws, heaters, and 4-way splitter feeds."
+          },
+          {
+            "spec": "Cable Core Size (1.5mm² vs 2.5mm²)",
+            "explain": "Thin 1.5mm² extension leads suffer voltage drop over 25m+, starving 110V mag drills or grinders of power and burning out motors; 2.5mm² cable is vital for heavy tools and long runs."
+          },
+          {
+            "spec": "Standards (BS EN 61558 & IP44)",
+            "explain": "BS EN 61558 certifies safe electrical isolation/CTE protection, while IP44 ensures splash resistance against rain and site mud."
+          }
+        ],
+        "brands": [
+          "Defender",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "Voltage drop motor-killer trap: Never recommend a 1.5mm² 25m or 50m 110V extension lead for mag drills, 9-inch grinders, or chop saws—the voltage drop over thin cable overheats tool armatures; always specify 2.5mm² heavy-duty cable.",
+          "Intermittent vs continuous trap: Customers buying a 3.3kVA transformer to run 2,500W of continuous site lighting or heaters will trip its thermal overload constantly—up-sell a 5kVA unit based on continuous kVA.",
+          "16A vs 32A plug confusion: A 32A splitter box has a 32A input plug that will NOT fit into a standard 3.3kVA transformer with only 16A sockets—make input/output plug amps unmistakable in product titles.",
+          "Automatic attach: Almost any customer buying a 110V corded tool without mentioning a transformer needs 110V extension leads (14m/25m) or a 3.3kVA Defender transformer."
+        ],
+        "ecomm_facets": [
+          "Type (Transformer / Extension Lead / Cable Reel / Splitter Box)",
+          "Power Rating (3.3kVA / 5kVA / 10kVA)",
+          "Socket / Plug Rating (16A / 32A)",
+          "Cable Length & Core (14m / 25m / 1.5mm² / 2.5mm²)",
+          "IP Rating (IP44 / IP54)"
+        ],
+        "pairs_with": [
+          "pos-mag",
+          "pos-grd",
+          "pos-sds",
+          "pta-ele"
+        ],
+        "glossary_terms": [
+          {
+            "term": "CTE (Centre-Tapped to Earth)",
+            "meaning": "A UK safety transformer wiring design splitting 110V into two 55V halves relative to earth, cutting shock lethality dramatically on wet or metallic construction sites."
+          },
+          {
+            "term": "IEC 60309 (CEEform / BS 4343) Yellow Plug",
+            "meaning": "The standardised splashproof cylindrical industrial plug/socket system, colour-coded yellow specifically for 110V AC so it can never be plugged into 230V blue or domestic sockets."
+          },
+          {
+            "term": "kVA (Kilovolt-Amperes)",
+            "meaning": "The electrical load capacity rating of a transformer; always check the lower 'continuous' kVA figure for non-stop loads like heaters or lights."
+          }
+        ],
+        "icon_hint": "power-transformer"
+      }
+    ]
+  },
+  {
+    "id": "wel",
+    "code": "WEL",
+    "name": "Welding",
+    "url": "https://www.parkertools.co.uk/group/WEL/Welding",
+    "summary": "Welding machines, filler wires, rods, gas cutting torches, and consumables used to join and cut steel in workshops and on building sites. Stocked at ParkerTools across leading trade brands including Specialized Welding Products, Super 6, and SIP for wire-feed, stick, precision, and gas-flame welding.",
+    "product_count": null,
+    "brands": [
+      "Specialized Welding Products",
+      "Super 6",
+      "SIP"
+    ],
+    "subcategories": [
+      {
+        "id": "wel-mig",
+        "code": "MIG",
+        "category": "wel",
+        "name": "MIG Welding",
+        "url": "https://www.parkertools.co.uk/class/WEL/MIG/Mig-Welding",
+        "product_count": null,
+        "aliases": [
+          "MIG wire",
+          "SG2 wire",
+          "MAG welding",
+          "MB15 MB25 MB36 tips",
+          "Gasless flux-cored wire"
+        ],
+        "what_it_is": "A welding process that feeds a continuous reel of metal wire through a handheld gun and melts it under a blanket of shielding gas to join steel together. Think of it like a heavy-duty hot-glue gun for metal—it is fast, easy to learn, and the most popular everyday welder in a workshop.",
+        "used_for": "High-speed workshop fabrication of structural steelwork, gates, railings, brackets, frames, and sheet metal—the #1 everyday welding process in UK fab shops.",
+        "who_uses_it": "Steel fabricators, agricultural mechanics, sheet metal workers, gate/railing makers, and maintenance workshops.",
+        "types": [
+          {
+            "name": "Solid Mild Steel Wire (SG2 / ER70S-6 / EN ISO 14341-A G3Si1)",
+            "note": "Copper-coated steel wire used with Argon/CO2 shielding gas; the everyday standard in 0.8mm, 1.0mm, and 1.2mm diameters."
+          },
+          {
+            "name": "Flux-Cored (Gasless & Dual-Shield) & Stainless/Aluminium Wires",
+            "note": "Self-shielded gasless wire for windy outdoor repairs without a gas bottle, plus 308L/316L stainless and 4043/5356 aluminium spools."
+          },
+          {
+            "name": "Euro MIG Torches & Front-End Consumables (MB15 / MB25 / MB36)",
+            "note": "Contact tips (copper/CuCrZr), gas shrouds (nozzles), tip holders/diffusers, swan necks, and wire liners sized to the torch series."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Wire Diameter (0.6mm / 0.8mm / 1.0mm / 1.2mm)",
+            "explain": "0.6mm–0.8mm suits thin sheet and light box section; 1.0mm–1.2mm suits heavy structural steel and high-amp industrial MIG machines."
+          },
+          {
+            "spec": "Spool Weight & Bore Size (0.7kg / 5kg D200 / 15kg D300)",
+            "explain": "15kg D300 spools (300mm wide, ~50.5mm bore with drive-pin hole) only fit full-size industrial wire feeders; compact portable welders usually only take 5kg D200 (200mm) or 0.7kg/1kg mini spools (16mm bore)."
+          },
+          {
+            "spec": "Torch Series & Tip Thread (MB15 vs MB25 vs MB36)",
+            "explain": "MB15 (150A–180A) takes M6 contact tips; MB25 (230A–250A) takes thicker M6 tips with a different shroud/tip-holder; MB36 (300A–360A) takes heavy-duty M8 tips—parts do NOT interchange across series."
+          },
+          {
+            "spec": "Wire Liner Colour (Blue / Red / Yellow / Teflon)",
+            "explain": "Torch liners match wire size: Blue = 0.6–0.8mm steel, Red = 1.0–1.2mm steel, Yellow = 1.2–1.6mm steel, Teflon/PTFE = aluminium wire to stop bird-nesting."
+          }
+        ],
+        "brands": [
+          "Super 6",
+          "Specialized Welding Products",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "Spool size & bore trap: A 15kg D300 reel of 0.8mm SG2 wire is cheaper per kilo than 5kg D200 reels, but it physically will not fit inside most compact 180A–200A portable inverters—always list spool outer diameter (100mm / 200mm / 300mm) and weight.",
+          "MB15/MB25/MB36 compatibility trap: Welders routinely buy the wrong contact tips or push-on gas shrouds because M6 tips come in different lengths (25mm vs 28mm) and threads (M6 vs M8)—clearly state torch model (e.g. 'Fits MB25, M6 thread') on every consumable.",
+          "Precision layer-wound vs random-wound: Cheap random-wound spools snag and jam wire feeders mid-weld; Super 6 precision layer-wound reels feed smoothly and reduce workshop downtime.",
+          "Rust & shelf-life check: Mild steel MIG wire rusts rapidly in damp warehouses (causing erratic wire feeding and weld porosity)—keep reels sealed in dry stock and rotate FIFO (First In, First Out)."
+        ],
+        "ecomm_facets": [
+          "Product Type (MIG Wire / Contact Tips / Shrouds / Torches / Liners)",
+          "Wire Diameter (0.6mm / 0.8mm / 1.0mm / 1.2mm)",
+          "Spool Weight (0.7kg / 5kg / 15kg)",
+          "Torch Compatibility (MB15 / MB25 / MB36)",
+          "Material Grade (Mild Steel SG2 / Stainless 316L / Aluminium)"
+        ],
+        "pairs_with": [
+          "wel-so3",
+          "wel-inv",
+          "wel-too",
+          "saf-wsa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "SG2 / ER70S-6 (G3Si1)",
+            "meaning": "The industry-standard copper-coated mild steel solid MIG welding wire classification (EN ISO 14341-A G3Si1), containing silicon and manganese deoxidisers for clean welds."
+          },
+          {
+            "term": "Contact Tip",
+            "meaning": "The small threaded copper nozzle inside the MIG gun end that transfers electrical welding current directly into the moving wire—must match exact wire diameter (e.g., 0.8mm tip for 0.8mm wire)."
+          },
+          {
+            "term": "Euro Connector",
+            "meaning": "The standard quick-screw brass plug used across UK/European MIG torches so torches from SWP, Super 6, and SIP swap cleanly onto almost any industrial MIG welder."
+          }
+        ],
+        "icon_hint": "mig-wire"
+      },
+      {
+        "id": "wel-arc",
+        "code": "ARC",
+        "category": "wel",
+        "name": "Arc Welding",
+        "url": "https://www.parkertools.co.uk/class/WEL/ARC/Arc-Welding",
+        "product_count": null,
+        "aliases": [
+          "Stick welding",
+          "MMA electrodes",
+          "Welding rods",
+          "6013 rods",
+          "7018 low hydrogen rods"
+        ],
+        "what_it_is": "An outdoor-friendly welding method that uses fixed-length metal rods coated in a chalky chemical layer instead of a wire reel. As the rod melts into the joint, the coating burns to shield the puddle from wind and leaves a glassy crust on top that you chip away afterwards.",
+        "used_for": "Outdoor structural site welding (where wind would blow MIG shielding gas away), heavy structural plate, agricultural repairs, and maintenance welding on rusty or painted steel.",
+        "who_uses_it": "Steel erectors, structural site welders, agricultural engineers, quarry/plant mechanics, and pipeline fitters.",
+        "types": [
+          {
+            "name": "E6013 Rutile Mild Steel Electrodes",
+            "note": "General-purpose everyday rods (2.5mm, 3.2mm, 4.0mm); very easy to strike an arc, works on lower-voltage AC or DC machines, and slag peels off cleanly."
+          },
+          {
+            "name": "E7018 Basic Low-Hydrogen Electrodes",
+            "note": "High-strength structural rods required for load-bearing beams, bridges, and thick steel where crack resistance is critical; runs on DC+ (electrode positive) and requires strict moisture control."
+          },
+          {
+            "name": "Stainless Steel, Cast Iron & Hardfacing Electrodes",
+            "note": "Specialised alloy rods (308L/316L stainless, nickel rods for cast iron, wear-resistant hardfacing rods for digger buckets)."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "AWS / EN Classification (E6013 vs E7018)",
+            "explain": "First two digits show tensile strength (60 = 60,000 psi, 70 = 70,000 psi); last two digits indicate coating type and welding positions (both 13 and 18 weld all positions)."
+          },
+          {
+            "spec": "Rod Diameter (1.6mm / 2.0mm / 2.5mm / 3.2mm / 4.0mm)",
+            "explain": "Determines amperage needed: 2.5mm runs ~65–95A for light/medium steel; 3.2mm runs ~100–140A (most popular structural size); 4.0mm needs ~140–190A."
+          },
+          {
+            "spec": "Packaging (Cardboard Carton vs Vacuum Pack / Quiver)",
+            "explain": "Standard 6013 rods come in 2.5kg/5kg cartons; 7018 low-hydrogen rods are often supplied in airtight vacuum packs ('Vac-Pac') to keep moisture out."
+          }
+        ],
+        "brands": [
+          "Super 6",
+          "Specialized Welding Products",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "7018 moisture & baking trap: E7018 low-hydrogen rods absorb dampness from the air within hours once opened, causing deadly hydrogen-induced weld cracking on structural steel—sell vacuum-sealed packs, heated electrode quivers, and drying ovens alongside 7018 rods.",
+          "Amperage vs rod size: Do not sell 4.0mm rods to buyers using a small 130A DIY inverter—a 4.0mm rod needs 140A–190A to weld properly.",
+          "Check machine OCV (Open Circuit Voltage): Some cheap machines cannot smoothly strike E7018 basic rods (which prefer higher OCV and DC+ polarity) even though they run E6013 fine.",
+          "Mandatory hand-tool attach: Every arc rod buyer needs a chipping hammer and wire scratch brush to remove cooled slag before inspecting or multi-pass welding."
+        ],
+        "ecomm_facets": [
+          "Classification (E6013 / E7018 / Stainless / Cast Iron)",
+          "Rod Diameter (2.0mm / 2.5mm / 3.2mm / 4.0mm)",
+          "Pack Weight (1kg / 2.5kg / 5kg)",
+          "Packaging (Standard Carton / Vacuum Pack)"
+        ],
+        "pairs_with": [
+          "wel-too",
+          "wel-inv",
+          "abr-wir",
+          "saf-wsa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "MMA (Manual Metal Arc / Stick Welding)",
+            "meaning": "Welding using consumable flux-coated metal rods held in a clamp rather than a continuous spooled wire."
+          },
+          {
+            "term": "Slag",
+            "meaning": "The glassy crust left over on top of a stick weld from the melted flux coating; it protects the cooling weld from oxygen and must be chipped off before painting or adding another weld pass."
+          },
+          {
+            "term": "Low-Hydrogen (Basic) Electrode",
+            "meaning": "A flux-coated rod (like E7018) formulated to keep hydrogen gas out of the weld metal so thick structural steel joints do not crack after cooling."
+          }
+        ],
+        "icon_hint": "welding-rod"
+      },
+      {
+        "id": "wel-gwc",
+        "code": "GWC",
+        "category": "wel",
+        "name": "Gas Welding & Cutting",
+        "url": "https://www.parkertools.co.uk/class/WEL/GWC/Gas-Welding-%26-Cutting",
+        "product_count": null,
+        "aliases": [
+          "Oxy-acetylene",
+          "Oxy-propane",
+          "Gas axe",
+          "Gas regulator",
+          "Flashback arrestor",
+          "Burning gear"
+        ],
+        "what_it_is": "Gas-flame equipment that mixes pure oxygen with a fuel gas through a handheld torch to heat, bend, braze, or slice straight through thick steel plate. It includes the cylinder pressure gauges, twin hoses, cutting nozzles, and safety valves that keep high-pressure gas bottles under control.",
+        "used_for": "Cutting thick steel beams and plate on site ('gas axe'), heating seized bolts or bending steel bar, brazing/silver-soldering brass and copper pipework, and purging/shielding during TIG and MIG welding.",
+        "who_uses_it": "Steel erectors, demolition contractors, heavy plant mechanics, HVAC/refrigeration plumbers, and fabrication workshops.",
+        "types": [
+          {
+            "name": "Oxy-Acetylene & Oxy-Propane Cutting Torches & Nozzles",
+            "note": "Type 3 / Type 5 lightweight or heavy-duty shank torches with cutting attachments and ANM (Acetylene Nozzle Mix) or PNM (Propane Nozzle Mix) tips."
+          },
+          {
+            "name": "Cylinder Pressure Regulators & Flowmeters",
+            "note": "Single-stage or twin-gauge regulators (Oxygen 300-bar rated, Acetylene, Propane, or Argon/CO2 shielding gas) with BS 341 bottle threads."
+          },
+          {
+            "name": "Flashback Arrestors, Check Valves & Twin Hoses",
+            "note": "Mandatory EN ISO 5175-1 safety valves that stop an explosion travelling back down hoses into the gas cylinder, plus blue (oxygen) / red (acetylene) / orange (propane) hoses."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Fuel Gas Compatibility (Acetylene vs Propane)",
+            "explain": "Acetylene is hotter and welds/brazes as well as cuts; Propane is cheaper and safer for heavy cutting/heating—regulators, hoses, and cutting nozzles (ANM vs PNM) are NOT interchangeable."
+          },
+          {
+            "spec": "Regulator Inlet Pressure Rating (200 Bar vs 300 Bar)",
+            "explain": "Modern UK industrial Oxygen and Argon cylinders are filled to 300 bar—old 200/230-bar regulators are unsafe and illegal to fit onto 300-bar cylinders."
+          },
+          {
+            "spec": "Safety Standard & Date Stamp (EN ISO 5175-1 & BCGA CP7)",
+            "explain": "Under UK BCGA Code of Practice 7 (CP7), regulators and flashback arrestors must be inspected yearly and replaced every 5 years from manufacture/first use."
+          },
+          {
+            "spec": "Thread Handedness (RH Oxygen vs LH Fuel Gas)",
+            "explain": "Oxygen fittings use standard Right-Hand threads; fuel gas fittings (Acetylene/Propane) use Reverse Left-Hand threads with notches cut into the brass nut so hoses cannot be swapped."
+          }
+        ],
+        "brands": [
+          "Specialized Welding Products",
+          "Super 6",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "5-Year UK replacement mandate (BCGA CP7): Regulators and EN ISO 5175-1 flashback arrestors MUST be replaced every 5 years in the UK regardless of condition—never hold excessive old shelf stock without checking manufacture date stamps, and market 5-year replacement kits actively to trade accounts.",
+          "300-Bar cylinder trap: Verify all Oxygen and Argon/CO2 regulators stocked are rated for 300-bar cylinders (standard UK BOC/Air Products fill pressure today), not legacy 230-bar units.",
+          "Acetylene vs Propane nozzle trap: ANM nozzles (1-piece copper) are for Acetylene; PNM nozzles (2-piece brass/copper) are for Propane—selling the wrong nozzle causes backfiring and dangerous overheating.",
+          "Twin safety placement: Best practice under CP7 fits flashback arrestors both at the regulator outlet AND torch-end check valves/arrestors—bundle them automatically with new gas sets."
+        ],
+        "ecomm_facets": [
+          "Product Type (Regulator / Flashback Arrestor / Cutting Torch / Nozzle / Hose)",
+          "Gas Type (Oxygen / Acetylene / Propane / Argon-CO2)",
+          "Pressure Rating (230 Bar / 300 Bar)",
+          "Fitting Size (3/8 BSP / 1/4 BSP)",
+          "Standard Compliance (EN ISO 5175-1 / BS EN ISO 2503)"
+        ],
+        "pairs_with": [
+          "wel-too",
+          "wel-tig",
+          "wel-mig",
+          "saf-eye"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Flashback Arrestor",
+            "meaning": "A critical safety valve certified to EN ISO 5175-1 containing a sintered flame barrier, non-return check valve, and thermal cut-off to stop flame exploding back into a gas cylinder."
+          },
+          {
+            "term": "BCGA CP7 (5-Year Rule)",
+            "meaning": "British Compressed Gases Association Code of Practice 7—the UK safety code requiring oxy-fuel regulators and flashback arrestors to be inspected annually and replaced every 5 years."
+          },
+          {
+            "term": "ANM vs PNM Nozzle",
+            "meaning": "Acetylene Nozzle Mix (ANM, one-piece) vs Propane Nozzle Mix (PNM, two-piece) cutting tips—must strictly match the fuel gas and regulator in use."
+          }
+        ],
+        "icon_hint": "gas-torch"
+      },
+      {
+        "id": "wel-so3",
+        "code": "SO3",
+        "category": "wel",
+        "name": "Solder, Flux & Anti-Spatter",
+        "url": "https://www.parkertools.co.uk/class/WEL/SO3/Solder%2C-Flux-%26-Anti-Spatter",
+        "product_count": null,
+        "aliases": [
+          "Anti-spatter spray",
+          "Tip dip",
+          "Nozzle gel",
+          "Silver solder",
+          "Brazing rods",
+          "Pickling paste"
+        ],
+        "what_it_is": "Workshop sprays, nozzle gels, fluxes, and lower-heat joining rods that make welding cleaner and join metals like copper and brass without melting them completely. Anti-spatter products work like non-stick cooking spray for steel so flying droplets of hot metal wipe straight off instead of pitting the surface.",
+        "used_for": "Keeping MIG shrouds clean, protecting finished steel and weld fixtures from spatter pitting prior to painting or galvanising, and brazing/soldering pipework, electrical terminals, or thin brass/copper fittings.",
+        "who_uses_it": "MIG fabricators, industrial painters/powder coaters, HVAC and plumbing engineers, and maintenance technicians.",
+        "types": [
+          {
+            "name": "Silicone-Free Anti-Spatter Sprays & Nozzle Tip Dip Gel",
+            "note": "Aerosol or pump-action sprays coated onto workpieces, plus tubbed gel ('tip dip') that MIG welders dip hot shrouds into to prevent spatter blockages."
+          },
+          {
+            "name": "Brazing Rods & Silver Solder",
+            "note": "Flux-coated bronze/brass rods (Sifbronze-style) and high-silver-content capillary rods for joining steel, copper, and brass with a gas torch."
+          },
+          {
+            "name": "Weld Fluxes, Soft Solders & Crack-Detection Sprays",
+            "note": "Active/passive fluxes for soldering and brazing, plus 3-part NDT (Non-Destructive Testing) dye-penetrant sprays (such as SWP Crackseeker) to spot hairline weld cracks."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Silicone-Free Formulation (Paintable vs Non-Paintable)",
+            "explain": "CRITICAL: Silicone-based anti-spatter causes severe 'fisheye' paint craters and powder-coating peeling—always verify and highlight 'Silicone-Free / Paintable' for fabrication shops."
+          },
+          {
+            "spec": "Flammable vs Non-Flammable Aerosol Propellant",
+            "explain": "Water-based/CO2-propelled non-flammable sprays are safer in enclosed welding booths and often required by factory fire marshals."
+          },
+          {
+            "spec": "Hazardous Shipping & Shelf Life",
+            "explain": "Aerosols (Class 2.1/2.2 UN1950) face UK courier quantity/hazmat limits; fluxes and Crackseeker aerosols have finite shelf lives and must be stored away from heat."
+          }
+        ],
+        "brands": [
+          "Specialized Welding Products",
+          "Super 6",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "Silicone-free rule before painting/galvanising: Never supply silicone-containing anti-spatter to fabricators who paint, powder-coat, or hot-dip galvanise their steel—silicone ruins paint adhesion and is notoriously hard to wash off. Make 'Silicone-Free' a prominent badge.",
+          "Aerosol shipping & ADR rules: Cases of anti-spatter and Crackseeker NDT aerosols trigger UK flammable-aerosol courier rules; check carrier limits for bulk 12-can box shipping.",
+          "High-margin basket booster: Tip dip tubs and 400ml anti-spatter cans are classic low-cost, high-margin consumables that virtually every MIG wire customer buys by the box.",
+          "Lead-free vs leaded solder: UK plumbing/potable water solder must be lead-free (tin/copper/silver); leaded 60/40 solder is restricted to electronics/specialist non-potable work."
+        ],
+        "ecomm_facets": [
+          "Product Type (Anti-Spatter Spray / Tip Dip / Brazing Rod / Solder / Flux / Crack Detection)",
+          "Formula (Silicone-Free / Water-Based / Solvent)",
+          "Container Size (400ml Aerosol / 5L Refill / 300g Tub)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "wel-mig",
+          "wel-gwc",
+          "coa-coa",
+          "sit-cl1"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Anti-Spatter",
+            "meaning": "A protective spray or gel that stops flying molten metal droplets from fusing onto surrounding steel or clogging a MIG torch nozzle."
+          },
+          {
+            "term": "Fisheye (Paint Defect)",
+            "meaning": "Tiny circular craters in wet paint or powder coat caused by trace silicone oil contamination—why fabricators strictly demand silicone-free anti-spatter."
+          },
+          {
+            "term": "NDT Dye Penetrant (Crackseeker)",
+            "meaning": "A three-spray inspection kit (Cleaner, Red Dye Penetrant, White Developer) that reveals invisible hairline cracks on finished welds."
+          }
+        ],
+        "icon_hint": "spray-can"
+      },
+      {
+        "id": "wel-too",
+        "code": "TOO",
+        "category": "wel",
+        "name": "Welding Tools & Accessories",
+        "url": "https://www.parkertools.co.uk/class/WEL/TOO/Tools",
+        "product_count": null,
+        "aliases": [
+          "MIG pliers",
+          "Welding magnets",
+          "Chipping hammer",
+          "Earth clamp",
+          "Electrode holder",
+          "Tip cleaner"
+        ],
+        "what_it_is": "The everyday hand tools and helpers every welder keeps on the bench—such as angled holding magnets, wire-cutting pliers, chipping hammers, and heavy-duty earth clamps. Think of them as the clamps, tongs, and scrapers that hold metal square and tidy up welds before and after the spark.",
+        "used_for": "Holding steel parts at exact 45° or 90° angles before tack-welding, clipping MIG wire, pulling hot shrouds, chipping arc slag, and clamping heavy return earth cables securely onto steel workpieces.",
+        "who_uses_it": "Every MIG, TIG, Stick, and Gas welder across fabrication shops, garages, and structural steel sites.",
+        "types": [
+          {
+            "name": "Welding Workholding & Earth Clamps",
+            "note": "Switchable or fixed 45°/90°/135° welding magnets plus brass/copper heavy-duty 300A–600A crocodile or G-clamp earth clamps and twist-grip electrode holders."
+          },
+          {
+            "name": "MIG Pliers, Chipping Hammers & Wire Brushes",
+            "note": "Multi-purpose MIG pliers (for wire cutting, tip unscrewing, and nozzle scraping), spring-handled chipping hammers, and stainless/mild steel scratch brushes."
+          },
+          {
+            "name": "Gas Lighters, Tip Cleaners & Fillet Weld Gauges",
+            "note": "Spark lighters/flints for gas torches, fine wire nozzle cleaner sets, welding mirrors, and stainless fillet weld leg-length gauges."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Earth Clamp / Electrode Holder Amp Rating (200A / 400A / 600A)",
+            "explain": "Must exceed the welder's output—an undersized 200A pressed-steel earth clamp overheats and causes weak, erratic arcs on a 350A MIG welder."
+          },
+          {
+            "spec": "Cable Connector Size (Dinse 10-25 vs Dinse 35-50)",
+            "explain": "Small hobby inverters use 10-25mm² Dinse twist plugs (~9mm pin); industrial 200A+ machines use larger 35-50mm² Dinse plugs (~13mm pin)."
+          },
+          {
+            "spec": "Magnet Pull Force & On/Off Switch",
+            "explain": "Switchable magnets turn off cleanly so steel swarf and grinding filings shake straight off, unlike permanently live red arrow magnets."
+          }
+        ],
+        "brands": [
+          "Specialized Welding Products",
+          "Super 6",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "Dinse plug size trap: Replacement earth leads and electrode holder leads fail to fit if the Dinse twist-lock plug is wrong—stock both 10-25mm² (9mm pin) and 35-50mm² (13mm pin) and state pin diameter clearly.",
+          "Brass vs plated-steel earth clamps: Heavy solid-brass G-clamp earth clamps cost slightly more than cheap spring clamps but conduct cleanly without arcing/melting on structural steel.",
+          "Starter kit bundle potential: Combine MIG pliers + chipping hammer + stainless brush + 2x magnetic squares into a 'Welder's Bench Kit' for high-margin e-commerce attach.",
+          "Check Dinse copper cable gauge: Cheap 25mm² leads overheat under high duty-cycle industrial stick welding—match 35mm²–50mm² copper welding cable to 250A+ sets."
+        ],
+        "ecomm_facets": [
+          "Tool Type (MIG Pliers / Earth Clamp / Magnet / Chipping Hammer / Gauge)",
+          "Amp Rating (200A / 300A / 400A / 600A)",
+          "Dinse Connector Size (10-25 / 35-50)",
+          "Magnet Pull Force (kg)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "wel-mig",
+          "wel-arc",
+          "wel-gwc",
+          "han-vcc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Dinse Connector",
+            "meaning": "The standard quarter-turn twist-lock brass cable plug on modern welding inverters—comes in small 10-25 (9mm pin) and large 35-50 (13mm pin) sizes."
+          },
+          {
+            "term": "MIG Pliers (Welpers)",
+            "meaning": "Special spring-loaded pliers with grooved jaws to grip hot MIG shrouds, scrape spatter inside nozzles, unscrew contact tips, and snip welding wire."
+          },
+          {
+            "term": "Fillet Weld Gauge",
+            "meaning": "A pocket-sized stainless steel template used by fabricators and inspectors to verify weld throat thickness and leg length meet structural drawings."
+          }
+        ],
+        "icon_hint": "welding-clamps"
+      },
+      {
+        "id": "wel-inv",
+        "code": "INV",
+        "category": "wel",
+        "name": "Inverters",
+        "url": "https://www.parkertools.co.uk/class/WEL/INV/Inverters",
+        "product_count": null,
+        "aliases": [
+          "Inverter welder",
+          "Multi-process welder",
+          "Portable stick welder",
+          "MIG inverter",
+          "TIG inverter",
+          "SIP Weldmate"
+        ],
+        "what_it_is": "Modern, lightweight electronic welding machines that pack the power of a heavy old workshop box into a portable unit you can carry by a shoulder strap. They turn normal mains power into a steady, finely tuned welding spark and often let one machine handle wire, stick, and precision welding.",
+        "used_for": "On-site structural stick welding up ladders or cherry pickers, mobile maintenance repairs, and flexible workshop fabrication across thin sheet and heavy mild/stainless steel or aluminium.",
+        "who_uses_it": "Steel erectors, mobile welding contractors, fabrication shops, agricultural engineers, and plant maintenance teams.",
+        "types": [
+          {
+            "name": "Stick / Lift-TIG Portable Inverters (140A–200A)",
+            "note": "Shoulder-strap single-phase machines built for site stick welding and basic scratch/lift-TIG pipe or stainless repairs."
+          },
+          {
+            "name": "Synergic & Multi-Process Inverters (MIG / MMA / TIG)",
+            "note": "Smart workshop/site units (such as SIP Weldmate Pro/Synergic models) where you dial in metal thickness and wire size and the machine auto-sets voltage and wire speed."
+          },
+          {
+            "name": "Industrial 3-Phase / Separate Wire-Feed Inverters (250A–500A)",
+            "note": "Heavy 400V three-phase fabrication sets for continuous thick-plate welding at high duty cycles."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Duty Cycle (% at 40°C per EN 60974-1)",
+            "explain": "The percentage of a 10-minute window the welder can run at a given amperage at 40°C ambient before thermal cut-out—e.g., 60% at 160A means 6 mins welding, 4 mins cooling. Beware cheap brands quoting duty cycles at 20°C to look inflated!"
+          },
+          {
+            "spec": "Input Supply (13A Domestic Plug vs 16A/32A Blue 230V vs 400V 3-Phase vs 110V)",
+            "explain": "A 13A UK household plug safely caps welding around ~130A–150A max; 180A–250A single-phase inverters require a 16A or 32A blue CEEform supply—or 110V site models for commercial sites."
+          },
+          {
+            "spec": "Generator-Friendly / PFC (Power Factor Correction)",
+            "explain": "On-site inverters plugged into petrol/diesel generators can blow their electronics from voltage spikes unless explicitly rated 'Generator Friendly' or fitted with PFC."
+          },
+          {
+            "spec": "AC/DC vs DC-Only Output",
+            "explain": "DC-only inverters weld mild steel and stainless steel; you need AC output to TIG-weld aluminium cleanly."
+          }
+        ],
+        "brands": [
+          "SIP",
+          "Specialized Welding Products"
+        ],
+        "buyer_tips": [
+          "13A plug vs 16A/32A draw trap: Customers constantly buy a 200A single-phase inverter expecting to plug it into a standard 13A garage socket—at full output it blows the 13A fuse instantly. Always state '16A/32A Blue Plug Required (No 13A Plug Fitted)' clearly.",
+          "40°C Duty cycle comparison trap: Under EN 60974-1, true industrial duty cycles are tested at 40°C; check the data plate carefully so buyers don't mistake a peak 20% hobby rating for a 60% industrial machine.",
+          "Bare machine vs Ready-to-Weld kit: Check every supplier SKU to confirm whether the box includes the MIG/TIG torch, earth lead, and gas regulator—many industrial inverters ship as 'power source only'.",
+          "Site-voltage & generator warnings: Commercial construction sites often ban 230V welders unless powered by dedicated site-safe sets or 110V models; verify generator-compatibility specs before recommending for mobile vans."
+        ],
+        "ecomm_facets": [
+          "Process (MIG / Stick ARC / TIG / Multi-Process)",
+          "Max Output (Amps)",
+          "Input Supply (230V 13A / 230V 16A-32A / 110V / 400V 3-Phase)",
+          "Duty Cycle at Max Amps (%)",
+          "Synergic Control (Yes / No)"
+        ],
+        "pairs_with": [
+          "wel-mig",
+          "wel-arc",
+          "wel-tig",
+          "saf-wsa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Duty Cycle (EN 60974-1)",
+            "meaning": "How many minutes out of 10 a welder can weld continuously at a set amperage in 40°C air before overheating and pausing to cool."
+          },
+          {
+            "term": "Synergic MIG",
+            "meaning": "Smart inverter electronics that automatically match wire feed speed and voltage together when you set metal thickness, preventing spatter and burn-through."
+          },
+          {
+            "term": "PFC (Power Factor Correction)",
+            "meaning": "Built-in inverter circuitry that lets a welder pull maximum amps more efficiently from long extension leads, weak 16A sockets, or site generators."
+          }
+        ],
+        "icon_hint": "welding-machine"
+      },
+      {
+        "id": "wel-tig",
+        "code": "TIG",
+        "category": "wel",
+        "name": "TIG Welding",
+        "url": "https://www.parkertools.co.uk/class/WEL/TIG/Tig-Welding",
+        "product_count": null,
+        "aliases": [
+          "TIG tungsten",
+          "TIG rods",
+          "WP17 WP26 WP9 torch",
+          "Alumina ceramic cup",
+          "Gas lens",
+          "Collet body"
+        ],
+        "what_it_is": "A high-precision welding process that uses a sharp, non-melting needle and a steady stream of pure shielding gas while the welder feeds a thin metal rod in by hand. It is the slowest method to master, but it produces spotless, neat welds—ideal for visible stainless steel handrails and thin aluminium.",
+        "used_for": "Welding stainless steel handrails and food/dairy pipework, thin-wall aluminium, precision brackets, architectural metalwork, and critical root passes on high-pressure pipes.",
+        "who_uses_it": "Stainless steel and balustrade fabricators, pipefitters, precision engineering shops, and motorsport/aluminium fabricators.",
+        "types": [
+          {
+            "name": "TIG Tungstens (ISO 6848 Colour-Coded)",
+            "note": "Gold (WL15 1.5% Lanthanated) and Blue (WL20 2.0% Lanthanated) for universal AC/DC welding; Grey (WC20 Ceriated) for low-amp thin sheet; Red (WT20 Thoriated) legacy DC steel/stainless."
+          },
+          {
+            "name": "TIG Filler Rods (1m Cut Lengths in 5kg Tubes)",
+            "note": "Mild steel (ER70S-2 / A15), Stainless (308L / 316L), and Aluminium (4043 / 5356) rods in 1.0mm, 1.6mm, 2.4mm, and 3.2mm diameters."
+          },
+          {
+            "name": "TIG Torches & Front-End Hardware (WP9/20 vs WP17/18/26)",
+            "note": "Collets, collet bodies, gas lenses (for laminar Argon shielding), pink alumina ceramic cups, and back caps."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Tungsten Colour Code & Alloy (ISO 6848)",
+            "explain": "Gold (WL15) and Blue (WL20) lanthanated tungstens are non-radioactive and excel on both AC aluminium and DC stainless; Red (WT20) contains mildly radioactive thorium oxide, so UK workshops increasingly ban grinding red tungstens."
+          },
+          {
+            "spec": "Torch Series (WP9/20 Small vs WP17/18/26 Large)",
+            "explain": "WP9 (air-cooled) and WP20 (water-cooled) take compact '9/20-series' collets and cups; WP17/WP26 (air-cooled) and WP18 (water-cooled) take larger '17/18/26-series' hardware—they do NOT swap."
+          },
+          {
+            "spec": "Tungsten & Collet Diameter (1.6mm / 2.4mm / 3.2mm)",
+            "explain": "A 1.6mm tungsten requires a 1.6mm collet (and 1.6mm gas lens/collet body); 2.4mm is the #1 all-round fabrication size."
+          },
+          {
+            "spec": "Shielding Gas Requirement (100% Pure Argon)",
+            "explain": "CRITICAL: TIG NEVER uses Argon/CO2 MIG mix—any CO2 destroys the hot tungsten tip instantly. Always use 100% Pure Argon."
+          }
+        ],
+        "brands": [
+          "Super 6",
+          "Specialized Welding Products",
+          "SIP"
+        ],
+        "buyer_tips": [
+          "Red Thoriated tungsten HSE shift: Red WT20 tungstens contain radioactive thorium dioxide, posing a dust hazard when sharpened on a bench grinder; proactively steer buyers toward Gold (WL15) or Blue (WL20) lanthanated tungstens as safer, non-radioactive drop-in replacements.",
+          "WP9/20 vs WP17/18/26 torch hardware trap: TIG collets, stubby gas lenses, and ceramic cups look similar in thumbnail photos—put exact torch series compatibility ('Fits WP17 / WP18 / WP26') in every item title.",
+          "Gas mix warning: New buyers upgrading from MIG often try running TIG off their Argon/CO2 MIG bottle, ruining tungstens in seconds—flag 'Requires 100% Pure Argon' on TIG torches and machines.",
+          "High-attach spares: Every tungsten pack buyer needs matching-size collets, pink ceramic cups (#5/#6/#7/#8), gas lenses, and TIG gauntlets (thin supple goatskin gloves, not thick clunky MIG gauntlets)."
+        ],
+        "ecomm_facets": [
+          "Product Type (Tungstens / Filler Rods / Torches / Collets & Cups / Gas Lenses)",
+          "Tungsten Colour / Grade (Gold WL15 / Blue WL20 / Grey WC20 / Red WT20)",
+          "Diameter (1.6mm / 2.4mm / 3.2mm)",
+          "Torch Series (WP9-20 / WP17-18-26)",
+          "Filler Alloy (Mild Steel / Stainless 316L / Aluminium 4043)"
+        ],
+        "pairs_with": [
+          "wel-inv",
+          "wel-gwc",
+          "wel-too",
+          "saf-wsa"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Tungsten Electrode (ISO 6848)",
+            "meaning": "A hard, non-melting needle that carries the TIG arc; tip colour identifies added oxides such as Lanthanated (Gold/Blue) or Thoriated (Red)."
+          },
+          {
+            "term": "Gas Lens",
+            "meaning": "A brass collet holder with fine stainless mesh screens that smooths Argon gas into a calm, steady column—essential for reaching tight stainless corners without weld discolouration."
+          },
+          {
+            "term": "HF (High-Frequency) Start vs Lift-TIG",
+            "meaning": "HF start sparks the arc cleanly without touching the metal; Lift-TIG requires gently touching and lifting the tungsten off the workpiece (used on basic inverters)."
+          }
+        ],
+        "icon_hint": "tig-torch"
+      }
+    ]
+  }
+]

@@ -1,0 +1,339 @@
+{
+  "categories": {
+    "sit": {
+      "tagline": "Ladders, tool safes, cleaners, oils, and racking keeping sites running."
+    },
+    "pos": {
+      "tagline": "Corded metalwork drills, grinders, saws, and yellow site power boxes."
+    },
+    "wel": {
+      "tagline": "Machines, wires, rods, gas torches, and tools for joining metal."
+    }
+  },
+  "subcategories": {
+    "sit-snr": {
+      "tagline": "Heavy steel shelving and wall bins organising workshop stock.",
+      "analogy": "A heavy garage pantry built to hold metal parts without bending.",
+      "key_points": [
+        { "text": "Weight ratings only hold when loads spread evenly.", "warn": false },
+        { "text": "Steel shelves resist oil and damp unlike wooden boards.", "warn": false },
+        { "text": "Never mix racking brands or misorder extension bays.", "warn": true }
+      ]
+    },
+    "sit-oil": {
+      "tagline": "Cooling fluids, pastes, and greases stopping metal tools from overheating.",
+      "analogy": "Cooking oil for metalworking, keeping drills cool and moving smoothly.",
+      "key_points": [
+        { "text": "Concentrates mix with water; cutting pastes go straight on.", "warn": false },
+        { "text": "Link the chemical safety sheet on every product page.", "warn": false },
+        { "text": "Check expiry dates and separate neat oils from concentrates.", "warn": true }
+      ]
+    },
+    "sit-cl1": {
+      "tagline": "Bulk cotton rags, paper rolls, and wet wipes for workshop messes.",
+      "analogy": "Industrial kitchen roll built to mop thick oil, grease, and grime.",
+      "key_points": [
+        { "text": "Recycled cotton rags handle heavy oil; paper rolls suit benches.", "warn": false },
+        { "text": "White cloths avoid dye bleed near wet paint.", "warn": false },
+        { "text": "Check wet wipe tub seals so stock never dries out.", "warn": true }
+      ]
+    },
+    "sit-ha4": {
+      "tagline": "Tough gritty soaps lifting stubborn grease and paint off working hands.",
+      "analogy": "Heavy kitchen scrub that lifts workshop grease without cracking skin.",
+      "key_points": [
+        { "text": "Natural cornmeal scrubbers clean deeply without harsh plastic beads.", "warn": false },
+        { "text": "Gentle formulas lift deep grease without drying skin.", "warn": false },
+        { "text": "Sealed wall cartridges only fit matching branded soap dispensers.", "warn": true }
+      ]
+    },
+    "sit-rop": {
+      "tagline": "Ropes, steel cables, builder string, and zip ties for lashing loads.",
+      "analogy": "Heavy shoelaces and luggage straps for tying down site gear.",
+      "key_points": [
+        { "text": "Polypropylene rope floats; steel wire rope handles tough outdoor stays.", "warn": false },
+        { "text": "Black zip ties survive sunlight; white ties snap outdoors.", "warn": false },
+        { "text": "Standard rope and cable clamps are never for overhead lifting.", "warn": true }
+      ]
+    },
+    "sit-pac": {
+      "tagline": "Pallet wrap, tough rubble sacks, tarpaulins, and tonne waste bags.",
+      "analogy": "Giant industrial cling film and bin bags built for bricks and steel.",
+      "key_points": [
+        { "text": "Thicker plastic film stops sharp steel corners tearing pallet wrap.", "warn": false },
+        { "text": "Black wrap hides expensive tools on pallets from thieves.", "warn": false },
+        { "text": "Never sell thin bin bags as heavy brick rubble sacks.", "warn": true }
+      ]
+    },
+    "sit-br1": {
+      "tagline": "Tough indoor and yard sweeping brushes for concrete dust and mud.",
+      "analogy": "Heavy outdoor sweeping brushes built to shift rubble instead of crumbs.",
+      "key_points": [
+        { "text": "Soft natural bristles sweep dry dust; stiff bristles shift mud.", "warn": false },
+        { "text": "Wide platform brooms include metal braces to strengthen handles.", "warn": false },
+        { "text": "Always check whether supplier broom quotes include the wooden handle.", "warn": true }
+      ]
+    },
+    "sit-pl4": {
+      "tagline": "Thread tape and drain tools stopping pipe joints from leaking.",
+      "analogy": "Stretchy plastic ribbon wrapped around pipe screws like a watertight gasket.",
+      "key_points": [
+        { "text": "Thin white tape seals water pipes; thick yellow seals gas.", "warn": false },
+        { "text": "Sell spool bundles so postage never beats product price.", "warn": false },
+        { "text": "Never let buyers use white water tape on gas pipes.", "warn": true }
+      ]
+    },
+    "sit-spi": {
+      "tagline": "Sponges, floor granules, and trays containing workshop oil and chemical spills.",
+      "analogy": "Giant coloured sponges trapping workshop leaks before they reach drains.",
+      "key_points": [
+        { "text": "White pads repel rainwater and soak up oil or fuel.", "warn": false },
+        { "text": "Yellow kits handle harsh chemicals; grey kits handle indoor drips.", "warn": false },
+        { "text": "Never use grey indoor pads on outdoor rainwater oil spills.", "warn": true }
+      ]
+    },
+    "sit-hin": {
+      "tagline": "Heavy metal hinges, sliding bolts, and padlock clasps for site gates.",
+      "analogy": "Oversized heavy door hardware built to keep compound gates locked shut.",
+      "key_points": [
+        { "text": "Thick outdoor zinc finishes resist rain; shiny indoor plating rusts.", "warn": false },
+        { "text": "Concealed screws stop thieves unscrewing closed padlock brackets outside.", "warn": false },
+        { "text": "Check padlock bracket holes so the lock loop actually fits.", "warn": true }
+      ]
+    },
+    "sit-ant": {
+      "tagline": "Hand sanitisers and surface sprays keeping shared site cabins hygienic.",
+      "analogy": "Pocket hygiene stations keeping van crews clean without a sink.",
+      "key_points": [
+        { "text": "Certified alcohol gels kill bacteria quickly when sinks are absent.", "warn": false },
+        { "text": "Surface sprays sanitise shared canteen tables, handles, and vehicle cabs.", "warn": false },
+        { "text": "Sanitiser fails on greasy hands; buyers need hand cleaner first.", "warn": true }
+      ]
+    },
+    "sit-buc": {
+      "tagline": "Tough rigid buckets and bendy twin handle tubs for mixing mortar.",
+      "analogy": "Heavy mixing bowls built to survive concrete, mortar, and broken bricks.",
+      "key_points": [
+        { "text": "Bendy tubs crack dried plaster out cleanly when squashed.", "warn": false },
+        { "text": "Litre markings inside help plasterers and tilers mix ratios accurately.", "warn": false },
+        { "text": "Sell in nested stacks so shipping empty air stays cheap.", "warn": true }
+      ]
+    },
+    "sit-ca3": {
+      "tagline": "Hardened security chains, utility links, and plastic barriers for site safety.",
+      "analogy": "Steel bike locks and plastic crowd ropes for guarding expensive gear.",
+      "key_points": [
+        { "text": "Square hardened chains defeat bolt croppers when securing site plant.", "warn": false },
+        { "text": "Threaded quick links join two chains cleanly without welding.", "warn": false },
+        { "text": "Standard hardware chains are strictly never for overhead crane lifting.", "warn": true }
+      ]
+    },
+    "sit-ma7": {
+      "tagline": "Ground spray paints, opaque pens, and chalk for rough surfaces.",
+      "analogy": "Industrial highlighters and crayons that write clearly on tarmac or greasy steel.",
+      "key_points": [
+        { "text": "Flat welding chalk marks dark steel and survives intense heat.", "warn": false },
+        { "text": "Spray colours match standard UK underground gas, water, and power.", "warn": false },
+        { "text": "Inverted aerosol cans only fit wheeled floor applicators, not hands.", "warn": true }
+      ]
+    },
+    "sit-ace": {
+      "tagline": "Trade ladders, work platforms, and fibreglass steps for working safely.",
+      "analogy": "Rock solid commercial climbing gear replacing wobbly household stepladders on site.",
+      "key_points": [
+        { "text": "Fibreglass steps block electricity for safer work near live panels.", "warn": false },
+        { "text": "Tall leaning ladders require wide base bars to prevent tipping.", "warn": false },
+        { "text": "Never supply light household ladders onto commercial UK building sites.", "warn": true }
+      ]
+    },
+    "sit-clm": {
+      "tagline": "Workshop degreasers and van washes dissolving thick oil and road grime.",
+      "analogy": "Industrial oven cleaner built to strip heavy grease off floors and plant.",
+      "key_points": [
+        { "text": "Concentrated workshop degreasers strip hydraulic oil off floors and plant.", "warn": false },
+        { "text": "Solvent cleaners need tough chemical trigger heads that never perish.", "warn": false },
+        { "text": "Harsh caustic cleaners permanently stain bare aluminium vans and toolboxes.", "warn": true }
+      ]
+    },
+    "sit-det": {
+      "tagline": "Concentrated liquid soaps and floor cleaners for busy site welfare cabins.",
+      "analogy": "Super concentrated washing and mopping liquids sized for tough site canteens.",
+      "key_points": [
+        { "text": "Concentrated bulk drums cut daily mopping costs per bucket.", "warn": false },
+        { "text": "Food safe soaps keep site kitchens and mess rooms hygienic.", "warn": false },
+        { "text": "Bundle measured pump tops so cleaners stop pouring neat soap.", "warn": true }
+      ]
+    },
+    "sit-dif": {
+      "tagline": "Strong pine, bleach, and sanitising liquids for toilets and drains.",
+      "analogy": "Heavy bathroom bleach built for busy site loos and outdoor drains.",
+      "key_points": [
+        { "text": "Liquids must stay wet for minutes to kill bacteria properly.", "warn": false },
+        { "text": "Wash mud away with detergent first before applying strong disinfectant.", "warn": false },
+        { "text": "Never mix chlorine bleach with acid descalers; toxic gas forms.", "warn": true }
+      ]
+    },
+    "sit-pad": {
+      "tagline": "Heavy brass, shrouded, and weatherproof padlocks securing gates, containers, and vaults.",
+      "analogy": "Armoured metal guardians protecting site gates and toolboxes from bolt croppers.",
+      "key_points": [
+        { "text": "Shrouded locks hide the metal loop from thieves' bolt croppers.", "warn": false },
+        { "text": "Matched key sets open multiple site gates using one key.", "warn": false },
+        { "text": "Check loop thickness and clearance so it fits the hasp.", "warn": true }
+      ]
+    },
+    "sit-raw": {
+      "tagline": "Polished carbon steel bars for machining custom pins and shafts.",
+      "analogy": "Raw baking flour for machinists to carve custom workshop replacement parts.",
+      "key_points": [
+        { "text": "Supplied soft for easy machining, then flame hardened afterwards.", "warn": false },
+        { "text": "Ground to tight metric or imperial tolerances for precision bores.", "warn": false },
+        { "text": "Silver steel is not stainless; oil it or it rusts.", "warn": true }
+      ]
+    },
+    "sit-ssa": {
+      "tagline": "Road barriers, cones, hazard tape, and fire blankets protecting work areas.",
+      "analogy": "Velvet ropes and fireguards keeping everyone safely clear of active hazards.",
+      "key_points": [
+        { "text": "Reflective road cones and barriers fence off live site excavations.", "warn": false },
+        { "text": "Fire rated blankets catch molten weld sparks inside occupied buildings.", "warn": false },
+        { "text": "Separate bulky area barriers from personal gear and watch freight.", "warn": true }
+      ]
+    },
+    "sit-sse": {
+      "tagline": "Heavy steel tool safes and van drawers stopping costly tool theft.",
+      "analogy": "Mini bank vaults bolted inside work vans to defeat crowbars.",
+      "key_points": [
+        { "text": "Insurer tested steel safes protect payouts when vans are raided.", "warn": false },
+        { "text": "Heavy site trunks include forklift skids and internal charging ports.", "warn": false },
+        { "text": "Check van arch widths and book heavy pallet delivery.", "warn": true }
+      ]
+    },
+    "sit-ski": {
+      "tagline": "Barrier creams, moisturisers, and sunblock shielding hands from oil and sun.",
+      "analogy": "Invisible hand lotion coats keeping workshop muck out of skin pores.",
+      "key_points": [
+        { "text": "Barrier cream applied first helps ingrained grease rinse clean later.", "warn": false },
+        { "text": "After work moisturisers repair dry skin stripped by frequent handwashing.", "warn": false },
+        { "text": "Ensure creams have no silicone before painting; never replace gloves.", "warn": true }
+      ]
+    },
+    "pos-mag": {
+      "tagline": "Electromagnetic drills clamping onto steel beams to cut large holes fast.",
+      "analogy": "A portable drill press whose magnetic foot locks straight onto steel.",
+      "key_points": [
+        { "text": "Hollow ring cutters carve clean holes without solid drilling effort.", "warn": false },
+        { "text": "Always pair cutters with matching pilot pins and safety straps.", "warn": false },
+        { "text": "UK sites require 110 volt drills; never run cutters dry.", "warn": true }
+      ]
+    },
+    "pos-grd": {
+      "tagline": "High speed spinning tools slicing steel, flattening welds, and shaping metal.",
+      "analogy": "Motorised spinning discs and mini sculptors that slice or polish solid steel.",
+      "key_points": [
+        { "text": "Five inch angle grinders cut faster and outlast smaller discs.", "warn": false },
+        { "text": "Straight die grinders spin tiny carbide burrs inside tight pipes.", "warn": false },
+        { "text": "Sites demand paddle safety switches; check cutter shaft size carefully.", "warn": true }
+      ]
+    },
+    "pos-sds": {
+      "tagline": "Corded hammer drills punching fast anchor holes into hard concrete.",
+      "analogy": "A regular metal drill crossed with a mini jackhammer for masonry.",
+      "key_points": [
+        { "text": "Impact punch energy beats motor watts for drilling concrete speed.", "warn": false },
+        { "text": "Three mode hammers lock spinning off to chisel masonry cleanly.", "warn": false },
+        { "text": "Light and heavy slotted masonry bits never swap between chucks.", "warn": true }
+      ]
+    },
+    "pos-saw": {
+      "tagline": "Benchtop chop saws and handheld sabre saws slicing steel bar cleanly.",
+      "analogy": "A heavy mitre saw or powered hacksaw built for metal frames.",
+      "key_points": [
+        { "text": "Slow carbide chop saws cut steel coolly with few sparks.", "warn": false },
+        { "text": "Handheld sabre saws trim bolts and pipes in tight spaces.", "warn": false },
+        { "text": "Never fit slow carbide blades onto fast friction chop saws.", "warn": true }
+      ]
+    },
+    "pos-snd": {
+      "tagline": "Metal polishers, sanders, heavy paint stirrers, and hot air guns.",
+      "analogy": "Gentle car polisher speeds for brushing metal, plus giant industrial food mixers.",
+      "key_points": [
+        { "text": "Low variable speeds brush stainless steel without scorching blue marks.", "warn": false },
+        { "text": "Geared paddle mixers stir thick resins without burning drill motors.", "warn": false },
+        { "text": "Never sell fast grinders or dirty brushes for stainless finishes.", "warn": true }
+      ]
+    },
+    "pos-110": {
+      "tagline": "Yellow voltage boxes, thick leads, and splitters powering site tools safely.",
+      "analogy": "Safety power adapters cutting mains voltage in half against cut cables.",
+      "key_points": [
+        { "text": "Yellow round site plugs prevent accidental connection to wall mains.", "warn": false },
+        { "text": "Continuous box capacity is roughly half the short peak rating.", "warn": false },
+        { "text": "Thin cables overheat drills; check plug amp size carefully.", "warn": true }
+      ]
+    },
+    "wel-mig": {
+      "tagline": "Continuous wire welding that joins workshop steel fast and cleanly.",
+      "analogy": "A metalworking hot glue gun feeding continuous wire into an electric spark.",
+      "key_points": [
+        { "text": "Mild steel wire reels join frames fast under shielding gas.", "warn": false },
+        { "text": "Gasless flux wire handles windy outdoor jobs without gas bottles.", "warn": false },
+        { "text": "Match reel size to the machine and tips to torches.", "warn": true }
+      ]
+    },
+    "wel-arc": {
+      "tagline": "Coated metal rods built for outdoor welding in windy weather.",
+      "analogy": "Burning sparklers that melt into steel and leave a protective crust.",
+      "key_points": [
+        { "text": "Everyday rods strike fast; crack resistant rods suit structural beams.", "warn": false },
+        { "text": "Always pair rods with chipping hammers and wire brushes.", "warn": false },
+        { "text": "Structural rods absorb damp fast once opened; sell sealed packs.", "warn": true }
+      ]
+    },
+    "wel-gwc": {
+      "tagline": "Flame torches cutting thick steel beams and heating seized bolts.",
+      "analogy": "A super hot blowtorch that slices heavy steel beams like warm butter.",
+      "key_points": [
+        { "text": "Oxygen uses normal threads; fuel gas uses notched reverse threads.", "warn": false },
+        { "text": "Safety arrestors stop flames flashing back inside gas cylinders.", "warn": false },
+        { "text": "Replace UK regulators every five years and check cylinder pressure.", "warn": true }
+      ]
+    },
+    "wel-so3": {
+      "tagline": "Protective sprays, nozzle gels, and rods keeping metal joints clean.",
+      "analogy": "Non stick pan spray stopping hot metal droplets sticking to good steel.",
+      "key_points": [
+        { "text": "Dipping hot wire nozzles into gel stops molten spatter blockages.", "warn": false },
+        { "text": "Brazing rods and silver solder join brass and copper cleanly.", "warn": false },
+        { "text": "Avoid silicone sprays before painting or coatings develop crater defects.", "warn": true }
+      ]
+    },
+    "wel-too": {
+      "tagline": "Magnets, pliers, earth clamps, and hammers holding steel and tidying welds.",
+      "analogy": "Extra magnetic hands, tongs, and scrapers every welder keeps nearby.",
+      "key_points": [
+        { "text": "Switchable magnets hold corners square and drop metal dust cleanly.", "warn": false },
+        { "text": "Solid brass earth clamps handle high currents without overheating.", "warn": false },
+        { "text": "Check cable plug pin sizes and amp ratings before ordering.", "warn": true }
+      ]
+    },
+    "wel-inv": {
+      "tagline": "Lightweight electronic welding boxes powering wire, stick, or needle welds anywhere.",
+      "analogy": "Lightweight electronic power packs replacing heavy old workshop welding boxes.",
+      "key_points": [
+        { "text": "Smart welding machines adjust voltage and wire speed automatically.", "warn": false },
+        { "text": "Alternating current output is essential for clean aluminium welding.", "warn": false },
+        { "text": "Big machines trip household plugs; check if torches come included.", "warn": true }
+      ]
+    },
+    "wel-tig": {
+      "tagline": "Slow, pinpoint needle welding creating spotless seams on stainless and aluminium.",
+      "analogy": "Metalwork calligraphy using a sharp hot needle and pure gas.",
+      "key_points": [
+        { "text": "Gold or blue needles replace older radioactive red sharpening tips.", "warn": false },
+        { "text": "Mesh gas nozzles calm airflow for clean stainless steel corners.", "warn": false },
+        { "text": "Requires pure argon gas; match parts to torch head size.", "warn": true }
+      ]
+    }
+  }
+}

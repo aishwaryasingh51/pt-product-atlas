@@ -1,0 +1,234 @@
+{
+  "categories": {
+    "fix": {
+      "tagline": "Nuts, bolts, screws, anchors, and clamps joining metal, wood, and concrete."
+    }
+  },
+  "subcategories": {
+    "fix-cen": {
+      "tagline": "Factory-matched structural bolt kits sold with legal building safety certificates.",
+      "analogy": "A sealed wedding pair of bolt, nut, and washer tested together for structural steelwork.",
+      "key_points": [
+        { "text": "Joins steel building beams without special torque tightening.", "warn": false },
+        { "text": "Always ships with batch certificates for legal steelwork sign-off.", "warn": false },
+        { "text": "Never swap or mix loose nuts from different boxes.", "warn": true }
+      ]
+    },
+    "fix-was": {
+      "tagline": "Flat or springy metal discs spreading bolt squeeze and stopping loosening.",
+      "analogy": "Protective metal saucers sitting under nuts so bolts do not dig in or shake loose.",
+      "key_points": [
+        { "text": "Wide penny washers stop bolts pulling through soft wood.", "warn": false },
+        { "text": "Spring and wedge washers lock vibrating machinery bolts tight.", "warn": false },
+        { "text": "Never put mild steel washers onto outdoor stainless bolts.", "warn": true }
+      ]
+    },
+    "fix-nut": {
+      "tagline": "Threaded metal collars winding onto bolts or rods to clamp tight.",
+      "analogy": "A moving metal clamp that climbs along a bolt's spiral track to lock parts.",
+      "key_points": [
+        { "text": "Nylon ring locknuts grip threads tightly against heavy vibration.", "warn": false },
+        { "text": "Nut strength class must match or beat the bolt.", "warn": false },
+        { "text": "Never force standard nuts onto thick dipped galvanised bolts.", "warn": true }
+      ]
+    },
+    "fix-bol": {
+      "tagline": "Heavy metal fasteners tightened with spanners for steel and timber.",
+      "analogy": "Strong metal pins tightened with spanners to clamp heavy steel or wood.",
+      "key_points": [
+        { "text": "Bolts have smooth necks; setscrews thread to the head.", "warn": false },
+        { "text": "Measure length under the head, not including head height.", "warn": false },
+        { "text": "Never swap weak mild steel for high tensile bolts.", "warn": true }
+      ]
+    },
+    "fix-css": {
+      "tagline": "Precision bolts with sunken hex holes tightened inside tight machine spaces.",
+      "analogy": "Neat Allen key bolts sitting flush or tucked inside tight machinery.",
+      "key_points": [
+        { "text": "Turned from inside the head using an Allen key.", "warn": false },
+        { "text": "Headless grub screws lock pulleys onto spinning metal shafts.", "warn": false },
+        { "text": "Countersunk lengths include the head; cap heads exclude it.", "warn": true }
+      ]
+    },
+    "fix-stu": {
+      "tagline": "Headless threaded steel rods cut to length for overhead hangers.",
+      "analogy": "Continuous threaded steel bars cut to size and coupled like linking train carriages together.",
+      "key_points": [
+        { "text": "Stocked in one or three metre cuttable rod lengths.", "warn": false },
+        { "text": "Long connector nuts join two threaded rods safely together.", "warn": false },
+        { "text": "Three metre rods trigger bulky long freight courier surcharges.", "warn": true }
+      ]
+    },
+    "fix-res": {
+      "tagline": "Strong chemical glue cementing threaded studs solidly into concrete.",
+      "analogy": "Liquid concrete superglue injected into drilled holes to weld threaded studs permanently in place.",
+      "key_points": [
+        { "text": "Holds heavy loads near edges without cracking weak concrete.", "warn": false },
+        { "text": "Hollow bricks need mesh sleeves so glue stays put.", "warn": false },
+        { "text": "Resin expires fast and big tubes need twin guns.", "warn": true }
+      ]
+    },
+    "fix-cav": {
+      "tagline": "Expanding anchors gripping behind hollow walls or closed steel tubes.",
+      "analogy": "Tiny metal umbrellas opening inside hollow walls or steel tubes when you cannot reach behind.",
+      "key_points": [
+        { "text": "Installs completely from the front without rear spanner access.", "warn": false },
+        { "text": "Covers plasterboard wall anchors and heavy hollow steel bolts.", "warn": false },
+        { "text": "Never send plasterboard wall plugs to structural steel fabricators.", "warn": true }
+      ]
+    },
+    "fix-hda": {
+      "tagline": "Long anchor bolts cast into wet concrete to hold steel columns.",
+      "analogy": "Giant metal roots buried in wet concrete foundations with wiggle cones to line up columns.",
+      "key_points": [
+        { "text": "Tapered cones leave grout pockets for final column alignment.", "warn": false },
+        { "text": "Square anchor plates stop buried bolts spinning inside concrete.", "warn": false },
+        { "text": "Verify plastic cones and plates ship before concrete pours.", "warn": true }
+      ]
+    },
+    "fix-cep": {
+      "tagline": "Ultra strong friction bolts stretched tight for bridges and cranes.",
+      "analogy": "Bridge grade super bolts stretched tight so massive beams cannot slip.",
+      "key_points": [
+        { "text": "Sealed factory kit with matched bolt, nut, and washers.", "warn": false },
+        { "text": "Tightened with calibrated wrenches so joints never slip sideways.", "warn": false },
+        { "text": "Never split boxes or wipe off factory thread wax.", "warn": true }
+      ]
+    },
+    "fix-anc": {
+      "tagline": "Tough metal anchors gripping tightly inside solid concrete and brick.",
+      "analogy": "Expanding metal claws or concrete screws biting rock-hard inside drilled masonry holes without plastic plugs.",
+      "key_points": [
+        { "text": "Wedge throughbolts lock steel plates onto solid concrete fast.", "warn": false },
+        { "text": "Hardened concrete screws cut their own removable masonry threads.", "warn": false },
+        { "text": "Never put expansion wedge bolts into soft hollow bricks.", "warn": true }
+      ]
+    },
+    "fix-pnw": {
+      "tagline": "Colour coded plastic and steel shims for levelling frames.",
+      "analogy": "Precision-measured beer mats slipped under wobbly steel columns or door frames before bolting down.",
+      "key_points": [
+        { "text": "Horseshoe slots slide cleanly around bolts without undoing nuts.", "warn": false },
+        { "text": "Bright colours let fitters pick exact millimetre thickness instantly.", "warn": false },
+        { "text": "Check whether engineers demand fireproof steel shims over plastic.", "warn": true }
+      ]
+    },
+    "fix-scr": {
+      "tagline": "Pointed fasteners cutting their own grip into wood or sheet metal.",
+      "analogy": "Sharp spiral teeth that carve their own path into wood or steel without needing nuts.",
+      "key_points": [
+        { "text": "Drill tipped screws bore steel sheets in one pass.", "warn": false },
+        { "text": "Star drives grip far better than older cross heads.", "warn": false },
+        { "text": "Check screw drill tip length against steel beam thickness.", "warn": true }
+      ]
+    },
+    "fix-snt": {
+      "tagline": "Tamper proof screws and nuts stopping vandals undoing fixtures.",
+      "analogy": "Mechanical padlocks disguised as screw heads that defeat everyday spanners, pliers, and screwdrivers.",
+      "key_points": [
+        { "text": "Removable pin heads let authorised staff service equipment later.", "warn": false },
+        { "text": "Snap-off shear nuts leave smooth cones nobody can grip.", "warn": false },
+        { "text": "Always remind buyers to add matching security driver bits.", "warn": true }
+      ]
+    },
+    "fix-ri2": {
+      "tagline": "Blind metal pins squeezed tight to permanently join thin sheets.",
+      "analogy": "Metal mushrooms squeezed from the front that swell behind thin panels and snap clean off.",
+      "key_points": [
+        { "text": "Fast permanent joining when you cannot reach behind panels.", "warn": false },
+        { "text": "Match rivet metal to sheet metal to prevent rust.", "warn": false },
+        { "text": "Small hand pliers fail on thick stainless steel rivets.", "warn": true }
+      ]
+    },
+    "fix-gic": {
+      "tagline": "Heavy steel clamps gripping girders with zero drilling or welding.",
+      "analogy": "Heavy steel claws that bolt crossing girders together with zero drilling or welding.",
+      "key_points": [
+        { "text": "Avoids hot work permits and keeps beams full strength.", "warn": false },
+        { "text": "Lets site teams slide and level beams before tightening.", "warn": false },
+        { "text": "Clamps ship bare without bolts, nuts, or stepped packers.", "warn": true }
+      ]
+    },
+    "fix-flo": {
+      "tagline": "Top side fasteners locking metal floor plates onto steel beams.",
+      "analogy": "Clever floor clips fitted from standing height so nobody climbs scaffolding underneath walkways.",
+      "key_points": [
+        { "text": "One person fits everything safely from above the walkway.", "warn": false },
+        { "text": "Different clips fit solid plate versus open mesh grating.", "warn": false },
+        { "text": "Confirm grating bar spacing and depth before ordering clips.", "warn": true }
+      ]
+    },
+    "fix-ass": {
+      "tagline": "Matched bolt, nut, and washer sets packed ready for fitting.",
+      "analogy": "Ready meals of the bolt world, with matched nut and washer already paired together.",
+      "key_points": [
+        { "text": "Saves warehouse picking mistakes and site hand assembly time.", "warn": false },
+        { "text": "Galvanised sets guarantee nuts spin smoothly over thick zinc.", "warn": false },
+        { "text": "Check if project drawings demand full structural test certificates.", "warn": true }
+      ]
+    },
+    "fix-ri3": {
+      "tagline": "Hollow sleeves turning thin metal sheets into strong threaded bolt holes.",
+      "analogy": "Metal sleeves turning thin sheet steel into strong reusable bolt holes from one side.",
+      "key_points": [
+        { "text": "Adds durable machine threads where thin metal would strip.", "warn": false },
+        { "text": "Knurled ribbed bodies bite hole edges to prevent spinning.", "warn": false },
+        { "text": "Standard pop rivet guns cannot pull blind rivet nuts.", "warn": true }
+      ]
+    },
+    "fix-bnc": {
+      "tagline": "Heavy site screws and frame anchors for everyday construction.",
+      "analogy": "The builder's everyday site hardware bucket for locking timber, window frames, and roofing onto masonry.",
+      "key_points": [
+        { "text": "Concrete screws tap into brick without needing plastic plugs.", "warn": false },
+        { "text": "Sturdy bulk tubs suit busy builders and site carpenters.", "warn": false },
+        { "text": "Treated outdoor timber eats cheap indoor zinc screws fast.", "warn": true }
+      ]
+    },
+    "fix-sfi": {
+      "tagline": "Clips, channel nuts, and brackets hanging pipes and cables overhead.",
+      "analogy": "Steel hangers snapping onto roof beams and rails to carry overhead pipes and cable trays.",
+      "key_points": [
+        { "text": "Spring channel nuts lock neatly inside slotted steel rails.", "warn": false },
+        { "text": "Beam clips hang threaded rods without drilling roof rafters.", "warn": false },
+        { "text": "Fire rules ban plastic plugs above overhead escape routes.", "warn": true }
+      ]
+    },
+    "fix-nai": {
+      "tagline": "Loose nails, gun strips, wood pins, and gas canisters for nailers.",
+      "analogy": "Rapid-fire staples of timber framing, plus the small gas cans powering cordless nail guns.",
+      "key_points": [
+        { "text": "Ridged nail shafts grip timber tighter than smooth nails.", "warn": false },
+        { "text": "Nail strip angles and gauges only fit matching guns.", "warn": false },
+        { "text": "Gas cells expire and trigger strict hazardous courier rules.", "warn": true }
+      ]
+    },
+    "fix-swf": {
+      "tagline": "Specialist expanding bolts connecting hollow steel box tubes from one side.",
+      "analogy": "Expanding metal fingers locking plates onto sealed steel box tubes from outside.",
+      "key_points": [
+        { "text": "Bolts closed box tubes without welding or rear access.", "warn": false },
+        { "text": "Internal legs flare outward inside hollow steel when tightened.", "warn": false },
+        { "text": "Sleeves need much larger drill holes than bolt size.", "warn": true }
+      ]
+    },
+    "fix-sf": {
+      "tagline": "Steel wire ropes and ceiling anchors hanging lights, ducts, and signs.",
+      "analogy": "Adjustable steel wires and ceiling hooks suspending lights and ducts overhead.",
+      "key_points": [
+        { "text": "Quick lock wire kits hang overhead services far faster.", "warn": false },
+        { "text": "Rated for heavy overhead weights with big safety margins.", "warn": false },
+        { "text": "Flush concrete ceiling anchors need a steel setting punch.", "warn": true }
+      ]
+    },
+    "fix-th1": {
+      "tagline": "Stainless wire coil kits rescuing stripped bolt holes in metal.",
+      "analogy": "Tough stainless steel spring coils screwed into wrecked holes to restore brand-new bolt threads.",
+      "key_points": [
+        { "text": "Saves expensive engine blocks and castings from scrap bins.", "warn": false },
+        { "text": "Repaired stainless threads end up stronger than original aluminium.", "warn": false },
+        { "text": "Inserts need special oversized taps, never standard workshop taps.", "warn": true }
+      ]
+    }
+  }
+}

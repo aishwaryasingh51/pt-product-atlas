@@ -1,0 +1,302 @@
+[
+  {
+    "id": "journey-steel-frame",
+    "title": "Bolt together a steel frame",
+    "emoji": "🏗️",
+    "summary": "Erectors drill steel beams and bolt frames together using one supplier for tools, bolts, and safety gear.",
+    "steps": [
+      {
+        "item_id": "pos-mag",
+        "why": "Clamps magnetically onto steel girders to drill heavy bolt holes on site."
+      },
+      {
+        "item_id": "pta-mca",
+        "why": "Hollow ring cutters bore wide bolt holes cleanly through thick steel beams."
+      },
+      {
+        "item_id": "pta-oil",
+        "why": "Keeps steel cutters cool and lubricated so they never overheat or snap."
+      },
+      {
+        "item_id": "fix-cen",
+        "why": "Factory matched bolt kits include legal safety certificates for steel frame inspection."
+      },
+      {
+        "item_id": "fix-gic",
+        "why": "Clamps beams together tightly without needing any drilling or welding permits."
+      },
+      {
+        "item_id": "fix-hda",
+        "why": "Cast into concrete foundations beforehand so upright columns bolt straight down."
+      },
+      {
+        "item_id": "han-spn",
+        "why": "Pointed steelworker spanners align girder holes and tighten structural nuts fast."
+      },
+      {
+        "item_id": "saf-hee",
+        "why": "Protects workers underneath cranes from dropped bolts or swinging steel beams."
+      }
+    ]
+  },
+  {
+    "id": "journey-handrail",
+    "title": "Put up an industrial handrail",
+    "emoji": "🚧",
+    "summary": "Contractors assemble safe factory and ramp handrails quickly using modular steel pipes and bolt-down clamps.",
+    "steps": [
+      {
+        "item_id": "kee-tub",
+        "why": "Heavy galvanised steel pipes form the upright posts and horizontal safety rails."
+      },
+      {
+        "item_id": "kee-kee",
+        "why": "Slip-on iron joints lock pipes together with an Allen key, no welding."
+      },
+      {
+        "item_id": "fix-anc",
+        "why": "Heavy metal anchors bolt upright post baseplates firmly into concrete floors."
+      },
+      {
+        "item_id": "pta-drc",
+        "why": "Carbide hammer drill bits bore exact anchor holes into tough concrete slabs."
+      },
+      {
+        "item_id": "han-lev",
+        "why": "Magnetic spirit levels keep every upright post straight and rails flat."
+      },
+      {
+        "item_id": "saf-glo",
+        "why": "Cut-resistant grip gloves protect hands against sharp steel tube edges."
+      }
+    ]
+  },
+  {
+    "id": "journey-glass-balustrade",
+    "title": "Install a coastal glass balustrade",
+    "emoji": "🪟",
+    "summary": "Glaziers fit weatherproof frameless glass balconies using marine stainless parts, floor channels, and lifting gear.",
+    "steps": [
+      {
+        "item_id": "qra-qoe",
+        "why": "Marine-grade stainless mounts resist salty coastal air without rusting or staining."
+      },
+      {
+        "item_id": "qra-alu",
+        "why": "Heavy aluminium floor channels grip the bottom edge of frameless glass walls."
+      },
+      {
+        "item_id": "qra-qea",
+        "why": "Rubber wedge kits lock and tilt glass panels straight inside floor channels."
+      },
+      {
+        "item_id": "fix-res",
+        "why": "Chemical anchor glue bolts balcony channels near concrete edges without cracking."
+      },
+      {
+        "item_id": "han-suc",
+        "why": "Heavy rubber vacuum handles let installers lift big glass panels safely."
+      },
+      {
+        "item_id": "coa-se3",
+        "why": "Weatherproof polymer sealant blocks rainwater leaks around channel joints and trims."
+      },
+      {
+        "item_id": "saf-glo",
+        "why": "High-cut gloves stop sharp glass edges slicing hands during tricky lifts."
+      }
+    ]
+  },
+  {
+    "id": "journey-welding-bay",
+    "title": "Kit out a welding bay",
+    "emoji": "🔥",
+    "summary": "Fabricators set up a complete workshop welding station with wire consumables, bench clamps, grinders, and protection.",
+    "steps": [
+      {
+        "item_id": "wel-mig",
+        "why": "Continuous wire reels and copper torch tips feed fast everyday steel welds."
+      },
+      {
+        "item_id": "wel-too",
+        "why": "Earth clamps, wire pliers, and magnets hold steel square and clean welds."
+      },
+      {
+        "item_id": "wel-so3",
+        "why": "Non-stick sprays stop hot molten sparks sticking to nozzles and steelwork."
+      },
+      {
+        "item_id": "han-vcc",
+        "why": "Shielded heavy rack clamps lock metal parts rock-solid without spatter jamming screws."
+      },
+      {
+        "item_id": "abr-cu2",
+        "why": "Thin gritty cutting discs slice steel bars and tubes to length quickly."
+      },
+      {
+        "item_id": "abr-gri",
+        "why": "Thick grinding wheels shave down lumpy weld beads before finishing or painting."
+      },
+      {
+        "item_id": "saf-wsa",
+        "why": "Auto-darkening helmets and leather gauntlets shield eyes and skin from sparks."
+      },
+      {
+        "item_id": "saf-rep",
+        "why": "High-grade breathing masks filter out toxic metal welding fumes in enclosed bays."
+      }
+    ]
+  },
+  {
+    "id": "journey-cut-finish-steel",
+    "title": "Cut, drill & finish stainless steel",
+    "emoji": "💿",
+    "summary": "Metalworkers cut, shape, drill, and polish stainless steel without contaminating the surface with rust.",
+    "steps": [
+      {
+        "item_id": "pos-grd",
+        "why": "Mains angle and die grinders power discs and rotary cutters all day."
+      },
+      {
+        "item_id": "abr-cu2",
+        "why": "Iron-free ultra-thin discs slice stainless steel fast without causing future rust."
+      },
+      {
+        "item_id": "abr-san",
+        "why": "Overlapping abrasive flap discs blend weld seams into a smooth brushed grain."
+      },
+      {
+        "item_id": "abr-wir",
+        "why": "Stainless wire brushes scrub weld heat marks off without leaving plain steel rust."
+      },
+      {
+        "item_id": "pta-drm",
+        "why": "Cobalt alloy drill bits bore hard stainless steel without burning blunt tips."
+      },
+      {
+        "item_id": "pta-bur",
+        "why": "Tiny spinning carving heads smooth inside corners and widen bolt holes neatly."
+      },
+      {
+        "item_id": "saf-eye",
+        "why": "Medium-impact sealed goggles stop high-speed metal grit hitting eyes during grinding."
+      }
+    ]
+  },
+  {
+    "id": "journey-pipework",
+    "title": "Connect industrial steel pipework",
+    "emoji": "🚰",
+    "summary": "Pipefitters join heavy factory water, steam, and air lines with welded bends, bolted rings, and valves.",
+    "steps": [
+      {
+        "item_id": "vf-wld",
+        "why": "Bevelled steel elbows and tees weld directly into permanent leak-proof pipelines."
+      },
+      {
+        "item_id": "vf-fln",
+        "why": "Bolted metal rings connect big steel pipes to pumps, tanks, and boilers."
+      },
+      {
+        "item_id": "fix-stu",
+        "why": "Cuttable threaded steel rods hang heavy pipe runs safely from overhead ceilings."
+      },
+      {
+        "item_id": "vf-va1",
+        "why": "Quarter-turn lever and wheel taps isolate or regulate factory pipe flow safely."
+      },
+      {
+        "item_id": "han-spn",
+        "why": "Heavy fixed spanners and pipe wrenches tighten flange bolts and threaded joints."
+      },
+      {
+        "item_id": "coa-se3",
+        "why": "Thread sealants and pastes lock screwed pipe joints completely leak-free."
+      },
+      {
+        "item_id": "sit-spi",
+        "why": "Colour-coded absorbent pads catch oil or fluid leaks during pipe maintenance."
+      }
+    ]
+  },
+  {
+    "id": "journey-protect-steelwork",
+    "title": "Prep, prime & protect steelwork",
+    "emoji": "🎨",
+    "summary": "Painters and fabricators clean bare steel, apply rust-proof coatings, and protect workers' hands on shift.",
+    "steps": [
+      {
+        "item_id": "abr-wir",
+        "why": "Spinning wire brushes strip off flaky rust and scale before any painting."
+      },
+      {
+        "item_id": "sit-cl1",
+        "why": "Low-lint cotton cloths wipe steel clean of grease and oil before priming."
+      },
+      {
+        "item_id": "coa-coa",
+        "why": "Rust-proofing primers, metal paints, and zinc sprays shield steel from British weather."
+      },
+      {
+        "item_id": "coa-dec",
+        "why": "Solvent-proof brushes, mini rollers, and masking tape apply coatings neatly."
+      },
+      {
+        "item_id": "coa-ma7",
+        "why": "Opaque paint pens and chalk mark beam numbers clearly on dark steel."
+      },
+      {
+        "item_id": "sit-ha4",
+        "why": "Gritty industrial hand gels lift tough paint and grease without cracking skin."
+      },
+      {
+        "item_id": "sit-ski",
+        "why": "Barrier and restore creams shield hands before messy jobs and heal afterwards."
+      }
+    ]
+  },
+  {
+    "id": "journey-site-starter",
+    "title": "Equip a new UK site starter",
+    "emoji": "🦺",
+    "summary": "Contractors kit out new site starters from head to toe with compliant power and van security.",
+    "steps": [
+      {
+        "item_id": "saf-hee",
+        "why": "Impact-tested hard hats protect heads from falling tools on active building sites."
+      },
+      {
+        "item_id": "saf-rfc",
+        "why": "Bright reflective jackets keep workers spotted around cranes, forklifts, and site traffic."
+      },
+      {
+        "item_id": "saf-sfw",
+        "why": "Water-resistant steel-toe lace boots shield ankles and feet from heavy drops and nails."
+      },
+      {
+        "item_id": "saf-eye",
+        "why": "Anti-fog safety glasses protect eyes on entry and never mist over masks."
+      },
+      {
+        "item_id": "saf-glo",
+        "why": "Cut-rated grip gloves protect hands when handling sharp steel, timber, and bricks."
+      },
+      {
+        "item_id": "saf-her",
+        "why": "Ear defenders block deafening grinder and breaker noise to prevent hearing loss."
+      },
+      {
+        "item_id": "pos-110",
+        "why": "Yellow safety transformers step power down to meet strict UK site voltage rules."
+      },
+      {
+        "item_id": "pow-drs",
+        "why": "Cordless drills and impact drivers handle everyday site holes and screwdriving fast."
+      },
+      {
+        "item_id": "sit-sse",
+        "why": "Bolt-down steel chests lock expensive new power tools safely inside site vans."
+      }
+    ]
+  }
+]

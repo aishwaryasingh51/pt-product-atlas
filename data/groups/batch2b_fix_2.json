@@ -1,0 +1,948 @@
+[
+  {
+    "id": "fix",
+    "code": "FIX",
+    "name": "Fixings",
+    "url": "https://www.parkertools.co.uk/group/FIX/Fixings",
+    "icon_hint": "bolt",
+    "subcategories": [
+      {
+        "id": "fix-snt",
+        "code": "S&T",
+        "category": "fix",
+        "name": "Security Fasteners",
+        "url": "https://www.parkertools.co.uk/class/FIX/S&T/Security-Fasteners",
+        "product_count": null,
+        "icon_hint": "screw",
+        "aliases": [
+          "anti-tamper screws",
+          "tamper-proof bolts",
+          "vandal-proof fixings",
+          "pin torx screws"
+        ],
+        "what_it_is": "Special screws, bolts, and nuts with unusual head shapes that cannot be undone with a normal screwdriver or spanner. Think of them like tamper-proof locks on park benches, street signs, or public toilet cubicles that stop thieves and vandals.",
+        "used_for": "Securing street furniture, security cameras, school equipment, vehicle number plates, perimeter fencing, electrical enclosures, and fittings in public or high-risk spaces.",
+        "who_uses_it": "Local council contractors, security and camera installers, fencing erectors, shopfitters, and facilities maintenance teams.",
+        "types": [
+          {
+            "name": "Removable security screws (Pin Hex, 6-Lobe Pin, 2-Hole Pig-Nose)",
+            "note": "Feature a central pin or twin holes so authorised engineers holding the matching security bit can still remove them for servicing."
+          },
+          {
+            "name": "One-way permanent screws (Clutch Head)",
+            "note": "Sloped head faces allow tightening with a standard flat-blade screwdriver, but the driver slips right off if anyone tries to unscrew them."
+          },
+          {
+            "name": "Tamper-proof & shear nuts (Shear Nuts, Kinmar)",
+            "note": "Shear nuts snap their outer hex driving head off at a set torque, leaving a smooth steel cone that pliers cannot grip."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Security Drive Pattern & Level",
+            "explain": "Ranges from common deterrent drives (Pin Hex) up to high-security proprietary shapes (like Hafren 5-Lobe Pin or Kinmar) — determines which special bit is required."
+          },
+          {
+            "spec": "Thread Size & Type (Metric M3–M12 vs Self-Tapping)",
+            "explain": "Metric machine threads (e.g., M6) fit nuts or tapped holes; self-tappers (e.g., No. 8 or 2.9mm) cut into sheet metal or plastic wall plugs."
+          },
+          {
+            "spec": "Material (A2 / A4 Stainless vs Zinc Plated)",
+            "explain": "A2 (304) stainless resists normal outdoor rain; A4 (316) marine-grade stainless is essential near the coast or swimming pools."
+          }
+        ],
+        "brands": [
+          "Hafren Security Fasteners",
+          "JCP",
+          "Fischer"
+        ],
+        "buyer_tips": [
+          "Driver bit trap: Buyers frequently order security screws and forget the matching security driver bit (sold separately and size-specific, such as a 2-hole TH3 bit or pin-star bit). Always prompt or bundle the matching bit.",
+          "Check removable vs permanent before picking: If maintenance staff need to open a panel later, never supply one-way clutch screws or snap-off shear nuts — they have to be drilled or ground off.",
+          "Match metals outdoors: Stainless steel security screws should go into stainless nuts or nylon plugs, never mild steel outdoors, to avoid galvanic rust."
+        ],
+        "ecomm_facets": [
+          "Drive Type (Pin Hex / 6-Lobe Pin / 2-Hole / Clutch)",
+          "Head Style (Button / Countersunk / Nut)",
+          "Thread Size",
+          "Material (A2 / A4 Stainless / BZP)",
+          "Pack Size"
+        ],
+        "pairs_with": [
+          "pta-scd",
+          "fix-was",
+          "fix-nut"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Anti-Tamper (Security Drive)",
+            "meaning": "A screw or nut head engineered so everyday flat, cross-head, or hex tools cannot grip or turn it."
+          },
+          {
+            "term": "Shear Nut",
+            "meaning": "A two-part nut whose top hex section snaps off cleanly once tightened to the right force, leaving an un-grippable smooth cone."
+          }
+        ]
+      },
+      {
+        "id": "fix-ri2",
+        "code": "RI2",
+        "category": "fix",
+        "name": "Rivets & Hand Riveters",
+        "url": "https://www.parkertools.co.uk/class/FIX/RI2/Rivets-%26-Hand-Riveters",
+        "product_count": null,
+        "icon_hint": "tool",
+        "aliases": [
+          "pop rivets",
+          "blind rivets",
+          "rivet guns",
+          "lazy tong riveters"
+        ],
+        "what_it_is": "Small metal pins that permanently clamp thin sheets of metal, plastic, or leather together when you only have access to one side. You push the rivet into a drilled hole and squeeze a hand tool that swells the back end like a mushroom and snaps the stem off.",
+        "used_for": "Joining sheet metal ductwork, vehicle panels, guttering, signage, metal cabinets, and brackets where you cannot reach behind to hold a nut.",
+        "who_uses_it": "Sheet-metal fabricators, heating and ventilation installers, vehicle bodybuilders, sign makers, and maintenance fitters.",
+        "types": [
+          {
+            "name": "Standard open blind (pop) rivets",
+            "note": "Available in dome, large-flange, and countersunk heads; the hollow tail flares behind the sheet and the central pin snaps clean off."
+          },
+          {
+            "name": "Sealed (closed-end) & multi-grip rivets",
+            "note": "Closed-end rivets seal out water and dust; multi-grip rivets pull tight across a wider range of sheet thicknesses under vibration."
+          },
+          {
+            "name": "Hand plier & lazy-tong riveters",
+            "note": "One-handed plier tools suit light aluminium rivets up to 4.8mm; two-handed lazy-tong (concertina) riveters give the leverage needed for steel and stainless rivets."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Body Diameter & Grip Range (mm)",
+            "explain": "Diameter (commonly 3.2mm, 4.0mm, or 4.8mm) sets the drill bit size; grip range is the combined thickness of the sheets you are clamping."
+          },
+          {
+            "spec": "Body & Mandrel Material (Alu/Steel, Steel/Steel, A2/A4 Stainless)",
+            "explain": "Match the rivet metal to the sheet metal (aluminium on aluminium, stainless on stainless) to prevent galvanic corrosion."
+          },
+          {
+            "spec": "Head Style (Dome, Large Flange, Countersunk)",
+            "explain": "Large flange spreads load across soft plastics or thin sheet; countersunk sits flush with the surface."
+          }
+        ],
+        "brands": [
+          "JRP",
+          "Arpel",
+          "Faithfull",
+          "CK Tools"
+        ],
+        "buyer_tips": [
+          "Grip range trap: Too short a grip range means the rivet cannot swell behind the rear sheet; too long leaves the joint rattling loose. Ask for the combined thickness of all sheets.",
+          "Tool capacity mismatch: Budget one-handed plier riveters jam or bend on 4.8mm stainless steel rivets — upsell a heavy-duty lazy-tong or long-arm lever riveter.",
+          "Drill size & pack check: A 4.8mm rivet needs a 4.9mm or 5.0mm drill bit (not 4.8mm), and trade boxes typically hold 100, 250, or 500 pieces."
+        ],
+        "ecomm_facets": [
+          "Rivet Diameter (mm)",
+          "Grip Range (mm)",
+          "Material (Aluminium / Steel / Stainless)",
+          "Head Style",
+          "Product Type (Rivets / Hand Riveter)"
+        ],
+        "pairs_with": [
+          "pta-drm",
+          "fix-was",
+          "fix-ri3"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Mandrel",
+            "meaning": "The thin central steel stem that the rivet gun pulls to swell the rivet body before snapping off cleanly."
+          },
+          {
+            "term": "Grip Range",
+            "meaning": "The minimum and maximum combined thickness of materials a specific rivet length can clamp tightly."
+          }
+        ]
+      },
+      {
+        "id": "fix-gic",
+        "code": "GIC",
+        "category": "fix",
+        "name": "Girder Clamps",
+        "url": "https://www.parkertools.co.uk/class/FIX/GIC/Girder-Clamps?form=LGC",
+        "product_count": null,
+        "icon_hint": "clamp",
+        "aliases": [
+          "Lindapter clamps",
+          "beam clamps",
+          "steelwork clamps",
+          "Type A Type B clamps"
+        ],
+        "what_it_is": "Clever heavy-duty metal clamps that grip onto steel beams so you can bolt things to them without ever drilling a hole or welding. They work like rock-solid steel fingers that hook around the edge of a girder.",
+        "used_for": "Connecting crossing steel beams, hanging overhead cranes, pipe racks, mezzanine platforms, and attaching secondary steelwork where welding hot-work permits are banned.",
+        "who_uses_it": "Structural steel erectors, fabricators, mechanical and electrical contractors, and heavy industrial maintenance engineers.",
+        "types": [
+          {
+            "name": "Lindapter Type A & Type B (Recessed & Flat Top)",
+            "note": "Heavy-duty friction clamps used in sets of four with Grade 8.8 or 10.9 bolts to lock two crossing steel beams together without drilling."
+          },
+          {
+            "name": "Lindapter Type AF (High Slip-Resistant)",
+            "note": "High-load clamps with CE/UKCA structural approval (Conformité Européenne / UK Conformity Assessed) for bridges, rail, and vibrating machinery."
+          },
+          {
+            "name": "Flange Clamps & Stepped Packing Pieces",
+            "note": "Single-bolt clamps for hanging threaded rod or rails, plus stepped packers that raise the rear heel of a clamp to match thick beam edges."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Bolt Diameter (M10 to M24)",
+            "explain": "Determines the safe working load (both pull-apart and slip resistance) and the matching bolt, nut, and washer size."
+          },
+          {
+            "spec": "Flange Thickness & Slope",
+            "explain": "Beam edges vary from 6mm to 30mm+ and can be flat or sloped (tapered channel); clamps need the right tail depth or packing pieces."
+          },
+          {
+            "spec": "Finish (HDG vs Bright Zinc Plated vs Zinc-Flake)",
+            "explain": "HDG = Hot-Dip Galvanised for outdoor steelwork; BZP (Bright Zinc Plated) for dry indoors; JS500/Geomet are high-resistance zinc-flake coatings."
+          }
+        ],
+        "brands": [
+          "Lindapter"
+        ],
+        "buyer_tips": [
+          "Packer & bolt trap: Lindapter girder clamps are almost always sold as bare cast-iron clamp heads only — customers must order the matching Grade 8.8/10.9 bolts, nuts, washers, and stepped packing pieces separately.",
+          "Check flange thickness before quoting: If the customer does not know the beam flange thickness, the clamp sits tilted and loses its rated grip.",
+          "No-drill, no-weld selling point: Emphasise zero hot-work permits and zero weakened beams — steel erectors use girder clamps to adjust alignment right on site."
+        ],
+        "ecomm_facets": [
+          "Clamp Model (Type A / B / AF / FL)",
+          "Bolt Size (M10–M24)",
+          "Flange Thickness Range (mm)",
+          "Finish (HDG / BZP / Geomet)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "fix-bol",
+          "fix-was",
+          "fix-swf"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Flange",
+            "meaning": "The flat top or bottom horizontal lip of an I-beam or H-beam where a girder clamp grips."
+          },
+          {
+            "term": "Packing Piece (Location Plate)",
+            "meaning": "A small stepped steel shim placed under the rear heel of a girder clamp so it sits dead level on thicker beam flanges."
+          }
+        ]
+      },
+      {
+        "id": "fix-flo",
+        "code": "FLO",
+        "category": "fix",
+        "name": "Floor Fixings",
+        "url": "https://www.parkertools.co.uk/class/FIX/FLO/Floor-Fixings",
+        "product_count": null,
+        "icon_hint": "steel",
+        "aliases": [
+          "Lindapter FloorFast",
+          "GratingFast",
+          "chequer plate fixings",
+          "grating clips"
+        ],
+        "what_it_is": "Special bolts and clips designed to lock flat metal floor plates or open steel walkway grating onto supporting steel beams from above. Because you can fit them standing on top of the floor, nobody has to climb underneath on scaffolding.",
+        "used_for": "Securing steel chequer plate, raised-pattern durbar plate, and open-mesh walkway grating on industrial walkways, gantries, process plants, and factory mezzanines.",
+        "who_uses_it": "Steelwork erectors, industrial flooring contractors, factory maintenance teams, and offshore/marine engineers.",
+        "types": [
+          {
+            "name": "Lindapter Type FF (FloorFast) for Solid Plate",
+            "note": "A stepped rotating toggle drops through a drilled hole in solid floor plate; turning the hex key swings the clamp under the beam flange."
+          },
+          {
+            "name": "Lindapter Type GF (GratingFast) for Open Mesh",
+            "note": "A top saddle bracket and underside cast jaw that locks between steel grating bars onto the supporting flange below."
+          },
+          {
+            "name": "Saddle Clips & Countersunk Floor Bolts",
+            "note": "Low-profile zinc or stainless fasteners that sit flush so trolley wheels and work boots do not trip on raised bolt heads."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Floor Type (Solid Chequer Plate vs Open-Mesh Grating)",
+            "explain": "Solid steel plate takes FloorFast (single pre-drilled hole); open-grid mesh takes GratingFast (clamps around the grating bars)."
+          },
+          {
+            "spec": "Beam Flange & Floor Thickness (mm)",
+            "explain": "Sets which FloorFast body size or bolt length is needed so the rotating toggle clears the flange and locks tight."
+          },
+          {
+            "spec": "Finish (HDG, BZP, or Stainless Steel)",
+            "explain": "HDG (Hot-Dip Galvanised) for outdoor gantries; A4 marine-grade stainless for wet food factories, chemical plants, and coastal walkways."
+          }
+        ],
+        "brands": [
+          "Lindapter",
+          "JCP"
+        ],
+        "buyer_tips": [
+          "Single-person top-side fitting is the core benefit: remind buyers these fixings eliminate underside scaffolding and two-person spanner work.",
+          "Grating pitch trap: For open-mesh grating fixings, always confirm the bar spacing (commonly 30mm or 41mm pitch) and grating depth before ordering.",
+          "Check whether countersunk holes are already punched in the floor plate; raised heads on flat plates create site trip hazards."
+        ],
+        "ecomm_facets": [
+          "Floor Type (Solid Plate / Open Grating)",
+          "Bolt Diameter",
+          "Flange & Plate Thickness (mm)",
+          "Finish (HDG / Stainless / BZP)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "fix-gic",
+          "fix-swf",
+          "pta-drm"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Chequer Plate (Durbar Plate)",
+            "meaning": "Flat steel or aluminium floor plate stamped with raised diamond patterns for anti-slip grip."
+          },
+          {
+            "term": "Open-Mesh Grating",
+            "meaning": "Grid-style steel walkway panels made of welded bearing bars and cross bars, letting light, air, and water pass through."
+          }
+        ]
+      },
+      {
+        "id": "fix-ass",
+        "code": "ASS",
+        "category": "fix",
+        "name": "Ready Assembled Bolts & Fasteners",
+        "url": "https://www.parkertools.co.uk/class/FIX/ASS/Ready-Assembled?form=S89",
+        "product_count": null,
+        "icon_hint": "bolt",
+        "aliases": [
+          "assembled bolt sets",
+          "bolt nut washer packs",
+          "ready assembled setscrews",
+          "S89 bolts"
+        ],
+        "what_it_is": "Pre-packed fastener sets where the bolt, nut, and washer already come together in one ready-to-fit bundle. Instead of picking and counting three separate boxes in the warehouse, fitters just grab one matched set per hole.",
+        "used_for": "Speeding up structural steel assembly, site bolting, and fabrication jobs where every bolt needs the exact matched nut and washer grade.",
+        "who_uses_it": "Structural steel erectors, fabricators, civil engineering contractors, and warehouse stockists.",
+        "types": [
+          {
+            "name": "Ready-Assembled Grade 8.8 Setscrew, Nut & Washer Sets",
+            "note": "Fully threaded high-tensile hex setscrews pre-fitted with a matching nut and flat washer for quick site installation."
+          },
+          {
+            "name": "Structural Non-Preload Assemblies (BS EN 15048 / 8.8SB)",
+            "note": "Certified structural bolt, nut, and washer sets supplied together from one tested batch for UK building regulations compliance."
+          },
+          {
+            "name": "Pre-Assembled Roofing & Gutter Bolts",
+            "note": "Smaller zinc-plated bolts pre-fitted with square nuts or rubber sealing washers for cladding and sheet-metal work."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Thread Diameter & Length (M10 to M30)",
+            "explain": "Metric diameter and length measured under the head in mm, matching the steelwork drawing schedule."
+          },
+          {
+            "spec": "Strength Grade (8.8 vs 8.8SB)",
+            "explain": "8.8 is standard high-tensile engineering grade; 8.8SB identifies certified structural bolting assemblies to BS EN 15048."
+          },
+          {
+            "spec": "Finish (BZP vs HDG)",
+            "explain": "BZP (Bright Zinc Plated) for dry indoor frames; HDG (Hot-Dip Galvanised) for outdoor structural steel."
+          }
+        ],
+        "brands": [
+          "Parker Tools Pro",
+          "JCP",
+          "Lindapter"
+        ],
+        "buyer_tips": [
+          "Huge HDG thread trap: Thick Hot-Dip Galvanised zinc layers make standard nuts jam on standard bolts — ready-assembled HDG sets guarantee the nut is tapped fractionally oversize to spin freely.",
+          "Check certification needs: Ask whether the project demands full CE/UKCA EN 15048 batch test certificates (covered under CE Assembled Non-Preload) or standard Grade 8.8 convenience packs.",
+          "Pre-assembled sets eliminate picking mismatches and save steel erectors hours of hand assembly on site."
+        ],
+        "ecomm_facets": [
+          "Thread Diameter (M10–M30)",
+          "Length (mm)",
+          "Strength Grade (8.8 / 8.8SB)",
+          "Finish (BZP / HDG)",
+          "Pack Quantity"
+        ],
+        "pairs_with": [
+          "fix-bol",
+          "fix-was",
+          "fix-cen"
+        ],
+        "glossary_terms": [
+          {
+            "term": "BS EN 15048",
+            "meaning": "The UK/European standard for non-preloaded structural bolt assemblies, requiring bolt, nut, and washer to be supplied and tested as a matched set."
+          },
+          {
+            "term": "Over-Tapped Nut",
+            "meaning": "A galvanised nut whose internal thread is cut slightly wider after zinc dipping so it screws smoothly onto a thick zinc-coated bolt."
+          }
+        ]
+      },
+      {
+        "id": "fix-ri3",
+        "code": "RI3",
+        "category": "fix",
+        "name": "Blind Rivet Nuts",
+        "url": "https://www.parkertools.co.uk/class/FIX/RI3/Blind-Rivet-Nuts",
+        "product_count": null,
+        "icon_hint": "bolt",
+        "aliases": [
+          "rivnuts",
+          "nutserts",
+          "threaded inserts",
+          "blind nutserts"
+        ],
+        "what_it_is": "Hollow threaded metal sleeves that turn a thin sheet of metal into a strong, reusable screw hole when you can only reach one side. You push one into a drilled hole and pull it tight with a special tool, creating solid threads for a normal bolt.",
+        "used_for": "Creating sturdy bolt-on attachment points in thin steel box section, aluminium vehicle panels, electrical cabinets, and sheet metal where cut threads would strip out.",
+        "who_uses_it": "Sheet-metal fabricators, van converters, vehicle bodybuilders, machinery builders, and electrical panel fabricators.",
+        "types": [
+          {
+            "name": "Flat Head & Countersunk Round Knurled Rivet Nuts",
+            "note": "Vertical ridges (knurls) bite into the hole edge to stop the nut spinning under bolt torque; countersunk heads sit flush."
+          },
+          {
+            "name": "Reduced Head & Hex-Body Rivet Nuts",
+            "note": "Reduced head leaves an almost-flush rim without countersinking; hexagonal body locks into a hex-punched hole for maximum anti-spin grip."
+          },
+          {
+            "name": "Closed-End & Expanding Jack Nuts",
+            "note": "Closed-end keeps water and dust out of box sections; rubber or brass jack nuts grip brittle plastic and ultra-thin panels."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Internal Thread Size (M4 to M12)",
+            "explain": "The metric bolt size that screws into the rivet nut (most common UK trade sizes are M5, M6, M8, and M10)."
+          },
+          {
+            "spec": "Grip Range & Exact Drill Hole Size (mm)",
+            "explain": "Sheet thickness range the sleeve collapses onto, plus the exact clearance hole diameter (an oversized hole lets the rivet nut spin!)."
+          },
+          {
+            "spec": "Body Material (Zinc Steel, Aluminium, A2/A4 Stainless)",
+            "explain": "Steel and stainless rivet nuts resist pull-out far better than aluminium, but require a heavy-duty lever or pneumatic rivet nut tool."
+          }
+        ],
+        "brands": [
+          "JRP",
+          "Arpel",
+          "Parker Tools Pro"
+        ],
+        "buyer_tips": [
+          "Tooling trap: A standard pop-rivet gun CANNOT pull blind rivet nuts! Buyers need a dedicated threaded-mandrel rivet nut setter (hand lever, ratchet, or air/cordless).",
+          "Spin-out prevention: Knurled round bodies are essential in round drilled holes; warn buyers that smooth bodies spin easily if a bolt ever seizes.",
+          "Stainless galling warning: Never wind a dry stainless bolt into a stainless rivet nut with an impact driver — recommend anti-seize paste so threads do not cold-weld."
+        ],
+        "ecomm_facets": [
+          "Thread Size (M4–M12)",
+          "Body Material (Steel / Aluminium / Stainless)",
+          "Head Style (Flat / Countersunk / Reduced)",
+          "Body Shape (Knurled / Hex / Smooth)",
+          "Grip Range (mm)"
+        ],
+        "pairs_with": [
+          "fix-bol",
+          "pta-drm",
+          "fix-ri2"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Rivnut / Nutsert",
+            "meaning": "Common UK trade nicknames for blind rivet nuts, originally trademarked brand names."
+          },
+          {
+            "term": "Thread Galling",
+            "meaning": "Friction cold-welding that happens when stainless steel bolts bind and snap inside stainless nuts unless lubricated."
+          }
+        ]
+      },
+      {
+        "id": "fix-bnc",
+        "code": "B&C",
+        "category": "fix",
+        "name": "Building & Construction Fixings",
+        "url": "https://www.parkertools.co.uk/class/FIX/B&C/Building-%26-Construction?form=TH3",
+        "product_count": null,
+        "icon_hint": "wall",
+        "aliases": [
+          "construction screws",
+          "concrete screws",
+          "frame fixings",
+          "site fixings"
+        ],
+        "what_it_is": "Everyday heavy-duty screws, anchors, and specialty fasteners built for general construction jobs on building sites. Think of them as the all-round site hardware kit for attaching timber, window frames, roofing, and brackets to masonry or steel.",
+        "used_for": "Fixing timber battens, door and window frames, roofing sheets, wall ties, concrete formwork, and general building site brackets.",
+        "who_uses_it": "General builders, carpenters, roofers, groundworkers, and site maintenance teams.",
+        "types": [
+          {
+            "name": "Concrete Frame Screws & Masonry Fixings",
+            "note": "One-piece hardened steel screws that tap straight into pre-drilled concrete or brick without needing a plastic wall plug."
+          },
+          {
+            "name": "Structural Timber & Construction Screws (e.g., SPAX / Washer-Head)",
+            "note": "Long coated timber screws with coarse threads and built-in flange washers that pull heavy joists and sleepers tight."
+          },
+          {
+            "name": "Roofing, Cladding & Specialist Site Fasteners",
+            "note": "Self-drilling steel tek screws with weather-sealing washers, coach screws, and specialist building-trade fasteners."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Base Material (Concrete, Brick, Timber, or Light Steel)",
+            "explain": "Determines whether you need a hardened concrete-tapping screw, a nylon plug frame fixing, or a coarse timber thread."
+          },
+          {
+            "spec": "Length & Embedment Depth (mm)",
+            "explain": "Must reach past plaster, render, or timber battens deep enough into solid brick, concrete, or structural wood."
+          },
+          {
+            "spec": "Exterior Coating (BZP vs Exterior Zinc-Flake / WIROX / Stainless)",
+            "explain": "Indoor zinc rusts fast in rain or treated wood; outdoor construction needs 500–1,000hr salt-spray coatings or stainless steel."
+          }
+        ],
+        "brands": [
+          "Fischer",
+          "JCP",
+          "SPAX",
+          "Hilti"
+        ],
+        "buyer_tips": [
+          "Treated timber trap: Modern pressure-treated outdoor timber contains copper preservatives that corrode standard Bright Zinc Plated (BZP) screws — always recommend exterior-coated (e.g., WIROX/Ruspert) or stainless screws.",
+          "Concrete screw drill tolerance: Concrete screws are sensitive to exact hole size — a worn masonry drill bit makes the hole too tight and snaps the screw head off.",
+          "Site buyers strongly prefer sturdy trade tubs or bulk boxes of 100–500 over small retail packs."
+        ],
+        "ecomm_facets": [
+          "Application (Masonry / Timber / Roofing)",
+          "Diameter & Length (mm)",
+          "Drive Type",
+          "Coating / Material",
+          "Brand"
+        ],
+        "pairs_with": [
+          "fix-scr",
+          "fix-anc",
+          "pta-drc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "EPDM Washer",
+            "meaning": "A tough synthetic weatherproof rubber washer bonded to steel, used under roofing screw heads to seal out rain."
+          },
+          {
+            "term": "Treated Timber",
+            "meaning": "Outdoor wood infused with chemical preservatives against rot, which rapidly corrodes standard indoor zinc screws."
+          }
+        ]
+      },
+      {
+        "id": "fix-sfi",
+        "code": "SFI",
+        "category": "fix",
+        "name": "Support Fixings",
+        "url": "https://www.parkertools.co.uk/class/FIX/SFI/Support-Fixings?form=LSF",
+        "product_count": null,
+        "icon_hint": "clamp",
+        "aliases": [
+          "Lindapter support fixings",
+          "purlin clips",
+          "channel nuts",
+          "M&E support brackets"
+        ],
+        "what_it_is": "Clever brackets, clips, and clamps made to hold up pipes, air ducts, and electrical cable trays inside buildings without drilling into the main steel roof beams. They act like heavy-duty hangers that snap or bolt onto steel girders and channel rails.",
+        "used_for": "Supporting Mechanical and Electrical (M&E) building services — water pipes, fire sprinklers, ventilation ductwork, cable baskets, and strut channels.",
+        "who_uses_it": "Plumbers, heating and ventilation installers, commercial electricians, sprinkler fitters, and mechanical contractors.",
+        "types": [
+          {
+            "name": "Beam / Purlin Clips & Lindapter Support Clamps",
+            "note": "Hammer-on spring steel clips and cast clamps that grip I-beams or thin roof Z-purlins to hang threaded rod."
+          },
+          {
+            "name": "Channel Nuts (Zebedees) & Strut Brackets",
+            "note": "Spring-backed square nuts that drop and twist inside slotted steel framing channel (Unistrut-style) to bolt brackets at any position."
+          },
+          {
+            "name": "Composite Decking Hangers",
+            "note": "Wedge-shaped steel anchors that lock into the dovetail grooves of composite metal-deck ceilings to suspend services."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Drop Rod / Thread Size (M6, M8, M10, M12)",
+            "explain": "Matches the threaded studding hanging down to carry the pipe clamp or cable tray."
+          },
+          {
+            "spec": "Safe Working Load (kg / kN) & Fire Compliance",
+            "explain": "Life-safety and overhead wiring jobs require tested load ratings and all-steel (non-melting) fixings under UK BS 7671 wiring regulations."
+          },
+          {
+            "spec": "Steel Profile Compatibility (Flat Flange vs Z-Purlin)",
+            "explain": "Roof purlins are thin cold-rolled Z or C profiles, whereas main rafters are thick I-beams — each needs its own clip style."
+          }
+        ],
+        "brands": [
+          "Lindapter",
+          "Fischer",
+          "JCP"
+        ],
+        "buyer_tips": [
+          "UK fire-safety rule (18th Edition BS 7671): All-metal support fixings are legally required above escape routes and ceilings so cables cannot drop and trap firefighters. Never recommend nylon plugs for overhead cable trays!",
+          "Channel nut spring trap: Zebedee channel nuts come in M6, M8, M10, and M12 with short springs (for 21mm shallow strut) or long springs (for 41mm deep strut) — check strut depth before picking.",
+          "Always cross-sell matching M8/M10 threaded studding, penny washers, and hex nuts."
+        ],
+        "ecomm_facets": [
+          "Mounting Surface (I-Beam / Purlin / Strut Channel / Decking)",
+          "Thread Size (M6–M12)",
+          "Load Rating",
+          "Finish (BZP / HDG / Stainless)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "fix-stu",
+          "fix-sf",
+          "fix-nut"
+        ],
+        "glossary_terms": [
+          {
+            "term": "Zebedee (Channel Nut)",
+            "meaning": "Trade slang for a spring-backed rectangular nut that twists and locks inside slotted steel strut channel."
+          },
+          {
+            "term": "Z-Purlin",
+            "meaning": "Thin, Z-shaped galvanised steel roof beams supporting the roof cladding in warehouses and industrial units."
+          }
+        ]
+      },
+      {
+        "id": "fix-nai",
+        "code": "NAI",
+        "category": "fix",
+        "name": "Nails, Pins & Fuel Cells",
+        "url": "https://www.parkertools.co.uk/class/FIX/NAI/Nails%2C-Pins-%26-Fuel-Cells",
+        "product_count": null,
+        "icon_hint": "hammer",
+        "aliases": [
+          "nail fuel packs",
+          "Paslode nails",
+          "brad nails",
+          "framing nails",
+          "gas cells"
+        ],
+        "what_it_is": "Bulk nails, fine wood pins, and the small pressurised gas canisters that power cordless framing and finishing nail guns. Nails come either loose for hand hammering or glued together in angled strips for rapid-fire site guns.",
+        "used_for": "First-fix timber studwork, roof battens, floorboards, fencing, and second-fix skirting boards, door frames, and cabinetry.",
+        "who_uses_it": "Carpenters, joiners, roofers, timber-frame erectors, fencers, and shopfitters.",
+        "types": [
+          {
+            "name": "Collated Nail & Fuel Cell Packs (First Fix & Second Fix)",
+            "note": "Strips of 34° clipped-head framing nails (50–90mm) or 16G/18G finish brads bundled with matching gas cells for Paslode-style nailers."
+          },
+          {
+            "name": "Loose Construction & Ring-Shank Nails",
+            "note": "Bulk bags or tubs of round wire nails, galvanised felt clout nails, and grooved ring-shank nails with high pull-out grip."
+          },
+          {
+            "name": "Masonry Nails & Hardened Panel Pins",
+            "note": "Short, toughened steel nails and fine pins for driving into brick mortar joints or neat timber trim."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Collation Angle & Wire Gauge (e.g., 34° D-Head, 16G / 18G Brads)",
+            "explain": "Must match the exact nail gun magazine angle and pin gauge — 21° round-head nails will jam a 34° Paslode gun."
+          },
+          {
+            "spec": "Shank & Corrosion Class (Smooth vs Ring Shank; Bright vs HDG / Stainless)",
+            "explain": "Bright nails are strictly indoor; galvanised or stainless ring-shank nails are required outdoors and in structural roof work."
+          },
+          {
+            "spec": "Fuel Cell Stem Type & Expiry Date",
+            "explain": "Gas fuel cells use model-specific metering stems (e.g., IM350+ vs IM65) and carry a printed expiry date — expired cells misfire."
+          }
+        ],
+        "brands": [
+          "Paslode",
+          "JCP",
+          "Firmahold",
+          "Fischer"
+        ],
+        "buyer_tips": [
+          "HAZMAT COURIER & STORAGE TRAP: Nail gun fuel cells contain liquefied flammable gas classified as UN1950 (Dangerous Goods / Aerosols). They CANNOT travel via standard air freight or unapproved parcel couriers without compliant Limited Quantity / ADR packaging.",
+          "FIFO stock rotation is critical: Fuel cells lose pressure and expire (typically 18–24 months from manufacture) — never let older packs get buried at the back of warehouse shelves.",
+          "Check exact gun model before picking: First-fix framing nails (34° clipped/offset head) and second-fix brads (16G angled vs straight) are non-interchangeable between gun models."
+        ],
+        "ecomm_facets": [
+          "Gun Compatibility / Collation Angle",
+          "Nail Length (mm)",
+          "Shank & Head Type",
+          "Finish (Bright / Galv / Stainless)",
+          "Includes Fuel Cell?"
+        ],
+        "pairs_with": [
+          "pow-nai",
+          "fix-scr",
+          "saf-eye"
+        ],
+        "glossary_terms": [
+          {
+            "term": "UN1950",
+            "meaning": "The international dangerous-goods shipping code for pressurised aerosols and nail-gun gas fuel cells, restricting standard courier and air transport."
+          },
+          {
+            "term": "Ring Shank (Annular)",
+            "meaning": "A nail shaft with circular ridges that grip wood fibres like barbs, giving far higher pull-out strength than smooth nails."
+          }
+        ]
+      },
+      {
+        "id": "fix-swf",
+        "code": "SWF",
+        "category": "fix",
+        "name": "Steelwork Fixings",
+        "url": "https://www.parkertools.co.uk/class/FIX/SWF/Steelwork-Fixings",
+        "product_count": null,
+        "icon_hint": "steel",
+        "aliases": [
+          "Hollo-Bolt",
+          "Blind Bolts",
+          "box section bolts",
+          "RHS SHS fixings"
+        ],
+        "what_it_is": "Specialist heavy-duty bolts and clamps built for connecting structural steel beams, columns, and hollow box sections when normal bolts will not reach. Some expand blindly inside sealed steel tubes from one side, while others clamp directly onto beam edges.",
+        "used_for": "Joining hollow structural steel tubes (square or round box sections), bolting bridge or balcony steelwork, and attaching heavy steel plates where you cannot fit a spanner behind.",
+        "who_uses_it": "Structural steel fabricators, steel erectors, architectural metalwork installers, and bridge/infrastructure contractors.",
+        "types": [
+          {
+            "name": "Lindapter Hollo-Bolt (Hex, Countersunk & Flush Fit)",
+            "note": "An expansion bolt for hollow steel box sections — tightening the head pulls an internal cone that flares five gripping legs outward inside the tube."
+          },
+          {
+            "name": "Blind Bolt (High-Strength Grade 8.8 / 10.9 Cavity Fixings)",
+            "note": "Heavy-duty structural blind bolts with a slotted collar and pin mechanism for high shear and tensile loads in hollow sections."
+          },
+          {
+            "name": "Heavy-Section Self-Drilling Screws & Steel Clamps",
+            "note": "Engineered steel-to-steel clamps and heavy-duty tek screws rated to drill straight through thick structural steel up to 12mm."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Clamping Thickness & Internal Cavity Clearance (mm)",
+            "explain": "Total thickness of the tube wall plus attached bracket, plus enough empty depth inside the tube for the bolt legs to flare open."
+          },
+          {
+            "spec": "Exact Clearance Hole Diameter",
+            "explain": "Blind structural bolts require much larger holes than their thread size (e.g., an M12 Hollo-Bolt requires a 20mm hole, not 12mm!)."
+          },
+          {
+            "spec": "Finish & Certification (BZP, HDG, Sheraplex, Stainless; ETA)",
+            "explain": "ETA-approved (European Technical Assessment) bolts are mandatory on primary load-bearing frames; HDG or Sheraplex protects outdoor steel."
+          }
+        ],
+        "brands": [
+          "Lindapter",
+          "Blind Bolt",
+          "JCP"
+        ],
+        "buyer_tips": [
+          "Drill-size trap: A Hollo-Bolt's outer expanding sleeve is far wider than its internal thread! An M12 Hollo-Bolt needs a 20mm hole, NOT a 12mm hole — customers routinely order the wrong drill bit or broach cutter.",
+          "Check clamping range (Size 1, Size 2, Size 3): Picking too short a Hollo-Bolt means the flare legs open inside the wall thickness instead of clearing into the hollow cavity.",
+          "Remind buyers of the massive labour saving over welding captive nuts or end-plates onto sealed RHS/SHS (Rectangular/Square Hollow Section) tubes on site."
+        ],
+        "ecomm_facets": [
+          "Thread Size (M8–M20)",
+          "Clamping Thickness Range (mm)",
+          "Head Style (Hex / Countersunk / Flush)",
+          "Finish (BZP / HDG / Sheraplex / Stainless)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-mca",
+          "pta-drm",
+          "fix-gic"
+        ],
+        "glossary_terms": [
+          {
+            "term": "RHS / SHS (Hollow Section)",
+            "meaning": "Rectangular or Square Hollow Section — structural steel box-tube beams where you cannot reach inside to hold a normal nut."
+          },
+          {
+            "term": "ETA (European Technical Assessment)",
+            "meaning": "Official third-party structural certification proving a fixing meets strict safety and load rules for load-bearing buildings."
+          }
+        ]
+      },
+      {
+        "id": "fix-sf",
+        "code": "SF",
+        "category": "fix",
+        "name": "Suspension Fixings",
+        "url": "https://www.parkertools.co.uk/class/FIX/SF/Suspension-Fixings",
+        "product_count": null,
+        "icon_hint": "anchor",
+        "aliases": [
+          "Gripple hangers",
+          "wire rope suspension",
+          "ceiling hangers",
+          "drop-in anchors"
+        ],
+        "what_it_is": "Everything used to safely hang lighting, pipes, air-conditioning ducts, and signage down from a ceiling or roof frame. Instead of rigid brackets, these use threaded metal rods or thin steel wire cables with quick-lock grippers.",
+        "used_for": "Suspending overhead cable trays, warehouse high-bay lighting, HVAC (heating, ventilation, and air conditioning) ducts, acoustic baffles, suspended ceilings, and signage.",
+        "who_uses_it": "Mechanical and electrical contractors, commercial electricians, ventilation installers, ceiling fixers, and shopfitters.",
+        "types": [
+          {
+            "name": "Wire Rope Gripper Systems (e.g., Gripple-style Kits)",
+            "note": "Pre-cut galvanised steel wire cable with tool-free locking clutches that adjust drop height in seconds — far faster than cutting threaded rod."
+          },
+          {
+            "name": "Drop-In Concrete Anchors & Rod Hangers",
+            "note": "Flush internal-thread concrete anchors and girder clips that accept M6–M12 threaded studding."
+          },
+          {
+            "name": "Soffit Eye Screws & Ceiling Wire Hangers",
+            "note": "Screw-in concrete eye hangers and spring-clip wire ties for suspended grid ceilings and lightweight fixtures."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Safe Working Load (SWL in kg) & Safety Factor",
+            "explain": "Rated overhead load per hanger (typically 15kg to 325kg, tested with a 5:1 safety margin before breaking)."
+          },
+          {
+            "spec": "Wire Diameter (1mm–3mm) or Rod Thread (M6–M12)",
+            "explain": "Sets load capacity and ensures the locking clutch or ceiling anchor fits the rod or wire."
+          },
+          {
+            "spec": "Drop Length (1m to 10m) & Top End Fixing",
+            "explain": "Wire kits come in ready-cut lengths with loop, stud, toggle, or shot-fired end fittings to suit beams or concrete slabs."
+          }
+        ],
+        "brands": [
+          "Gripple",
+          "Fischer",
+          "Lindapter",
+          "JCP"
+        ],
+        "buyer_tips": [
+          "Drop-in anchor setting tool trap: Steel drop-in ceiling anchors MUST be flared open with a matching steel setting punch and hammer before screwing in the rod — otherwise the whole rig pulls out!",
+          "Wire rope vs threaded rod: Wire suspension kits (like Gripple) cut ceiling hanging time by up to 80% with zero hacksawing, driving strong repeat trade orders.",
+          "Fire-safety check: Plastic wall plugs and nylon clips are banned for overhead cable or lighting support above escape routes under UK BS 7671."
+        ],
+        "ecomm_facets": [
+          "System Type (Wire Rope / Threaded Rod / Eye Hanger)",
+          "Safe Working Load (kg)",
+          "Drop Length (m)",
+          "Top Termination (Loop / Stud / Beam Clamp)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "fix-stu",
+          "fix-sfi",
+          "fix-anc"
+        ],
+        "glossary_terms": [
+          {
+            "term": "SWL (Safe Working Load)",
+            "meaning": "The maximum overhead weight a suspension kit is certified to carry safely, typically tested to 5 times that load before failure."
+          },
+          {
+            "term": "Drop-In Anchor",
+            "meaning": "A smooth internal-threaded steel sleeve pushed flush into a concrete ceiling hole and flared open at the back with a setting punch."
+          }
+        ]
+      },
+      {
+        "id": "fix-th1",
+        "code": "TH1",
+        "category": "fix",
+        "name": "Thread Repair",
+        "url": "https://www.parkertools.co.uk/class/FIX/TH1/Thread-Repair",
+        "product_count": null,
+        "icon_hint": "tool",
+        "aliases": [
+          "Helicoil kits",
+          "Recoil thread repair",
+          "wire thread inserts",
+          "stripped thread repair"
+        ],
+        "what_it_is": "Clever coiled metal springs and drill-and-tap kits that rescue stripped or damaged screw holes in engines, machinery, and metal parts. Instead of throwing away an expensive metal casting, you drill out the ruined hole, screw in a tough stainless coil, and get a brand-new thread.",
+        "used_for": "Repairing stripped spark-plug holes, engine blocks, gearbox housings, jig plates, and worn bolt threads in soft aluminium or cast iron.",
+        "who_uses_it": "Vehicle mechanics, plant and agricultural engineers, machinists, toolmakers, and factory maintenance fitters.",
+        "types": [
+          {
+            "name": "Complete Wire Thread Repair Kits (Recoil / Helicoil-style)",
+            "note": "All-in-one box holding the special oversized drill bit, STI tap, stainless coiled inserts, insertion tool, and tang break-off punch."
+          },
+          {
+            "name": "Refill Wire Thread Inserts (Metric, UNC, UNF, BSP)",
+            "note": "Top-up packs of diamond-section stainless steel wire coils in 1D, 1.5D, or 2D lengths for workshops that already own the kit."
+          },
+          {
+            "name": "Solid Bushing Inserts & Spare STI Taps",
+            "note": "Thin-wall solid steel inserts for ultra-heavy repairs, plus replacement taps and installation mandrels."
+          }
+        ],
+        "key_specs": [
+          {
+            "spec": "Thread Standard & Pitch (Metric Coarse/Fine, UNC, UNF, BSP)",
+            "explain": "Must match the exact bolt — e.g., Metric M8 x 1.25mm Coarse is completely different from M8 x 1.0mm Fine or imperial 5/16\" UNC (Unified National Coarse)."
+          },
+          {
+            "spec": "Insert Length (1D, 1.5D, 2D)",
+            "explain": "Measured in multiples of bolt diameter (e.g., 1.5D for an M10 bolt = 15mm long coil). 1.5D is the standard all-rounder."
+          },
+          {
+            "spec": "STI Tap & Exact Drill Bit Size",
+            "explain": "Uses a special oversized STI (Screw Thread Insert) tap — ordinary workshop taps will NOT fit wire thread inserts!"
+          }
+        ],
+        "brands": [
+          "Recoil",
+          "Helicoil",
+          "Rocol"
+        ],
+        "buyer_tips": [
+          "CRITICAL TAP TRAP: Wire thread inserts NEVER use a standard M8 or M10 tap! They require a special oversized STI tap and matching odd-sized drill bit (e.g., an M8 x 1.25 repair needs an 8.3mm drill bit). Always guide first-time buyers to a complete kit, not just refill coils.",
+          "Tang break-off check: On through-holes, the tiny driving tang at the bottom of the coil must be snapped off cleanly with the punch so the bolt can pass through.",
+          "Cross-sell cutting/tapping compound (like Rocol RTD) — cutting oversized STI threads dry in aluminium or cast iron snaps expensive taps quickly."
+        ],
+        "ecomm_facets": [
+          "Thread Size & Pitch (Metric / UNC / UNF / BSP)",
+          "Product Type (Full Kit / Refill Inserts / Spare Tap)",
+          "Insert Length (1D / 1.5D / 2D)",
+          "Brand"
+        ],
+        "pairs_with": [
+          "pta-tap",
+          "pta-oil",
+          "fix-bol"
+        ],
+        "glossary_terms": [
+          {
+            "term": "STI Tap (Screw Thread Insert Tap)",
+            "meaning": "A specially oversized tap designed to cut the wider outer thread that holds a coiled wire thread insert."
+          },
+          {
+            "term": "1.5D Length",
+            "meaning": "An insert whose installed length equals 1.5 times the bolt's diameter — the standard balance of pull-out strength and compactness."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1109 @@
+[
+  {
+    "pattern": "\\bM(?:3|4|5|6|8|10|12|14|16|18|20|22|24|27|30|36)\\s*[x×]\\s*\\d{1,3}(?:mm)?\\b",
+    "label": "Metric size × length (e.g. M16×80)",
+    "meaning": "Metric thread width in mm by bolt length in mm.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-cen",
+      "fix-css",
+      "fix-ass"
+    ]
+  },
+  {
+    "pattern": "\\bM(?:3|4|5|6|8|10|12|14|16|18|20|22|24|27|30|36)\\b(?!\\s*(?:Fuel|RedLithium|Milwaukee|brushless|cordless|impact|drill|grinder))",
+    "label": "Metric thread diameter (M3–M36)",
+    "meaning": "Standard metric bolt or nut thread width in millimetres.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-nut",
+      "fix-was",
+      "fix-stu"
+    ]
+  },
+  {
+    "pattern": "\\b(?:BS\\s*)?EN\\s*15048(?:\\s*[-/]\\s*1)?(?:\\s*SB)?\\b|\\b(?:8\\.8|M\\d{1,2})\\s+SB\\b|\\bSB\\s+(?:bolt|set|assembly|assemblies|structural|8\\.8)\\b",
+    "label": "EN 15048 / SB structural bolt assembly",
+    "meaning": "Certified non-preloaded structural bolt, nut, and washer steelwork kit.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-cen",
+      "fix-ass"
+    ]
+  },
+  {
+    "pattern": "\\b(?:BS\\s*)?EN\\s*14399(?:\\s*[-/]\\s*[34])?\\b|\\bHSFG\\b|\\b(?:HR|HV)\\s*(?:bolt|set|assembly|assemblies|10\\.9)\\b",
+    "label": "EN 14399 / HSFG / HR / HV",
+    "meaning": "High-strength friction-grip preloaded structural bolt kit for bridges and cranes.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-cep",
+      "fix-cen"
+    ]
+  },
+  {
+    "pattern": "\\b(?:EN\\s*10204\\s*)?3\\.1\\s*(?:cert(?:ificate)?s?|mill\\s*cert)?\\b|\\bmill\\s*cert(?:ificate)?s?\\b",
+    "label": "EN 10204 3.1 / Mill cert",
+    "meaning": "Batch material test certificate proving steel chemistry and strength.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-cen",
+      "fix-cep",
+      "vf-wld",
+      "vf-fln"
+    ]
+  },
+  {
+    "pattern": "\\b4\\.6\\b",
+    "label": "Grade 4.6 mild steel",
+    "meaning": "Standard low-strength mild steel; never swap for structural 8.8 bolts.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-stu",
+      "fix-nut"
+    ]
+  },
+  {
+    "pattern": "\\b8\\.8\\b",
+    "label": "Grade 8.8 high tensile",
+    "meaning": "Standard structural high-tensile steel grade for steelwork and construction.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-cen",
+      "fix-stu",
+      "fix-ass"
+    ]
+  },
+  {
+    "pattern": "\\b10\\.9\\b",
+    "label": "Grade 10.9 extra-high tensile",
+    "meaning": "Extra-strong steel grade for HSFG bridge bolts and heavy joints.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-cep",
+      "fix-bol",
+      "fix-css"
+    ]
+  },
+  {
+    "pattern": "\\b12\\.9\\b",
+    "label": "Grade 12.9 ultra-high tensile",
+    "meaning": "Ultra-strong alloy steel for Allen socket screws; usually black self-colour.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-css",
+      "fix-bol"
+    ]
+  },
+  {
+    "pattern": "\\bA[24]-(?:70|80)\\b",
+    "label": "A2-70 / A4-80 stainless strength class",
+    "meaning": "Stainless steel grade plus tensile strength class (700 or 800 MPa).",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-css",
+      "fix-nut",
+      "fix-stu"
+    ]
+  },
+  {
+    "pattern": "\\b(?:A4|316L?)\\b",
+    "label": "A4 / 316 / 316L marine stainless",
+    "meaning": "Marine-grade stainless steel resisting coastal salt, pools, and harsh chemicals.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-nut",
+      "qra-qoe",
+      "vf-stf"
+    ]
+  },
+  {
+    "pattern": "\\b(?:A2|304)\\b",
+    "label": "A2 / 304 stainless steel",
+    "meaning": "Everyday rust-resistant stainless steel for inland outdoors; corrodes near sea salt.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-css",
+      "qra-qin",
+      "vf-stf"
+    ]
+  },
+  {
+    "pattern": "\\bBZP\\b|\\bbright\\s*zinc\\b",
+    "label": "BZP (Bright Zinc Plated)",
+    "meaning": "Thin shiny zinc indoor finish; rusts quickly if fitted outdoors.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-nut",
+      "fix-was",
+      "fix-stu"
+    ]
+  },
+  {
+    "pattern": "\\b(?:HDG|spun\\s*galv(?:anised)?|hot[-\\s]*dip(?:ped)?\\s*galv(?:anised)?)\\b",
+    "label": "HDG / Spun Galv (Hot-Dip Galvanised)",
+    "meaning": "Thick molten-zinc outdoor coating; requires overtapped nuts to fit threads.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-nut",
+      "fix-cen",
+      "fix-ass"
+    ]
+  },
+  {
+    "pattern": "\\bself[-\\s]*colour\\b|\\bS/C\\b",
+    "label": "Self Colour (S/C)",
+    "meaning": "Bare oiled steel with zero rust coating; mainly indoor machinery.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-css",
+      "fix-bol",
+      "fix-stu"
+    ]
+  },
+  {
+    "pattern": "\\b(?:zinc\\s*flake|geomet|dacromet)\\b",
+    "label": "Zinc Flake / Geomet coating",
+    "meaning": "Thin non-electrolytic outdoor coating preventing brittle cracking on high-tensile bolts.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-cep",
+      "fix-bol",
+      "fix-scr"
+    ]
+  },
+  {
+    "pattern": "\\bHT\\b|\\bhigh\\s*tensile\\b",
+    "label": "HT (High Tensile)",
+    "meaning": "Stronger structural steel fasteners (8.8 grade or above), not mild steel.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-cen",
+      "fix-cep"
+    ]
+  },
+  {
+    "pattern": "\\bDoP\\b|\\bdeclaration\\s*of\\s*performance\\b",
+    "label": "DoP (Declaration of Performance)",
+    "meaning": "Legal manufacturer certificate confirming CE or UKCA structural fastener performance.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-cen",
+      "fix-cep",
+      "fix-anc",
+      "fix-res"
+    ]
+  },
+  {
+    "pattern": "\\bDIN\\s*933\\b|\\bISO\\s*4017\\b",
+    "label": "DIN 933 / ISO 4017 hex setscrew",
+    "meaning": "Hex-head screw threaded all the way up to the head.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol"
+    ]
+  },
+  {
+    "pattern": "\\bDIN\\s*931\\b|\\bISO\\s*4014\\b",
+    "label": "DIN 931 / ISO 4014 hex bolt",
+    "meaning": "Hex-head bolt with a smooth unthreaded shank under the head.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-bol",
+      "fix-cen"
+    ]
+  },
+  {
+    "pattern": "\\bDIN\\s*934\\b|\\bISO\\s*4032\\b",
+    "label": "DIN 934 / ISO 4032 full hex nut",
+    "meaning": "Standard full-thickness six-sided nut for everyday bolts and threaded rod.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-nut",
+      "fix-stu"
+    ]
+  },
+  {
+    "pattern": "\\bDIN\\s*985\\b|\\bnyloc\\b",
+    "label": "DIN 985 / Nyloc lock nut",
+    "meaning": "Hex nut with a nylon insert gripping threads against vibration.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-nut"
+    ]
+  },
+  {
+    "pattern": "\\b(?:DIN\\s*(?:125|9021)|BS\\s*4320)\\b|\\bForm\\s*[BCG]\\b|\\bForm\\s*A\\s*(?:washers?|flat|bright|BZP|HDG|A2|A4|M\\d+)\\b|\\b(?:M\\d+|washer(?:s)?)\\s*Form\\s*A\\b",
+    "label": "DIN 125 / BS 4320 Form A/B/C/G washers",
+    "meaning": "Flat washer grades: A normal, B thin, C wide, G heavy.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-was"
+    ]
+  },
+  {
+    "pattern": "\\bDIN\\s*912\\b|\\bISO\\s*4762\\b",
+    "label": "DIN 912 / ISO 4762 socket cap",
+    "meaning": "Cylindrical Allen-key screw; length excludes the tall round head.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-css"
+    ]
+  },
+  {
+    "pattern": "\\bDIN\\s*7991\\b|\\bISO\\s*10642\\b",
+    "label": "DIN 7991 / ISO 10642 countersunk socket",
+    "meaning": "Flat-top Allen screw sitting flush; length includes the cone head.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-css"
+    ]
+  },
+  {
+    "pattern": "\\bDIN\\s*975\\b|\\bstudding\\b|\\ball[-\\s]?thread\\b",
+    "label": "DIN 975 / Threaded studding",
+    "meaning": "Headless threaded steel bar in 1m or 3m cuttable lengths.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-stu"
+    ]
+  },
+  {
+    "pattern": "\\bETA(?:\\s*-\\s*\\d+|\\s*(?:Option|Opt)\\s*[17])?\\b",
+    "label": "ETA masonry/concrete approval",
+    "meaning": "European Technical Assessment certifying concrete anchors for cracked or structural use.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-anc",
+      "fix-res",
+      "fix-hda"
+    ]
+  },
+  {
+    "pattern": "\\b(?:lindapter|hollo[-\\s]?bolt|girder\\s*clamp)\\b",
+    "label": "Lindapter / Hollo-Bolt",
+    "meaning": "Zero-drill girder clamps or expanding bolts for blind hollow steelwork.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-gic",
+      "fix-swf",
+      "fix-flo"
+    ]
+  },
+  {
+    "pattern": "\\btek\\s*(?:screws?|\\d+)?\\b|\\bself[-\\s]?drill(?:ing)?\\s*screws?\\b",
+    "label": "Tek / Self-drilling screw",
+    "meaning": "Drill-tipped screw boring and tapping steel sheets in one pass.",
+    "group": "Fixings & Fasteners",
+    "item_ids": [
+      "fix-scr",
+      "fix-bnc"
+    ]
+  },
+  {
+    "pattern": "\\b(?:115|125|180|230|300|355)\\s*mm\\b|\\b(?:4\\.5|5|9|12|14)(?:\"|\\s*in(?:ch)?)\\s*(?:grinder|disc|blade)\\b",
+    "label": "Standard grinder/saw disc diameters",
+    "meaning": "Angle grinder and cut-off saw wheel widths (4.5 to 14 inch).",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-cu2",
+      "abr-gri",
+      "abr-dia",
+      "pow-grd"
+    ]
+  },
+  {
+    "pattern": "\\b22\\.23\\s*(?:mm)?\\b|\\b7/8(?:\"|\\s*in(?:ch)?)\\s*bore\\b",
+    "label": "22.23mm standard grinder bore",
+    "meaning": "Universal centre hole size fitting almost all angle grinder spindles.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-cu2",
+      "abr-gri",
+      "abr-dia",
+      "pta-aga"
+    ]
+  },
+  {
+    "pattern": "\\b(?:0\\.8|1\\.0|1\\.2|1\\.6)\\s*mm\\s*(?:slitting|cutting|cut[-\\s]?off|disc|inox)\\b|\\bslitting\\s*discs?\\b",
+    "label": "1.0mm / 1.6mm thin slitting disc",
+    "meaning": "Ultra-thin wheel slicing sheet steel fast; never use for side grinding.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-cu2"
+    ]
+  },
+  {
+    "pattern": "\\binox\\b|\\bFe\\s*/\\s*S\\s*/\\s*Cl\\b",
+    "label": "Inox / Fe/S/Cl stainless-safe",
+    "meaning": "Iron-, sulphur-, and chlorine-free abrasive preventing rust staining on stainless steel.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-cu2",
+      "abr-san",
+      "abr-gri",
+      "abr-wir"
+    ]
+  },
+  {
+    "pattern": "\\b(?:Type\\s*|T)2[79]\\b",
+    "label": "T27 (flat) vs T29 (conical) disc",
+    "meaning": "Disc shapes: T27 flat for smooth finish, T29 angled for weld grinding.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-san",
+      "abr-gri"
+    ]
+  },
+  {
+    "pattern": "\\b(?:Type\\s*|T)4[12]\\b",
+    "label": "T41 (flat) vs T42 (depressed) cutting disc",
+    "meaning": "Cutting wheel shapes: T41 flat for straight cuts, T42 depressed centre.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-cu2"
+    ]
+  },
+  {
+    "pattern": "\\bP(?:24|36|40|50|60|80|100|120|150|180|220|240|320|400)\\b|\\b(?:40|60|80|120)\\s*grit\\b",
+    "label": "P40–P240 abrasive grit grade",
+    "meaning": "Abrasive coarseness: lower numbers (P40) strip fast; higher (P120+) polish smoothly.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-san",
+      "pta-saa"
+    ]
+  },
+  {
+    "pattern": "\\b(?:EN\\s*12413|oSa)\\b",
+    "label": "EN 12413 / oSa abrasive safety",
+    "meaning": "Bonded abrasive safety standard; resin discs expire 3 years after manufacture.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-cu2",
+      "abr-gri"
+    ]
+  },
+  {
+    "pattern": "\\b(?:zirconia|zirconium|ceramic\\s*(?:grain|flap|disc|belt))\\b",
+    "label": "Zirconia / Ceramic abrasive grain",
+    "meaning": "Tough self-sharpening blue or purple grit outlasting standard brown aluminium oxide.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-san",
+      "pta-saa"
+    ]
+  },
+  {
+    "pattern": "\\bX[-\\s]?Lock\\b",
+    "label": "X-Lock keyless grinder fitment",
+    "meaning": "Bosch snap-on disc mount; never fits standard M14 threaded angle grinders.",
+    "group": "Abrasives & Cutting",
+    "item_ids": [
+      "abr-cu2",
+      "abr-san",
+      "pta-aga",
+      "pow-grd"
+    ]
+  },
+  {
+    "pattern": "\\b110\\s*V(?:olt)?\\s*CTE\\b|\\bCTE\\s*(?:transformer|110\\s*V)\\b",
+    "label": "110V CTE (Centre-Tapped to Earth)",
+    "meaning": "UK yellow site voltage split to 55V to earth for shock safety.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pos-110",
+      "pta-ele",
+      "pow-grd"
+    ]
+  },
+  {
+    "pattern": "\\b110\\s*V(?:olt)?\\b",
+    "label": "110V yellow UK site power",
+    "meaning": "Mandatory yellow-plug UK construction site power; requires a step-down transformer box.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pos-110",
+      "pta-ele",
+      "pow-grd",
+      "pow-lit"
+    ]
+  },
+  {
+    "pattern": "\\b2[34]0\\s*V(?:olt)?\\b",
+    "label": "230V / 240V UK mains",
+    "meaning": "Standard workshop or home mains voltage; banned on most UK building sites.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pos-mag",
+      "pos-grd",
+      "pos-saw",
+      "pow-hea"
+    ]
+  },
+  {
+    "pattern": "\\b(?:10\\.8|12|18|36|40|54)\\s*V(?:olt)?\\b",
+    "label": "Cordless battery voltage (12V–54V)",
+    "meaning": "Battery platform voltage; packs only fit matching brand and voltage tools.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-bch",
+      "pow-drs",
+      "pow-grd",
+      "pow-imw"
+    ]
+  },
+  {
+    "pattern": "\\b\\d+(?:\\.\\d+)?\\s*Ah\\b",
+    "label": "Ah (Amp-hour battery capacity)",
+    "meaning": "Battery fuel tank size; higher Ah runs longer between charges.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-bch",
+      "pow-drs",
+      "pow-grd"
+    ]
+  },
+  {
+    "pattern": "\\b(?:body\\s*only|bare\\s*unit|bare\\s*tool|naked(?:\\s*unit)?|tool\\s*only)\\b",
+    "label": "Body Only / Bare Unit / Naked",
+    "meaning": "Tool shipped without batteries, charger, or case; cross-sell power packs.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pow-grd",
+      "pow-drs",
+      "pow-imw",
+      "pta-bch"
+    ]
+  },
+  {
+    "pattern": "\\bM1[28]\\s*(?:Fuel|RedLithium|Milwaukee|brushless|cordless|impact|drill|grinder)\\b|\\bMilwaukee\\s*M1[28]\\b",
+    "label": "Milwaukee M12 / M18 platform",
+    "meaning": "Milwaukee 12V and 18V battery families; Fuel means brushless heavy-duty motors.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-bch",
+      "pow-imw",
+      "pow-drs"
+    ]
+  },
+  {
+    "pattern": "\\b(?:LXT|XGT)\\b",
+    "label": "Makita LXT (18V) / XGT (40V)",
+    "meaning": "Makita cordless battery ranges; 18V LXT and 40V XGT never interchange.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-bch",
+      "pow-drs",
+      "pow-grd"
+    ]
+  },
+  {
+    "pattern": "\\b(?:FlexVolt|XR)\\b",
+    "label": "DeWalt XR (18V) / FlexVolt (54V)",
+    "meaning": "DeWalt battery systems; FlexVolt automatically switches between 18V and 54V tools.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-bch",
+      "pow-drs",
+      "pow-saw"
+    ]
+  },
+  {
+    "pattern": "\\bAMPShare\\b",
+    "label": "AMPShare (Bosch 18V alliance)",
+    "meaning": "Cross-brand 18V battery standard shared by Bosch Professional, Fein, and Rothenberger.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-bch",
+      "pow-drs",
+      "pow-grd"
+    ]
+  },
+  {
+    "pattern": "\\bSDS[-\\s]*Max\\b",
+    "label": "SDS-Max heavy masonry shank",
+    "meaning": "Heavy 18mm slotted demolition shank; will not fit smaller SDS-Plus drills.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-drc",
+      "pta-chp",
+      "pos-sds"
+    ]
+  },
+  {
+    "pattern": "\\bSDS(?:[-\\s]*Plus|\\+)(?!\\w)",
+    "label": "SDS-Plus (SDS+) hammer shank",
+    "meaning": "Standard 10mm slotted masonry drill shank; never fits normal smooth chucks.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-drc",
+      "pta-chp",
+      "pos-sds",
+      "pow-drs"
+    ]
+  },
+  {
+    "pattern": "\\b(?:19\\s*mm\\s*)?Weldon\\b",
+    "label": "19mm Weldon mag-drill shank",
+    "meaning": "Three-quarter inch two-flat stem locking annular cutters into magnetic drills.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-mca",
+      "pos-mag"
+    ]
+  },
+  {
+    "pattern": "\\bHSS[-\\s]*Co(?:5|8)?\\b|\\bM35\\s*cobalt\\b|\\bcobalt\\s*(?:drill|bit|cone|countersink)\\b",
+    "label": "HSS-Co / Cobalt drill bit",
+    "meaning": "Heat-resistant cobalt steel drill bits built for tough stainless steel.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-drm",
+      "pta-dr5",
+      "pta-cou"
+    ]
+  },
+  {
+    "pattern": "\\bHSS(?:[-\\s]*(?:G|R|TiN))?\\b",
+    "label": "HSS (High-Speed Steel) metal bit",
+    "meaning": "Standard steel drill bits for mild steel; burns out on stainless.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-drm",
+      "pta-dr5",
+      "pta-tap",
+      "pta-cou"
+    ]
+  },
+  {
+    "pattern": "\\b1/4\\s*(?:\"|in(?:ch)?)?\\s*hex\\b|\\bhex\\s*shank\\b",
+    "label": "1/4\" Hex quick-change shank",
+    "meaning": "Grooved hexagonal tail snapping screwdriver and drill bits into impact drivers.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-scd",
+      "pta-drm",
+      "han-snt"
+    ]
+  },
+  {
+    "pattern": "\\b(?:1/4|3/8|1/2|3/4|1)\\s*(?:\"|in(?:ch)?)?\\s*(?:sq(?:uare)?\\s*)?drive\\b|\\b(?:1/4|3/8|1/2|3/4)[\"″]\\s*(?:impact|socket|ratchet)\\b",
+    "label": "Square socket drive (1/4\"–3/4\")",
+    "meaning": "Square ratchet or impact drive size; 1/2 inch fits most site bolts.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "han-sws",
+      "pta-imw",
+      "pow-imw"
+    ]
+  },
+  {
+    "pattern": "\\bCr[-\\s]?(?:Mo|V)\\b|\\bchrome[-\\s]?(?:moly|vanadium)\\b",
+    "label": "Cr-Mo (impact) vs Cr-V (hand) steel",
+    "meaning": "Cr-Mo black sockets flex on impact guns; shiny Cr-V hand sockets shatter.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-imw",
+      "han-sws",
+      "pow-imw"
+    ]
+  },
+  {
+    "pattern": "\\b\\d{1,2}(?:-\\d{1,2})?\\s*TPI\\b|\\bTPI\\b",
+    "label": "TPI (Teeth Per Inch)",
+    "meaning": "Saw blade tooth spacing; higher TPI (18–24) cuts thin metal cleanly.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-sab",
+      "han-bld",
+      "pow-saw"
+    ]
+  },
+  {
+    "pattern": "\\b(?:PH[0-4]|PZ[0-4]|TX\\d{1,2}|T(?:6|7|8|9|10|15|20|25|30|40|45|50)H?|Torx|Pozidriv|Phillips)\\b",
+    "label": "PH / PZ / TX / Torx drive tip",
+    "meaning": "Screw head shapes: PH Phillips, PZ Pozidriv woodscrews, TX six-lobe star drive.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-scd",
+      "han-sc1",
+      "pta-snt",
+      "fix-scr"
+    ]
+  },
+  {
+    "pattern": "\\bStarlock(?:\\s*(?:Plus|Max))?\\b",
+    "label": "Starlock / Plus / Max fitment",
+    "meaning": "Bosch/Fein snap-in multi-tool blade mount; Starlock Max blades need Max tools.",
+    "group": "Power Tools & Bits",
+    "item_ids": [
+      "pta-gop"
+    ]
+  },
+  {
+    "pattern": "\\bMIG(?:/MAG)?\\b|\\bMAG\\s*weld(?:ing|er)?\\b",
+    "label": "MIG / MAG wire welding",
+    "meaning": "Continuous spool-fed wire welding using shielding gas for fast steel fabrication.",
+    "group": "Welding",
+    "item_ids": [
+      "wel-mig",
+      "wel-inv",
+      "wel-too"
+    ]
+  },
+  {
+    "pattern": "\\bTIG\\b",
+    "label": "TIG (Tungsten Inert Gas) welding",
+    "meaning": "Precision needle welding using pure argon gas for stainless and aluminium.",
+    "group": "Welding",
+    "item_ids": [
+      "wel-tig",
+      "wel-inv",
+      "saf-wsa"
+    ]
+  },
+  {
+    "pattern": "\\b(?:MMA|stick\\s*weld(?:ing|er)?|arc\\s*(?:weld(?:ing|er)?|rods?))\\b",
+    "label": "MMA / Stick / Arc welding",
+    "meaning": "Coated metal electrode welding ideal for windy outdoor structural site work.",
+    "group": "Welding",
+    "item_ids": [
+      "wel-arc",
+      "wel-inv",
+      "wel-too"
+    ]
+  },
+  {
+    "pattern": "\\b(?:ER70S[-\\s]?6|SG2|A18)\\b",
+    "label": "ER70S-6 / SG2 / A18 MIG wire",
+    "meaning": "Standard copper-coated mild-steel MIG wire grade for general structural fabrication.",
+    "group": "Welding",
+    "item_ids": [
+      "wel-mig"
+    ]
+  },
+  {
+    "pattern": "\\b(?:0\\.6|0\\.8|1\\.0|1\\.2)\\s*mm\\s*(?:mig\\s*|tig\\s*|welding\\s*)?wire\\b|\\b(?:0\\.8|1\\.0|1\\.2)\\s*mm\\s*(?:A18|SG2|ER70S|contact\\s*tip)\\b",
+    "label": "0.8mm / 1.0mm / 1.2mm welding wire",
+    "meaning": "MIG wire thickness; contact tips and drive rollers must match exact diameter.",
+    "group": "Welding",
+    "item_ids": [
+      "wel-mig",
+      "wel-tig"
+    ]
+  },
+  {
+    "pattern": "\\b(?:0\\.7|5|15)\\s*kg\\s*(?:spool|reel|mig|wire)\\b|\\b(?:D200|D300)\\b",
+    "label": "5kg (D200) / 15kg (D300) wire spool",
+    "meaning": "MIG reel sizes: 5kg fits portable inverters; 15kg fits industrial wire feeders.",
+    "group": "Welding",
+    "item_ids": [
+      "wel-mig"
+    ]
+  },
+  {
+    "pattern": "\\bMB\\s*(?:15|24|25|36|401|501)\\b|\\bWP[-\\s]?(?:9|17|18|20|26)\\b",
+    "label": "MB15 / MB25 / MB36 (and WP TIG) torch",
+    "meaning": "Standard Euro MIG or WP TIG torch size dictating compatible wear parts.",
+    "group": "Welding",
+    "item_ids": [
+      "wel-mig",
+      "wel-tig"
+    ]
+  },
+  {
+    "pattern": "\\b(?:E?6013|E?7018)\\b",
+    "label": "6013 vs 7018 arc welding rods",
+    "meaning": "6013 is general-purpose rod; 7018 low-hydrogen structural rod absorbs damp if opened.",
+    "group": "Welding",
+    "item_ids": [
+      "wel-arc"
+    ]
+  },
+  {
+    "pattern": "\\bEN\\s*379\\b|\\bDIN\\s*(?:9|10|11|12|13)\\s*shade\\b|\\bauto[-\\s]?darkening\\b",
+    "label": "EN 379 welding lens standard",
+    "meaning": "Standard rating auto-darkening welding filters for clarity and arc switching speed.",
+    "group": "Welding",
+    "item_ids": [
+      "saf-wsa"
+    ]
+  },
+  {
+    "pattern": "\\bSize\\s*[56789]\\b|\\b(?:Kee|Key)\\s*(?:Klamp|Clamp)\\s*(?:Size\\s*)?[56789]\\b",
+    "label": "Kee Klamp Size 5–9",
+    "meaning": "Tube sizing codes: Size 6 (33.7mm), 7 (42.4mm), 8 (48.3mm), 9 (60.3mm).",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "kee-kee",
+      "kee-kc",
+      "kee-qcl",
+      "kee-tub"
+    ]
+  },
+  {
+    "pattern": "\\b(?:26\\.9|33\\.7|42\\.4|48\\.3|60\\.3)\\s*(?:mm)?\\b",
+    "label": "Handrail tube ODs (26.9–60.3mm)",
+    "meaning": "Exact outside tube widths in mm matching Size 5–9 key clamps.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "kee-tub",
+      "kee-kee",
+      "kee-kc",
+      "qra-qin"
+    ]
+  },
+  {
+    "pattern": "\\b(?:BS\\s*)?EN\\s*10255\\b|\\bBS\\s*1387\\b",
+    "label": "BS EN 10255 (formerly BS 1387) tube",
+    "meaning": "Standard UK galvanised or bare steel tube spec for handrails and pipelines.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "kee-tub",
+      "kee-kee",
+      "vf-mir"
+    ]
+  },
+  {
+    "pattern": "\\b(?:DDA|Part\\s*M)\\b",
+    "label": "DDA / Part M accessible handrail",
+    "meaning": "Smooth warm-coated continuous public ramp rail without protruding clamps blocking hands.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "kee-dda",
+      "kee-tub"
+    ]
+  },
+  {
+    "pattern": "\\bBSP[PT]\\b",
+    "label": "BSPP (parallel) vs BSPT (tapered)",
+    "meaning": "British pipe threads: BSPP uses sealing washers; BSPT wedges tight with tape.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "vf-mir",
+      "vf-stf",
+      "vf-va1",
+      "pta-aia"
+    ]
+  },
+  {
+    "pattern": "\\bBSP\\b",
+    "label": "BSP (British Standard Pipe)",
+    "meaning": "55-degree UK pipe thread standard; never mixes with American NPT 60-degree threads.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "vf-mir",
+      "vf-stf",
+      "vf-hwt",
+      "vf-va1"
+    ]
+  },
+  {
+    "pattern": "\\bNPTF?\\b",
+    "label": "NPT (National Pipe Taper)",
+    "meaning": "American 60-degree tapered pipe thread; jams and leaks on British BSP fittings.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "vf-hwt",
+      "vf-stf",
+      "vf-va1"
+    ]
+  },
+  {
+    "pattern": "\\bPN\\s*(?:6|10|16|25|40|63|100)\\b",
+    "label": "PN16 / PN25 / PN40 pressure rating",
+    "meaning": "European flange pressure class in bar; bolt patterns never match American ANSI.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "vf-fln",
+      "vf-va1"
+    ]
+  },
+  {
+    "pattern": "\\bClass\\s*(?:150|300|600|1500|3000|6000)\\b|\\b(?:150|300|3000)\\s*lb\\s*(?:flange|fitting|elbow|tee|valve)\\b",
+    "label": "ANSI Class 150 / 300 / 3000",
+    "meaning": "American pressure ratings for bolted flanges and heavy forged steel pipe fittings.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "vf-fln",
+      "vf-hwt",
+      "vf-va1"
+    ]
+  },
+  {
+    "pattern": "\\bDN\\s*(?:8|10|15|20|25|32|40|50|65|80|100|125|150|200)\\b|\\b\\d{1,3}(?:mm|\")?\\s*NB\\b|\\bNB\\s*pipe\\b",
+    "label": "DN15–DN200 / NB (Nominal Bore)",
+    "meaning": "Approximate internal pipe bore in mm; actual outer pipe width is wider.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "vf-wld",
+      "vf-fln",
+      "vf-mir",
+      "vf-va1"
+    ]
+  },
+  {
+    "pattern": "\\bSch(?:edule)?\\s*(?:10|40|80|160)S?\\b",
+    "label": "Sch 40 / Sch 80 pipe schedule",
+    "meaning": "Pipe wall thickness grade; weld fittings must match pipe schedule exactly.",
+    "group": "Handrail & Pipework",
+    "item_ids": [
+      "vf-wld",
+      "vf-fln"
+    ]
+  },
+  {
+    "pattern": "\\bEN\\s*388\\b|\\bCut\\s*Level\\s*[A-F]\\b|\\bLevel\\s*[A-F]\\s*cut\\b|\\bCut\\s*[B-F]\\b|\\bCut\\s*A\\s*(?:glove|rated|rating|protection)\\b",
+    "label": "EN 388 / Cut Level A–F",
+    "meaning": "Glove abrasion/puncture score and ISO cut rating from light A to F.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-glo"
+    ]
+  },
+  {
+    "pattern": "\\b(?:EN\\s*)?ISO\\s*20345\\b",
+    "label": "EN ISO 20345 safety footwear",
+    "meaning": "Mandatory UK/EU safety boot standard requiring 200-joule crush-proof toe caps.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-sfw"
+    ]
+  },
+  {
+    "pattern": "\\b(?:S1P(?:L|S)?|S3(?:L|S)?|S7(?:L|S)?|SRC)\\b",
+    "label": "S1P / S3 / S3S / S7S / SRC footwear",
+    "meaning": "Boot ratings: S1P dry+midsole, S3/S3S outdoor water-repellent, S7S waterproof, SRC non-slip.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-sfw"
+    ]
+  },
+  {
+    "pattern": "\\bSB(?:P|A|E)?\\b",
+    "label": "SB (Safety Basic) footwear",
+    "meaning": "Basic 200J safety toe-cap boot; lacks water resistance unless marked S3 or S7.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-sfw"
+    ]
+  },
+  {
+    "pattern": "\\bEN\\s*166\\b|\\bEN\\s*ISO\\s*16321\\b",
+    "label": "EN 166 safety eyewear standard",
+    "meaning": "Eye protection standard; grinding requires Grade B medium-impact goggles or visors.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-eye"
+    ]
+  },
+  {
+    "pattern": "\\bEN\\s*397\\b",
+    "label": "EN 397 industrial safety helmet",
+    "meaning": "Construction hard hat standard; check expiry date printed inside shell before shipping.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-hee"
+    ]
+  },
+  {
+    "pattern": "\\bFFP[123]V?\\b",
+    "label": "FFP1 / FFP2 / FFP3 respirator mask",
+    "meaning": "Dust mask filter grade; FFP3 is mandatory for cutting concrete or silica.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-rep"
+    ]
+  },
+  {
+    "pattern": "\\b(?:EN\\s*)?ISO\\s*20471\\b|\\bHi[-\\s]?Vis\\s*Class\\s*[123]\\b",
+    "label": "EN ISO 20471 Hi-Vis Class 1–3",
+    "meaning": "Hi-vis clothing standard: Class 1 trousers, Class 2 vests, Class 3 jackets.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-rfc"
+    ]
+  },
+  {
+    "pattern": "\\bRIS[-\\s]?3279[-\\s]?TOM\\b|\\bGO/RT\\s*3279\\b",
+    "label": "RIS-3279-TOM / GO/RT 3279 rail orange",
+    "meaning": "UK railway orange hi-vis standard; yellow hi-vis is banned trackside.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-rfc"
+    ]
+  },
+  {
+    "pattern": "\\b(?:WLL|SWL)\\b",
+    "label": "WLL / SWL (Safe Working Load)",
+    "meaning": "Maximum legal lifting weight stamped on slings and shackles; never exceed.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-lst",
+      "han-ca3"
+    ]
+  },
+  {
+    "pattern": "\\bLOLER\\b",
+    "label": "LOLER (Lifting Operations Regulations)",
+    "meaning": "UK law requiring test certificates and 6-monthly inspections on all lifting gear.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-lst"
+    ]
+  },
+  {
+    "pattern": "\\bBS\\s*8599(?:-1)?\\b",
+    "label": "BS 8599-1 workplace first aid",
+    "meaning": "Current UK workplace first aid kit standard sized by staff headcount and risk.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "saf-fir"
+    ]
+  },
+  {
+    "pattern": "\\b(?:BS\\s*)?EN\\s*131(?:\\s*Pro(?:fessional)?)?\\b",
+    "label": "BS EN 131 Professional ladder",
+    "meaning": "Current UK ladder standard; commercial building sites demand EN 131 Professional grade.",
+    "group": "Safety & PPE",
+    "item_ids": [
+      "sit-ace"
+    ]
+  },
+  {
+    "pattern": "\\bMOQ\\b",
+    "label": "MOQ (Minimum Order Quantity)",
+    "meaning": "Smallest pack or batch quantity a supplier allows per purchase order.",
+    "group": "Coatings, Site & Buying",
+    "item_ids": [
+      "fix-bol",
+      "abr-cu2",
+      "saf-glo"
+    ]
+  },
+  {
+    "pattern": "\\b(?:UOM|per\\s*(?:100|1,?000)|P100|P1000)\\b|/\\s*(?:100|1,?000)\\b",
+    "label": "UOM / Per 100 / Per 1000 pricing",
+    "meaning": "Unit of measure; check fastener quotes are per 100 or 1,000, not each.",
+    "group": "Coatings, Site & Buying",
+    "item_ids": [
+      "fix-bol",
+      "fix-nut",
+      "fix-was",
+      "fix-scr"
+    ]
+  },
+  {
+    "pattern": "\\bUN\\s*1950\\b|\\bADR\\b|\\bLQ\\s*freight\\b",
+    "label": "UN1950 / ADR hazardous freight",
+    "meaning": "Dangerous-goods shipping rules for aerosols, fuels, and lithium packs; blocks normal post.",
+    "group": "Coatings, Site & Buying",
+    "item_ids": [
+      "coa-coa",
+      "coa-ma7",
+      "pta-nai",
+      "pta-bch"
+    ]
+  },
+  {
+    "pattern": "\\b(?:COSHH|MSDS|SDS\\s*(?:sheet|data))\\b",
+    "label": "COSHH / SDS safety data sheet",
+    "meaning": "Mandatory chemical hazard sheet required for paints, resins, oils, and cleaners.",
+    "group": "Coatings, Site & Buying",
+    "item_ids": [
+      "coa-coa",
+      "coa-se3",
+      "sit-oil",
+      "sit-clm"
+    ]
+  },
+  {
+    "pattern": "\\bNJUG\\b",
+    "label": "NJUG / Street Works UK utility colours",
+    "meaning": "UK underground pipe/cable colour code: yellow gas, blue water, black/red electric.",
+    "group": "Coatings, Site & Buying",
+    "item_ids": [
+      "sit-ma7",
+      "coa-ma7"
+    ]
+  },
+  {
+    "pattern": "\\b(?:VDE|IEC\\s*60900|1000\\s*V)\\b",
+    "label": "VDE / IEC 60900 (1000V insulated)",
+    "meaning": "Individually tested insulated hand tools certified safe for live electrical work.",
+    "group": "Coatings, Site & Buying",
+    "item_ids": [
+      "han-sc1",
+      "han-pli",
+      "han-gat"
+    ]
+  },
+  {
+    "pattern": "\\bUKAS\\b",
+    "label": "UKAS calibration certificate",
+    "meaning": "Accredited UK lab calibration certificate for precision gauges; adds cost and lead-time.",
+    "group": "Coatings, Site & Buying",
+    "item_ids": [
+      "han-cal",
+      "han-ta3",
+      "han-gau"
+    ]
+  },
+  {
+    "group": "Abrasives",
+    "label": "Disc size code (diameter x thickness x bore)",
+    "pattern": "\\b(?:100|115|125|178|180|230|300|355)\\s*x\\s*\\d+(?:\\.\\d+)?\\s*x\\s*(?:16|22|22\\.23|25\\.4)\\b",
+    "meaning": "Disc diameter x thickness x centre hole, in mm. 22mm bore fits most grinders.",
+    "item_ids": [
+      "abr-cu2",
+      "abr-gri"
+    ]
+  },
+  {
+    "group": "Power Tools",
+    "label": "kVA (transformer power rating)",
+    "pattern": "\\b\\d+(?:\\.\\d+)?\\s*kVA\\b",
+    "meaning": "Transformer power rating. Big grinders and saws need 3.3kVA or more.",
+    "item_ids": [
+      "pos-110"
+    ]
+  },
+  {
+    "group": "Welding",
+    "label": "Wire spool weight",
+    "pattern": "\\b(?:0\\.7|0\\.8|1|4\\.5|5|15|18)\\s*kg\\b(?=.*\\b(?:wire|spool|reel|MIG|SG2)\\b)|\\b(?:wire|spool|reel|MIG|SG2)\\b.*?\\b(?:0\\.7|0\\.8|1|4\\.5|5|15|18)\\s*kg\\b",
+    "meaning": "Spool weight; must fit the welder (15kg needs a full-size wire feeder).",
+    "item_ids": [
+      "wel-mig"
+    ]
+  },
+  {
+    "group": "Welding",
+    "label": "Tungsten electrode (TIG)",
+    "pattern": "\\b(?:thoriated|ceriated|lanthanated|zirconiated|pure)?\\s*tungstens?\\b",
+    "meaning": "Non-melting rod in a TIG torch; colour tip shows the type.",
+    "item_ids": [
+      "wel-tig"
+    ]
+  },
+  {
+    "group": "Handrail & Pipework",
+    "label": "Malleable iron fittings",
+    "pattern": "\\bmalleable(?:\\s+iron)?\\b",
+    "meaning": "Cast iron pipe fittings that bend slightly rather than crack; threaded BSP.",
+    "item_ids": [
+      "vf-mir"
+    ]
+  }
+]

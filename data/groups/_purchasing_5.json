@@ -1,0 +1,658 @@
+{
+  "coa-coa": {
+    "sold_as": "Single tins, aerosols, or outer cartons of 6/12; priced per unit.",
+    "enquiry_checklist": [
+      { "ask": "1K single-pack or 2K epoxy coating?", "why": "2K coatings need separate Part B hardener ordered." },
+      { "ask": "Exact RAL code and finish sheen?", "why": "Matt, satin, and gloss finishes cannot be mixed." },
+      { "ask": "Brush, roller, or spray application?", "why": "Spraying needs matching thinners and gun cleaner." },
+      { "ask": "Tin volume or aerosol quantity?", "why": "Drums and bulk aerosols require ADR freight." }
+    ],
+    "spec_examples": [
+      "5L Tin / 400ml Aerosol",
+      "1K Alkyd / 2K Epoxy",
+      "Low-VOC / High-Solvent",
+      "RAL 7016 Satin",
+      "Touch Dry 2hr / Recoat 16hr"
+    ],
+    "buyer_tips": [
+      "Confirm 2K POs include both Part A base and Part B hardener.",
+      "Book ADR hazardous courier for Class 2 aerosols and Class 3 thinners.",
+      "Match thinner chemistry to paint type so coatings never gel.",
+      "Check special-mix RAL tinting MOQ and 3-5 day supplier lead times."
+    ]
+  },
+  "coa-dec": {
+    "sold_as": "Single tools, contractor packs, or full cases of tape.",
+    "enquiry_checklist": [
+      { "ask": "Water-based or strong solvent paint?", "why": "Cheap glued rollers dissolve in epoxy or xylene." },
+      { "ask": "Brush width or roller size?", "why": "4-inch mini rollers fit tight steel frames." },
+      { "ask": "General masking or UV-resistant tape?", "why": "Standard masking tape bakes onto steel outdoors." }
+    ],
+    "spec_examples": [
+      "50mm (2\") Brush",
+      "9\" Medium Pile",
+      "24mm x 50m",
+      "Thermo-Bonded Solvent-Proof"
+    ],
+    "buyer_tips": [
+      "Order thermo-bonded solvent-proof sleeves for fabricators using 2K metal paints.",
+      "Rotate masking tape stock FIFO; adhesive degrades within 12-18 months.",
+      "Verify supplier inner-pack MOQ before raising POs on loose brushes."
+    ]
+  },
+  "coa-se3": {
+    "sold_as": "Single tubes or trade boxes of 12/25; check SKU before ordering.",
+    "enquiry_checklist": [
+      { "ask": "290ml C3 cartridge or 400ml C4?", "why": "C4 and 600ml sausages need oversize guns." },
+      { "ask": "Neutral cure, hybrid polymer, or acetoxy?", "why": "Acetoxy silicone corrodes bare steel and stains stone." },
+      { "ask": "Gun-grade or handheld straw foam?", "why": "Gun-grade cans require an applicator gun and cleaner." },
+      { "ask": "Exact colour needed for the joint?", "why": "Slow colours expire before selling through." }
+    ],
+    "spec_examples": [
+      "290ml C3 Cartridge",
+      "MS Hybrid Polymer",
+      "Clear / Anthracite",
+      "Gun-Grade Canister",
+      "12-Month Shelf Life"
+    ],
+    "buyer_tips": [
+      "Verify single-tube vs box-of-12/25 supplier SKU to avoid 12x PO errors.",
+      "Cap stock to avoid 12-18 month shelf-life expiry on slow colours.",
+      "Enforce strict FIFO picking and check batch manufacture dates at goods-in.",
+      "Book ADR aerosol freight when ordering full cartons of PU expanding foam."
+    ]
+  },
+  "coa-ma7": {
+    "sold_as": "Single markers, cans, or trade boxes of 12/144.",
+    "enquiry_checklist": [
+      { "ask": "Cold or hot steel (up to 870°C)?", "why": "Standard paint pens burn off hot welds." },
+      { "ask": "Handheld spot spray or wheeled line paint?", "why": "Spot cans will not fit wheeled line trolleys." },
+      { "ask": "Oily, rusty, or smooth clean metal?", "why": "Rough rusty plate needs steel ball-tip markers." }
+    ],
+    "spec_examples": [
+      "Cold / Up to 870°C",
+      "3mm Bullet / Steel Ball",
+      "Inverted / Line Trolley",
+      "White / NJUG Yellow"
+    ],
+    "buyer_tips": [
+      "Buy paint markers and chalk in full 12 or 144 trade boxes.",
+      "Consolidate aerosol line-marking spray orders to reduce ADR hazardous courier costs.",
+      "Confirm spot-marker vs line-marker nozzle type on supplier PO lines."
+    ]
+  },
+  "kee-kc": {
+    "sold_as": "Individual fittings or supplier carton quantities; priced per fitting.",
+    "enquiry_checklist": [
+      { "ask": "Exact tube Outside Diameter in millimetres?", "why": "Generic size numbers vary between clamp brands." },
+      { "ask": "Value Key Clamp or branded Kee Klamp?", "why": "Commercial specs may require TÜV-certified Kee Klamp." },
+      { "ask": "Which fitting shapes and wall/floor flanges?", "why": "Ensures matching tees, elbows, and base plates." },
+      { "ask": "Are matching tube and anchors needed?", "why": "Fittings require BS EN 10255 steel tube." }
+    ],
+    "spec_examples": [
+      "48.3mm OD (Size 8)",
+      "BS EN 10255 Medium",
+      "HDG (BS EN ISO 1461)",
+      "39 Nm / 6mm Hex"
+    ],
+    "buyer_tips": [
+      "Check whether supplier cartons include pre-fitted grub screws before booking stock.",
+      "Consolidate heavy cast-iron orders on pallets to cut parcel weight surcharges.",
+      "Verify exact mm OD rather than generic size codes on POs."
+    ]
+  },
+  "kee-tub": {
+    "sold_as": "Per length (3.2m or 6.0-6.5m) or full mill bundles.",
+    "enquiry_checklist": [
+      { "ask": "Exact Outside Diameter in mm?", "why": "Nominal Bore inches differ from true OD." },
+      { "ask": "3.2m or 6.4m full mill length?", "why": "6.4m lengths require flatbed lorry delivery." },
+      { "ask": "Hot-Dip Galvanised or uncoated self-colour steel?", "why": "Self-colour rusts outdoors; HDG suits external rails." },
+      { "ask": "Medium 3.2mm or Heavy 4.0mm wall?", "why": "Thick walls resist crushing under clamp screws." }
+    ],
+    "spec_examples": [
+      "42.4mm / 48.3mm OD",
+      "3.2mm Medium Wall",
+      "1-1/2\" NB = 48.3mm OD",
+      "3.2m / 6.4m Length"
+    ],
+    "buyer_tips": [
+      "Confirm delivery access; 6.4m tube requires flatbed haulage, not parcel couriers.",
+      "Order matching clamps and tube together for single-vehicle galvanised delivery.",
+      "Always specify mm OD alongside NB inches on mill purchase orders."
+    ]
+  },
+  "kee-qcl": {
+    "sold_as": "Individual cast-iron fittings or bulk trade boxes; priced per unit.",
+    "enquiry_checklist": [
+      { "ask": "Exact pipe OD and manufacturer code?", "why": "C42 and Size 7 both fit 42.4mm OD." },
+      { "ask": "Matching an existing handrail run?", "why": "Mixing clamp brands looks visibly uneven." },
+      { "ask": "Is TÜV load certification mandatory?", "why": "Commercial fall-protection edges may require certificates." }
+    ],
+    "spec_examples": [
+      "C42 (42.4mm) / D48 (48.3mm)",
+      "Malleable Iron HDG",
+      "BS EN 14122-3"
+    ],
+    "buyer_tips": [
+      "Confirm supplier packs include grub screws pre-fitted so loose screws are not lost.",
+      "Do not mix Q-Clamp and Kee Klamp castings on one PO.",
+      "Request third-party load test certificates if supplying commercial fall-protection projects."
+    ]
+  },
+  "kee-kee": {
+    "sold_as": "Individual fittings or box quantities; priced per fitting.",
+    "enquiry_checklist": [
+      { "ask": "Exact Kee size (Size 5-9)?", "why": "Size 7 (42.4mm) and Size 8 (48.3mm) differ." },
+      { "ask": "Exact Kee part codes (e.g. 10-8)?", "why": "Code sets fitting shape and tube socket." },
+      { "ask": "Is branded TÜV Kee Klamp mandated?", "why": "Generic swaps fail strict site inspections." },
+      { "ask": "Standard industrial rail or DDA ramp?", "why": "Public ramps need smooth Kee Access fittings." }
+    ],
+    "spec_examples": [
+      "Size 8 (48.3mm OD)",
+      "TÜV 900kg Slip Load",
+      "HDG + Kee Koat Screws",
+      "BS EN ISO 14122-3 / BS 6180"
+    ],
+    "buyer_tips": [
+      "Never substitute generic Key Clamp when drawings specify branded Kee Klamp.",
+      "Check Kee Safety carton MOQ and lead times on slow Size 5/9 codes.",
+      "Verify Kee Koat grub screws are supplied with every fitting carton."
+    ]
+  },
+  "kee-alk": {
+    "sold_as": "Individual aluminium fittings or box quantities; priced per unit.",
+    "enquiry_checklist": [
+      { "ask": "Size 6, 7, or 8 tube?", "why": "Kee Lite only covers 33.7, 42.4, 48.3mm OD." },
+      { "ask": "Pairing with aluminium or stainless tube?", "why": "Bare steel causes galvanic corrosion outdoors." },
+      { "ask": "Standard handrail or heavy machinery barrier?", "why": "Aluminium has lower strength than cast iron." }
+    ],
+    "spec_examples": [
+      "Size 7 (42.4mm OD)",
+      "1/3 Weight vs Iron",
+      "A356-T6 + Stainless Screws"
+    ],
+    "buyer_tips": [
+      "Order L-prefix SKUs (e.g. L10-7) and confirm stainless grub screws are included.",
+      "Check supplier stock and lead time; Kee Lite moves slower than iron.",
+      "Source matching aluminium or stainless tube for coastal marine enquiries."
+    ]
+  },
+  "kee-bal": {
+    "sold_as": "Priced and sold per individual upright stanchion post.",
+    "enquiry_checklist": [
+      { "ask": "2-ball or 3-ball post height?", "why": "Industrial platforms usually require 1100mm tall posts." },
+      { "ask": "What horizontal rail OD passes through?", "why": "48.3mm posts often take 33.7mm or 42.4mm rails." },
+      { "ask": "Flat, side-palm, or cranked baseplate?", "why": "Must match floor or steel beam mounting." },
+      { "ask": "Self-colour bare steel or HDG?", "why": "Self-colour is for welding; HDG bolts straight down." }
+    ],
+    "spec_examples": [
+      "1100mm 2-Ball Post",
+      "42.4mm OD Ball Bore",
+      "Flat / Side-Palm Base",
+      "HDG / Self-Colour"
+    ],
+    "buyer_tips": [
+      "Confirm lead times on raked stair and palm-base posts before promising delivery.",
+      "Verify both stem OD and ball-hole bore on every stanchion PO.",
+      "Book pallet haulage for bulk post orders due to length and weight."
+    ]
+  },
+  "kee-dda": {
+    "sold_as": "Individual 500-series fittings and 42.4mm tube lengths.",
+    "enquiry_checklist": [
+      { "ask": "New handrail or retro-fit to 48.3mm?", "why": "Retro-fit brackets clamp onto existing 48.3mm posts." },
+      { "ask": "Raw galvanised or powder-coated RAL colour?", "why": "Powder-coated RAL adds 5-10 days lead time." },
+      { "ask": "Include D-returns and internal joiners?", "why": "Part M requires closed ends and smooth joints." },
+      { "ask": "Wall-mounted or floor-bolted upright posts?", "why": "Determines wall brackets vs upright saddle fittings." }
+    ],
+    "spec_examples": [
+      "Size 7 (42.4mm OD)",
+      "Part M / Equality Act",
+      "RAL 1021 Powder Coat"
+    ],
+    "buyer_tips": [
+      "Allow 5-10 working days lead time for custom RAL powder-coated DDA orders.",
+      "Order 500-series Kee Access fittings, never standard 10-7 tees, for ramps.",
+      "Ensure D-returns, wall brackets, and internal spigots are all on one PO."
+    ]
+  },
+  "kee-keg": {
+    "sold_as": "System kits or individual uprights, PVC weights, and clamps.",
+    "enquiry_checklist": [
+      { "ask": "Roof type: membrane, concrete, or metal?", "why": "Standing-seam roofs use Topfix clamps, not weights." },
+      { "ask": "Is parapet under 150mm high?", "why": "Low parapets legally require clip-on toeboards." },
+      { "ask": "Total linear metres and corner count?", "why": "Sets exact upright, weight, and tube quantities." },
+      { "ask": "Access hatch or ladder gate needed?", "why": "Roof openings need self-closing Kee Gates." }
+    ],
+    "spec_examples": [
+      "BS 13700 / EN 14122-3",
+      "25kg PVC Counterweight",
+      "1100mm / 48.3mm OD",
+      "Single-Ply Membrane / Topfix"
+    ],
+    "buyer_tips": [
+      "Always book tail-lift pallet haulage; 25kg PVC weights exceed parcel carrier limits.",
+      "Obtain roof survey dimensions and membrane details before raising supplier POs.",
+      "Confirm BS 13700 compliance certificates and layout drawings with Kee Safety.",
+      "Check stock vs made-to-order lead times on folding and Topfix kits."
+    ]
+  },
+  "pow-grd": {
+    "sold_as": "Single machines; sold Body Only or full battery kit.",
+    "enquiry_checklist": [
+      { "ask": "18V cordless, 110V CTE, or 230V?", "why": "Commercial UK sites reject 230V corded grinders." },
+      { "ask": "Disc size: 115mm, 125mm, or 230mm?", "why": "Guards and RPM only match one size." },
+      { "ask": "Body Only or with batteries/charger?", "why": "Naked tools ship without batteries or chargers." },
+      { "ask": "Paddle deadman or lock-on slide switch?", "why": "Many Tier-1 sites ban lock-on slide switches." }
+    ],
+    "spec_examples": [
+      "125mm (5\")",
+      "110V CTE / 18V",
+      "Paddle (Deadman) Switch",
+      "M14 Spindle"
+    ],
+    "buyer_tips": [
+      "Verify suffix codes (Z, 0) on POs to confirm Body Only vs Kit.",
+      "Check 110V yellow CTE plug vs 230V plug before raising corded grinder POs.",
+      "Confirm brand battery platform (LXT, M18, Bosch 18V) matches customer's existing fleet."
+    ]
+  },
+  "pow-drs": {
+    "sold_as": "Single drills; sold Body Only, carry-case kit, or mag kit.",
+    "enquiry_checklist": [
+      { "ask": "Combi, SDS+ concrete, or magnetic drill?", "why": "Each uses a completely different chuck/shank." },
+      { "ask": "18V cordless, 110V CTE, or 230V?", "why": "Sites mandate 110V; batteries are brand-locked." },
+      { "ask": "Body Only or 2x battery kit?", "why": "Similar SKUs differ by one suffix letter." },
+      { "ask": "Max hole diameter in steel/concrete?", "why": "Sets mag drill magnet hold and stroke." }
+    ],
+    "spec_examples": [
+      "SDS+ / 19mm Weldon",
+      "10,000N / 50mm Cut",
+      "18V M18 / LXT",
+      "135 Nm Brushless"
+    ],
+    "buyer_tips": [
+      "Verify Body Only vs Kit suffix letters before confirming Makita/Milwaukee POs.",
+      "Confirm Rotabroach mag drill POs include safety chain, carry case, and coolant bottle.",
+      "Check 110V vs 230V voltage on all corded SDS and mag drill orders."
+    ]
+  },
+  "pow-imw": {
+    "sold_as": "Single guns; sold Body Only or battery kit.",
+    "enquiry_checklist": [
+      { "ask": "Hex bit driver or square-drive socket?", "why": "Sockets need square drive; bits need hex." },
+      { "ask": "Hog ring or detent pin anvil?", "why": "Steel erectors need detent pins at height." },
+      { "ask": "Bolt sizes and breakaway torque needed?", "why": "M24+ bolts need high-torque 3/4\" guns." },
+      { "ask": "Body Only or full battery kit?", "why": "Batteries are brand-locked and sold separately." }
+    ],
+    "spec_examples": [
+      "1/2\" Square Drive",
+      "1,356 Nm Breakaway",
+      "Detent Pin / Hog Ring"
+    ],
+    "buyer_tips": [
+      "Check SKU suffix carefully for Body Only vs Kit and Hog vs Pin anvil.",
+      "Verify 18V battery platform lock-in matches the buyer's existing tools before ordering.",
+      "Confirm whether calibrated torque wrenches are needed instead for HSFG structural bolts."
+    ]
+  },
+  "pow-air": {
+    "sold_as": "Individual compressors or air tools; hoses/couplings priced separately.",
+    "enquiry_checklist": [
+      { "ask": "Compressor FAD CFM vs tool CFM?", "why": "Compressor FAD output must beat tool demand." },
+      { "ask": "13A plug or 16A/32A workshop supply?", "why": "3HP compressors often trip standard 13A sockets." },
+      { "ask": "UK PCL or Euro airline couplings?", "why": "Euro and PCL fittings do not interchange." },
+      { "ask": "Is an FRL air-prep unit fitted?", "why": "Un-oiled wet air ruins pneumatic vane motors." }
+    ],
+    "spec_examples": [
+      "8 CFM @ 90 PSI",
+      "11 CFM FAD",
+      "PCL / 1/4\" BSP"
+    ],
+    "buyer_tips": [
+      "Book tail-lift pallet delivery for heavy belt-drive compressors and check site access.",
+      "Confirm FAD CFM exceeds tool consumption before sourcing compressors and air grinders.",
+      "Verify 13A vs 16A/400V electrical supply and PCL coupling compatibility on POs."
+    ]
+  },
+  "pow-ri3": {
+    "sold_as": "Single cordless/air tools; mandrels sold individually or in sets.",
+    "enquiry_checklist": [
+      { "ask": "Largest thread size (M4 to M12)?", "why": "Sets tool pulling force and mandrel kit." },
+      { "ask": "Aluminium, steel, or stainless steel rivnuts?", "why": "Stainless M10/M12 inserts stall light-duty guns." },
+      { "ask": "18V cordless or air-hydraulic workshop gun?", "why": "Air-hydraulic guns need compressed air on benches." },
+      { "ask": "Body Only, kit, or spare mandrels?", "why": "Mandrels wear out and are consumables." }
+    ],
+    "spec_examples": [
+      "M4–M10 Stainless",
+      "20 kN Pull Force",
+      "7mm / Auto Spin-Off"
+    ],
+    "buyer_tips": [
+      "Verify stainless steel M10/M12 kN rating before purchasing cordless rivnut guns.",
+      "Stock spare M5, M6, M8, and M10 mandrels alongside setting tools.",
+      "Double-check POW/RI3 tool SKUs vs FIX/RI3 fastener SKUs to prevent PO errors."
+    ]
+  },
+  "pow-saw": {
+    "sold_as": "Single machines; sold Body Only or battery/corded kit.",
+    "enquiry_checklist": [
+      { "ask": "Abrasive chop saw or TCT cold-cut?", "why": "TCT blades shatter on high-RPM abrasive saws." },
+      { "ask": "18V cordless, 110V CTE, or 230V?", "why": "Site work needs 110V or cordless." },
+      { "ask": "Hot-works restrictions requiring spark-free band saws?", "why": "Band saws cut strut with minimal sparks." },
+      { "ask": "Blade diameter, bore, and kit status?", "why": "Confirms Body Only and blade compatibility." }
+    ],
+    "spec_examples": [
+      "355mm x 25.4mm Bore",
+      "TCT Cold-Cut (1,300 RPM)",
+      "110V CTE / 18V"
+    ],
+    "buyer_tips": [
+      "Check machine RPM before pairing chop saws with abrasive vs TCT blades.",
+      "Confirm Body Only vs Kit and 110V vs 230V on all saw POs.",
+      "Book pallet freight for heavy benchtop 355mm metal chop saws."
+    ]
+  },
+  "pow-bnb": {
+    "sold_as": "Single portable booster packs or wheeled workshop charger units.",
+    "enquiry_checklist": [
+      { "ask": "12V vans or 24V heavy plant?", "why": "12V-only boosters cannot start 24V diggers." },
+      { "ask": "Vehicle battery or power-tool battery charger?", "why": "Drill chargers sit in PTA, not POW/B&B." },
+      { "ask": "Lead-acid, AGM, or lithium batteries?", "why": "Modern AGM vans need smart regulated chargers." },
+      { "ask": "13A plug or 16A/32A workshop supply?", "why": "Large wheeled boost chargers exceed 13A sockets." }
+    ],
+    "spec_examples": [
+      "Dual 12V / 24V",
+      "1,600 CA / 3,200 PA",
+      "AGM / Lead-Acid"
+    ],
+    "buyer_tips": [
+      "Avoid overstocking AGM boosters; top-up charge warehouse stock every 3 months.",
+      "Verify lithium or lead-acid ADR transport rules on portable jump-pack shipments.",
+      "Confirm 13A vs 16A/32A mains plug requirement on wheeled workshop chargers."
+    ]
+  },
+  "pow-hea": {
+    "sold_as": "Single portable or wheeled units; priced per machine.",
+    "enquiry_checklist": [
+      { "ask": "Open ventilated bay or enclosed room?", "why": "Direct-fired gas/diesel heaters produce toxic fumes." },
+      { "ask": "13A 230V, 110V, or 400V 3-phase?", "why": "Electric heaters over 3kW exceed 13A plugs." },
+      { "ask": "Room size or kW/BTU output needed?", "why": "Sets heating power or dehumidifier extraction rate." },
+      { "ask": "Dehumidifier tank or continuous drain hose?", "why": "Unattended drying sites need continuous drain hoses." }
+    ],
+    "spec_examples": [
+      "15 kW (51,000 BTU)",
+      "3-Phase Electric (Fume-Free)",
+      "50L/Day Continuous Drain"
+    ],
+    "buyer_tips": [
+      "Pre-order winter heaters and dryers by September before supplier seasonal stockouts.",
+      "Verify 13A vs 16A/32A 400V 3-phase plug spec on electric heater POs.",
+      "Book pallet delivery for large industrial dehumidifiers and wheeled space heaters."
+    ]
+  },
+  "pow-lit": {
+    "sold_as": "Single lamps, twin tripods, or festoon cable reels.",
+    "enquiry_checklist": [
+      { "ask": "110V CTE, 230V, or 18V battery?", "why": "110V yellow plugs require a site transformer." },
+      { "ask": "Outdoor rain use or indoor dry?", "why": "Outdoor site lighting requires IP65 weather sealing." },
+      { "ask": "Tripod flood, magnetic lamp, or festoon?", "why": "Matches mounting style to site area." }
+    ],
+    "spec_examples": [
+      "5,000 lm / 5000K",
+      "IP65 / IK08",
+      "110V CTE / 18V"
+    ],
+    "buyer_tips": [
+      "Check whether 110V transformers and splitters are needed alongside 110V light POs.",
+      "Source sealed LED festoons instead of fragile glass-bulb strings for site compliance.",
+      "Stock up early before October clocks change when winter demand spikes."
+    ]
+  },
+  "pow-ri2": {
+    "sold_as": "Single cordless/air tools; nosepieces and jaws stocked separately.",
+    "enquiry_checklist": [
+      { "ask": "Max rivet diameter (3.2mm to 6.4mm)?", "why": "6.4mm structural rivets need heavy 18V/air guns." },
+      { "ask": "Aluminium, steel, or stainless steel rivets?", "why": "Stainless steel demands 18-20kN pulling force." },
+      { "ask": "Cordless or air-hydraulic, Body Only?", "why": "Confirms battery platform and kit contents." }
+    ],
+    "spec_examples": [
+      "3.2mm – 6.4mm",
+      "20 kN Pull Force",
+      "Aluminium / Stainless"
+    ],
+    "buyer_tips": [
+      "Stock spare jaw sets and nosepieces; stainless rivets wear jaws rapidly.",
+      "Verify 12V vs 18V kN pull force against customer's largest rivet size.",
+      "Separate POW/RI2 tool POs from FIX/RI2 blind rivet fastener POs."
+    ]
+  },
+  "saf-glo": {
+    "sold_as": "Single pairs, 12-pair packs, or 120-pair master cartons.",
+    "enquiry_checklist": [
+      { "ask": "Minimum EN 388 Cut Level (A-F)?", "why": "UK steel sites mandate Level C or D-F." },
+      { "ask": "Dry assembly, oily steel, or welding?", "why": "PU slips in oil; welding needs leather." },
+      { "ask": "Glove sizes (7/S to 11/XXL)?", "why": "Wrong sizes cause workers to remove gloves." },
+      { "ask": "Pair price or pack-of-12 quantity?", "why": "Avoids 12x quantity mistakes on orders." }
+    ],
+    "spec_examples": [
+      "Cut Level D / E",
+      "Sandy Nitrile",
+      "4X43D"
+    ],
+    "buyer_tips": [
+      "Verify supplier pricing is per pair vs per 12-pair pack on POs.",
+      "Order size curves weighted toward Size 9 (L) and Size 10 (XL).",
+      "Confirm UKCA/CE declarations and EN 388 test certificates from glove suppliers."
+    ]
+  },
+  "saf-rfc": {
+    "sold_as": "Individual garments; priced per piece (check embroidery MOQ).",
+    "enquiry_checklist": [
+      { "ask": "Yellow or RIS-3279-TOM rail orange?", "why": "UK rail sites strictly ban yellow hi-vis." },
+      { "ask": "EN ISO 20471 Class 2 or 3?", "why": "High-speed roads require full Class 3 coverage." },
+      { "ask": "Waterproof EN 343 outer coat needed?", "why": "Standard vests do not protect against rain." },
+      { "ask": "Garment sizes and custom logo embroidery?", "why": "Custom branding adds 7-14 days lead time." }
+    ],
+    "spec_examples": [
+      "EN ISO 20471 Class 3",
+      "RIS-3279-TOM Rail Orange",
+      "EN 343 Class 3:3"
+    ],
+    "buyer_tips": [
+      "Allow 7-14 working days extra lead time for heat-seal or embroidered logos.",
+      "Never substitute yellow for RIS-3279-TOM orange on rail contract POs.",
+      "Check supplier pack MOQs across XS-5XL sizes before promising next-day dispatch."
+    ]
+  },
+  "saf-wsa": {
+    "sold_as": "Single helmets, gauntlets per pair, cover lenses in 10-packs.",
+    "enquiry_checklist": [
+      { "ask": "MIG/Stick welding or low-amp TIG?", "why": "Low-amp TIG needs 4-sensor helmets and thin gloves." },
+      { "ask": "Exact helmet model for cover lenses?", "why": "Clear outer lenses are strictly model-specific." },
+      { "ask": "Indoor mild steel needing PAPR airflow?", "why": "HSE fume rules often require air-fed hoods." },
+      { "ask": "FR Proban/Bizweld clothing or leather aprons?", "why": "Standard polyester melts under molten weld spatter." }
+    ],
+    "spec_examples": [
+      "EN 379 1/1/1/1",
+      "DIN 9–13 / Grind",
+      "EN 12477 Type A (MIG)"
+    ],
+    "buyer_tips": [
+      "Order matching inner and outer polycarbonate cover lenses in 10-packs with helmets.",
+      "Verify PAPR battery/filter stock and 1-2 week lead times on air-fed units.",
+      "Confirm EN 379 1/1/1/1 optical certification and 4-sensor spec with suppliers."
+    ]
+  },
+  "saf-wwr": {
+    "sold_as": "Individual garments or multipacks; priced per garment.",
+    "enquiry_checklist": [
+      { "ask": "Waist size and Short, Reg, or Tall?", "why": "Wrong leg length misplaces knee-pad pockets." },
+      { "ask": "Welders needing EN ISO 11611/11612 FR?", "why": "Normal poly-cotton melts around welding sparks." },
+      { "ask": "Custom embroidered or printed company logos?", "why": "Branding adds lead time and prevents returns." },
+      { "ask": "Include EN 14404 slide-in knee pads?", "why": "Trousers rarely ship with knee pads fitted." }
+    ],
+    "spec_examples": [
+      "300 GSM Poly-Cotton",
+      "32\" Waist / 31\" Reg",
+      "EN ISO 11612 FR"
+    ],
+    "buyer_tips": [
+      "Verify waist AND leg length (29/31/33\") on POs; suppliers charge restocking fees.",
+      "Confirm logo artwork approval and 10-14 day embroidery lead time before ordering.",
+      "Check brand sizing charts; Portwest and Scruffs cuts differ across core sizes."
+    ]
+  },
+  "saf-eye": {
+    "sold_as": "Single pairs or dispenser boxes of 10-20 pairs.",
+    "enquiry_checklist": [
+      { "ask": "General site (F) or grinding (B)?", "why": "Angle grinding requires Grade B goggles/visors." },
+      { "ask": "Anti-fog (N) and anti-scratch (K) needed?", "why": "Dust masks fog uncoated safety glasses fast." },
+      { "ask": "Clear, smoke tint, or prescription overspec?", "why": "Spectacle wearers need wide-frame overspecs or goggles." }
+    ],
+    "spec_examples": [
+      "EN 166 Grade B",
+      "Class 1 BT",
+      "KN (Anti-Scratch/Anti-Fog)"
+    ],
+    "buyer_tips": [
+      "Buy high-turn clear safety glasses in dispenser boxes of 10 or 20.",
+      "Confirm EN 166 Grade B rating on goggles/visors for grinding contracts.",
+      "Keep replacement face-shield visors in stock matching your stocked browguards."
+    ]
+  },
+  "saf-lst": {
+    "sold_as": "Individual slings, eye bolts, or ratchet strap sets.",
+    "enquiry_checklist": [
+      { "ask": "Crane lifting or lorry load tie-down?", "why": "Ratchet straps are strictly illegal for lifting." },
+      { "ask": "Required Working Load Limit (tonnes)?", "why": "Sets EN 1492 sling colour and capacity." },
+      { "ask": "Sling length or eye-bolt metric thread?", "why": "DIN 580/582 eyes range from M8-M30." },
+      { "ask": "Need LOLER test certificate with delivery?", "why": "Lifting gear requires traceable test certificates." }
+    ],
+    "spec_examples": [
+      "2T WLL vs 2,000 daN LC",
+      "Green (2 Tonne) / 3m",
+      "LOLER Test Certificate"
+    ],
+    "buyer_tips": [
+      "Never source EN 12195-2 ratchet straps when a customer needs lifting gear.",
+      "Ensure suppliers provide traceable LOLER test certificates with every lifting sling batch.",
+      "Stock protective wear sleeves alongside flat webbing slings for sharp steel edges.",
+      "Verify DIN 580 male vs DIN 582 female eye thread on POs."
+    ]
+  },
+  "saf-rep": {
+    "sold_as": "Boxes of 5/10/20 disposable masks; respirators and filters priced separately.",
+    "enquiry_checklist": [
+      { "ask": "Concrete silica dust or paint vapours?", "why": "Silica needs FFP3; solvents need A/ABEK cartridges." },
+      { "ask": "Disposable FFP3, half-mask, or PAPR hood?", "why": "Bearded workers fail tight mask face-fit tests." },
+      { "ask": "Exact respirator brand for spare filters?", "why": "Filter cartridges are strictly brand-locked (e.g. JSP)." },
+      { "ask": "Valved or unvalved disposable masks?", "why": "Valves cut heat and stop eyewear fogging." }
+    ],
+    "spec_examples": [
+      "FFP3 (APF 20)",
+      "Valved Fold-Flat",
+      "Clean-Shaven / PAPR Hood",
+      "ABEK1P3 Twin Filter"
+    ],
+    "buyer_tips": [
+      "Enforce strict FIFO stock rotation; masks and gas filters expire in 3-5 years.",
+      "Match replacement filter SKUs to the exact respirator brand (e.g. JSP PressToCheck).",
+      "Verify PAPR battery and charger lead times before quoting large bearded-crew orders."
+    ]
+  },
+  "saf-hee": {
+    "sold_as": "Individual helmets; replacement harnesses and straps priced singly or packs.",
+    "enquiry_checklist": [
+      { "ask": "EN 397 hard hat or bump cap?", "why": "EN 812 bump caps are banned on sites." },
+      { "ask": "Which site role colour is required?", "why": "UK sites enforce white, black, blue, orange." },
+      { "ask": "Vented shell or unvented electrical rating?", "why": "Live electrical work needs unvented 1000V helmets." },
+      { "ask": "4-point chin strap or wheel ratchet?", "why": "Working at height requires 4-point chin straps." }
+    ],
+    "spec_examples": [
+      "EN 397 Hard Hat",
+      "Wheel Ratchet",
+      "Unvented EN 50365 1000V",
+      "5-Year UV Expiry"
+    ],
+    "buyer_tips": [
+      "Check moulded manufacture date stamps at goods-in; shelf-life ticks from manufacture date.",
+      "Avoid overbuying slow helmet colours that age out before selling through.",
+      "Confirm custom helmet logo printing MOQ and 2-3 week supplier lead times."
+    ]
+  },
+  "saf-sfw": {
+    "sold_as": "Priced and sold per pair across UK sizes 3-14.",
+    "enquiry_checklist": [
+      { "ask": "Indoor S1P or outdoor S3/S3S/S7S?", "why": "UK building sites reject dry-use S1P trainers." },
+      { "ask": "Laced ankle boots or pull-on riggers?", "why": "Many Tier-1 sites ban slip-on rigger boots." },
+      { "ask": "Exact UK shoe size (3-14)?", "why": "Size exchanges create expensive return freight." },
+      { "ask": "Metal-free composite or 300°C HRO sole?", "why": "Security sites need composite; welders need HRO." }
+    ],
+    "spec_examples": [
+      "S3S / S7S Waterproof",
+      "Composite Metal-Free",
+      "SR / FO / LG"
+    ],
+    "buyer_tips": [
+      "Stock core UK sizes 8-11 deepest; special order extreme sizes 3-5 and 13-14.",
+      "Confirm EN ISO 20345:2022 S3S/S7S compliance certs during transition from 2011 S3 stock.",
+      "Check supplier size-exchange and restocking fees before ordering non-stock footwear styles."
+    ]
+  },
+  "saf-her": {
+    "sold_as": "Single ear defenders or dispenser boxes of 200-500 earplug pairs.",
+    "enquiry_checklist": [
+      { "ask": "Headband, earplugs, or helmet-mounted defenders?", "why": "Helmet clips must match the helmet brand." },
+      { "ask": "Required SNR decibel attenuation (dB)?", "why": "Excessive SNR blocks site alarms and warnings." },
+      { "ask": "Single pairs or bulk dispenser refill pods?", "why": "Site entrances buy bulk dispenser refill pods." }
+    ],
+    "spec_examples": [
+      "SNR 32 dB",
+      "EN 352-3 Helmet-Mounted",
+      "H:34 M:29 L:22"
+    ],
+    "buyer_tips": [
+      "Verify EN 352-3 helmet-clip compatibility (e.g. JSP EVO) before raising POs.",
+      "Stock hygiene cushion replacement kits alongside headband and helmet-mounted ear defenders.",
+      "Check dispenser carton quantities (200-500 pairs) vs single-pair box SKUs on POs."
+    ]
+  },
+  "saf-fir": {
+    "sold_as": "Single kits, wall stations, refill packs, or saline cases.",
+    "enquiry_checklist": [
+      { "ask": "Workplace BS 8599-1 Small, Medium, or Large?", "why": "Kit size depends on headcount and risk." },
+      { "ask": "Full boxed kit or refill pack?", "why": "Refills restock existing boxes at lower cost." },
+      { "ask": "Need eyewash stations or burn kits?", "why": "Grinding and welding shops need extra eye/burn care." }
+    ],
+    "spec_examples": [
+      "BS 8599-1 Medium Kit",
+      "4-Year Sterile Expiry",
+      "Burn Gel + Foil Blanket"
+    ],
+    "buyer_tips": [
+      "Enforce strict FIFO rotation; sterile saline and dressings carry 3-5 year expiry dates.",
+      "Reject outdated HSE 10/20/50 kits; order compliant BS 8599-1:2019 stock only.",
+      "Check minimum 18-month remaining shelf life on supplier deliveries at goods-in."
+    ]
+  },
+  "saf-sin": {
+    "sold_as": "Single signs; priced per board or sticker.",
+    "enquiry_checklist": [
+      { "ask": "Rigid PVC, vinyl sticker, or Correx?", "why": "Mesh site fencing needs Rigid PVC or Correx." },
+      { "ask": "Sign dimensions and viewing distance?", "why": "Large outdoor gates need 400x600mm+ boards." },
+      { "ask": "Need photoluminescent glow for exits?", "why": "Windowless plants need glow-in-the-dark fire exit signs." },
+      { "ask": "Custom company branding or Chapter 8?", "why": "Custom site boards carry supplier print lead times." }
+    ],
+    "spec_examples": [
+      "BS EN ISO 7010",
+      "1.2mm Rigid PVC",
+      "300x400mm Photoluminescent"
+    ],
+    "buyer_tips": [
+      "Verify Rigid PVC/Correx vs self-adhesive vinyl on POs to avoid site fencing returns.",
+      "Order only BS EN ISO 7010 compliant pictogram stock from approved signage suppliers.",
+      "Confirm artwork proof and 5-10 day lead time on custom multi-message site boards."
+    ]
+  }
+}

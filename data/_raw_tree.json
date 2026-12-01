@@ -1,0 +1,1445 @@
+{
+  "fetched": "2026-12-01",
+  "groups": [
+    {
+      "code": "ABR",
+      "name": "Abrasives",
+      "url": "https://www.parkertools.co.uk/group/ABR/Abrasives",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Cutting Discs",
+          "code": "CU2",
+          "url": "https://www.parkertools.co.uk/class/ABR/CU2/Cutting-Discs",
+          "count": null
+        },
+        {
+          "name": "Sanding",
+          "code": "SAN",
+          "url": "https://www.parkertools.co.uk/class/ABR/SAN/Sanding",
+          "count": null
+        },
+        {
+          "name": "Grinding Discs,Wheels & Stones",
+          "code": "GRI",
+          "url": "https://www.parkertools.co.uk/class/ABR/GRI/Grinding-Discs%2CWheels-%26-Stones",
+          "count": null
+        },
+        {
+          "name": "Wire Brushes",
+          "code": "WIR",
+          "url": "https://www.parkertools.co.uk/class/ABR/WIR/Wire-Brushes",
+          "count": null
+        },
+        {
+          "name": "Diamond Cutting & Grinding",
+          "code": "DIA",
+          "url": "https://www.parkertools.co.uk/class/ABR/DIA/Diamond-Cutting-%26-Grinding",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "QRA",
+      "name": "Balustrade & Balcony",
+      "url": "https://www.parkertools.co.uk/group/QRA/Balustrade-%26-Balcony",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Aluminium Profile - Balustrade",
+          "code": "ALU",
+          "url": "https://www.parkertools.co.uk/class/QRA/ALU/Aluminium-Profile-Balustrade",
+          "count": null
+        },
+        {
+          "name": "Easy Glass Accessories",
+          "code": "QEA",
+          "url": "https://www.parkertools.co.uk/class/QRA/QEA/Easy-Glass-Accessories",
+          "count": null
+        },
+        {
+          "name": "Glass Clamp Accessories",
+          "code": "QGA",
+          "url": "https://www.parkertools.co.uk/class/QRA/QGA/Glass-Clamp-Accessories",
+          "count": null
+        },
+        {
+          "name": "Indoor Easy Glass 304",
+          "code": "QIE",
+          "url": "https://www.parkertools.co.uk/class/QRA/QIE/Indoor-Easy-Glass-304",
+          "count": null
+        },
+        {
+          "name": "Indoor Glass Clamp Zinc",
+          "code": "QIZ",
+          "url": "https://www.parkertools.co.uk/class/QRA/QIZ/Indoor-Glass-Clamp-Zinc",
+          "count": null
+        },
+        {
+          "name": "Indoor Glass Clamp 304",
+          "code": "QIG",
+          "url": "https://www.parkertools.co.uk/class/QRA/QIG/Indoor-Glass-Clamp-304",
+          "count": null
+        },
+        {
+          "name": "Indoor Railing Zinc",
+          "code": "QRZ",
+          "url": "https://www.parkertools.co.uk/class/QRA/QRZ/Indoor-Railing-Zinc",
+          "count": null
+        },
+        {
+          "name": "Indoor Railing 304",
+          "code": "QIN",
+          "url": "https://www.parkertools.co.uk/class/QRA/QIN/Indoor-Railing-304",
+          "count": null
+        },
+        {
+          "name": "Outdoor Easy Glass 316",
+          "code": "QOE",
+          "url": "https://www.parkertools.co.uk/class/QRA/QOE/Outdoor-Easy-Glass-316",
+          "count": null
+        },
+        {
+          "name": "Outdoor Glass Clamp 316",
+          "code": "QOC",
+          "url": "https://www.parkertools.co.uk/class/QRA/QOC/Outdoor-Glass-Clamp-316",
+          "count": null
+        },
+        {
+          "name": "Outdoor Railing 316",
+          "code": "QOU",
+          "url": "https://www.parkertools.co.uk/class/QRA/QOU/Outdoor-Railing-316",
+          "count": null
+        },
+        {
+          "name": "Railing Accessories",
+          "code": "QAC",
+          "url": "https://www.parkertools.co.uk/class/QRA/QAC/Railing-Accessories",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "COA",
+      "name": "Coatings and Sealants",
+      "url": "https://www.parkertools.co.uk/group/COA/Coatings-and-Sealants",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Coatings, Thinners & Cleaners",
+          "code": "COA",
+          "url": "https://www.parkertools.co.uk/class/COA/COA/Coatings%2C-Thinners-%26-Cleaners",
+          "count": null
+        },
+        {
+          "name": "Decorating",
+          "code": "DEC",
+          "url": "https://www.parkertools.co.uk/class/COA/DEC/Decorating",
+          "count": null
+        },
+        {
+          "name": "Sealants & Adhesives",
+          "code": "SE3",
+          "url": "https://www.parkertools.co.uk/class/COA/SE3/Sealants-%26-Adhesives",
+          "count": null
+        },
+        {
+          "name": "Marking",
+          "code": "MA7",
+          "url": "https://www.parkertools.co.uk/class/COA/MA7/Marking",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "FIX",
+      "name": "Fixings",
+      "url": "https://www.parkertools.co.uk/group/FIX/Fixings",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "CE Assembled Non-Preload",
+          "code": "CEN",
+          "url": "https://www.parkertools.co.uk/class/FIX/CEN/CE-Assembled-Non-Preload",
+          "count": null
+        },
+        {
+          "name": "Washers",
+          "code": "WAS",
+          "url": "https://www.parkertools.co.uk/class/FIX/WAS/Washers",
+          "count": null
+        },
+        {
+          "name": "Nuts",
+          "code": "NUT",
+          "url": "https://www.parkertools.co.uk/class/FIX/NUT/Nuts",
+          "count": null
+        },
+        {
+          "name": "Bolts & Setscrews",
+          "code": "BOL",
+          "url": "https://www.parkertools.co.uk/class/FIX/BOL/Bolts-%26-Setscrews",
+          "count": null
+        },
+        {
+          "name": "Socket Screws",
+          "code": "CSS",
+          "url": "https://www.parkertools.co.uk/class/FIX/CSS/Socket-Screws",
+          "count": null
+        },
+        {
+          "name": "Studding & Connectors",
+          "code": "STU",
+          "url": "https://www.parkertools.co.uk/class/FIX/STU/Studding-%26-Connectors",
+          "count": null
+        },
+        {
+          "name": "Resin & Resin Studs",
+          "code": "RES",
+          "url": "https://www.parkertools.co.uk/class/FIX/RES/Resin-%26-Resin-Studs",
+          "count": null
+        },
+        {
+          "name": "Cavity Fixings",
+          "code": "CAV",
+          "url": "https://www.parkertools.co.uk/class/FIX/CAV/Cavity-Fixings",
+          "count": null
+        },
+        {
+          "name": "Holding Down Bolt/Accessories",
+          "code": "HDA",
+          "url": "https://www.parkertools.co.uk/class/FIX/HDA/Holding-Down-Bolt/Accessories",
+          "count": null
+        },
+        {
+          "name": "CE Assembled Preload - HSFG",
+          "code": "CEP",
+          "url": "https://www.parkertools.co.uk/class/FIX/CEP/CE-Assembled-Preload-HSFG",
+          "count": null
+        },
+        {
+          "name": "Anchors",
+          "code": "ANC",
+          "url": "https://www.parkertools.co.uk/class/FIX/ANC/Anchors",
+          "count": null
+        },
+        {
+          "name": "Packers & Wedges",
+          "code": "P&W",
+          "url": "https://www.parkertools.co.uk/class/FIX/P&W/Packers-%26-Wedges",
+          "count": null
+        },
+        {
+          "name": "Screws",
+          "code": "SCR",
+          "url": "https://www.parkertools.co.uk/class/FIX/SCR/Screws",
+          "count": null
+        },
+        {
+          "name": "Security Fasteners",
+          "code": "S&T",
+          "url": "https://www.parkertools.co.uk/class/FIX/S&T/Security-Fasteners",
+          "count": null
+        },
+        {
+          "name": "Rivets & Hand Riveters",
+          "code": "RI2",
+          "url": "https://www.parkertools.co.uk/class/FIX/RI2/Rivets-%26-Hand-Riveters",
+          "count": null
+        },
+        {
+          "name": "Girder Clamps",
+          "code": "GIC",
+          "url": "https://www.parkertools.co.uk/class/FIX/GIC/Girder-Clamps?form=LGC",
+          "count": null
+        },
+        {
+          "name": "Floor Fixings",
+          "code": "FLO",
+          "url": "https://www.parkertools.co.uk/class/FIX/FLO/Floor-Fixings",
+          "count": null
+        },
+        {
+          "name": "Ready Assembled",
+          "code": "ASS",
+          "url": "https://www.parkertools.co.uk/class/FIX/ASS/Ready-Assembled?form=S89",
+          "count": null
+        },
+        {
+          "name": "Blind Rivet Nuts",
+          "code": "RI3",
+          "url": "https://www.parkertools.co.uk/class/FIX/RI3/Blind-Rivet-Nuts",
+          "count": null
+        },
+        {
+          "name": "Building & Construction",
+          "code": "B&C",
+          "url": "https://www.parkertools.co.uk/class/FIX/B&C/Building-%26-Construction?form=TH3",
+          "count": null
+        },
+        {
+          "name": "Support Fixings",
+          "code": "SFI",
+          "url": "https://www.parkertools.co.uk/class/FIX/SFI/Support-Fixings?form=LSF",
+          "count": null
+        },
+        {
+          "name": "Nails, Pins & Fuel Cells",
+          "code": "NAI",
+          "url": "https://www.parkertools.co.uk/class/FIX/NAI/Nails%2C-Pins-%26-Fuel-Cells",
+          "count": null
+        },
+        {
+          "name": "Steelwork Fixings",
+          "code": "SWF",
+          "url": "https://www.parkertools.co.uk/class/FIX/SWF/Steelwork-Fixings",
+          "count": null
+        },
+        {
+          "name": "Suspension Fixings",
+          "code": "SF",
+          "url": "https://www.parkertools.co.uk/class/FIX/SF/Suspension-Fixings",
+          "count": null
+        },
+        {
+          "name": "Thread Repair",
+          "code": "TH1",
+          "url": "https://www.parkertools.co.uk/class/FIX/TH1/Thread-Repair",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "HAN",
+      "name": "Hand Tools",
+      "url": "https://www.parkertools.co.uk/group/HAN/Hand-Tools",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Tape Measures & Rules",
+          "code": "TA3",
+          "url": "https://www.parkertools.co.uk/class/HAN/TA3/Tape-Measures-%26-Rules",
+          "count": null
+        },
+        {
+          "name": "Spanners & Wrenches",
+          "code": "SPN",
+          "url": "https://www.parkertools.co.uk/class/HAN/SPN/Spanners-%26-Wrenches",
+          "count": null
+        },
+        {
+          "name": "Punches, Pin Drifts & Scribers",
+          "code": "PUN",
+          "url": "https://www.parkertools.co.uk/class/HAN/PUN/Punches%2C-Pin-Drifts-%26-Scribers",
+          "count": null
+        },
+        {
+          "name": "Files",
+          "code": "FIL",
+          "url": "https://www.parkertools.co.uk/class/HAN/FIL/Files",
+          "count": null
+        },
+        {
+          "name": "Squares & Bevels",
+          "code": "SQB",
+          "url": "https://www.parkertools.co.uk/class/HAN/SQB/Squares-%26-Bevels",
+          "count": null
+        },
+        {
+          "name": "Sawing & Cutting",
+          "code": "S&C",
+          "url": "https://www.parkertools.co.uk/class/HAN/S&C/Sawing-%26-Cutting",
+          "count": null
+        },
+        {
+          "name": "Building & Plumbing",
+          "code": "B&P",
+          "url": "https://www.parkertools.co.uk/class/HAN/B&P/Building-%26-Plumbing",
+          "count": null
+        },
+        {
+          "name": "Blades",
+          "code": "BLD",
+          "url": "https://www.parkertools.co.uk/class/HAN/BLD/Blades?form=HAK",
+          "count": null
+        },
+        {
+          "name": "Clamps & Vices",
+          "code": "VCC",
+          "url": "https://www.parkertools.co.uk/class/HAN/VCC/Clamps-%26-Vices",
+          "count": null
+        },
+        {
+          "name": "Hammers",
+          "code": "HA1",
+          "url": "https://www.parkertools.co.uk/class/HAN/HA1/Hammers",
+          "count": null
+        },
+        {
+          "name": "Security Fasteners",
+          "code": "S&T",
+          "url": "https://www.parkertools.co.uk/class/HAN/S&T/Security-Fasteners",
+          "count": null
+        },
+        {
+          "name": "Torches, Lamps & Batteries",
+          "code": "T&L",
+          "url": "https://www.parkertools.co.uk/class/HAN/T&L/Torches%2C-Lamps-%26-Batteries",
+          "count": null
+        },
+        {
+          "name": "Padlocks & Locks",
+          "code": "PAD",
+          "url": "https://www.parkertools.co.uk/class/HAN/PAD/Padlocks-%26-Locks",
+          "count": null
+        },
+        {
+          "name": "Calipers & Micrometers",
+          "code": "CAL",
+          "url": "https://www.parkertools.co.uk/class/HAN/CAL/Calipers-%26-Micrometers",
+          "count": null
+        },
+        {
+          "name": "Levels",
+          "code": "LEV",
+          "url": "https://www.parkertools.co.uk/class/HAN/LEV/Levels",
+          "count": null
+        },
+        {
+          "name": "Pliers & Cutters",
+          "code": "PLI",
+          "url": "https://www.parkertools.co.uk/class/HAN/PLI/Pliers-%26-Cutters",
+          "count": null
+        },
+        {
+          "name": "Screwdrivers",
+          "code": "SC1",
+          "url": "https://www.parkertools.co.uk/class/HAN/SC1/Screwdrivers",
+          "count": null
+        },
+        {
+          "name": "Sockets & Accessories",
+          "code": "SWS",
+          "url": "https://www.parkertools.co.uk/class/HAN/SWS/Sockets-%26-Accessories",
+          "count": null
+        },
+        {
+          "name": "Accessories",
+          "code": "ACC",
+          "url": "https://www.parkertools.co.uk/class/HAN/ACC/Accessories",
+          "count": null
+        },
+        {
+          "name": "Chains & Accessories",
+          "code": "CA3",
+          "url": "https://www.parkertools.co.uk/class/HAN/CA3/Chains-%26-Accessories",
+          "count": null
+        },
+        {
+          "name": "Detectors & Sensors",
+          "code": "DE1",
+          "url": "https://www.parkertools.co.uk/class/HAN/DE1/Detectors-%26-Sensors",
+          "count": null
+        },
+        {
+          "name": "Digital Range Finder",
+          "code": "RAN",
+          "url": "https://www.parkertools.co.uk/class/HAN/RAN/Digital-Range-Finder?form=ARF",
+          "count": null
+        },
+        {
+          "name": "Garden Hose & Accessories",
+          "code": "HO1",
+          "url": "https://www.parkertools.co.uk/class/HAN/HO1/Garden-Hose-%26-Accessories",
+          "count": null
+        },
+        {
+          "name": "Gardening Tools",
+          "code": "GAT",
+          "url": "https://www.parkertools.co.uk/class/HAN/GAT/Gardening-Tools",
+          "count": null
+        },
+        {
+          "name": "Gauges",
+          "code": "GAU",
+          "url": "https://www.parkertools.co.uk/class/HAN/GAU/Gauges",
+          "count": null
+        },
+        {
+          "name": "Hinges, Bolts, Hasp & Staples",
+          "code": "HIN",
+          "url": "https://www.parkertools.co.uk/class/HAN/HIN/Hinges%2C-Bolts%2C-Hasp-%26-Staples",
+          "count": null
+        },
+        {
+          "name": "Magnets & Magnetic Bases",
+          "code": "MAG",
+          "url": "https://www.parkertools.co.uk/class/HAN/MAG/Magnets-%26-Magnetic-Bases",
+          "count": null
+        },
+        {
+          "name": "Petrol / Oil Cans & Funnels",
+          "code": "PET",
+          "url": "https://www.parkertools.co.uk/class/HAN/PET/Petrol-/-Oil-Cans-%26-Funnels",
+          "count": null
+        },
+        {
+          "name": "Specialist Tools",
+          "code": "SP6",
+          "url": "https://www.parkertools.co.uk/class/HAN/SP6/Specialist-Tools",
+          "count": null
+        },
+        {
+          "name": "Suction Pads",
+          "code": "SUC",
+          "url": "https://www.parkertools.co.uk/class/HAN/SUC/Suction-Pads?form=SUD",
+          "count": null
+        },
+        {
+          "name": "Tool Boxes, Bags & Chests",
+          "code": "TBC",
+          "url": "https://www.parkertools.co.uk/class/HAN/TBC/Tool-Boxes%2C-Bags-%26-Chests",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "KEE",
+      "name": "Industrial Handrail",
+      "url": "https://www.parkertools.co.uk/group/KEE/Industrial-Handrail",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Key Clamp Fittings",
+          "code": "KC",
+          "url": "https://www.parkertools.co.uk/class/KEE/KC/Key-Clamp-Fittings",
+          "count": null
+        },
+        {
+          "name": "Seamless & Welded Tube",
+          "code": "TUB",
+          "url": "https://www.parkertools.co.uk/class/KEE/TUB/Seamless-%26-Welded-Tube",
+          "count": null
+        },
+        {
+          "name": "Tube Clamps",
+          "code": "QCL",
+          "url": "https://www.parkertools.co.uk/class/KEE/QCL/Tube-Clamps",
+          "count": null
+        },
+        {
+          "name": "Kee Klamp Fittings",
+          "code": "KEE",
+          "url": "https://www.parkertools.co.uk/class/KEE/KEE/Kee-Klamp-Fittings",
+          "count": null
+        },
+        {
+          "name": "Aluminium Kee Klamp",
+          "code": "ALK",
+          "url": "https://www.parkertools.co.uk/class/KEE/ALK/Aluminium-Kee-Klamp",
+          "count": null
+        },
+        {
+          "name": "Ball Standards",
+          "code": "BAL",
+          "url": "https://www.parkertools.co.uk/class/KEE/BAL/Ball-Standards",
+          "count": null
+        },
+        {
+          "name": "Kee Access DDA",
+          "code": "DDA",
+          "url": "https://www.parkertools.co.uk/class/KEE/DDA/Kee-Access-DDA",
+          "count": null
+        },
+        {
+          "name": "KeeGuard",
+          "code": "KEG",
+          "url": "https://www.parkertools.co.uk/class/KEE/KEG/KeeGuard",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "PTA",
+      "name": "Power Tool Accessories",
+      "url": "https://www.parkertools.co.uk/group/PTA/Power-Tool-Accessories",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Mag Drill Cutters/Accessories",
+          "code": "MCA",
+          "url": "https://www.parkertools.co.uk/class/PTA/MCA/Mag-Drill-Cutters/Accessories",
+          "count": null
+        },
+        {
+          "name": "Metal Drilling",
+          "code": "DRM",
+          "url": "https://www.parkertools.co.uk/class/PTA/DRM/Metal-Drilling",
+          "count": null
+        },
+        {
+          "name": "Holesaws & Accessories",
+          "code": "HSA",
+          "url": "https://www.parkertools.co.uk/class/PTA/HSA/Holesaws-%26-Accessories",
+          "count": null
+        },
+        {
+          "name": "Taps & Dies",
+          "code": "TAP",
+          "url": "https://www.parkertools.co.uk/class/PTA/TAP/Taps-%26-Dies",
+          "count": null
+        },
+        {
+          "name": "Concrete & Masonry Drilling",
+          "code": "DRC",
+          "url": "https://www.parkertools.co.uk/class/PTA/DRC/Concrete-%26-Masonry-Drilling",
+          "count": null
+        },
+        {
+          "name": "Oils, Greases, Compounds",
+          "code": "OIL",
+          "url": "https://www.parkertools.co.uk/class/PTA/OIL/Oils%2C-Greases%2C-Compounds",
+          "count": null
+        },
+        {
+          "name": "Countersinks",
+          "code": "COU",
+          "url": "https://www.parkertools.co.uk/class/PTA/COU/Countersinks",
+          "count": null
+        },
+        {
+          "name": "Impact Wrench",
+          "code": "IMW",
+          "url": "https://www.parkertools.co.uk/class/PTA/IMW/Impact-Wrench",
+          "count": null
+        },
+        {
+          "name": "Electrical & Lighting",
+          "code": "ELE",
+          "url": "https://www.parkertools.co.uk/class/PTA/ELE/Electrical-%26-Lighting",
+          "count": null
+        },
+        {
+          "name": "Saw Blades",
+          "code": "SAB",
+          "url": "https://www.parkertools.co.uk/class/PTA/SAB/Saw-Blades",
+          "count": null
+        },
+        {
+          "name": "Burrs",
+          "code": "BUR",
+          "url": "https://www.parkertools.co.uk/class/PTA/BUR/Burrs",
+          "count": null
+        },
+        {
+          "name": "Angle Grinder Accessories",
+          "code": "AGA",
+          "url": "https://www.parkertools.co.uk/class/PTA/AGA/Angle-Grinder-Accessories",
+          "count": null
+        },
+        {
+          "name": "Diamond Cores & Accessories",
+          "code": "DI1",
+          "url": "https://www.parkertools.co.uk/class/PTA/DI1/Diamond-Cores-%26-Accessories",
+          "count": null
+        },
+        {
+          "name": "Drill Sets",
+          "code": "DR5",
+          "url": "https://www.parkertools.co.uk/class/PTA/DR5/Drill-Sets",
+          "count": null
+        },
+        {
+          "name": "Security Fasteners",
+          "code": "S&T",
+          "url": "https://www.parkertools.co.uk/class/PTA/S&T/Security-Fasteners",
+          "count": null
+        },
+        {
+          "name": "Chisels & Points",
+          "code": "CHP",
+          "url": "https://www.parkertools.co.uk/class/PTA/CHP/Chisels-%26-Points",
+          "count": null
+        },
+        {
+          "name": "Screwdriver Bits & Holders",
+          "code": "SCD",
+          "url": "https://www.parkertools.co.uk/class/PTA/SCD/Screwdriver-Bits-%26-Holders",
+          "count": null
+        },
+        {
+          "name": "Air Tool Accessories",
+          "code": "AIA",
+          "url": "https://www.parkertools.co.uk/class/PTA/AIA/Air-Tool-Accessories",
+          "count": null
+        },
+        {
+          "name": "Batteries & Chargers",
+          "code": "BCH",
+          "url": "https://www.parkertools.co.uk/class/PTA/BCH/Batteries-%26-Chargers",
+          "count": null
+        },
+        {
+          "name": "Bosch GOP Multi Tool",
+          "code": "GOP",
+          "url": "https://www.parkertools.co.uk/class/PTA/GOP/Bosch-GOP-Multi-Tool?form=R8",
+          "count": null
+        },
+        {
+          "name": "Chuck & Adaptors",
+          "code": "C&A",
+          "url": "https://www.parkertools.co.uk/class/PTA/C&A/Chuck-%26-Adaptors",
+          "count": null
+        },
+        {
+          "name": "Drill Accessories",
+          "code": "DRL",
+          "url": "https://www.parkertools.co.uk/class/PTA/DRL/Drill-Accessories?form=STK",
+          "count": null
+        },
+        {
+          "name": "Extractors",
+          "code": "EXT",
+          "url": "https://www.parkertools.co.uk/class/PTA/EXT/Extractors?form=EX7",
+          "count": null
+        },
+        {
+          "name": "GEB 1000 Accessories",
+          "code": "GEB",
+          "url": "https://www.parkertools.co.uk/class/PTA/GEB/GEB-1000-Accessories?form=GS5",
+          "count": null
+        },
+        {
+          "name": "Heaters & Dehumidifiers",
+          "code": "HEA",
+          "url": "https://www.parkertools.co.uk/class/PTA/HEA/Heaters-%26-Dehumidifiers",
+          "count": null
+        },
+        {
+          "name": "Lathe Accressories",
+          "code": "LAA",
+          "url": "https://www.parkertools.co.uk/class/PTA/LAA/Lathe-Accressories",
+          "count": null
+        },
+        {
+          "name": "Nails, Pins & Fuel Cells",
+          "code": "NAI",
+          "url": "https://www.parkertools.co.uk/class/PTA/NAI/Nails%2C-Pins-%26-Fuel-Cells",
+          "count": null
+        },
+        {
+          "name": "Planer Accessories",
+          "code": "PL6",
+          "url": "https://www.parkertools.co.uk/class/PTA/PL6/Planer-Accessories?form=PBL",
+          "count": null
+        },
+        {
+          "name": "Pressure Washers",
+          "code": "PRW",
+          "url": "https://www.parkertools.co.uk/class/PTA/PRW/Pressure-Washers",
+          "count": null
+        },
+        {
+          "name": "Router Accessories",
+          "code": "ROA",
+          "url": "https://www.parkertools.co.uk/class/PTA/ROA/Router-Accessories",
+          "count": null
+        },
+        {
+          "name": "Sander Accessories",
+          "code": "SAA",
+          "url": "https://www.parkertools.co.uk/class/PTA/SAA/Sander-Accessories",
+          "count": null
+        },
+        {
+          "name": "Stands",
+          "code": "STN",
+          "url": "https://www.parkertools.co.uk/class/PTA/STN/Stands",
+          "count": null
+        },
+        {
+          "name": "Wood Drilling",
+          "code": "DRW",
+          "url": "https://www.parkertools.co.uk/class/PTA/DRW/Wood-Drilling",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "POW",
+      "name": "Power Tools",
+      "url": "https://www.parkertools.co.uk/group/POW/Power-Tools",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Grinders",
+          "code": "GRD",
+          "url": "https://www.parkertools.co.uk/class/POW/GRD/Grinders?form=AGR",
+          "count": null
+        },
+        {
+          "name": "Drills",
+          "code": "DRS",
+          "url": "https://www.parkertools.co.uk/class/POW/DRS/Drills",
+          "count": null
+        },
+        {
+          "name": "Impact Wrench",
+          "code": "IMW",
+          "url": "https://www.parkertools.co.uk/class/POW/IMW/Impact-Wrench?form=IMP",
+          "count": null
+        },
+        {
+          "name": "Air Tools",
+          "code": "AIR",
+          "url": "https://www.parkertools.co.uk/class/POW/AIR/Air-Tools",
+          "count": null
+        },
+        {
+          "name": "Blind Rivet Nuts",
+          "code": "RI3",
+          "url": "https://www.parkertools.co.uk/class/POW/RI3/Blind-Rivet-Nuts",
+          "count": null
+        },
+        {
+          "name": "Saws",
+          "code": "SAW",
+          "url": "https://www.parkertools.co.uk/class/POW/SAW/Saws?form=MCS",
+          "count": null
+        },
+        {
+          "name": "Battery Chargers & Boosters",
+          "code": "B&B",
+          "url": "https://www.parkertools.co.uk/class/POW/B&B/Battery-Chargers-%26-Boosters?form=BCH",
+          "count": null
+        },
+        {
+          "name": "Heaters & Dehumidifiers",
+          "code": "HEA",
+          "url": "https://www.parkertools.co.uk/class/POW/HEA/Heaters-%26-Dehumidifiers",
+          "count": null
+        },
+        {
+          "name": "Lighting",
+          "code": "LIT",
+          "url": "https://www.parkertools.co.uk/class/POW/LIT/Lighting",
+          "count": null
+        },
+        {
+          "name": "Rivets & Hand Riveters",
+          "code": "RI2",
+          "url": "https://www.parkertools.co.uk/class/POW/RI2/Rivets-%26-Hand-Riveters?form=RIV",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "POS",
+      "name": "Power Tools Corded",
+      "url": "https://www.parkertools.co.uk/group/POS/Power-Tools-Corded",
+      "fetch_ok": false,
+      "subcategories": []
+    },
+    {
+      "code": "SAF",
+      "name": "Safety",
+      "url": "https://www.parkertools.co.uk/group/SAF/Safety",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Protective Gloves",
+          "code": "GLO",
+          "url": "https://www.parkertools.co.uk/class/SAF/GLO/Protective-Gloves",
+          "count": null
+        },
+        {
+          "name": "High Visibility",
+          "code": "RFC",
+          "url": "https://www.parkertools.co.uk/class/SAF/RFC/High-Visibility",
+          "count": null
+        },
+        {
+          "name": "Welding",
+          "code": "WSA",
+          "url": "https://www.parkertools.co.uk/class/SAF/WSA/Welding",
+          "count": null
+        },
+        {
+          "name": "Workwear",
+          "code": "WWR",
+          "url": "https://www.parkertools.co.uk/class/SAF/WWR/Workwear",
+          "count": null
+        },
+        {
+          "name": "Protection Eyewear",
+          "code": "EYE",
+          "url": "https://www.parkertools.co.uk/class/SAF/EYE/Protection-Eyewear",
+          "count": null
+        },
+        {
+          "name": "Loading Straps & Lifting Eyes",
+          "code": "LST",
+          "url": "https://www.parkertools.co.uk/class/SAF/LST/Loading-Straps-%26-Lifting-Eyes",
+          "count": null
+        },
+        {
+          "name": "Respiratory Protection",
+          "code": "REP",
+          "url": "https://www.parkertools.co.uk/class/SAF/REP/Respiratory-Protection",
+          "count": null
+        },
+        {
+          "name": "Head Protection",
+          "code": "HEE",
+          "url": "https://www.parkertools.co.uk/class/SAF/HEE/Head-Protection",
+          "count": null
+        },
+        {
+          "name": "Protective Footwear",
+          "code": "SFW",
+          "url": "https://www.parkertools.co.uk/class/SAF/SFW/Protective-Footwear",
+          "count": null
+        },
+        {
+          "name": "Hearing Protection",
+          "code": "HER",
+          "url": "https://www.parkertools.co.uk/class/SAF/HER/Hearing-Protection",
+          "count": null
+        },
+        {
+          "name": "First Aid",
+          "code": "FIR",
+          "url": "https://www.parkertools.co.uk/class/SAF/FIR/First-Aid",
+          "count": null
+        },
+        {
+          "name": "Signs",
+          "code": "SIN",
+          "url": "https://www.parkertools.co.uk/class/SAF/SIN/Signs",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "SIT",
+      "name": "Site & Workshop",
+      "url": "https://www.parkertools.co.uk/group/SIT/Site-%26-Workshop",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Storage & Racking",
+          "code": "S&R",
+          "url": "https://www.parkertools.co.uk/class/SIT/S&R/Storage-%26-Racking",
+          "count": null
+        },
+        {
+          "name": "Oils, Greases, Compounds",
+          "code": "OIL",
+          "url": "https://www.parkertools.co.uk/class/SIT/OIL/Oils%2C-Greases%2C-Compounds",
+          "count": null
+        },
+        {
+          "name": "Cloths, Rags & Wipes",
+          "code": "CL1",
+          "url": "https://www.parkertools.co.uk/class/SIT/CL1/Cloths%2C-Rags-%26-Wipes",
+          "count": null
+        },
+        {
+          "name": "Hand Cleaners",
+          "code": "HA4",
+          "url": "https://www.parkertools.co.uk/class/SIT/HA4/Hand-Cleaners",
+          "count": null
+        },
+        {
+          "name": "Rope, Wire, String & Ties",
+          "code": "ROP",
+          "url": "https://www.parkertools.co.uk/class/SIT/ROP/Rope%2C-Wire%2C-String-%26-Ties",
+          "count": null
+        },
+        {
+          "name": "Packing Materials",
+          "code": "PAC",
+          "url": "https://www.parkertools.co.uk/class/SIT/PAC/Packing-Materials",
+          "count": null
+        },
+        {
+          "name": "Brooms",
+          "code": "BR1",
+          "url": "https://www.parkertools.co.uk/class/SIT/BR1/Brooms",
+          "count": null
+        },
+        {
+          "name": "Plumbing Accessories",
+          "code": "PL4",
+          "url": "https://www.parkertools.co.uk/class/SIT/PL4/Plumbing-Accessories",
+          "count": null
+        },
+        {
+          "name": "Spillage Absorbent",
+          "code": "SPI",
+          "url": "https://www.parkertools.co.uk/class/SIT/SPI/Spillage-Absorbent",
+          "count": null
+        },
+        {
+          "name": "Hinges, Bolts, Hasp & Staples",
+          "code": "HIN",
+          "url": "https://www.parkertools.co.uk/class/SIT/HIN/Hinges%2C-Bolts%2C-Hasp-%26-Staples",
+          "count": null
+        },
+        {
+          "name": "Antibacterial",
+          "code": "ANT",
+          "url": "https://www.parkertools.co.uk/class/SIT/ANT/Antibacterial",
+          "count": null
+        },
+        {
+          "name": "Buckets & Tubs",
+          "code": "BUC",
+          "url": "https://www.parkertools.co.uk/class/SIT/BUC/Buckets-%26-Tubs",
+          "count": null
+        },
+        {
+          "name": "Chains & Accessories",
+          "code": "CA3",
+          "url": "https://www.parkertools.co.uk/class/SIT/CA3/Chains-%26-Accessories",
+          "count": null
+        },
+        {
+          "name": "Marking",
+          "code": "MA7",
+          "url": "https://www.parkertools.co.uk/class/SIT/MA7/Marking?form=CH0",
+          "count": null
+        },
+        {
+          "name": "Access & Support Equipment",
+          "code": "ACE",
+          "url": "https://www.parkertools.co.uk/class/SIT/ACE/Access-%26-Support-Equipment",
+          "count": null
+        },
+        {
+          "name": "Cleaning & Maintenance",
+          "code": "CLM",
+          "url": "https://www.parkertools.co.uk/class/SIT/CLM/Cleaning-%26-Maintenance",
+          "count": null
+        },
+        {
+          "name": "Detergents",
+          "code": "DET",
+          "url": "https://www.parkertools.co.uk/class/SIT/DET/Detergents?form=DE2",
+          "count": null
+        },
+        {
+          "name": "Disinfectants",
+          "code": "DIF",
+          "url": "https://www.parkertools.co.uk/class/SIT/DIF/Disinfectants?form=DIF",
+          "count": null
+        },
+        {
+          "name": "Padlocks & Locks",
+          "code": "PAD",
+          "url": "https://www.parkertools.co.uk/class/SIT/PAD/Padlocks-%26-Locks?form=GL4",
+          "count": null
+        },
+        {
+          "name": "Raw Material",
+          "code": "RAW",
+          "url": "https://www.parkertools.co.uk/class/SIT/RAW/Raw-Material",
+          "count": null
+        },
+        {
+          "name": "Site Safety",
+          "code": "SSA",
+          "url": "https://www.parkertools.co.uk/class/SIT/SSA/Site-Safety",
+          "count": null
+        },
+        {
+          "name": "Site Security",
+          "code": "SSE",
+          "url": "https://www.parkertools.co.uk/class/SIT/SSE/Site-Security?form=RTU",
+          "count": null
+        },
+        {
+          "name": "Skin Protection",
+          "code": "SKI",
+          "url": "https://www.parkertools.co.uk/class/SIT/SKI/Skin-Protection",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "V&F",
+      "name": "Valves & Fittings",
+      "url": "https://www.parkertools.co.uk/group/V%26F/Valves-%26-Fittings",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Weld Fittings",
+          "code": "WLD",
+          "url": "https://www.parkertools.co.uk/class/V&F/WLD/Weld-Fittings",
+          "count": null
+        },
+        {
+          "name": "Flange",
+          "code": "FLN",
+          "url": "https://www.parkertools.co.uk/class/V&F/FLN/Flange?form=PFF",
+          "count": null
+        },
+        {
+          "name": "Heavyweight Fittings",
+          "code": "HWT",
+          "url": "https://www.parkertools.co.uk/class/V&F/HWT/Heavyweight-Fittings",
+          "count": null
+        },
+        {
+          "name": "Malleable Iron Pipe Fittings",
+          "code": "MIR",
+          "url": "https://www.parkertools.co.uk/class/V&F/MIR/Malleable-Iron-Pipe-Fittings",
+          "count": null
+        },
+        {
+          "name": "Stainless Steel Fittings",
+          "code": "STF",
+          "url": "https://www.parkertools.co.uk/class/V&F/STF/Stainless-Steel-Fittings",
+          "count": null
+        },
+        {
+          "name": "Valves",
+          "code": "VA1",
+          "url": "https://www.parkertools.co.uk/class/V&F/VA1/Valves",
+          "count": null
+        }
+      ]
+    },
+    {
+      "code": "WEL",
+      "name": "Welding",
+      "url": "https://www.parkertools.co.uk/group/WEL/Welding",
+      "fetch_ok": true,
+      "subcategories": [
+        {
+          "name": "Mig Welding",
+          "code": "MIG",
+          "url": "https://www.parkertools.co.uk/class/WEL/MIG/Mig-Welding",
+          "count": null
+        },
+        {
+          "name": "Arc Welding",
+          "code": "ARC",
+          "url": "https://www.parkertools.co.uk/class/WEL/ARC/Arc-Welding",
+          "count": null
+        },
+        {
+          "name": "Gas Welding & Cutting",
+          "code": "GWC",
+          "url": "https://www.parkertools.co.uk/class/WEL/GWC/Gas-Welding-%26-Cutting",
+          "count": null
+        },
+        {
+          "name": "Solder, Flux & Anti Spatter",
+          "code": "SO3",
+          "url": "https://www.parkertools.co.uk/class/WEL/SO3/Solder%2C-Flux-%26-Anti-Spatter",
+          "count": null
+        },
+        {
+          "name": "Tools",
+          "code": "TOO",
+          "url": "https://www.parkertools.co.uk/class/WEL/TOO/Tools",
+          "count": null
+        },
+        {
+          "name": "Inverters",
+          "code": "INV",
+          "url": "https://www.parkertools.co.uk/class/WEL/INV/Inverters",
+          "count": null
+        },
+        {
+          "name": "Tig Welding",
+          "code": "TIG",
+          "url": "https://www.parkertools.co.uk/class/WEL/TIG/Tig-Welding",
+          "count": null
+        }
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "name": "Abracs",
+      "url": "https://www.parkertools.co.uk/range?brand=ABR"
+    },
+    {
+      "name": "Base Footwear",
+      "url": "https://www.parkertools.co.uk/class/SAF/SFW/Protective-Footwear?brand=BAS"
+    },
+    {
+      "name": "Blind Bolts",
+      "url": "https://www.parkertools.co.uk/class/FIX/CAV/Cavity-Fixings?form=BLI&brand=BLI"
+    },
+    {
+      "name": "Bosch",
+      "url": "https://www.parkertools.co.uk/range?brand=BO6"
+    },
+    {
+      "name": "C K Tools",
+      "url": "https://www.parkertools.co.uk/range?brand=CKT"
+    },
+    {
+      "name": "Carver",
+      "url": "https://www.parkertools.co.uk/class/HAN/VCC/Clamps-%26-Vices?brand=CAR"
+    },
+    {
+      "name": "Castrol",
+      "url": "https://www.parkertools.co.uk/tools-product/0417726/Castrol-Almaredge-230K-Cutting-Oil?form=CU3&brand=CAS&hierID=1004115"
+    },
+    {
+      "name": "CT1",
+      "url": "https://www.parkertools.co.uk/class/COA/SE3/Sealants-%26-Adhesives?brand=CT1"
+    },
+    {
+      "name": "D E B",
+      "url": "https://www.parkertools.co.uk/group/SIT/Site-%26-Workshop?brand=DEB"
+    },
+    {
+      "name": "Defender",
+      "url": "https://www.parkertools.co.uk/range?brand=DEF"
+    },
+    {
+      "name": "Dronco Discs",
+      "url": "https://www.parkertools.co.uk/group/ABR/Abrasives?brand=DR6"
+    },
+    {
+      "name": "Eclipse",
+      "url": "https://www.parkertools.co.uk/group/HAN/Hand-Tools?brand=ECL"
+    },
+    {
+      "name": "Everbuild",
+      "url": "https://www.parkertools.co.uk/class/COA/SE3/Sealants-%26-Adhesives?form=FOA&brand=EVE"
+    },
+    {
+      "name": "Faithfull",
+      "url": "https://www.parkertools.co.uk/range?brand=FAI"
+    },
+    {
+      "name": "Fischer Fixings",
+      "url": "https://www.parkertools.co.uk/range?brand=FIS"
+    },
+    {
+      "name": "Fuchs Oil",
+      "url": "https://www.parkertools.co.uk/tools-product/1244965/Fuchs-Ecocool-MB/SD-Cutting-Oil?form=CU3&brand=FUC&hierID=1004119"
+    },
+    {
+      "name": "G & J Hall",
+      "url": "https://www.parkertools.co.uk/range?brand=HAL"
+    },
+    {
+      "name": "Garryson",
+      "url": "https://www.parkertools.co.uk/range?brand=GAR"
+    },
+    {
+      "name": "Hafren Security",
+      "url": "https://www.parkertools.co.uk/range?brand=HAF"
+    },
+    {
+      "name": "Hilti",
+      "url": "https://www.parkertools.co.uk/group/FIX/Fixings?brand=HI2"
+    },
+    {
+      "name": "Holemaker-Technology",
+      "url": "https://www.parkertools.co.uk/range?brand=HMT"
+    },
+    {
+      "name": "JCP",
+      "url": "https://www.parkertools.co.uk/range?brand=JCP"
+    },
+    {
+      "name": "JRP",
+      "url": "https://www.parkertools.co.uk/range?brand=JRP"
+    },
+    {
+      "name": "JSP",
+      "url": "https://www.parkertools.co.uk/range?brand=JSP"
+    },
+    {
+      "name": "Kasp",
+      "url": "https://www.parkertools.co.uk/group/HAN/Hand-Tools?brand=KAS"
+    },
+    {
+      "name": "Kee Klamp Fittings",
+      "url": "https://www.parkertools.co.uk/group/KEE/Industrial-Handrail?brand=KEE"
+    },
+    {
+      "name": "Key Clamp",
+      "url": "https://www.parkertools.co.uk/keyclamps"
+    },
+    {
+      "name": "King Dick",
+      "url": "https://www.parkertools.co.uk/range?brand=KIN"
+    },
+    {
+      "name": "Lindapter",
+      "url": "https://www.parkertools.co.uk/group/FIX/Fixings?brand=LIN"
+    },
+    {
+      "name": "Lyte Ladders",
+      "url": "https://www.parkertools.co.uk/tools-product/1039938/Glass-Fibre-Platform-D/D-Steps-BSEN131?form=LC6&brand=LYT&hierID=1004041"
+    },
+    {
+      "name": "Makita",
+      "url": "https://www.parkertools.co.uk/range?brand=MAK"
+    },
+    {
+      "name": "Milwaukee",
+      "url": "https://www.parkertools.co.uk/range?brand=MIW"
+    },
+    {
+      "name": "Mitutoyo",
+      "url": "https://www.parkertools.co.uk/class/HAN/CAL/Calipers-%26-Micrometers?brand=MIT"
+    },
+    {
+      "name": "Parker Tools Pro",
+      "url": "https://www.parkertools.co.uk/range?brand=PA3"
+    },
+    {
+      "name": "Plasti-kote",
+      "url": "https://www.parkertools.co.uk/class/COA/COA/Coatings%2C-Thinners-%26-Cleaners?brand=PL"
+    },
+    {
+      "name": "Portwest Clothing",
+      "url": "https://www.parkertools.co.uk/range?brand=POR"
+    },
+    {
+      "name": "Premier Diamond Products",
+      "url": "https://www.parkertools.co.uk/range?brand=PDP"
+    },
+    {
+      "name": "Q-Railing",
+      "url": "https://www.parkertools.co.uk/group/QRA/Balustrade-%26-Balcony?brand=QRA"
+    },
+    {
+      "name": "Record",
+      "url": "https://www.parkertools.co.uk/range?brand=RE1"
+    },
+    {
+      "name": "Rocol",
+      "url": "https://www.parkertools.co.uk/range?brand=ROC"
+    },
+    {
+      "name": "Rotabroach",
+      "url": "https://www.parkertools.co.uk/group/POW/Power-Tools?brand=ROT"
+    },
+    {
+      "name": "Rustoleum",
+      "url": "https://www.parkertools.co.uk/tools-product/0419125/Rust-Oleum-2.5-Ltr-Combicolour?form=CC1&brand=RUS&hierID=1000146"
+    },
+    {
+      "name": "Scruffs",
+      "url": "https://www.parkertools.co.uk/group/SAF/Safety?brand=SCR"
+    },
+    {
+      "name": "Sigma",
+      "url": "https://www.parkertools.co.uk/class/COA/COA/Coatings%2C-Thinners-%26-Cleaners?brand=SI1"
+    },
+    {
+      "name": "Specialized Welding Products",
+      "url": "https://www.parkertools.co.uk/range?brand=SWP"
+    },
+    {
+      "name": "Stabila",
+      "url": "https://www.parkertools.co.uk/class/HAN/LEV/Levels?form=SPL&brand=ST4"
+    },
+    {
+      "name": "Stanley",
+      "url": "https://www.parkertools.co.uk/range?brand=ST8"
+    },
+    {
+      "name": "Starrett",
+      "url": "https://www.parkertools.co.uk/group/PTA/Power-Tool-Accessories?brand=ST3"
+    },
+    {
+      "name": "Strong Hold",
+      "url": "https://www.parkertools.co.uk/range?brand=STX"
+    },
+    {
+      "name": "Super 6",
+      "url": "https://www.parkertools.co.uk/group/WEL/Welding?brand=SU6"
+    },
+    {
+      "name": "SIP",
+      "url": "https://www.parkertools.co.uk/range?brand=SIP"
+    },
+    {
+      "name": "SPAX",
+      "url": "https://www.parkertools.co.uk/range?brand=SPX"
+    },
+    {
+      "name": "Van Vault",
+      "url": "https://www.parkertools.co.uk/class/SIT/SSE/Site-Security?form=RTU&brand=VAN"
+    }
+  ],
+  "trades": [
+    {
+      "name": "Agriculture",
+      "code": "AGRICULTURE",
+      "url": "https://parkertools.co.uk/range?trade=AGRICULTURE"
+    },
+    {
+      "name": "Building & Construction",
+      "code": "CONSTRUCTION",
+      "url": "https://parkertools.co.uk/range?trade=CONSTRUCTION"
+    },
+    {
+      "name": "Carpentry",
+      "code": "CARPENTRY",
+      "url": "https://parkertools.co.uk/range?trade=CARPENTRY"
+    },
+    {
+      "name": "Electrical",
+      "code": "ELECTRICAL",
+      "url": "https://parkertools.co.uk/range?trade=ELECTRICAL"
+    },
+    {
+      "name": "Fencing & Barriers",
+      "code": "FENCING",
+      "url": "https://parkertools.co.uk/range?trade=FENCING"
+    },
+    {
+      "name": "Gardening & Landscaping",
+      "code": "GARDENING",
+      "url": "https://parkertools.co.uk/range?trade=GARDENING"
+    },
+    {
+      "name": "Ground Work",
+      "code": "GROUNDWORK",
+      "url": "https://parkertools.co.uk/range?trade=GROUNDWORK"
+    },
+    {
+      "name": "Janitorial",
+      "code": "JANITORIAL",
+      "url": "https://parkertools.co.uk/range?trade=JANITORIAL"
+    },
+    {
+      "name": "Metal Fabrication",
+      "code": "METALFABS",
+      "url": "https://parkertools.co.uk/range?trade=METALFABS"
+    },
+    {
+      "name": "Painting & Decorating",
+      "code": "PAINTING",
+      "url": "https://parkertools.co.uk/range?trade=PAINTING"
+    },
+    {
+      "name": "Plumbing",
+      "code": "PLUMBING",
+      "url": "https://parkertools.co.uk/range?trade=PLUMBING"
+    },
+    {
+      "name": "Roofing",
+      "code": "ROOFING",
+      "url": "https://parkertools.co.uk/range?trade=ROOFING"
+    },
+    {
+      "name": "Steel Erection",
+      "code": "STLERECTION",
+      "url": "https://parkertools.co.uk/range?trade=STLERECTION"
+    }
+  ]
+}

@@ -1,0 +1,1028 @@
+{
+  "pta-mca": {
+    "sold_as": "Single cutters, pilot pins, or multi-size steel workshop kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Hole diameter and steel plate thickness?",
+        "why": "Sets cutter width and 25mm, 50mm, or 75mm depth."
+      },
+      {
+        "ask": "Mag drill shank: 19mm Weldon or quick-change?",
+        "why": "Wrong shank will not lock into the machine."
+      },
+      {
+        "ask": "Mild steel or stainless steel?",
+        "why": "Stainless needs carbide-tipped (TCT) cutters, not standard steel."
+      },
+      {
+        "ask": "Do they need matching pilot pins?",
+        "why": "Pilot pins are sold separately and always get lost."
+      }
+    ],
+    "spec_examples": [
+      "19mm Weldon / Quick-In",
+      "22mm × 50mm",
+      "M2 HSS / TCT"
+    ],
+    "buyer_tips": [
+      "Always quote matching pilot pins and Rocol RTD cutting fluid alongside cutters.",
+      "Compare Rotabroach, HMT VersaDrive, and G & J Hall lead times on odd sizes.",
+      "Buy popular 14–26mm × 50mm sizes in supplier trade packs for better margin."
+    ]
+  },
+  "pta-drm": {
+    "sold_as": "Packs of 5 or 10 tubes, or larger bits singly.",
+    "enquiry_checklist": [
+      {
+        "ask": "Drilling mild steel, stainless, or aluminium?",
+        "why": "Stainless steel needs 5% Cobalt bits; standard steel burns out."
+      },
+      {
+        "ask": "Standard jobber, long, or extra-short stub length?",
+        "why": "Controls reach and stops thin bits snapping in tight gaps."
+      },
+      {
+        "ask": "Maximum chuck size on their drill?",
+        "why": "Bits over 13mm need a reduced 12.7mm blacksmith shank."
+      },
+      {
+        "ask": "Single replacement bits or full tube?",
+        "why": "Small 1–6mm sizes usually have 10-bit supplier pack minimums."
+      }
+    ],
+    "spec_examples": [
+      "HSS-Co 5% Cobalt",
+      "DIN 338 Jobber",
+      "135° Split Point"
+    ],
+    "buyer_tips": [
+      "Order 1–6mm bits in supplier tubes of 10; keep 10mm+ as singles.",
+      "Check ERP pack multiples match supplier tubes so stock counts stay accurate.",
+      "Cross-quote G & J Hall, Bosch, and HMT when cobalt stock runs short."
+    ]
+  },
+  "pta-hsa": {
+    "sold_as": "Individual bare cups, arbors, pilot drills, or trade kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Exact hole diameter in mm or inches?",
+        "why": "32mm+ holesaws need a larger arbor thread than 14–30mm."
+      },
+      {
+        "ask": "Do they already have the matching arbor?",
+        "why": "Individual holesaws arrive bare without spindle or pilot drill."
+      },
+      {
+        "ask": "Cutting wood, mild steel, or stainless?",
+        "why": "Stainless panels destroy bi-metal teeth and require carbide-tipped saws."
+      },
+      {
+        "ask": "Standard threaded or quick-change arbor system?",
+        "why": "Bosch Power Change needs Bosch adaptors; Starrett threads are universal."
+      }
+    ],
+    "spec_examples": [
+      "25mm / 51mm (2\")",
+      "5/8\"-18 UNF Arbor",
+      "38mm / 51mm Deep"
+    ],
+    "buyer_tips": [
+      "Stock Starrett A1/A2 arbors and spare pilot drills alongside every holesaw order.",
+      "Verify proprietary Bosch Power Change stock separately from universal threaded UK stock.",
+      "Buy 20mm, 25mm, and 32mm electrician conduit sizes in bulk outer cartons."
+    ]
+  },
+  "pta-tap": {
+    "sold_as": "Individual taps, dies, three-tap hand sets, or cased kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Exact thread diameter, form, and pitch?",
+        "why": "Metric Fine looks like Coarse but will strip the bolt."
+      },
+      {
+        "ask": "Through-hole or closed blind hole?",
+        "why": "Blind holes need plug or spiral-flute taps to clear swarf."
+      },
+      {
+        "ask": "Hand turning, pillar drill, or impact gun?",
+        "why": "Impact guns need special impact-rated taps like HMT ImpactaTaps."
+      },
+      {
+        "ask": "Do they need the tapping drill bit?",
+        "why": "Each tap needs an exact undersize hole, e.g. 8.5mm for M10."
+      }
+    ],
+    "spec_examples": [
+      "M10 × 1.5 Coarse",
+      "Spiral Flute",
+      "HSS-E Cobalt"
+    ],
+    "buyer_tips": [
+      "Buy HSS ground-thread taps over carbon steel to avoid breakage claims.",
+      "Always check thread pitch on POs: Metric Coarse vs Fine vs BSP.",
+      "Quote G & J Hall or HMT VersaDrive with Rocol RTD cutting paste."
+    ]
+  },
+  "pta-drc": {
+    "sold_as": "Single long bits, trade packs, or multi-size cases.",
+    "enquiry_checklist": [
+      {
+        "ask": "Chuck fitment: SDS Plus, Max, or 3-jaw?",
+        "why": "SDS Plus (10mm) and SDS Max (18mm) are completely incompatible."
+      },
+      {
+        "ask": "Required hole diameter and anchor embedment depth?",
+        "why": "A 210mm bit only drills ~150mm deep once clamped inside."
+      },
+      {
+        "ask": "Reinforced concrete with steel rebar inside?",
+        "why": "Rebar snaps 2-cutter tips; 4-cutter carbide heads survive steel contact."
+      },
+      {
+        "ask": "Safety-critical structural anchors needing PGM approval?",
+        "why": "Resin and throughbolt anchors legally need PGM-certified accurate holes."
+      }
+    ],
+    "spec_examples": [
+      "SDS Plus (10mm)",
+      "4-Cutter Carbide",
+      "150mm / 210mm"
+    ],
+    "buyer_tips": [
+      "Check working length vs overall length before ordering to meet anchor depths.",
+      "Stock PGM-certified 4-cutter SDS Plus bits for commercial structural concrete buyers.",
+      "Buy 5.5mm, 6mm, 8mm, 10mm, and 12mm bits in bulk trade tubs."
+    ]
+  },
+  "pta-oil": {
+    "sold_as": "Single tubs, squeeze bottles, aerosols, or 5L jerrycans.",
+    "enquiry_checklist": [
+      {
+        "ask": "Paste, liquid squeeze bottle, aerosol, or 5L?",
+        "why": "Pastes cling overhead; liquid feeds mag drills; aerosols spray on site."
+      },
+      {
+        "ask": "Cutting steel, stainless, or aluminium alloys?",
+        "why": "Some chlorinated cutting oils stain or corrode aluminium and titanium."
+      },
+      {
+        "ask": "For metal cutting, air tools, or chucks?",
+        "why": "Air tools and SDS chucks need dedicated oil or grease."
+      },
+      {
+        "ask": "Delivery to mainland UK or offshore?",
+        "why": "Pressurised aerosol sprays face airmail and offshore carrier restrictions."
+      }
+    ],
+    "spec_examples": [
+      "400g Paste / 5L",
+      "Steel & Stainless",
+      "UN1950 Aerosol / Non-DG"
+    ],
+    "buyer_tips": [
+      "Keep COSHH Safety Data Sheets on file for all Rocol and oil SKUs.",
+      "Factor ADR Limited Quantity courier surcharges when purchasing pressurised aerosol cutting sprays.",
+      "Buy Rocol RTD 400g tubs and 500ml liquids in full outer boxes."
+    ]
+  },
+  "pta-cou": {
+    "sold_as": "Single head diameters or 6-piece workshop sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Metric 90-degree or imperial 82-degree screws?",
+        "why": "Wrong cone angle makes bolt heads sit proud or wobble."
+      },
+      {
+        "ask": "Screw size or outside head diameter?",
+        "why": "Countersink head must exceed bolt head width, e.g. 20.5mm for M10."
+      },
+      {
+        "ask": "Mild steel, aluminium, stainless, or timber?",
+        "why": "Stainless needs 5% Cobalt or TiAlN coated 3-flute bits."
+      },
+      {
+        "ask": "Round shank or 1/4-inch hex impact shank?",
+        "why": "Hex bits lock into impact drivers; round shanks need chucks."
+      }
+    ],
+    "spec_examples": [
+      "90° Metric",
+      "20.5mm Head",
+      "HSS-Co 5% TiAlN"
+    ],
+    "buyer_tips": [
+      "Verify 90° metric angle on all UK POs; avoid 82° imperial mix-ups.",
+      "Stock 3-flute HSS-Co 5% sizes 10.4mm, 12.4mm, 16.5mm, 20.5mm, and 25mm.",
+      "Compare G & J Hall and HMT VersaDrive costs on coated cobalt bits."
+    ]
+  },
+  "pta-imw": {
+    "sold_as": "Individual black sockets, pin-and-ring kits, or socket rails.",
+    "enquiry_checklist": [
+      {
+        "ask": "Square drive: 3/8, 1/2, 3/4, or 1-inch?",
+        "why": "Square drive must match the gun without weak step-down adaptors."
+      },
+      {
+        "ask": "Standard length or deep reach socket?",
+        "why": "Deep sockets are needed to clear long structural bolt threads."
+      },
+      {
+        "ask": "Metric mm or imperial AF bolt size?",
+        "why": "Older plant machinery still uses AF; structural M20 takes 30mm/32mm."
+      },
+      {
+        "ask": "Do they need retaining pins and O-rings?",
+        "why": "Working at height requires pinned sockets to stop drops."
+      }
+    ],
+    "spec_examples": [
+      "1/2\" / 3/4\" Drive",
+      "Black Cr-Mo",
+      "30mm Deep 6-Pt"
+    ],
+    "buyer_tips": [
+      "Never substitute chrome Cr-V hand sockets for black Cr-Mo impact sockets.",
+      "Keep deep 24mm, 30mm, 32mm, 36mm, and 41mm structural sizes stocked heavily.",
+      "Order spare retaining pins, O-rings, and 21mm scaffold sockets in multi-packs."
+    ]
+  },
+  "pta-ele": {
+    "sold_as": "Single transformers, leads, cable reels, or LED floodlights.",
+    "enquiry_checklist": [
+      {
+        "ask": "Site 110V yellow or mains 230V blue?",
+        "why": "Commercial UK sites ban 230V corded gear, causing instant returns."
+      },
+      {
+        "ask": "Plug rating needed: 16A or heavy 32A?",
+        "why": "High-load saws and heaters need 32A sockets, not standard 16A."
+      },
+      {
+        "ask": "Required transformer kVA and lead length?",
+        "why": "3.3kVA handles grinders intermittently; 5kVA runs continuous heavy saws."
+      },
+      {
+        "ask": "Bare cordless work light or battery kit?",
+        "why": "Customers need matching brand 18V batteries and chargers."
+      }
+    ],
+    "spec_examples": [
+      "110V Yellow CTE",
+      "3.3kVA / 16A / 4000lm",
+      "IP65 Weatherproof"
+    ],
+    "buyer_tips": [
+      "Confirm 110V yellow vs 230V blue plug voltage on every PO.",
+      "Check transformer continuous vs intermittent kVA ratings before confirming heavy saw orders.",
+      "Negotiate pallet rates on heavy 3.3kVA and 5kVA site transformers."
+    ]
+  },
+  "pta-sab": {
+    "sold_as": "Single circular blades or 5–25 pack recip and jigsaw blades.",
+    "enquiry_checklist": [
+      {
+        "ask": "Saw: circular, mitre, recip, jigsaw, or bandsaw?",
+        "why": "Each saw takes a completely different blade shape and mount."
+      },
+      {
+        "ask": "Exact blade diameter and centre bore hole?",
+        "why": "Circular blades must fit both guard clearance and spindle size."
+      },
+      {
+        "ask": "Cutting wood, aluminium, mild steel, or stainless?",
+        "why": "Material sets tooth material and required TPI spacing."
+      },
+      {
+        "ask": "What is the saw's maximum RPM speed?",
+        "why": "Cold-cut metal TCT blades shatter on fast wood mitre saws."
+      },
+      {
+        "ask": "T-shank or legacy U-shank for jigsaw?",
+        "why": "Modern pro jigsaws only lock T-shank blades."
+      }
+    ],
+    "spec_examples": [
+      "165mm × 20mm Bore",
+      "48T / 18 TPI",
+      "1,800 RPM Steel"
+    ],
+    "buyer_tips": [
+      "Verify max RPM and bore size before ordering cold-cut steel TCT blades.",
+      "Stock reducing bore rings for 30mm circular blades down to 20mm/16mm.",
+      "Buy popular 5-pack and 25-pack recip and T-shank jigsaw blades in bulk.",
+      "Source Starrett bi-metal bandsaw blades custom-welded to customer machine loop lengths."
+    ]
+  },
+  "pta-bur": {
+    "sold_as": "Single plastic tubes or 5-piece mixed head sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Grinder collet: 6mm, 3mm, or 1/4-inch?",
+        "why": "Imperial 1/4-inch (6.35mm) shanks will not fit 6mm UK collets."
+      },
+      {
+        "ask": "Grinding mild steel, stainless, or soft aluminium?",
+        "why": "Aluminium clogs standard burrs and requires wide-flute Alu-Cut teeth."
+      },
+      {
+        "ask": "What head shape and width is needed?",
+        "why": "Cylinder, ball, tree, or cone reach different weld profiles."
+      },
+      {
+        "ask": "Standard reach or 150mm long-shank burr?",
+        "why": "Long shanks reach deep pockets but need lower safe RPM."
+      }
+    ],
+    "spec_examples": [
+      "6mm Metric Shank",
+      "Double-Cut (Steel)",
+      "12mm × 65mm"
+    ],
+    "buyer_tips": [
+      "Check Garryson part numbers carefully: 6mm metric vs 1/4-inch imperial look alike.",
+      "Default to Double-Cut for general steel weld dressing unless Single-Cut is requested.",
+      "Compare Garryson UK lead times and multi-buy breaks on top-moving SA/SD/SF shapes."
+    ]
+  },
+  "pta-aga": {
+    "sold_as": "Single backing pads, nuts, pin spanners, or dust shrouds.",
+    "enquiry_checklist": [
+      {
+        "ask": "Grinder spindle: M14 thread or Bosch X-LOCK?",
+        "why": "M14 threaded nuts and pads cannot fit keyless X-LOCK grinders."
+      },
+      {
+        "ask": "Grinder disc size: 115mm, 125mm, or 230mm?",
+        "why": "Pads and guards must never exceed the grinder's rated diameter."
+      },
+      {
+        "ask": "Does the pad include its M14 locknut?",
+        "why": "Many backing pads cannot mount without a special recessed flange nut."
+      },
+      {
+        "ask": "Need dust shroud for concrete grinding?",
+        "why": "UK sites enforce HSE vacuum dust extraction on masonry."
+      }
+    ],
+    "spec_examples": [
+      "M14 / X-LOCK",
+      "115mm / 125mm",
+      "Hard Ribbed Pad"
+    ],
+    "buyer_tips": [
+      "Verify M14 vs X-LOCK fitment on all Bosch backing pads and nuts.",
+      "Stock spare M14 flange nuts and pin spanners as low-cost replacement spares.",
+      "Pair 125mm dust extraction shrouds with diamond cup wheels for masonry contractors."
+    ]
+  },
+  "pta-di1": {
+    "sold_as": "Bare single core barrels, arbors, or cased kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Hole diameter and wall thickness to cross?",
+        "why": "150mm barrels need extension rods to clear 300mm cavity walls."
+      },
+      {
+        "ask": "Dry brick/block or wet reinforced concrete?",
+        "why": "Wet concrete cores burn instantly if run dry without water."
+      },
+      {
+        "ask": "Core thread: 1/2\" BSP, 1-1/4\" UNC, or M14?",
+        "why": "Dry cores use 1/2 BSP; rig cores use 1-1/4 UNC."
+      },
+      {
+        "ask": "Do they need arbors, pilots, and extensions?",
+        "why": "Bare barrels cannot attach to drills without arbors and drift keys."
+      },
+      {
+        "ask": "Does their drill have a safety clutch?",
+        "why": "Rotary-only mode (no hammer!) and a clutch prevent wrist injuries."
+      }
+    ],
+    "spec_examples": [
+      "117mm × 150mm",
+      "1/2\" BSP Female",
+      "Dry Brick / Block"
+    ],
+    "buyer_tips": [
+      "Quote complete kits (barrel, SDS/Hex arbor, pilot, extension, drift key) for plumbers.",
+      "Confirm Premier Diamond Products stock on 52mm, 107mm, 117mm, 127mm, and 152mm flues.",
+      "Flag rotary-only (no hammer) requirement on PO notes to prevent warranty disputes."
+    ]
+  },
+  "pta-dr5": {
+    "sold_as": "19-piece or 25-piece metal tins, or modular plastic cases.",
+    "enquiry_checklist": [
+      {
+        "ask": "Drilling mild steel, stainless, masonry, or wood?",
+        "why": "Stainless needs Cobalt sets; standard HSS-R suits light mild steel."
+      },
+      {
+        "ask": "Range needed: 1–10mm or 1–13mm?",
+        "why": "1–13mm sets include larger bits requiring a 13mm drill chuck."
+      },
+      {
+        "ask": "Steel workshop tin or modular plastic case?",
+        "why": "Metal tins survive benches; Makpac/Packout cases clip onto van racking."
+      },
+      {
+        "ask": "Do they want loose 4–8mm refill bits?",
+        "why": "Common mid-sizes wear out first inside 25-piece sets."
+      }
+    ],
+    "spec_examples": [
+      "1–13mm × 0.5mm",
+      "HSS-G / Cobalt",
+      "Steel Index Tin"
+    ],
+    "buyer_tips": [
+      "Prioritise DIN 338 HSS-G and Cobalt 19/25-piece sets over budget 100pc combi kits.",
+      "Check supplier carton breaks on G & J Hall and Bosch 25-piece tins.",
+      "Stock individual 4mm, 5mm, 6mm, and 8mm bits to replenish workshop tins."
+    ]
+  },
+  "pta-snt": {
+    "sold_as": "Single bits, trade packs, or multi-bit security cases.",
+    "enquiry_checklist": [
+      {
+        "ask": "Buying power driver bits or actual screws?",
+        "why": "Security screws (FIX) and hand drivers (HAN) share this name."
+      },
+      {
+        "ask": "Exact profile: Pin Torx, Pin Hex, Snake-Eye?",
+        "why": "Standard Torx will not fit tamperproof screws with centre pins."
+      },
+      {
+        "ask": "Exact size code, e.g. TX20H or TX25H?",
+        "why": "One size off strips the hollow tamper-resistant tip instantly."
+      },
+      {
+        "ask": "25mm insert bit or 50mm+ deep reach?",
+        "why": "Recessed screw holes need longer 50mm+ bits without thick holders."
+      }
+    ],
+    "spec_examples": [
+      "TX25H Pin Torx",
+      "50mm 1/4\" Hex",
+      "S2 Impact Rated"
+    ],
+    "buyer_tips": [
+      "Double-check POs so PTA driver bits are never confused with FIX security screws.",
+      "Source S2 steel impact-rated Pin Torx bits; cheap hollow tips snap easily.",
+      "Bundle matching security bits whenever big orders of Hafren anti-tamper screws come through."
+    ]
+  },
+  "pta-chp": {
+    "sold_as": "Single forged chisels or 3-piece SDS starter sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Machine shank: SDS Plus, Max, or Hex?",
+        "why": "28mm and 30mm Hex breaker shanks also vary by notch/collar."
+      },
+      {
+        "ask": "Machine model if using heavy Hex breaker?",
+        "why": "Makita, Bosch, and Hilti heavy breakers use incompatible hex collars."
+      },
+      {
+        "ask": "Pointed, flat, wide spade, or cranked tile?",
+        "why": "Cranked spades lift tiles; points fracture concrete; U-gouges chase walls."
+      },
+      {
+        "ask": "Does their SDS drill have rotation-stop?",
+        "why": "Hammer-only mode is required for chiselling without spinning."
+      }
+    ],
+    "spec_examples": [
+      "SDS Max (18mm)",
+      "50mm × 400mm",
+      "Self-Sharpening"
+    ],
+    "buyer_tips": [
+      "Confirm exact hex size and notch (28mm vs 30mm) before ordering breaker steels.",
+      "Stock self-sharpening Bosch RTec and Makita SDS chisels for better site lifespan.",
+      "Cross-sell SDS chuck grease to prevent hot chisel shanks seizing in barrels."
+    ]
+  },
+  "pta-scd": {
+    "sold_as": "5-packs, 25-bit trade tubs, or cased bit sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Screw type: PZ2, PH2, Torx, or 8mm?",
+        "why": "PH2 strips Pozidriv woodscrews; steel tek screws use 8mm nut setters."
+      },
+      {
+        "ask": "Using an impact driver or standard drill?",
+        "why": "Impact drivers snap standard brittle bits without a flex torsion zone."
+      },
+      {
+        "ask": "25mm short insert or 50mm+ power bits?",
+        "why": "25mm bits need a magnetic holder; 50mm+ lock straight in."
+      },
+      {
+        "ask": "Trade tub quantity or mixed starter case?",
+        "why": "PZ2 and 8mm setters burn fast and sell best in bulk."
+      }
+    ],
+    "spec_examples": [
+      "PZ2 / 8mm Hex",
+      "Impact Torsion",
+      "25-Pack Trade Tub"
+    ],
+    "buyer_tips": [
+      "Never break 25-packs into singles; keep MOQs at trade packs for margin.",
+      "Buy cleanable-magnet 8mm impact nut setters in bulk for steel cladding tek-screw buyers.",
+      "Compare Milwaukee Shockwave, Makita Impact Premier, and Bosch Impact Control rebates."
+    ]
+  },
+  "pta-aia": {
+    "sold_as": "Single brass fittings, hose lengths, reels, or FRL units.",
+    "enquiry_checklist": [
+      {
+        "ask": "Coupling profile: UK PCL or Euro XF?",
+        "why": "Fatter Euro XF plugs will not click into UK PCL sockets."
+      },
+      {
+        "ask": "BSP thread size: 1/4, 3/8, or 1/2-inch?",
+        "why": "Tool air inlets and manifolds require matching male/female BSP threads."
+      },
+      {
+        "ask": "What air tools will the hose run?",
+        "why": "Impact wrenches starve on 6mm hoses and need 8–10mm bore."
+      },
+      {
+        "ask": "Do they need inline oilers or dryers?",
+        "why": "Wet compressed air rusts die grinder vanes without FRL filters."
+      }
+    ],
+    "spec_examples": [
+      "UK PCL Standard",
+      "1/4\" BSP Male",
+      "10mm Bore / 20 Bar"
+    ],
+    "buyer_tips": [
+      "Verify UK PCL Standard vs Euro XF coupling profile before raising supplier POs.",
+      "Keep 1/4\" BSP PCL tailpieces and couplings stocked in 10-piece boxes.",
+      "Source 10mm internal-bore rubber hoses for workshops running 1/2\" and 3/4\" air wrenches."
+    ]
+  },
+  "pta-bch": {
+    "sold_as": "Single battery packs, twin packs, chargers, or starter kits.",
+    "enquiry_checklist": [
+      {
+        "ask": "Exact tool brand and battery platform family?",
+        "why": "Makita 18V LXT does not fit 40V XGT or Bosch Pro."
+      },
+      {
+        "ask": "Battery capacity needed: 2.0Ah, 5.0Ah, or 8.0Ah+?",
+        "why": "Grinders and saws need high-output 5.0Ah–8.0Ah+ cells for full power."
+      },
+      {
+        "ask": "Charger plug: 230V 3-pin or 110V yellow?",
+        "why": "Many commercial sites ban 230V chargers inside site cabins."
+      },
+      {
+        "ask": "Mainland UK road delivery or offshore/air?",
+        "why": "Loose Li-ion packs (UN3480) over 100Wh face strict courier limits."
+      },
+      {
+        "ask": "Genuine OEM or third-party compatible battery?",
+        "why": "Non-genuine packs void tool warranties and risk overheating."
+      }
+    ],
+    "spec_examples": [
+      "Makita 18V LXT",
+      "5.0Ah / 8.0Ah",
+      "230V UK / 110V"
+    ],
+    "buyer_tips": [
+      "Stock strictly genuine OEM Makita, Milwaukee, and Bosch packs; avoid third-party clones.",
+      "Check UN3480 Dangerous Goods rules before shipping loose batteries over 100Wh.",
+      "Rotate battery stock FIFO and monitor dormant shelf age to avoid deep discharge.",
+      "Buy twin-pack + charger starter kits during quarterly manufacturer promos for best margin."
+    ]
+  },
+  "pta-gop": {
+    "sold_as": "Single blister blades, trade packs, or mixed sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Multi-tool mount: Starlock, Plus, Max, or OIS?",
+        "why": "Starlock Plus and Max blades do not fit basic Starlock tools."
+      },
+      {
+        "ask": "Cutting wood, nail-embedded timber, metal, or grout?",
+        "why": "Hardened screws and stainless steel strip Bi-Metal and need Carbide."
+      },
+      {
+        "ask": "Blade width and plunge depth required?",
+        "why": "Narrow 32mm blades fit tight sockets; 65mm speeds straight cuts."
+      },
+      {
+        "ask": "Single blade or 5/10-pack trade bundle?",
+        "why": "Multi-pack bundles cut per-blade cost significantly for trades."
+      }
+    ],
+    "spec_examples": [
+      "Starlock / Starlock Plus",
+      "32mm × 40mm",
+      "Bi-Metal / Carbide"
+    ],
+    "buyer_tips": [
+      "Verify Starlock vs Plus vs Max fitment tiers before bulk purchasing blades.",
+      "Stock Starrett and Bosch multi-fit/Starlock 5-packs and 10-packs for higher trade margin.",
+      "Prioritise Carbide-tooth blades over Bi-Metal for customers cutting stainless or hardened screws."
+    ]
+  },
+  "pta-cna": {
+    "sold_as": "Individual chucks, tightening keys, or single converter arbors.",
+    "enquiry_checklist": [
+      {
+        "ask": "Drill spindle thread or Morse Taper number?",
+        "why": "1/2-20 UNF fits most drills; pillar/mag drills use MT2 or MT3."
+      },
+      {
+        "ask": "Max drill shank size to clamp?",
+        "why": "Chucks come in 10mm or 13mm maximum jaw capacities."
+      },
+      {
+        "ask": "Need a reverse-thread chuck locking screw?",
+        "why": "Old chucks often have a snapped internal screw during replacement."
+      },
+      {
+        "ask": "Using SDS chuck adaptor on rotary-only mode?",
+        "why": "Leaving hammer mode ON destroys 3-jaw chuck adaptors immediately."
+      }
+    ],
+    "spec_examples": [
+      "1/2\"-20 UNF / MT2",
+      "1.5–13mm Capacity",
+      "Rotary-Only"
+    ],
+    "buyer_tips": [
+      "Check if 1/2\"-20 replacement chucks include the left-hand internal retaining screw.",
+      "Verify exact Morse Taper (MT2 vs MT3) dimensions on pillar and mag-drill arbors.",
+      "Consolidate duplicate adaptor SKUs sitting across C&A and DRL with suppliers."
+    ]
+  },
+  "pta-drl": {
+    "sold_as": "Single attachments, depth stops, or mixing paddles.",
+    "enquiry_checklist": [
+      {
+        "ask": "Right-angle head, dust cup, or mixing paddle?",
+        "why": "Determines shank fitting and maximum safe machine torque."
+      },
+      {
+        "ask": "Paddle shank: M14 thread, Hex, or SDS?",
+        "why": "Dedicated mixers use M14 screw threads; drills use Hex/Round."
+      },
+      {
+        "ask": "Using right-angle head on an impact driver?",
+        "why": "High-torque impact wrenches strip standard bevel-gear right-angle heads."
+      }
+    ],
+    "spec_examples": [
+      "M14 / 1/4\" Hex",
+      "Max 55 Nm"
+    ],
+    "buyer_tips": [
+      "Check M14 vs Hex shank fittings carefully on supplier mixing paddle orders.",
+      "Audit slow-moving DRL catch-all SKUs and align overlap with C&A chucks.",
+      "Stock SDS overhead dust cups alongside DRC masonry bits for ceiling contractors."
+    ]
+  },
+  "pta-ext": {
+    "sold_as": "Individual extractors or 4–6 piece cased sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Snapped bolt size or stripped screw head?",
+        "why": "Bolt diameter sets extractor size (#1–#5) and exact pilot drill."
+      },
+      {
+        "ask": "Need broken screw extractors or dust vacuums?",
+        "why": "Vacuum extractors sit under machinery, not bolt removal tools."
+      },
+      {
+        "ask": "Do they also need left-hand cobalt drills?",
+        "why": "Left-hand bits often spin loose bolts out before extractors snap."
+      }
+    ],
+    "spec_examples": [
+      "M3–M18 (#1–#5)",
+      "Anti-Clockwise"
+    ],
+    "buyer_tips": [
+      "Stock left-hand cobalt drill bit sets alongside spiral extractors to reduce breakage returns.",
+      "Confirm supplier brand quality (G & J Hall) — cheap extractors snap inside bolts.",
+      "Ensure PO descriptions specify Bolt/Screw Extractors, not workshop dust vacuum units."
+    ]
+  },
+  "pta-geb": {
+    "sold_as": "Specialist 70mm Bosch disc packs for legacy tools.",
+    "enquiry_checklist": [
+      {
+        "ask": "Confirmed for Bosch GEB 1000 CE machine?",
+        "why": "70mm spindle fitment will not fit standard 115mm/125mm sanders."
+      },
+      {
+        "ask": "Stripping wood/paint or conditioning metal rust?",
+        "why": "Disc abrasive type and grit vary by target surface."
+      },
+      {
+        "ask": "How many packs are urgently needed?",
+        "why": "Legacy Bosch GEB consumables may be discontinued or long lead."
+      }
+    ],
+    "spec_examples": [
+      "70mm Diameter",
+      "Bosch GEB 1000 CE",
+      "P80 Metal / Rust"
+    ],
+    "buyer_tips": [
+      "Check Bosch UK obsolete/discontinued status before raising POs; buy strictly to order.",
+      "Never confuse 70mm GEB discs with fast-moving 125mm or 150mm sanding discs.",
+      "Review 12-month sales history to clear ageing stock and set zero min-stock."
+    ]
+  },
+  "pta-hea": {
+    "sold_as": "Single boxed heaters or palletised industrial building dryers.",
+    "enquiry_checklist": [
+      {
+        "ask": "Power supply: 110V, 230V 13A, or 3-phase?",
+        "why": "Heaters over 3kW cannot run off standard 13A UK plugs."
+      },
+      {
+        "ask": "Enclosed room or open ventilated workshop?",
+        "why": "Direct diesel/gas heaters pump fumes and need open ventilation."
+      },
+      {
+        "ask": "Room size or moisture extraction litres needed?",
+        "why": "Cold UK sites yield roughly half lab-rated dehumidifier litres."
+      },
+      {
+        "ask": "Site access available for pallet tail-lift delivery?",
+        "why": "Large diesel heaters and commercial dryers ship on pallets."
+      }
+    ],
+    "spec_examples": [
+      "3kW / 20kW (68k BTU)",
+      "230V 13A / 110V 16A",
+      "50L / 24hr"
+    ],
+    "buyer_tips": [
+      "Keep winter stock lean after February to avoid holding bulky heaters until autumn.",
+      "Factor pallet tail-lift freight costs into sell prices on heavy commercial dryers.",
+      "Verify supplier lead times early in October–December cold snaps when UK stocks sell out."
+    ]
+  },
+  "pta-laa": {
+    "sold_as": "Individual chucks, live centres, or tool bit sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Woodturning lathe or metalworking centre lathe?",
+        "why": "Wood chucks and tool bits cannot handle metal lathe loads."
+      },
+      {
+        "ask": "Exact headstock spindle thread size?",
+        "why": "UK lathes use different M33 or imperial threads without adaptors."
+      },
+      {
+        "ask": "Tailstock Morse Taper: MT1, MT2, or MT3?",
+        "why": "Live centres and tailstock chucks need an exact taper match."
+      },
+      {
+        "ask": "Holding round bar or square/irregular stock?",
+        "why": "3-jaw chucks centre round bar; 4-jaw chucks grip square stock."
+      }
+    ],
+    "spec_examples": [
+      "M33 × 3.5",
+      "MT2 Taper",
+      "Metal Lathe Turning"
+    ],
+    "buyer_tips": [
+      "Hold zero stock on slow-moving lathe chucks; order to customer PO or drop-ship.",
+      "Always confirm both spindle thread and tailstock Morse Taper on supplier POs.",
+      "Compare G & J Hall and SIP supplier lead times before promising quick delivery."
+    ]
+  },
+  "pta-nai": {
+    "sold_as": "Trade boxes of nails, pins, or fuel-cell nail packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Exact nail gun model and brand?",
+        "why": "34° framing nails jam 21° guns; IM360Xi cells differ from IM350."
+      },
+      {
+        "ask": "Straight or 20° angled 2nd-fix brads?",
+        "why": "Straight 0° and angled 20° 16G magazines are incompatible."
+      },
+      {
+        "ask": "Indoor framing or outdoor fencing/cladding?",
+        "why": "Outdoor timber and oak need Galvanised or Stainless, not Bright."
+      },
+      {
+        "ask": "Need fuel cells included in the box?",
+        "why": "Framing nailers need metered gas cells; check expiry dates."
+      },
+      {
+        "ask": "Mainland UK road freight or offshore?",
+        "why": "Gas fuel cells are UN1950 Class 2.1 flammable aerosols."
+      }
+    ],
+    "spec_examples": [
+      "34° Paper / 16G 20°",
+      "Galv-Plus / Stainless",
+      "IM360Xi / 24-Mo Expiry"
+    ],
+    "buyer_tips": [
+      "Enforce strict FIFO rotation and reject short-dated fuel cells under 12 months remaining.",
+      "Ship fuel cells via ADR Limited Quantity road freight; never send by airmail.",
+      "Verify Paslode IM350+ vs IM360Xi nozzle compatibility before buying generic fuel cells.",
+      "Buy popular 51mm/63mm/90mm ring-shank nail-and-fuel trade packs by the pallet."
+    ]
+  },
+  "pta-pl6": {
+    "sold_as": "Blister pairs of 2 blades or 10-blade trade packs.",
+    "enquiry_checklist": [
+      {
+        "ask": "Planer model and blade length (usually 82mm)?",
+        "why": "Heavy beam planers take wider 110mm or 170mm knives."
+      },
+      {
+        "ask": "Mini reversible strip or wide slotted blade?",
+        "why": "Older planers use wide resharpenable blades unless converted."
+      },
+      {
+        "ask": "Planing softwood or abrasive MDF and chipboard?",
+        "why": "TCT outlasts HSS in MDF; HSS gives cleaner softwood finish."
+      },
+      {
+        "ask": "Ordering pairs for a full drum change?",
+        "why": "Most handheld planers require two matching blades per drum."
+      }
+    ],
+    "spec_examples": [
+      "82mm × 5.5mm Reversible",
+      "TCT Carbide"
+    ],
+    "buyer_tips": [
+      "Order 82mm reversible TCT blades in 2-blade pairs or 10-blade packs, never odd singles.",
+      "Check Bosch Woodrazor vs standard 82mm slotted clamp types before raising POs.",
+      "Stock spare dust bags and rebate fences for Makita and Bosch 82mm planers."
+    ]
+  },
+  "pta-prw": {
+    "sold_as": "Single lances, turbo nozzles, hoses, or surface cleaners.",
+    "enquiry_checklist": [
+      {
+        "ask": "Exact pressure washer brand and model?",
+        "why": "Bosch, Makita, Nilfisk, and Kärcher bayonets are all incompatible."
+      },
+      {
+        "ask": "Cold water or hot diesel washer?",
+        "why": "Hot-water machines melt and burst cold-rated PVC hoses."
+      },
+      {
+        "ask": "Machine maximum Bar/PSI pressure rating?",
+        "why": "Light domestic lances split on 200-bar industrial site washers."
+      },
+      {
+        "ask": "Do they need an inlet water filter?",
+        "why": "Tank/bowser grit ruins brass pump valves without inlet filters."
+      }
+    ],
+    "spec_examples": [
+      "M22 × 1.5 Brass",
+      "200 Bar / 140°C"
+    ],
+    "buyer_tips": [
+      "Confirm gun bayonet or M22 × 1.5 thread type before ordering replacement hoses.",
+      "Stock M22 brass adaptors and inline inlet filters to prevent pump warranty claims.",
+      "Verify hot-water temperature ratings separately for plant-yard diesel pressure washer buyers."
+    ]
+  },
+  "pta-roa": {
+    "sold_as": "Single cased TCT cutters, collets, or bit sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Router collet size: 1/4, 8mm, or 1/2-inch?",
+        "why": "6mm European shanks slip dangerously inside 1/4-inch (6.35mm) collets."
+      },
+      {
+        "ask": "Required cutter profile, cut width, and depth?",
+        "why": "Worktop joints specifically need 12.7mm × 50mm straight cutters."
+      },
+      {
+        "ask": "Using a template jig or guide bush?",
+        "why": "Worktop jigs require a matching 30mm guide bush."
+      },
+      {
+        "ask": "Need spare router collets or worktop bolts?",
+        "why": "Worn collets vibrate dangerously and ruin cutter shanks."
+      }
+    ],
+    "spec_examples": [
+      "1/4\" / 1/2\" Shank",
+      "12.7mm × 50mm",
+      "Bearing Guided"
+    ],
+    "buyer_tips": [
+      "Verify 1/4\" (6.35mm) vs 6mm metric shank specs on European supplier POs.",
+      "Stock TCT cutters as standard; avoid cheap HSS bits for MDF or laminate.",
+      "Keep 12.7mm × 50mm replaceable-tip worktop cutters and 30mm guide bushes stocked together."
+    ]
+  },
+  "pta-saa": {
+    "sold_as": "25-pack or 50-pack disc boxes, or sanding belts.",
+    "enquiry_checklist": [
+      {
+        "ask": "Sander pad size and dust hole pattern?",
+        "why": "Paper discs clog if holes misalign; mesh fits any pad."
+      },
+      {
+        "ask": "Grit grade needed from P40 to P400?",
+        "why": "P40–P80 strips rough coatings; P120–P240 smooths before painting."
+      },
+      {
+        "ask": "Sanding timber, filler, or steel welds?",
+        "why": "Steel welds need ceramic grain; timber uses economical Aluminium Oxide."
+      },
+      {
+        "ask": "Do they need replacement Velcro backing pads?",
+        "why": "Melted pad hooks stop fresh sanding discs sticking."
+      }
+    ],
+    "spec_examples": [
+      "125mm Mesh Net",
+      "P80 / P120 / P240",
+      "Ceramic / AlOx"
+    ],
+    "buyer_tips": [
+      "Consolidate slow-moving 6/8/15-hole paper SKUs into universal mesh net discs like Bosch M480.",
+      "Buy discs in 25-pack or 50-pack supplier boxes; avoid splitting into loose singles.",
+      "Stock spare 125mm and 150mm hook-and-loop backing pads alongside sanding disc boxes."
+    ]
+  },
+  "pta-stn": {
+    "sold_as": "Single folding stands, roller tripods, or bolted pedestals.",
+    "enquiry_checklist": [
+      {
+        "ask": "Mitre saw stand, roller tripod, or pedestal?",
+        "why": "Long steel lengths need heavy rollers; chop saws use folding stands."
+      },
+      {
+        "ask": "Exact saw model and footprint weight?",
+        "why": "Heavy saws need higher kg ratings and compatible mounting brackets."
+      },
+      {
+        "ask": "Required roller height range for existing saw?",
+        "why": "Infeed rollers must level cleanly with the bandsaw bed."
+      },
+      {
+        "ask": "Do they need spare mounting brackets?",
+        "why": "Contractors often fit brackets to two saws for fast swapping."
+      }
+    ],
+    "spec_examples": [
+      "200kg Max Load",
+      "2.5m Span / 650–1050mm",
+      "Universal Rail Brackets"
+    ],
+    "buyer_tips": [
+      "Factor oversized-length (>1.2m) and heavy-cast pallet courier surcharges into landed cost.",
+      "Stock spare quick-release saw mounting brackets for Bosch GTA and Makita DEAWST stands.",
+      "Keep bulky floor pedestals on supplier drop-ship or tight min/max warehouse levels."
+    ]
+  },
+  "pta-drw": {
+    "sold_as": "Single long augers, trade packs, or roll sets.",
+    "enquiry_checklist": [
+      {
+        "ask": "Hole diameter and joist thickness to bore?",
+        "why": "Double ceiling joists need 235mm–450mm long auger bits."
+      },
+      {
+        "ask": "Clean furniture joinery or rough joist wiring?",
+        "why": "Cabinet hinges need Forstner bits; joists use fast spade/auger bits."
+      },
+      {
+        "ask": "Hitting hidden nails in old floor joists?",
+        "why": "Standard augers chip on nails and need bi-metal/tri-flute tips."
+      },
+      {
+        "ask": "Using an impact driver or 3-jaw drill?",
+        "why": "Large 25mm+ augers snap 1/4-inch impact collars if not rated."
+      }
+    ],
+    "spec_examples": [
+      "22mm × 400mm",
+      "1/4\" Hex / 13mm",
+      "Nail-Safe Tri-Flute"
+    ],
+    "buyer_tips": [
+      "Stock 16mm, 20mm, 22mm, 25mm, and 32mm lengths for plumbing and M&E contractors.",
+      "Order 35mm Forstner bits and 1/4\" hex extensions alongside cabinet hardware and spades.",
+      "Compare Bosch SelfCut Speed, Makita, and Starrett trade-pack pricing on fast-moving spade bits."
+    ]
+  }
+}
