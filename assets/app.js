@@ -10,6 +10,8 @@
   var HIDDEN_ROUTES = {uk: !SHOW.uk_essentials, journeys: !SHOW.journeys, journey: !SHOW.journeys, trades: !SHOW.trades, trade: !SHOW.trades};
   var app = document.getElementById('app');
   var qBox = document.getElementById('q');
+  // Shorter search hint on phones so it isn't cut off.
+  (function () { var full = qBox.getAttribute('placeholder'), mq = window.matchMedia ? window.matchMedia('(max-width: 520px)') : null; function set() { qBox.setAttribute('placeholder', mq && mq.matches ? 'Search…' : full); } set(); if (mq && mq.addEventListener) mq.addEventListener('change', set); })();
   var resBox = document.getElementById('results');
 
   /* ---------- helpers ---------- */

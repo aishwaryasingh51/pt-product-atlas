@@ -271,3 +271,18 @@ mark.dm sup{font-size:.62rem;color:var(--accent);font-weight:700;margin-left:1px
 .bcard:hover{border-color:var(--accent)}
 .grid.brandrow>a.card.bcard{display:flex;flex-direction:row;align-items:flex-start}
 .grid.brandrow .bcard .av{flex:none;width:36px;height:36px;font-size:1rem}
+
+/* ---------- touch devices: comfortable tap targets, no iOS focus-zoom ---------- */
+@media (pointer:coarse),(max-width:760px){
+  input,textarea,select,#q{font-size:16px}
+  .chip,.pill,.nav a,.linkbtn,.quiet,.btn,.jump button,button.gterm,.tabs [role=tab],[role=tab]{min-height:40px}
+  .chip,.pill{display:inline-flex;align-items:center}
+  .linkbtn{display:inline-flex;align-items:center;padding:0 4px}
+  .jump button{min-width:40px}
+  .jump{gap:6px}
+  .chips,.pills{gap:8px}
+  .brand{min-height:44px}
+  input[type=checkbox]{width:22px;height:22px;vertical-align:middle}
+  label:has(input[type=checkbox]){display:inline-flex;align-items:center;gap:8px;min-height:40px}
+}
+@media (pointer:coarse),(max-width:760px){.gkind{font-size:.75rem}}

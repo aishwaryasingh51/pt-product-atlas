@@ -24,3 +24,4 @@ Offline learning dashboard for getting to know the ParkerTools (parkertools.co.u
 
 - Decoder test: `node scripts/decoder-test.mjs` (realistic enquiry lines; add a case whenever a real enquiry is misread).
 - Hidden sections: UK Essentials, journeys ("What a job needs") and Trades are switched off via `SHOW` at the top of assets/app.js (not needed for purchasing). Data is kept; flip a flag to restore.
+- Mobile: headless Chrome lays pages out at >=500px even with --window-size=390 (screenshots are cropped, not reflowed). Test phones by loading the page in a 390px / 360px <iframe> inside a wider window. Touch sizing lives in the `@media (pointer:coarse),(max-width:760px)` block of app.css (40px+ tap targets, 16px inputs so iOS does not zoom).
